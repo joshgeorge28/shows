@@ -1,0 +1,1312 @@
+{
+ "date": "2026-12-19",
+ "title": "Sat Dec 19 · Manager Academy Day 11",
+ "chapters": [
+  {
+   "id": "ip",
+   "title": "Interview Prep · Day 11",
+   "at": "07:00"
+  },
+  {
+   "id": "sr",
+   "title": "Store-Ready · Day 11",
+   "at": "09:00"
+  },
+  {
+   "id": "f90",
+   "title": "The First 90 Days · Day 11",
+   "at": "13:00"
+  },
+  {
+   "id": "omm",
+   "title": "One Minute Manager · Day 11",
+   "at": "13:30"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "ip",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Saturday, December nineteenth, Day 11 of Manager Academy. Interview prep first: daily mock, set 7. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. If the interview has happened, mark this complete and tell Claude how it went."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "ip",
+   "label": "Your five endings",
+   "voice": "anchor",
+   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, a smooth pharmacy and great service. The Patient: If a prescription is late, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "ip",
+   "label": "Memorize",
+   "voice": "anchor",
+   "text": "Memorize: eight cards from your own lines. I'll give the prompt, you say it out loud, then I'll read it back."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "ip",
+   "label": "Card · Hard question",
+   "voice": "anchor",
+   "text": "Pharmacy technician registration?"
+  },
+  {
+   "type": "gap",
+   "id": "g005",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "Yes. I'm ready to get registered with the Georgia Board of Pharmacy and trained. Knowing both sides of the store is how you run it well."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "ip",
+   "label": "Card · Hard question",
+   "voice": "anchor",
+   "text": "Would you travel / transfer?"
+  },
+  {
+   "type": "gap",
+   "id": "g008",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "Yes: Carrollton, Villa Rica, Douglasville, Newnan or Bremen. Atlanta isn't my first choice, but I'd talk about it."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "ip",
+   "label": "Card · Pay",
+   "voice": "anchor",
+   "text": "Salary expectations?"
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "Based on my store and district experience, I'm looking for $60,000. (Then stop.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "ip",
+   "label": "Card · Pay",
+   "voice": "anchor",
+   "text": "The counter, word for word"
+  },
+  {
+   "type": "gap",
+   "id": "g014",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "Given my district management experience, is there room to come in closer to $60,000?"
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "ip",
+   "label": "Card · Pay",
+   "voice": "anchor",
+   "text": "Manager-in-waiting pay question (ask once, when pay comes up)"
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "Is pay different while I'm training versus once I'm assigned a store, and when does it change?"
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "ip",
+   "label": "Card · Situational",
+   "voice": "anchor",
+   "text": "Situational: the priority order to say out loud"
+  },
+  {
+   "type": "gap",
+   "id": "g020",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "Safety, then customers and patients, then compliance, then tasks."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "ip",
+   "label": "Card · Situational",
+   "voice": "anchor",
+   "text": "Suspected employee theft"
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "I don't confront or accuse. I pull the void and return reports, write down dates and facts, keep it confidential, and take it to the store manager and Asset Protection."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "ip",
+   "label": "Card · Situational",
+   "voice": "anchor",
+   "text": "Cashier refused ID for beer, customer angry"
+  },
+  {
+   "type": "gap",
+   "id": "g026",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "No alcohol sale without ID. I back my cashier, calmly explain it's Georgia law, 21, and Walgreens policy, offer to ring up everything else, then praise the cashier."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "ip",
+   "label": "Mock interview",
+   "voice": "anchor",
+   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "ip",
+   "label": "Q1 · Customer",
+   "voice": "interviewer",
+   "text": "Tell me about a time you handled an upset customer.",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g030",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Customer",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: move it away from the line. Two: listen fully. Three: OWN it , apologize, fix what you can now. Four: follow through. Five: ends on THE patient. Land it with: If a prescription is late, I own it and I fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "ip",
+   "label": "Q2 · About you",
+   "voice": "interviewer",
+   "text": "Why Walgreens, and why this program?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g033",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: sign-post: three reasons. Two: Walgreens is investing in stores and people (back to the core). Three: right level: a direct path to my own store. Four: Carrollton is home. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "ip",
+   "label": "Q3 · Hard question",
+   "voice": "interviewer",
+   "text": "Can you work nights, weekends and holidays, and get registered as a pharmacy technician?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g036",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings at Domino's. Three: yes to tech registration. Four: knowing both sides of the store. Land it with: If a prescription is late, I own it and I fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "ip",
+   "label": "Q4 · Hard question",
+   "voice": "interviewer",
+   "text": "Why did you leave law enforcement?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g039",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b040",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 after seven years moved into running businesses. Two: discipline and judgment came with me; about 30 seconds. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "ip",
+   "label": "Q5 · About you",
+   "voice": "interviewer",
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g042",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: opener: back into store leadership close to home. Two: RadioShack store and district: 6-plus stores, 25-plus associates, several promoted. Three: my own businesses: Way Out Games plus 27 percent, Hilltop Bargains procedures. Four: about 7 years Cobb County deputy: judgment, HIPAA. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "ip",
+   "label": "Q6 · Hard question",
+   "voice": "interviewer",
+   "text": "You applied with us before and weren't selected. What's different?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g045",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 honest: applied at another location in October. Two: came back because serious about this path. Three: Carrollton is home. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "ip",
+   "label": "Q7 · Company",
+   "voice": "interviewer",
+   "text": "How is Walgreens different from CVS?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g048",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: store walk: what he saw. Two: private consultation room vs louder CVS consults. Three: cosmetics / front store. Four: fair: what CVS does well. Five: this store. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "ip",
+   "label": "Q8 · Hard question",
+   "voice": "interviewer",
+   "text": "Would you travel or transfer for a store?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g051",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 yes: Carrollton, Villa Rica, Douglasville, Newnan or Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "ip",
+   "label": "Q9 · Company",
+   "voice": "interviewer",
+   "text": "What do you know about Walgreens right now?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g054",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: number-2 drugstore chain, about 8,000 stores. Two: private since Aug 2025 (Sycamore). Three: CEO Mike Motz: back to the core , pharmacy, stores, customer experience. Four: what it means for a store manager. Five: ends on this store. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "ip",
+   "label": "Q10 · Role",
+   "voice": "interviewer",
+   "text": "In this role you'll float between stores. How do you learn a new store in one shift?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g057",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Role",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: walk it in 15 minutes. Two: meet the lead and the pharmacy manager. Three: read sales, labor, shrink. Four: ask 'what's the one thing that would help most today?'. Five: do it and note it. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "ip",
+   "label": "Q11 · Situational",
+   "voice": "interviewer",
+   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g060",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (price check/honor the ad). Five: thank her, then check on the cashier. Land it with: If a prescription is late, I own it and I fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "ip",
+   "label": "Q12 · Numbers",
+   "voice": "interviewer",
+   "text": "Your store is 3 percent under sales plan and payroll is 1.5 points over. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g063",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: payroll first , check the schedule vs traffic. Two: action one: move hours to the busy times. Three: action two: in-stocks and the weekly ad set. Four: action three: add-ons and service. Five: measure next week. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "ip",
+   "label": "Q13 · Situational",
+   "voice": "interviewer",
+   "text": "A cashier refused to sell beer without ID and the customer is angry. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g066",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Standard."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: Georgia law, 21, and Walgreens policy. Four: offer to ring up everything else. Five: praise the cashier after. Land it with: Same standard for everyone, and that's how I'd lead here."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "ip",
+   "label": "Q14 · About you",
+   "voice": "interviewer",
+   "text": "Why should we hire you?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g069",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: I've done this job: store and district. Two: numbers: 6-plus stores, 25-plus associates, promoted, plus 27 percent. Three: I know Walgreens now and the pharmacy partnership. Four: law enforcement judgment / loss prevention. Five: goal. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "ip",
+   "label": "Q15 · Pay",
+   "voice": "interviewer",
+   "text": "What are your salary expectations?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g072",
+   "chapter": "ip",
+   "sec": 25,
+   "label": "Pay",
+   "text": "Answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "ip",
+   "label": "Model answer",
+   "voice": "anchor",
+   "text": "The keys: one sentence: $60,000 based on store and district experience; then stop , no benefits talk. Word for word: Based on my store and district experience, I'm looking for $60,000."
+  },
+  {
+   "type": "bridge",
+   "id": "b074",
+   "chapter": "ip",
+   "label": "Q16 · Pay",
+   "voice": "interviewer",
+   "text": "We'd like to offer you the role at $52,000. What do you think?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g075",
+   "chapter": "ip",
+   "sec": 25,
+   "label": "Pay",
+   "text": "Answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b076",
+   "chapter": "ip",
+   "label": "Model answer",
+   "voice": "anchor",
+   "text": "The keys: One: thank. Two: ask for it in writing. Three: the full package. Four: 'is there room to come in closer to $60,000?'. Five: stop and listen. Word for word: Thank you , I'm excited about this. Could I see the offer in writing with the full package? Given my district management experience, is there room to come in closer to $60,000?"
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "ip",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine."
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "sr",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Store-Ready, Day 11: Customer experience and the front end. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "sr",
+   "label": "Day 11: customer experience",
+   "voice": "anchor",
+   "text": "Welcome to Day eleven: customer experience and the front end. In a drugstore, customers can buy most of what you sell somewhere else, often online. They come to you for convenience and trust. Today we'll cover why service is a sales strategy, how to run the front end with a few strong habits, how to turn an upset customer into a loyal one with a simple model called last, and how to read and act on customer survey scores. Let's start with the math of losing customers."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sr",
+   "label": "Warm-up",
+   "voice": "anchor",
+   "text": "Warm-up. Eleven hundred customers a day, three percent have a bad experience: thirty three people a day. If a quarter of them stop coming, that's about eight customers lost every day. Each was visiting twice a month. Eight lost customers a day for a year is about three thousand customers, times twenty four visits, times fourteen dollars, around a million dollars of visits at risk. Real numbers are lower, because many come back and some were occasional shoppers. But the point stands: small service failures, repeated daily, add up to very large numbers."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "sr",
+   "label": "Service is a sales strategy",
+   "voice": "anchor",
+   "text": "In a drugstore, people can buy most things somewhere else, often online. They come to you for convenience and trust. Fast checkout and a friendly greeting are what bring them back. And customers tend to remember the last couple of minutes of a visit, which is usually the register. So the front end is where your reputation is made. Remember the sales equation from Day two: traffic is the first box. Service is how you protect and grow traffic. It's not a soft extra. It's a core sales strategy."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "sr",
+   "label": "What customers want from a drugstore",
+   "voice": "anchor",
+   "text": "What do drugstore customers actually want? Most want to find what they need fast, find it in stock, get through a short line, get friendly help when they need it, and shop in a clean, safe store. Notice how practical that list is. Very few customers expect anything fancy. They want the basics done well, every time. That's good news, because the basics are exactly what a store manager controls through the schedule, the truck, training and standards. Great service in a drugstore is mostly great execution."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "sr",
+   "label": "Running the front end",
+   "voice": "anchor",
+   "text": "Running the front end comes down to a few habits. Greet every customer within a few seconds of walking in or reaching the register. Set a line standard, for example no more than three people waiting, and open a register when it's hit, with backup trained to jump in. Keep the entrance clean, bright and stocked, because it's the first impression. And keep seasonal and promotional displays set right, since they drive a lot of impulse sales. Four habits, done every shift, make the front end strong."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "sr",
+   "label": "The greeting",
+   "voice": "anchor",
+   "text": "Let's talk about the greeting, because it's small and powerful. Eye contact and a simple hello within a few seconds. At the door if someone's near it, and always at the register. Everyone greets, not just cashiers: stockers in the aisles, shift leads, you. A greeting makes the store feel friendly, and it also deters theft, because people planning to steal don't like being noticed. Make it one of your One Minute goals for every role, and praise it constantly in your first weeks. It's one of the fastest culture changes you can make."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "sr",
+   "label": "The first impression: outside and entrance",
+   "voice": "anchor",
+   "text": "The customer experience starts before people walk in. The parking lot: is there trash, are carts scattered, is it well lit at night? The windows and doors: are they clean, are old signs taken down? The entrance: are the displays full, fresh and on time, or half empty and out of season? Is the entrance welcoming, or cluttered with boxes? Walk in from the parking lot once a day like a customer would. You'll notice things you never see from behind the counter. First impressions shape how people judge everything else in the visit."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "sr",
+   "label": "The line standard",
+   "voice": "anchor",
+   "text": "The line standard is the single most important front-end habit. Pick a trigger, like three people waiting. Decide who backs up the register on each shift, by name, so there's no confusion. When the trigger hits, backup leaves their task immediately, because the task can wait and the customer can't. And praise every quick backup, especially early on. You can measure this: watch the line at the evening rush for a week before and a week after. It's one of the most visible early wins a new store manager can deliver."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "sr",
+   "label": "Worked example: line standard math",
+   "voice": "anchor",
+   "text": "Here's why the line standard matters so much. At five PM, there are six people in line and one register open. If each transaction takes about a minute and a half, the last person waits about nine minutes. That's long enough that some people walk out and some never come back. Open a second register, and the wait roughly halves, to about four and a half minutes. Open a third, and it's about three. Short lines protect traffic, ticket and customer scores all at once. That's why backup at the rush is worth almost any task it interrupts."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "sr",
+   "label": "The checkout experience",
+   "voice": "anchor",
+   "text": "The checkout experience is the last memory of the visit, so make it good. Greet with eye contact. Scan accurately and efficiently. Make the loyalty or program offer per company policy, briefly and politely. Bag carefully, especially heavy or fragile items. And thank the customer, by name if it's on their card and appropriate. Small touches, like pointing out a deal they missed, or offering a receipt survey, add up. Train these steps with new cashiers and praise them when they do it well."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "sr",
+   "label": "Helping on the floor",
+   "voice": "anchor",
+   "text": "On the sales floor, help means walking people to what they need, not just pointing. Teach everyone the store layout and the most requested items, like batteries, reading glasses, phone chargers and certain medicines. When someone doesn't know, they should call for help, not guess. And never accept that's not my job. Helping customers is everyone's job. Even a stocker in the middle of the truck should stop to help a customer find something. The truck can wait a minute. The customer's impression can't be undone."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "sr",
+   "label": "Beauty, photo and special services",
+   "voice": "anchor",
+   "text": "Some areas of a drugstore need trained, available help: beauty, where customers want advice, the photo counter, and other services depending on the store. These areas often have higher-margin products and services, so good help there drives both satisfaction and profit. Staff them during the times customers actually shop them, which your transaction reports can show. Make sure the people working there are trained, and praise them when customers compliment their help. A beauty associate who knows the products and makes customers feel welcome can become one of the store's biggest assets."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "sr",
+   "label": "Accessibility and patience",
+   "voice": "anchor",
+   "text": "A drugstore serves everyone: older customers, parents juggling kids, people with disabilities, people who are sick. Train your team to notice when someone could use help: reaching a high shelf, carrying a heavy case of water, finding an item, or reading small print on a label. Be patient at the register with people who are slower, confused, or counting change. Many of your most loyal customers are older adults who come in every week for prescriptions. Treating every customer with patience and dignity is the right thing to do, and it builds the kind of loyalty that keeps a store strong for years."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "sr",
+   "label": "Clean and safe",
+   "voice": "anchor",
+   "text": "Cleanliness is part of customer experience. Customers judge a health store by how clean it is. Keep the entrance, floors, counters and any public restrooms clean. Clean spills immediately, which is also a safety issue. Do recovery, which means straightening and facing products, during slow times and after peaks, not only at close. And keep the store bright and organized. A clean, faced store tells customers that someone cares, and it makes them more likely to trust the pharmacy too."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "sr",
+   "label": "Service recovery: LAST",
+   "voice": "anchor",
+   "text": "When something goes wrong, use a simple model: last. Listen, without interrupting, let them finish. Apologize sincerely: I'm sorry this happened. Solve it, within company policy, and if you can't do exactly what they want, offer what you can. And thank them for telling you. A customer whose problem is solved well often becomes more loyal than one who never had a problem, because they've seen how you handle things when it matters."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "sr",
+   "label": "LAST in detail: listen and apologize",
+   "voice": "anchor",
+   "text": "Let's go deeper. Listen: let them finish, even if they're angry, and don't defend or explain while they're talking. Then repeat back what you heard: so the coupon didn't work, and you waited ten minutes for help. That shows you understood. Apologize sincerely for the experience. You can apologize for how they feel and what happened, even if the store did nothing wrong. Stay calm, and if they raise their voice, lower yours. Most angry customers calm down a lot once they feel heard."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "sr",
+   "label": "LAST in detail: solve and thank",
+   "voice": "anchor",
+   "text": "Solve: offer what company policy allows. If you can't do exactly what they want, offer an alternative: I can't apply that coupon because it expired, but I can show you this week's deal on the same product. Follow through on anything you promise, like a call back or a special order. And thank them: thank you for letting me know, it helps us get better. Then, if it revealed a store problem, like a confusing sign or a broken scanner, fix it. Every complaint is free information about your store."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "sr",
+   "label": "When customers cross the line",
+   "voice": "anchor",
+   "text": "Sometimes customers cross the line: yelling, cursing at staff, or threatening. Stay calm and don't escalate. Set a respectful boundary: I want to help you, and I need us to talk calmly. If it continues, get another manager, and follow company policy, which may include asking them to leave or calling for help. Your team's safety comes first. Afterward, check on the employee involved, because these moments are upsetting. Your team will remember that you protected them."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "sr",
+   "label": "Phone and online orders",
+   "voice": "anchor",
+   "text": "Customer experience also happens on the phone and through online or app orders, depending on what the store offers. Phones should be answered promptly and politely, with accurate information. Pickup orders should be ready on time and easy to find. If an order is short or delayed, tell the customer before they arrive, if possible. These customers often never see your sales floor, so the phone call or the pickup is their whole impression of the store. Hold them to the same standard as in person. Ask your team what problems customers mention about orders, and fix the most common ones."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "sr",
+   "label": "Empowering the team to fix problems",
+   "voice": "anchor",
+   "text": "Customers hate hearing let me find a manager for every small problem. So empower your team, within policy. Make clear what associates and shift leads can fix on their own: a price check, honoring the shelf price when a tag is wrong if company policy allows, a quick return with a receipt. Make clear what needs a manager. Then let them handle the small stuff, and praise good judgment when they do. When you trust people to solve problems, customers get faster help, and associates feel respected. That's a service culture and a retention tool at the same time."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "sr",
+   "label": "Reading survey scores",
+   "voice": "anchor",
+   "text": "Most chains survey customers. Look at the trend, not one bad day. Read the written comments, because they tell you the why behind the score. Pick one driver to fix at a time, like checkout speed or cleanliness. And share the good comments with the team by name. Nothing motivates an associate like hearing a customer praised them. Survey scores are also one of the numbers your district manager watches, so improving them is a visible win."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "sr",
+   "label": "Turning comments into action",
+   "voice": "anchor",
+   "text": "Here's a practical way to use comments. For one month, tally every comment by theme: wait time, friendliness, cleanliness, out-of-stocks, pharmacy, prices. The top theme is your next focus. Then fix the process behind it, not just the person. If comments say long lines, the fix is the line standard and the evening schedule. If comments say rude staff, look for training, coaching and maybe a specific shift's culture. Then re-check next month. Comments are your customers telling you exactly what to work on, for free."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "sr",
+   "label": "Mystery-shop your own store",
+   "voice": "anchor",
+   "text": "A simple tool: mystery-shop your own store once a week. Walk in from the parking lot like a customer. Time how long until someone greets you. Try to find three items without help, then ask someone for help with a fourth and note how they respond. Time the line at the register. Score each part, and fix the biggest gap. You can also ask a trusted friend or family member to shop the store and tell you honestly how it felt. Seeing the store through a customer's eyes keeps you from getting used to problems."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "sr",
+   "label": "Worked example: what lost customers cost",
+   "voice": "anchor",
+   "text": "Let's run today's calculator. Five customers lost per week. Each visited twice a month with a fourteen dollar average ticket. One week's lost customers cost five times two visits times twelve months times fourteen dollars, sixteen hundred eighty dollars a year. If you keep losing five a week for a year, and on average each lost customer was gone for half the year, that's about forty three thousand dollars. Small service slips compound. That's why the habits we covered today matter so much."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "sr",
+   "label": "Front end and the pharmacy",
+   "voice": "anchor",
+   "text": "Remember that pharmacy patients judge the whole store. If a patient waits ten minutes at the pharmacy, then another five at a front register, the whole visit feels bad. Coordinate front-end coverage with pharmacy peaks, help with pickups where policy allows, and keep the waiting area clean and stocked. In the customer's mind, there's one Walgreens, not two departments. Your customer experience plan should include the pharmacy experience, built with the pharmacy manager."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "sr",
+   "label": "Scenario: the rush",
+   "voice": "anchor",
+   "text": "Scenario. It's five forty five PM, one register is open, six people are in line, and a cashier is stocking candy. What do you do? Open a second register immediately, the cashier or you. Acknowledge the line: thanks for waiting, next register is open. Afterward, set the line standard with the team, assign who backs up the front at peak times by name, and move candy stocking to a slower hour. Then praise the first person who opens a register on their own the next day."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "sr",
+   "label": "Scenario: the coupon",
+   "voice": "anchor",
+   "text": "Scenario. A customer's coupon won't scan, she's upset, and the line behind her is building. What do you do? Call for backup to keep the line moving. Then last. Listen fully. Apologize: I'm sorry, that's frustrating. Solve: check the coupon terms. If it's valid, apply it per policy. If it's expired or for a different product, explain kindly and offer an alternative, like the current deal. Thank her for her patience. Afterward, check whether the coupon was in your ad and set up wrong. If so, fix it, because other customers will hit the same problem."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "sr",
+   "label": "Scenario: survey scores falling",
+   "voice": "anchor",
+   "text": "Scenario. Customer scores have dropped six points over two months. Comments say long lines and nothing on the shelf. Labor has been running under budget. What's the story? Hours were cut in the wrong places, so lines got long at the rush and the truck fell behind, causing out-of-stocks. Customers noticed. The fix: put hours back at the evening peak and on truck day, set the line standard, and restore in-stock. Then tell your district manager what you're doing and track scores and transactions. Remember Day five: chasing the lowest labor number can cost more than it saves."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "sr",
+   "label": "Building a service culture",
+   "voice": "anchor",
+   "text": "A service culture is built, not announced. Hire friendly, reliable people, using the structured questions from Day nine. Set clear service goals for every role: greeting, backup, helping on the floor. Praise service by name, often, and share customer compliments. And model it yourself: greet customers on your walks, help someone find an item, jump on a register at the rush. When the team sees the store manager doing it, it becomes how things are done here."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "sr",
+   "label": "Your service standards card",
+   "voice": "anchor",
+   "text": "Let's put today on one small card you can give every team member. Our service standards. Greet every customer within seconds. Backup when the line hits three. Walk customers to what they need. When things go wrong, listen, apologize, solve and thank. And thank every customer at the register. Five standards, simple enough to remember, observable enough to praise and coach. Review them at huddles, praise them by name, and include them in every new hire's day one goals. That one card can change a store's customer scores within a couple of months."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "sr",
+   "label": "Your first-month service plan",
+   "voice": "anchor",
+   "text": "Here's a first-month service plan for a new store. Week one: watch the evening rush several times, and read a month of survey comments, tallying the themes. Week two: launch the line standard with named backup on every shift, and adjust the schedule so the rush is covered. Week three: launch the greeting and floor-help standards, with your service card and lots of praise. Week four: re-check comments and line times against your starting point. You'll likely see improvement fast, and you'll have numbers to show your district manager."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "sr",
+   "label": "Floating: study the front ends",
+   "voice": "anchor",
+   "text": "While you float, make the front end one of your study areas. In each store, time the evening line for a few minutes. Notice who greets customers and who doesn't. Ask the store manager or shift lead how they handle backup at the rush, and what they do about recurring complaints. Look at their survey scores if they'll share them, and compare. You'll quickly see that the stores with the best scores usually aren't doing anything fancy. They're doing the basics, every shift, without exception. Write down the habits you want to steal for your own store."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "sr",
+   "label": "Interview tie-in",
+   "voice": "anchor",
+   "text": "If your interview asks how you'd improve customer experience, here's a strong answer. I'd focus on the basics customers care about most: a greeting within seconds, short lines with a clear backup standard at the rush, full shelves, and a clean store. When something goes wrong, I'd use a simple recovery approach: listen, apologize, solve it within policy, and thank them. I'd read survey comments to find the top issue, fix the process behind it, and share customer praise with the team by name. Practical, specific, and tied to results."
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "sr",
+   "label": "Recap",
+   "voice": "anchor",
+   "text": "Recap. Service is a sales strategy, because it protects traffic. Greet fast and enforce a line standard with named backup. Keep the front, floors and displays clean and set, and help customers by walking them to what they need. Use last for upset customers: listen, apologize, solve, thank. Use survey trends and comments to fix one driver at a time, and share praise by name. Now do the worked examples and the quiz. Tomorrow, Day twelve: operations and compliance."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "sr",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario. It's 5:45 PM, one register is open, six people are in line, and a cashier is stocking candy. What do you do?"
+  },
+  {
+   "type": "gap",
+   "id": "g114",
+   "chapter": "sr",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "sr",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Open a second register immediately (the cashier or you). Acknowledge the line: 'Thanks for waiting, next register is open.' Afterward, set the line standard with the team and assign who backs up the front at peak times."
+  },
+  {
+   "type": "bridge",
+   "id": "b116",
+   "chapter": "sr",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Explain how you'd make customers want to come back, like you're teaching a 10-year-old."
+  },
+  {
+   "type": "gap",
+   "id": "g117",
+   "chapter": "sr",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "sr",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "I make sure everyone gets a hello, the lines stay short, and the store looks clean. If someone's upset, I listen, say sorry, fix it, and thank them. People come back to stores where they feel welcome and don't wait long."
+  },
+  {
+   "type": "bridge",
+   "id": "b119",
+   "chapter": "f90",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The First 90 Days, Day 11: Ch8: Create alliances. Today's reading: Chapter 8, Create Alliances: read the whole chapter. Listen to it now in Audible. The button opens your copy; come back and press Continue when you finish."
+  },
+  {
+   "type": "ext",
+   "id": "x120",
+   "chapter": "f90",
+   "label": "Listen in Audible",
+   "text": "The First 90 Days in Audible: Chapter 8, Create Alliances: read the whole chapter.",
+   "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
+   "button": "Open in Audible",
+   "sec": 900
+  },
+  {
+   "type": "bridge",
+   "id": "b121",
+   "chapter": "f90",
+   "label": "Beyond your authority",
+   "voice": "anchor",
+   "text": "Tonight is chapter eight, Create Alliances. Read the whole chapter. In my own words: much of what you need comes from people who don't report to you. So influence matters as much as authority. And the time to build relationships is before you need a favor, not in the middle of a crisis. A store manager's authority covers the associates and shift leads. But the pharmacy, loss prevention, HR, other store managers, and the district office all shape your success, and none of them work for you."
+  },
+  {
+   "type": "bridge",
+   "id": "b122",
+   "chapter": "f90",
+   "label": "Map your network",
+   "voice": "anchor",
+   "text": "The book suggests mapping your influence network. Who can help you or block you? What does each of them care about? Where do your interests overlap? And who influences them? Alliances form where both sides get something they want. For example, a nearby store manager wants to cover their weekend call-outs. You want help with a big reset. You can trade help. Thinking this way turns potential competitors into partners, and makes asking for help feel natural instead of awkward."
+  },
+  {
+   "type": "bridge",
+   "id": "b123",
+   "chapter": "f90",
+   "label": "Your Walgreens map",
+   "voice": "anchor",
+   "text": "Your Walgreens map. The pharmacy manager, by far the most important. Other store managers in your district, who can share people, product and advice. Loss prevention and HR partners. The district office and merchandising contacts. And your shift leads, who have informal influence with the team. Introduce yourself to each in your first month. Write the map down: names, what they care about, and one way you could help each of them."
+  },
+  {
+   "type": "bridge",
+   "id": "b124",
+   "chapter": "f90",
+   "label": "Supporters, opponents and the undecided",
+   "voice": "anchor",
+   "text": "When you want to make a change, the chapter's idea is to think about who supports it, who opposes it, and who's undecided. Keep supporters close and involved. Try to understand why opponents resist, because their reasons often contain useful information, like a past change that failed. And focus your persuasion on the undecided, who are usually the majority. In a store, if you want to change the closing process, your best closer might be a supporter, a long-time lead who built the old process might resist, and most of the team is undecided. Plan your approach for each."
+  },
+  {
+   "type": "bridge",
+   "id": "b125",
+   "chapter": "f90",
+   "label": "How to build them",
+   "voice": "anchor",
+   "text": "How to build alliances. Help first: lend a person, share a fix that worked, cover a shift. Keep your word every time. Share credit generously, especially with people outside your store, like a loss prevention partner who helped with your shrink plan. And ask for advice. People support plans they helped shape, and being asked for advice is flattering. A simple question like: you've run this district for years, what do new managers usually miss? can start a strong relationship."
+  },
+  {
+   "type": "bridge",
+   "id": "b126",
+   "chapter": "f90",
+   "label": "Peer store managers",
+   "voice": "anchor",
+   "text": "Other store managers in your district deserve special attention. They're your best source of practical advice about how things really work in your district. You can trade help: a person on a slow day, product that's overstocked in one store and empty in another, if policy allows transfers. Don't compete in unhealthy ways, like hiding information or criticizing other stores to your district manager. Districts succeed as a whole, and district managers notice store managers who help others. Share what works, and you'll get the same in return."
+  },
+  {
+   "type": "bridge",
+   "id": "b127",
+   "chapter": "f90",
+   "label": "Alliances during floating",
+   "voice": "anchor",
+   "text": "Your floating period is a great time to build alliances. Every store you visit is a relationship. Be helpful, humble and curious. Do good work, ask good questions, and thank people specifically for what they taught you. Keep in touch with the managers and pharmacists you meet. By the time you get your own store, you could already have allies across the district. That's a huge head start, and most trainees never think of it."
+  },
+  {
+   "type": "bridge",
+   "id": "b128",
+   "chapter": "f90",
+   "label": "Scenario: the big reset",
+   "voice": "anchor",
+   "text": "Scenario. You need extra help for a big reset, but your labor budget is tight. Who could help? Your alliances: a nearby store manager might lend a person on a slow day, and you return the favor later. Your district manager might approve hours tied to a result. Merchandising contacts might share tips to do it faster. And shift leads can rally the team. Notice that each of these only works if the relationship exists before reset week. That's the chapter's whole point."
+  },
+  {
+   "type": "bridge",
+   "id": "b129",
+   "chapter": "f90",
+   "label": "Loss prevention and HR as allies",
+   "voice": "anchor",
+   "text": "Two alliances store managers often neglect are loss prevention and HR. Many managers only call them when something goes wrong. Instead, introduce yourself early, ask what they see in your store and district, and share your data and observations regularly. Loss prevention partners see theft patterns across many stores and can help you protect the right items. HR partners can help you handle tricky situations correctly before they become problems. And thank them when they help, specifically. When a crisis does come, you'll be calling a partner who already knows and trusts you, not a stranger."
+  },
+  {
+   "type": "bridge",
+   "id": "b130",
+   "chapter": "f90",
+   "label": "Tonight's takeaway",
+   "voice": "anchor",
+   "text": "Tonight's takeaway. Much of your success depends on people you don't supervise, so influence matters as much as authority. Map your network: who matters, what they care about, and where your interests overlap. Build alliances by helping first, keeping your word, sharing credit and asking for advice. And build them before you need them, starting during your floating period. Now take the quiz and do the say-back. Tomorrow night: chapter nine, managing yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b131",
+   "chapter": "f90",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Explain why a manager needs allies, like you're teaching a 10-year-old."
+  },
+  {
+   "type": "gap",
+   "id": "g132",
+   "chapter": "f90",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b133",
+   "chapter": "f90",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "A lot of people who can help me don't work for me, like the pharmacist and other managers. So I make friends early, help them first, keep my promises and share the credit. Then when I need help, they're happy to give it."
+  },
+  {
+   "type": "bridge",
+   "id": "b134",
+   "chapter": "f90",
+   "label": "Author talk",
+   "voice": "anchor",
+   "text": "From the author: Michael Watkins at MIT Sloan Alumni, part 7 of 7. Picking up where we left off."
+  },
+  {
+   "type": "clip",
+   "id": "c135",
+   "chapter": "f90",
+   "video": "aLu3NazBbLw",
+   "start": 3235,
+   "end": 3403,
+   "headline": "Michael Watkins at MIT Sloan Alumni · part 7/7",
+   "channel": "MIT Sloan Alumni",
+   "title": "Michael Watkins at MIT Sloan Alumni · part 7/7",
+   "source": "MIT Sloan Alumni",
+   "url": "https://www.youtube.com/watch?v=aLu3NazBbLw"
+  },
+  {
+   "type": "bridge",
+   "id": "b136",
+   "chapter": "f90",
+   "label": "Author talk",
+   "voice": "anchor",
+   "text": "From the author: Michael Watkins with David Lancefield, part 1 of 4."
+  },
+  {
+   "type": "clip",
+   "id": "c137",
+   "chapter": "f90",
+   "video": "bxn-UNqhFRE",
+   "start": 0,
+   "end": 470,
+   "headline": "Michael Watkins with David Lancefield · part 1/4",
+   "channel": "David Lancefield",
+   "title": "Michael Watkins with David Lancefield · part 1/4",
+   "source": "David Lancefield",
+   "url": "https://www.youtube.com/watch?v=bxn-UNqhFRE"
+  },
+  {
+   "type": "bridge",
+   "id": "b138",
+   "chapter": "omm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The One Minute Manager, Day 11: Case: partners you don't supervise (the pharmacy). Today's reading: No new reading."
+  },
+  {
+   "type": "bridge",
+   "id": "b139",
+   "chapter": "omm",
+   "label": "Case: partners you don't supervise",
+   "voice": "anchor",
+   "text": "Tonight's case is different: a partner you don't supervise, the pharmacy manager. No new reading. You can't assign goals to the pharmacist or re-direct them like an associate. But the three secrets still work, adapted for partners. Shared goals instead of assigned goals. Appreciation instead of praise from above. And honest, respectful requests instead of re-directs. This connects directly to your Store-Ready pharmacy lesson and your First 90 Days chapter on alliances."
+  },
+  {
+   "type": "bridge",
+   "id": "b140",
+   "chapter": "omm",
+   "label": "Secrets work sideways",
+   "voice": "anchor",
+   "text": "The three secrets work with partners too, adapted. With the pharmacy manager, you don't assign goals, you agree on shared goals. You don't praise from above, you show appreciation as a partner. And instead of re-directs, you make honest, respectful requests. Underneath all three is respect for their lane: clinical and legal decisions are theirs. When a partner feels respected, they're much more open to working together on everything else."
+  },
+  {
+   "type": "bridge",
+   "id": "b141",
+   "chapter": "omm",
+   "label": "Example: shared goal",
+   "voice": "anchor",
+   "text": "Example shared goal: pickup wait under ten minutes from five to seven PM. The pharmacy owns its workflow and staffing. The store owns front-end backup and line support, per policy. You review it together weekly in your check-in. Both win when patients are happy. Notice the structure is the same as a One Minute goal: short, specific, observable, with clear ownership. The difference is that it's agreed between equals, and each side owns its part."
+  },
+  {
+   "type": "bridge",
+   "id": "b142",
+   "chapter": "omm",
+   "label": "Appreciation",
+   "voice": "anchor",
+   "text": "Appreciation sounds a lot like a praising, but between partners. Your team got the flu shot line moving fast today, thank you, it really helped the front. Make it specific and tell them why it helped. Sometimes thank them in front of their team, which builds goodwill with the technicians too. And when it's earned, mention their team's work to your district manager or theirs. Few things build a partnership faster than a store manager who gives the pharmacy credit publicly."
+  },
+  {
+   "type": "bridge",
+   "id": "b143",
+   "chapter": "omm",
+   "label": "Honest requests",
+   "voice": "anchor",
+   "text": "A request sounds like: could we talk about the phone overflow at six? I have an idea. Keep it private and factual, and bring a proposed solution. Ask about their constraints first, because there may be reasons you don't know, like a staffing shortage or a system issue. And never correct a partner in front of their team or customers. Respect builds the partnership. Disrespect, even once, can damage it for months."
+  },
+  {
+   "type": "bridge",
+   "id": "b144",
+   "chapter": "omm",
+   "label": "Scenario: pharmacy items at the front",
+   "voice": "anchor",
+   "text": "Scenario. The pharmacy team keeps sending customers to the front registers to pay for pharmacy items, creating long front lines. How do you raise it? Privately with the pharmacy manager, as a partner. Share the facts: line lengths and times. Ask about their constraints: maybe their register is down or understaffed. Propose a shared plan, like a backup person at the front during those hours, or fixing the register. Appreciate what they do well. No public criticism. Then follow up in your weekly check-in."
+  },
+  {
+   "type": "bridge",
+   "id": "b145",
+   "chapter": "omm",
+   "label": "Scenario: the new pharmacist",
+   "voice": "anchor",
+   "text": "Another scenario. A new pharmacy manager arrives, with a very different style, and there's friction between the pharmacy team and your front-end team. What do you do? Meet early, using the same partnership approach. Ask what they need from the front, and agree on one or two shared goals quickly. Look for something to appreciate early and say it. And coach your own team on respectful communication with the pharmacy, because friction usually comes from both sides. A new partner who feels welcomed and respected usually becomes a strong ally."
+  },
+  {
+   "type": "bridge",
+   "id": "b146",
+   "chapter": "omm",
+   "label": "Working with your own boss, too",
+   "voice": "anchor",
+   "text": "These sideways skills also work upward, with your district manager. Show appreciation for specific support: thanks for approving those truck hours, in-stock is up four points. Make requests with facts and a plan, not complaints. And keep the no surprises rule from your First 90 Days class. Managing up isn't flattery. It's making your boss's job easier while getting what your store needs. The same respectful, specific style works with everyone."
+  },
+  {
+   "type": "bridge",
+   "id": "b147",
+   "chapter": "omm",
+   "label": "Partners on your own team",
+   "voice": "anchor",
+   "text": "The same partner skills matter inside your own team. Your morning and evening shift leads are partners with each other, and friction between shifts is common: the evening blames the morning for an unfinished truck, the morning blames the evening for a messy store. Teach your shift leads to partner sideways: agree on shared goals between shifts, like the store left recovered and the truck finished, appreciate each other's work specifically, and raise problems privately with facts and ideas. When shifts work as partners, the whole store runs smoother, and you spend less time refereeing."
+  },
+  {
+   "type": "bridge",
+   "id": "b148",
+   "chapter": "omm",
+   "label": "Tonight's takeaway",
+   "voice": "anchor",
+   "text": "Tonight's takeaway. With partners you don't supervise, agree on shared goals with clear ownership, show specific appreciation, and make private, factual requests that come with ideas. Respect their lane always. The same approach works upward with your boss. Now take the quiz and do the say-back: explain how to work with a partner who isn't your employee, like you're teaching a ten year old. Tomorrow night: using the three secrets on yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b149",
+   "chapter": "omm",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Explain how to work with a partner who isn't your employee, like you're teaching a 10-year-old."
+  },
+  {
+   "type": "gap",
+   "id": "g150",
+   "chapter": "omm",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b151",
+   "chapter": "omm",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "We decide on goals together, I thank them when they do great things, and if there's a problem I talk to them privately and nicely with an idea to fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b152",
+   "chapter": "omm",
+   "label": "Author talk",
+   "voice": "anchor",
+   "text": "From the author: Ken Blanchard and Randy Conley with Carey Nieuwhof, part 9 of 12. Picking up where we left off."
+  },
+  {
+   "type": "clip",
+   "id": "c153",
+   "chapter": "omm",
+   "video": "pOCAEGm7_BY",
+   "start": 2732,
+   "end": 3089,
+   "headline": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 9/12",
+   "channel": "Carey Nieuwhof",
+   "title": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 9/12",
+   "source": "Carey Nieuwhof",
+   "url": "https://www.youtube.com/watch?v=pOCAEGm7_BY"
+  },
+  {
+   "type": "bridge",
+   "id": "b154",
+   "chapter": "omm",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 11 of the Academy Channel. Tomorrow is Day 12."
+  }
+ ],
+ "links": [
+  {
+   "label": "Manager Academy (scored mock, calculators, quizzes)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  },
+  {
+   "label": "Audible: The First 90 Days (your copy)",
+   "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA"
+  },
+  {
+   "label": "Audible: The New One Minute Manager (your copy)",
+   "url": "https://www.audible.com/webplayer?asin=B00UX8MICW"
+  },
+  {
+   "label": "Your Audible library",
+   "url": "https://www.audible.com/library/titles"
+  }
+ ],
+ "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
+}

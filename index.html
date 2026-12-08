@@ -1,0 +1,16 @@
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Josh's Shows</title><meta name="apple-mobile-web-app-capable" content="yes">
+<style>body{margin:0;background:#0F0F10;color:#F3E6B8;font:17px -apple-system,Segoe UI,sans-serif;padding:24px 16px}
+h1{color:#D4AF37;font-size:26px;margin:0 0 6px}p{color:#bba76a;margin:0 0 22px}a{display:block;padding:18px 16px;margin:0 0 12px;border:1px solid #D4AF37;border-radius:12px;color:#F3E6B8;text-decoration:none;font-size:20px;font-weight:600}
+a small{display:block;color:#bba76a;font-size:14px;font-weight:400;margin-top:4px}</style></head><body>
+<h1>Refiner's Gold Shows</h1><p>Tap a show. Tip: on iPhone tap Share, then Add to Home Screen.</p>
+<a href="watchman/player/">🗼 The Watchman<small>Your shows + the day's news, about 60–90 min</small></a>
+<a href="faith/player/">✝️ The Faith Channel<small>Heart Dive 365, 2819 Church, Wednesday review</small></a>
+<a href="academy/player/">📚 The Academy Channel<small>Today's lesson, interview prep and reading</small></a>
+<a href="arena/">🏆 The Arena<small>Scores, highlights and Tonight's recap</small></a>
+<div id="today" style="margin:8px 0 0;color:#bba76a;font-size:15px"></div>
+<script>/* Today line: each player saves localStorage 'shows.progress' = {watchman:{date:'YYYY-MM-DD',min:62,done:true,at:35}, faith:{...}, academy:{...}} */
+(function(){var d=new Date(),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');var p={};try{p=JSON.parse(localStorage.getItem('shows.progress')||'{}')}catch(e){}
+var names={watchman:'Watchman',faith:'Faith',academy:'Academy'};var out=[];Object.keys(names).forEach(function(c){var x=p[c];if(x&&x.date===k){out.push((x.done?'✅ ':'▶️ ')+names[c]+(x.min?' '+x.min+' min':'')+(x.done?'':(x.at?' (at '+x.at+' min)':'')));}else out.push('⬜ '+names[c]);});
+document.getElementById('today').textContent='Today: '+out.join('  ·  ');})();</script>
+</body></html>

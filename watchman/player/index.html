@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Watchman</title>
+<meta name="claude:search" content="A daily news and podcast clip show player. It plays official video clips in order with short spoken bridges between them, with chapters, a rundown, skip and resume. Onyx and gold, like a broadcast control room.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE  a calm morning broadcast Josh mostly listens to
+   IDEA   a watchtower control desk: one screen on air, the rundown beside it
+   PICTURE the on-air stage — the official clip, or the anchor card while Andrew speaks
+   COLOUR onyx ground, bone ink, gold for on-air and chapters, oxblood for skips
+   TYPE   Cinzel title, Inter everything else
+   LAYOUT stage + transport left, rundown right; phone: stage, transport, rundown stacked */
+:root{--bg:#0F0F10;--panel:#17171a;--panel2:#1e1e22;--line:#2c2b29;--ink:#F4F1EA;--mute:#a49d8e;--gold:#D4AF37;--ox:#8b2c2c;--good:#5cc48a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px max(3vw,14px);border-bottom:1px solid var(--line)}
+header h1{font:700 26px/1 Cinzel,Georgia,serif;color:var(--gold);margin:0;letter-spacing:.02em}
+header .sub{color:var(--mute);font-size:13px}
+header select{margin-left:auto;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 10px;font-size:15px}
+</style>
+<header><h1>The Watchman</h1><span class="sub" id="sub">Loading today's edition…</span><select id="pick" aria-label="Edition"></select></header>
+
+<style>
+.app{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px;padding:16px max(3vw,14px);max-width:1500px;margin:0 auto}
+@media(max-width:980px){.app{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(18px,5vw,56px);background:radial-gradient(120% 90% at 20% 0%,#2a2414 0%,#121212 55%,#0b0b0c 100%);transition:opacity .3s}
+.card.off{opacity:0;pointer-events:none}
+.card .who{display:flex;align-items:center;gap:10px;color:var(--gold);font-weight:600;font-size:14px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(212,175,55,.6);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(212,175,55,0)}100%{box-shadow:0 0 0 0 rgba(212,175,55,0)}}
+.card .txt{font-size:clamp(17px,2.2vw,24px);line-height:1.45;max-width:60ch;text-wrap:pretty}
+.card .chap{font:700 clamp(20px,3vw,34px)/1.1 Cinzel,Georgia,serif;color:var(--ink)}
+.lower{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);background:rgba(10,10,11,.86);border-left:3px solid var(--gold);padding:8px 12px;border-radius:6px;pointer-events:none;transition:opacity .3s}
+.lower.off{opacity:0}
+.lower b{display:block;font-size:12px;color:var(--gold);font-weight:600}
+.lower span{font-size:15px}
+.start{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.55)}
+.start.off{display:none}
+.big{background:var(--gold);color:#111;border:0;border-radius:999px;padding:16px 28px;font-weight:700;font-size:18px}
+</style>
+<main class="app">
+<section>
+<div class="stage" id="stage">
+  <div id="yt"></div>
+  <div class="card" id="card"><div class="who"><span class="dot"></span><span id="who">The Watchman</span></div><div class="chap" id="cchap"></div><div class="txt" id="ctxt"></div></div>
+  <div class="lower off" id="lower"><b id="lsrc"></b><span id="lhead"></span></div>
+  <div class="start" id="start"><button class="big" id="go">▶ Start today's show</button></div>
+</div>
+
+<style>
+.ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ctl button{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:48px;height:48px;padding:0 12px;font-size:17px}
+.ctl button:focus-visible,select:focus-visible,.row:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.ctl .pp{background:var(--gold);color:#111;border-color:var(--gold);min-width:64px;font-weight:700}
+.ctl .sp{margin-left:auto;font-size:14px;color:var(--mute)}
+.ctl .sp button{min-width:44px;height:40px;font-size:14px}
+.ctl .sp button.on{border-color:var(--gold);color:var(--gold)}
+.bar{height:6px;background:var(--panel2);border-radius:3px;margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold)}
+.times{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+.note{margin-top:10px;color:var(--mute);font-size:13px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-top:14px;padding-bottom:4px}
+.chips button{flex:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;white-space:nowrap}
+.chips button.on{border-color:var(--gold);color:var(--gold)}
+</style>
+<div class="ctl">
+  <button id="prev" title="Previous (P)" aria-label="Previous">⏮</button>
+  <button id="back" title="Back 15s (←)" aria-label="Back 15 seconds">↺15</button>
+  <button id="pp" class="pp" title="Play/Pause (Space)" aria-label="Play or pause">▶</button>
+  <button id="fwd" title="Forward 15s (→)" aria-label="Forward 15 seconds">15↻</button>
+  <button id="next" title="Next (N)" aria-label="Next">⏭</button>
+  <span class="sp">Anchor speed <span id="speeds"></span></span>
+</div>
+<div class="bar"><i id="barI"></i></div>
+<div class="times"><span id="tNow">0:00</span><span id="tItem"></span><span id="tAll">0:00</span></div>
+<div class="chips" id="chips"></div>
+<div class="note" id="note">On iPhone, keep the screen on (car mount): official YouTube players pause when the phone locks. The anchor bridges keep playing.</div>
+</section>
+
+<style>
+aside{background:var(--panel);border:1px solid var(--line);border-radius:12px;max-height:calc(100vh - 110px);overflow:auto;position:sticky;top:12px}
+@media(max-width:980px){aside{max-height:none;position:static}}
+aside h2{font:700 15px Cinzel,Georgia,serif;color:var(--gold);margin:0;padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel)}
+.ch{padding:10px 14px 4px;color:var(--gold);font-size:12px;font-weight:600}
+.row{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:8px;align-items:start;padding:8px 14px;border-left:3px solid transparent;cursor:pointer}
+.row:hover{background:var(--panel2)}
+.row.now{border-left-color:var(--gold);background:var(--panel2)}
+.row.done{opacity:.55}
+.row .k{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:2px}
+.row .t{font-size:14px}
+.row .s{font-size:12px;color:var(--mute)}
+.row .d{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.row.skip .t{color:#d99}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:4px;color:var(--mute)}
+.empty{padding:20px 14px;color:var(--mute)}
+</style>
+<aside><h2>Rundown</h2><div id="list"><p class="empty">No edition loaded yet.</p></div></aside>
+</main>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{s=Math.max(0,Math.round(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const localDay=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const SPEEDS=[1,1.15,1.3,1.5];
+let ed=null, day=null, i=0, playing=false, started=false, yt=null, ytReady=false, tick=null, speed=store.get('wm_speed')||1;
+const audio=new Audio(); audio.preload='auto';
+const durOf=it=>it.type==='clip'?(it.end-it.start):(it.sec||Math.max(6,(it.text||'').split(/\s+/).length/2.6));
+
+$('speeds').innerHTML=SPEEDS.map(s=>`<button data-s="${s}">${s}×</button>`).join(' ');
+const paintSpeed=()=>document.querySelectorAll('#speeds button').forEach(b=>b.classList.toggle('on',+b.dataset.s===speed));
+paintSpeed();
+$('speeds').onclick=e=>{const b=e.target.closest('button');if(!b)return;speed=+b.dataset.s;store.set('wm_speed',speed);audio.playbackRate=speed;paintSpeed()};
+
+function makeYT(){
+  if(yt)return;
+  yt=new YT.Player('yt',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,modestbranding:1,controls:1,origin:location.origin},
+    events:{onReady:()=>{ytReady=true},onStateChange:e=>{if(e.data===YT.PlayerState.ENDED&&cur()?.type==='clip')advance();
+      if(e.data===YT.PlayerState.PLAYING&&!playing&&cur()?.type==='clip'){playing=true;paintPP()}
+      if(e.data===YT.PlayerState.PAUSED&&cur()?.type==='clip'){playing=false;paintPP()}},
+      onError:e=>{const it=cur();if(it&&it.type==='clip'){it.failed='Player error '+e.data+(e.data==101||e.data==150?' (embedding blocked)':'');renderList();setTimeout(advance,800)}}}});
+}
+// the YouTube script may finish before this one runs (cached reloads): create the player either way
+if(window.YT&&YT.Player)makeYT();else window.onYouTubeIframeAPIReady=makeYT;
+setTimeout(()=>{if(!ytReady&&window.YT&&YT.Player&&!yt)makeYT()},3000);
+
+const cur=()=>ed&&ed.items[i];
+const save=t=>{if(day)store.set('wm_pos_'+day,{i,t:t||0,at:Date.now()})};
+const elapsedBefore=n=>ed.items.slice(0,n).reduce((a,it)=>a+(it.failed?0:durOf(it)),0);
+const total=()=>ed?ed.items.reduce((a,it)=>a+(it.failed?0:durOf(it)),0):0;
+const itemPos=()=>{const it=cur();if(!it)return 0;
+  if(it.type==='bridge')return audio.currentTime||0;
+  if(ytReady&&yt.getCurrentTime)return Math.max(0,(yt.getCurrentTime()||it.start)-it.start);return 0};
+
+async function loadIndex(){
+  let days=[];
+  try{const r=await fetch('../editions/index.json?'+Date.now());if(r.ok)days=(await r.json()).days||[]}catch(e){}
+  const today=localDay();
+  if(!days.length)days=[today];
+  $('pick').innerHTML=days.map(d=>`<option value="${E(d)}">${E(d===today?'Today · '+d:d)}</option>`).join('');
+  const want=location.hash.slice(1);
+  loadDay(days.includes(want)?want:(days.includes(today)?today:days[0]));
+}
+async function loadDay(d){
+  stopAll();day=d;$('pick').value=d;
+  try{const r=await fetch(`../editions/${d}/edition.json?`+Date.now());if(!r.ok)throw 0;ed=await r.json()}
+  catch(e){ed=null;$('sub').textContent='No edition for '+d+' yet.';$('list').innerHTML='<p class="empty">The edition is built at 6:00 AM.</p>';return}
+  const pos=store.get('wm_pos_'+d);i=pos&&pos.i<ed.items.length?pos.i:0;
+  const mins=Math.round(total()/60), clips=ed.items.filter(x=>x.type==='clip').length;
+  $('sub').textContent=`${ed.title||'Daily edition'} · ${mins} min · ${clips} clips`+(pos&&pos.i?` · resume at item ${pos.i+1}`:'');
+  $('go').textContent=pos&&pos.i?'▶ Resume where you stopped':'▶ Start today\'s show';
+  $('start').classList.remove('off');
+  renderChips();renderList();showCard(cur());
+}
+$('pick').onchange=e=>{location.hash=e.target.value;loadDay(e.target.value)};
+
+function renderChips(){
+  $('chips').innerHTML=(ed.chapters||[]).map(c=>`<button data-c="${E(c.id)}">${E(c.title)}</button>`).join('');
+}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=ed.items.findIndex(x=>x.chapter===b.dataset.c);if(n>=0)jump(n)};
+function renderList(){
+  if(!ed)return;let html='',lastCh=null;const chT=Object.fromEntries((ed.chapters||[]).map(c=>[c.id,c.title]));let acc=0;
+  ed.items.forEach((it,n)=>{
+    if(it.chapter!==lastCh){lastCh=it.chapter;html+=`<div class="ch">${E(chT[it.chapter]||'')}</div>`}
+    const cls=['row',n===i?'now':'',n<i?'done':'',it.failed?'skip':''].join(' ');
+    const title=it.type==='clip'?(it.headline||it.title):('Anchor · '+(it.label||'bridge'));
+    const sub=it.type==='clip'?`<span class="tag">${E(it.source)}</span><a href="${E(it.url)}&t=${it.start}s" target="_blank" rel="noopener" onclick="event.stopPropagation()">original video</a>${it.failed?' · '+E(it.failed):''}`:'';
+    html+=`<div class="${cls}" data-n="${n}" tabindex="0"><span class="k">${fmt(acc)}</span><span><div class="t">${E(title)}</div><div class="s">${sub}</div></span><span class="d">${fmt(durOf(it))}</span></div>`;
+    if(!it.failed)acc+=durOf(it);
+  });
+  $('list').innerHTML=html;
+  const now=$('list').querySelector('.row.now');if(now&&started)now.scrollIntoView({block:'nearest'});
+  document.querySelectorAll('#chips button').forEach(b=>b.classList.toggle('on',b.dataset.c===cur()?.chapter));
+}
+$('list').onclick=e=>{const r=e.target.closest('.row');if(r)jump(+r.dataset.n)};
+$('list').onkeydown=e=>{if(e.key==='Enter'){const r=e.target.closest('.row');if(r)jump(+r.dataset.n)}};
+
+function showCard(it){
+  if(!it)return;const chT=Object.fromEntries((ed.chapters||[]).map(c=>[c.id,c.title]));
+  if(it.type==='bridge'){$('card').classList.remove('off');$('lower').classList.add('off');$('who').textContent='The Watchman · Andrew';$('cchap').textContent=chT[it.chapter]||'';$('ctxt').textContent=it.text}
+  else{$('card').classList.add('off');$('lsrc').textContent=it.channel||it.source;$('lhead').textContent=it.headline||it.title;$('lower').classList.remove('off');setTimeout(()=>$('lower').classList.add('off'),9000)}
+}
+function stopAll(){audio.pause();try{speechSynthesis.cancel()}catch(e){};if(ytReady)try{yt.pauseVideo()}catch(e){};clearInterval(tick);playing=false;paintPP()}
+function paintPP(){$('pp').textContent=playing?'⏸':'▶'}
+function playItem(offset){
+  const it=cur();if(!it){finish();return}
+  if(it.failed){advance();return}
+  showCard(it);renderList();playing=true;paintPP();clearInterval(tick);
+  if(it.type==='bridge'){
+    if(ytReady)try{yt.pauseVideo()}catch(e){}
+    if(it.audio){audio.src=`../editions/${day}/${it.audio}`;audio.playbackRate=speed;audio.currentTime=offset||0;
+      audio.play().catch(()=>{playing=false;paintPP();$('start').classList.remove('off')});}
+    else speakFallback(it);
+  }else{
+    if(!ytReady){if(window.YT&&YT.Player&&!yt)makeYT();setTimeout(()=>playItem(offset),400);return}
+    yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
+    const myI=i;clearTimeout(window.__wd);window.__wd=setTimeout(()=>{if(i===myI&&cur()===it&&playing&&yt.getPlayerState()!==YT.PlayerState.PLAYING&&yt.getPlayerState()!==YT.PlayerState.PAUSED){it.failed='did not load';renderList();advance()}},15000);
+  }
+  tick=setInterval(onTick,400);
+  mediaSession(it);
+}
+function speakFallback(it){
+  try{const u=new SpeechSynthesisUtterance(it.text);u.rate=speed;const v=speechSynthesis.getVoices().find(v=>/Andrew/.test(v.name))||speechSynthesis.getVoices().find(v=>/en-US/.test(v.lang));if(v)u.voice=v;u.onend=()=>{if(cur()===it)advance()};speechSynthesis.speak(u)}catch(e){setTimeout(advance,durOf(it)*1000)}
+}
+audio.onended=()=>{if(cur()?.type==='bridge')advance()};
+audio.onerror=()=>{const it=cur();if(it&&it.type==='bridge'&&audio.src){audio.removeAttribute('src');it.audio=null;speakFallback(it)}};
+function onTick(){
+  const it=cur();if(!it)return;const p=itemPos(),d=durOf(it);
+  if(it.type==='clip'&&ytReady&&p>=d-0.25&&yt.getPlayerState&&yt.getPlayerState()===YT.PlayerState.PLAYING){advance();return}
+  const all=total(),done=elapsedBefore(i)+Math.min(p,d);
+  $('barI').style.width=(all?done/all*100:0)+'%';$('tNow').textContent=fmt(done);$('tAll').textContent=fmt(all);
+  $('tItem').textContent=`${i+1}/${ed.items.length} · ${fmt(p)} of ${fmt(d)}`;
+  save(p);
+}
+function advance(){if(!ed)return;if(i<ed.items.length-1){i++;save(0);playItem(0)}else finish()}
+function finish(){stopAll();save(0);store.set('wm_pos_'+day,{i:0,t:0,done:true});$('ctxt').textContent='That\'s The Watchman for today. Go with God.';$('card').classList.remove('off');i=0;renderList()}
+function jump(n){if(!ed)return;stopAll();i=n;started=true;$('start').classList.add('off');save(0);playItem(0)}
+function toggle(){
+  if(!ed)return;if(!started){start();return}
+  const it=cur();if(playing){stopAll();save(itemPos());return}
+  playing=true;paintPP();
+  if(it.type==='bridge'){if(audio.src)audio.play();else playItem(0)}else{yt.playVideo()}
+  clearInterval(tick);tick=setInterval(onTick,400);
+}
+function seek(delta){
+  const it=cur();if(!it)return;
+  if(it.type==='bridge'){audio.currentTime=Math.max(0,audio.currentTime+delta)}
+  else if(ytReady){const t=Math.min(it.end-0.5,Math.max(it.start,yt.getCurrentTime()+delta));yt.seekTo(t,true)}
+}
+function start(){started=true;$('start').classList.add('off');const pos=store.get('wm_pos_'+day);playItem(pos&&pos.i===i?pos.t:0)}
+$('go').onclick=start;$('pp').onclick=toggle;$('next').onclick=()=>{stopAll();started=true;$('start').classList.add('off');advance()};
+$('prev').onclick=()=>jump(Math.max(0,i-1));$('back').onclick=()=>seek(-15);$('fwd').onclick=()=>seek(15);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;
+  if(e.code==='Space'){e.preventDefault();toggle()}else if(e.key==='ArrowLeft')seek(-15);else if(e.key==='ArrowRight')seek(15);
+  else if(e.key==='n'||e.key==='N')$('next').click();else if(e.key==='p'||e.key==='P')$('prev').click()});
+function mediaSession(it){
+  if(!('mediaSession' in navigator))return;
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:it.type==='clip'?(it.headline||it.title):'The Watchman',artist:it.type==='clip'?(it.channel||it.source):'Andrew',album:'The Watchman · '+day});
+    navigator.mediaSession.setActionHandler('play',toggle);navigator.mediaSession.setActionHandler('pause',toggle);
+    navigator.mediaSession.setActionHandler('nexttrack',()=>$('next').click());navigator.mediaSession.setActionHandler('previoustrack',()=>$('prev').click());}catch(e){}
+}
+window.addEventListener('pagehide',()=>{if(started)save(itemPos())});
+loadIndex();
+}
+</script>
+</body>
+</html>
