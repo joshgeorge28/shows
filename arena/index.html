@@ -440,6 +440,9 @@ async function rExtras(){
   /* Dec 9 2026 (Josh): Dale Jr. Download + Door Bumper Clear clips, "From the garage" - official YouTube uploads found by shared/arena_garage.py */
   let garage=[];try{const gr=await fetch(RYT+'garage.json',{cache:'no-store'}).then(r=>r.json());garage=(gr.clips||[]).filter(c=>Date.now()-new Date(c.published).getTime()<10*86400e3);}catch(e){}
   return RECAP_EXTRAS={heads:heads.slice(0,8),rumors:rum.slice(0,6),moves,ufc:ufcX,nascar:nas,icymi,garage};}
+function rTake(shelf,used,grp,maxClips,maxSec){const pool=shelf.filter(c=>(grp==='*'||c.group===grp)&&!used.has(c.id)).sort((a,b)=>new Date(b.published)-new Date(a.published));
+  const first=[],rest=[],seen=new Set();pool.forEach(c=>{if(seen.has(c.ch))rest.push(c);else{seen.add(c.ch);first.push(c);}});
+  const out=[];let t=0;for(const c of first.concat(rest)){if(out.length>=maxClips)break;const d=Math.max(20,(c.end||60)-(c.start||0));if(t+d>maxSec)continue;out.push(c);used.add(c.id);t+=d;}return out;}
 function rFighter(f){return (f&&f.athlete&&(f.athlete.shortName||f.athlete.displayName))||'';}
 function rUfcSeg(x){const ev=x.ev;const bouts=[...(ev.competitions||[])].reverse().slice(0,5);const day=new Date(ev.date).toLocaleDateString(undefined,{weekday:'long'});
   if(x.done){const rows=bouts.map(b=>{const w=(b.competitors||[]).find(f=>f.winner),l=(b.competitors||[]).find(f=>f!==w);return w?`${rFighter(w)} def. ${rFighter(l)}`:`${(b.competitors||[]).map(rFighter).join(' vs. ')}`;});
@@ -457,8 +460,15 @@ function rBuild(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';cons
   const headSeg=heads.length?[{k:'bump',title:'Big headlines',sub:'Around sports',say:"Let's hit the big headlines."},...heads]:[];
   const rum=[...(X.moves||[]).map(t=>({k:'news',a:{headline:t.description,lg:'MLB'},tag:'MLB · OFFICIAL',say:t.description})),...(X.rumors||[]).slice(0,full?6:4).map(a=>({k:'news',a,tag:a.lg+' · REPORTED',say:rNewsSay(a)}))];
   const rumSeg=rum.length?[{k:'bump',title:'Rumor mill',sub:'Reported is not done',say:"Time for the rumor mill. Remember, reported is not done."},...rum]:[];
-  const gar=(X.garage||[]).slice(0,full?6:4);
-  const fightSeg=[...(gar.length?[{k:'bump',title:'From the garage',sub:'Dale Jr. Download · Door Bumper Clear',say:"Let's head to the garage. Here's what the Dale Junior Download and Door Bumper Clear crews are talking about."},...gar.map(c=>({k:'yt',c,say:c.title}))]:[]),...(X.ufc?rUfcSeg(X.ufc):[]),...(X.nascar?rNasSeg(X.nascar):[])];
+  /* Dec 9 2026 (Josh): his YouTube shelf - NASCAR shows (garage), WWE/AEW + wrestling talk, The Pat McAfee Show; more channels fill slow nights */
+  const shelf=(X.garage||[]).slice(),usedYT=new Set();
+  const ytSeg=(list,title,sub,say)=>list.length?[{k:'bump',title,sub,say},...list.map(c=>({k:'yt',c,say:c.title}))]:[];
+  const garage=rTake(shelf,usedYT,'garage',full?8:3,full?1e9:420),wrest=rTake(shelf,usedYT,'wrestling',full?8:3,full?1e9:360),mcaf=rTake(shelf,usedYT,'mcafee',full?5:2,full?1e9:300);
+  const garSeg=ytSeg(garage,'From the garage','NASCAR',"Let's head to the garage. Here's what the NASCAR world is talking about.");
+  const wreSeg=ytSeg(wrest,'Wrestling','WWE · AEW',"Wrestling time. Here's the latest from WWE, AEW and around the business.");
+  const mcaSeg=ytSeg(mcaf,'The Pat McAfee Show','Best of the show',"From The Pat McAfee Show.");
+  headSeg.push(...mcaSeg);
+  const fightSeg=[...garSeg,...(X.ufc?rUfcSeg(X.ufc):[]),...(X.nascar?rNasSeg(X.nascar):[]),...wreSeg];
   const extraT=[...headSeg,...rumSeg,...fightSeg].reduce((t,x)=>t+rEst(x),0);
   const budget=full?1e9:Math.max(12*60,RTARGET-extraT-45);
   const cand=items.filter(x=>x.clips.length).sort((a,b)=>rWeight(b)-rWeight(a));const chosen=new Set();let used=0;
@@ -479,6 +489,7 @@ function rBuild(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';cons
     for(const it of cand.filter(x=>chosen.has(x))){if(left<90)break;const more=rClips(it).filter(h=>!(it._cl||[]).includes(h)).slice(0,2);more.forEach(h=>{if(left>=(h.duration||60)){const at=Q.lastIndexOf(Q.filter(x=>x.it===it).slice(-1)[0]);Q.splice(at+1,0,{k:'clip',it,h});(it._cl=it._cl||[]).push(h);left-=(h.duration||60);}});}
     const ic=(X.icymi||[]).sort((a,b)=>rWeight(b)-rWeight(a));const icq=[];
     for(const it of ic){if(left<120)break;const cl=rClips(it).slice(0,it.fav?2:1);const t=9+cl.reduce((s,h)=>s+(h.duration||60),0);if(t>left)continue;icq.push({k:'card',it,say:rSpoken(it)});cl.forEach(h=>icq.push({k:'clip',it,h}));left-=t;}
+    if(left>150){const more=rTake(shelf,usedYT,'*',14,left-30);if(more.length){const seg=ytSeg(more,'Around the sports world','More from your channels',"Let's go around the sports world.");const at=Q.findIndex(x=>x.k==='bump'&&x.title==='Rumor mill');if(at>0)Q.splice(at,0,...seg);else Q.push(...seg);left-=more.reduce((t,c)=>t+Math.max(20,(c.end||60)-(c.start||0)),0);}}
     if(icq.length){const at=Q.findIndex(x=>x.k==='bump'&&x.title==='Big headlines');const seg=[{k:'bump',title:'In case you missed it',sub:'The last two days',say:"In case you missed it, the best of the last couple of days."},...icq];if(at>0)Q.splice(at,0,...seg);else Q.push(...seg);}}
   const fr=items.filter(x=>x.fav);const wins=fr.filter(x=>{const {w}=rTeams(x.ev);return isFav(RFAVLG[x.lg],w.team&&w.team.id);}).length;
   Q.push({k:'close',say:`That's the show.${fr.length?` Your teams went ${wins} and ${fr.length-wins}.`:''} That's your night in sports. Keep your head up and your heart right. Good night, and God bless.`});return Q;}
