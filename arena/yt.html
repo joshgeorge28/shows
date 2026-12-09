@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>clip</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p{width:100%;height:100%}</style></head><body><div id="p"></div>
+<script>/* The Arena's YouTube clip player (Dec 9 2026). Plays one official video in YouTube's own player and tells The Arena when it ends. */
+const q=new URLSearchParams(location.search),v=q.get('v'),s=+q.get('s')||0,e=+q.get('e')||0;let pl,sent=false;
+function post(t){if(sent&&t==='end')return;if(t==='end')sent=true;try{parent.postMessage({arenaYT:t,v},'*')}catch(x){}}
+window.onYouTubeIframeAPIReady=()=>{pl=new YT.Player('p',{videoId:v,playerVars:{start:s,end:e||undefined,autoplay:1,playsinline:1,rel:0,modestbranding:1},
+ events:{onReady:x=>{x.target.playVideo();setTimeout(()=>{try{if(pl.getPlayerState()!==1){pl.mute();pl.playVideo();}}catch(z){}},2500);},
+  onStateChange:x=>{if(x.data===0)post('end');if(x.data===1)post('playing');},onError:()=>post('err')}});};
+addEventListener('message',m=>{const d=m.data||{};if(!pl||!pl.pauseVideo)return;if(d.cmd==='pause')pl.pauseVideo();if(d.cmd==='play')pl.playVideo();});
+setInterval(()=>{try{if(e&&pl&&pl.getCurrentTime&&pl.getCurrentTime()>=e-0.4)post('end');}catch(x){}},500);
+</script><script src="https://www.youtube.com/iframe_api"></script></body></html>
