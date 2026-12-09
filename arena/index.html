@@ -425,8 +425,8 @@ async function recapDesk(){const items=await rLoad();RECAP_ITEMS=items;const d=r
     <p class="note">${items.length} finals · ${withC.length} with highlights · ${clips} clip${clips===1?'':'s'} · about ${Math.max(1,Math.round(secs/60))} minutes${fav.length?' · your teams: '+fav.map(x=>{const {w,l}=rTeams(x.ev);return E(rName(w)+' '+w.score+'–'+l.score+' '+rName(l));}).join(', '):''}</p>
     <div class="subs" style="margin:10px 0">${Object.keys(RL).map(lgBtn).join('')}</div>
     <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sub" data-rmode="quick" aria-pressed="${RS.mode==='quick'}">Quick show (1 clip a game)</button><button class="sub" data-rmode="full" aria-pressed="${RS.mode==='full'}">Full show (every clip)</button><button class="sub" data-rvoice="1" aria-pressed="${RS.voice}">🎙 Announcer voice ${RS.voice?'on':'off'}</button></div>
-    <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center"><label class="note" style="margin:0">Voice <select id="rVoiceSel" style="background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px;max-width:260px">${rVoices().map(v=>`<option ${rVoice()&&rVoice().name===v.name?'selected':''}>${E(v.name)}</option>`).join('')||'<option>Default</option>'}</select></label>
-      <label class="note" style="margin:0">Speed <input id="rRate" type="range" min="0.85" max="1.35" step="0.05" value="${RS.rate||1.14}"></label><button class="sub" id="rTest">▶ Test voice</button></div>
+    <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center"><label class="note" style="margin:0">Voice <select id="rVoiceSel" style="background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px;max-width:260px">${RNEURAL.map(([k,id,l])=>`<option value="neural:${k}" ${rNeural()===k?'selected':''}>${E(l)}</option>`).join('')}<optgroup label="Browser voices (offline)">${rVoices().map(v=>`<option value="${E(v.name)}" ${!rNeural()&&rVoice()&&rVoice().name===v.name?'selected':''}>${E(v.name)}</option>`).join('')}</optgroup></select></label>
+      <label class="note" style="margin:0">Speed <input id="rRate" type="range" min="0.85" max="1.35" step="0.05" value="${RS.rate||1.08}"></label><button class="sub" id="rTest">▶ Test voice</button></div>
     <button class="btn rhGo" id="rGo" ${items.length?'':'disabled'}>▶ Start the show</button>
     ${items.length?'':'<p class="empty">No finished games on this day for the leagues picked.</p>'}</div>`;}
 let RECAP_ITEMS=[],RQ=[],RI=0,RGEN=0,RPAUSE=false;
@@ -436,13 +436,29 @@ function rOpen(){RQ=rBuild(RECAP_ITEMS);RI=0;RPAUSE=false;let o=$('rShow');if(!o
   <div class="rTick"><div class="rTickIn">${rTicker()}${rTicker()}</div></div>
   <div class="rCtl"><button class="btn" data-rc="prev">⏮</button><button class="btn" data-rc="pp" id="rPP">❚❚</button><button class="btn" data-rc="next">⏭</button><span id="rPos" class="note" style="margin:0 8px"></span><button class="btn" data-rc="list">☰ Rundown</button><button class="btn" data-rc="x">Close ✕</button></div><div id="rList" class="rList" hidden></div>`;
   o.hidden=false;document.body.style.overflow='hidden';const tk=o.querySelector('.rTickIn');tk.style.animationDuration=Math.max(40,RECAP_ITEMS.length*4)+'s';rStep(++RGEN);}
-function rClose(){RGEN++;try{speechSynthesis.cancel();}catch(e){}const o=$('rShow');if(o){o.querySelectorAll('video').forEach(v=>v.pause());o.hidden=true;o.innerHTML='';}document.body.style.overflow='';}
+function rClose(){RGEN++;rStopAudio();try{speechSynthesis.cancel();}catch(e){}const o=$('rShow');if(o){o.querySelectorAll('video').forEach(v=>v.pause());o.hidden=true;o.innerHTML='';}document.body.style.overflow='';}
+/* Dec 8 (Josh: browser voices sound robotic): natural neural voices from the local voice server (shared/tts_server.py, port 8725). Falls back to the browser voice when it isn't running (e.g. on the phone). */
+const RNEURAL=[ /* [key, voice, label, extra speed %, pitch Hz] — "hype" presets push speed and pitch up for an excited, live-announcer feel */
+ ['hype-guy','en-US-GuyNeural','🔥 Guy — announcer (default)',2,0],['hype-christopher','en-US-ChristopherNeural','🔥 Christopher — big-game announcer',6,2],['hype-andrew','en-US-AndrewMultilingualNeural','🔥 Andrew — excited',8,2],['hype-brian','en-US-BrianMultilingualNeural','🔥 Brian — excited',8,2],
+ ['andrew','en-US-AndrewMultilingualNeural','★ Andrew (natural, calm)',0,0],['christopher','en-US-ChristopherNeural','★ Christopher (deep)',0,0],['roger','en-US-RogerNeural','★ Roger (gravelly)',4,0],['eric','en-US-EricNeural','★ Eric (steady)',0,0]];
+const rNeuralPick=()=>{const n=RS.voiceName||'neural:hype-guy';if(!n.startsWith('neural:'))return null;return RNEURAL.find(x=>x[0]===n.slice(7))||RNEURAL[0];};
+const rNeural=()=>{const x=rNeuralPick();return x?x[0]:null;};
+let RAUDIO=null;const rWarmed=new Set();function rStopAudio(){try{if(RAUDIO){RAUDIO.pause();RAUDIO.src='';}}catch(e){}RAUDIO=null;}
+function rSayNeural(text,g,pick){const voice=pick[1];return new Promise(res=>{const a=new Audio();RAUDIO=a;let done=false;const fin=ok=>{if(done)return;done=true;clearTimeout(t);res(ok);};
+  const t=setTimeout(()=>fin(true),Math.max(9000,text.length*130));
+  const rate=Math.round(((RS.rate||1.08)-1)*100)+pick[3];
+  a.src='http://127.0.0.1:8725/tts?v='+encodeURIComponent(voice)+'&r='+rate+'&p='+pick[4]+'&t='+encodeURIComponent(text);
+  a.onended=()=>fin(true);a.onerror=()=>fin(false);
+  try{for(const k of [1,2]){const nx=typeof RQ!=='undefined'&&RQ[RI+k];if(nx&&nx.say&&!rWarmed.has(nx.say)){rWarmed.add(nx.say);fetch('http://127.0.0.1:8725/tts?v='+encodeURIComponent(voice)+'&r='+rate+'&p='+pick[4]+'&t='+encodeURIComponent(nx.say),{mode:'no-cors'}).catch(()=>{});}}}catch(e){}
+  const chk=setInterval(()=>{if(done)return clearInterval(chk);if(g!=null&&g!==RGEN){clearInterval(chk);rStopAudio();fin(true);}},200);
+  a.play().catch(()=>fin(false));});}
 let RVOICE=null;function rVoices(){return ((window.speechSynthesis&&speechSynthesis.getVoices())||[]).filter(v=>/^en/i.test(v.lang));}
 function rVoice(){if(RVOICE)return RVOICE;const vs=rVoices();if(RS.voiceName){const v=vs.find(v=>v.name===RS.voiceName);if(v)return RVOICE=v;}
   const pref=[/(Guy|Andrew|Christopher|Eric|Davis|Brian|Roger|Steffan|Tony|Jason).*(Natural|Online)/i,/Google US English/i,/Google UK English Male/i,/Microsoft (Guy|Mark|David)/i,/en[-_]US/i];
   for(const p of pref){const v=vs.find(v=>p.test(v.name));if(v)return RVOICE=v;}return vs[0]||null;}
 /* Dec 8: smoother voice - speak one sentence at a time (long utterances stutter, especially on network voices) */
-function rSay(text,g){return new Promise(res=>{if(!RS.voice||!window.speechSynthesis||!text){setTimeout(res,Math.min(7000,1600+String(text||'').length*45));return;}
+async function rSay(text,g){const nv=RS.voice&&text&&rNeuralPick();if(nv){rStopAudio();try{speechSynthesis.cancel();}catch(e){}if(await rSayNeural(String(text),g,nv))return;}return rSayBrowser(text,g);}
+function rSayBrowser(text,g){return new Promise(res=>{if(!RS.voice||!window.speechSynthesis||!text){setTimeout(res,Math.min(7000,1600+String(text||'').length*45));return;}
   const parts=String(text).match(/[^.!?]+[.!?]+|\S[^.!?]*$/g)||[text];let i=0,done=false;const fin=()=>{if(!done){done=true;clearTimeout(t);res();}};const t=setTimeout(fin,Math.max(6000,text.length*110));
   try{speechSynthesis.cancel();}catch(e){}
   const next=()=>{if(done)return;if(g!=null&&g!==RGEN)return fin();if(i>=parts.length)return fin();const u=new SpeechSynthesisUtterance(parts[i++].trim());const v=rVoice();if(v){u.voice=v;u.lang=v.lang;}u.rate=RS.rate||1.14;u.pitch=RS.pitch||1.06;u.onend=()=>setTimeout(next,140);u.onerror=e=>{if(e&&(e.error==='interrupted'||e.error==='canceled'))return fin();setTimeout(next,40);};try{speechSynthesis.speak(u);}catch(e){fin();}};
@@ -476,21 +492,23 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.rlg){const lg=b.dataset.rlg,i=RS.lgs.indexOf(lg);if(i>=0)RS.lgs.splice(i,1);else{RS.lgs.push(lg);RS.lgs.sort((a,c)=>Object.keys(RL).indexOf(a)-Object.keys(RL).indexOf(c));}rsave();render();return;}
   if(b.dataset.rmode){RS.mode=b.dataset.rmode;rsave();render();return;}
   if(b.dataset.rvoice){RS.voice=!RS.voice;rsave();render();return;}
-  if(b.dataset.rgo!=null){RI=+b.dataset.rgo;RPAUSE=false;$('rPP').textContent='❚❚';try{speechSynthesis.cancel();}catch(x){}$('rList').hidden=true;rStep(++RGEN);return;}
+  if(b.dataset.rgo!=null){RI=+b.dataset.rgo;RPAUSE=false;$('rPP').textContent='❚❚';rStopAudio();try{speechSynthesis.cancel();}catch(x){}$('rList').hidden=true;rStep(++RGEN);return;}
   const c=b.dataset.rc;if(!c)return;
   if(c==='x')rClose();
-  else if(c==='pp'){RPAUSE=!RPAUSE;b.textContent=RPAUSE?'▶':'❚❚';try{RPAUSE?speechSynthesis.pause():speechSynthesis.resume();}catch(x){}}
-  else if(c==='next'||c==='prev'){try{speechSynthesis.cancel();}catch(x){}RI=Math.max(0,Math.min(RQ.length,RI+(c==='next'?1:-1)));if(c==='prev')while(RI>0&&RQ[RI].k==='clip'&&RQ[RI-1].k==='clip')RI--;RPAUSE=false;$('rPP').textContent='❚❚';rStep(++RGEN);}
+  else if(c==='pp'){RPAUSE=!RPAUSE;b.textContent=RPAUSE?'▶':'❚❚';try{if(RAUDIO){RPAUSE?RAUDIO.pause():RAUDIO.play();}RPAUSE?speechSynthesis.pause():speechSynthesis.resume();}catch(x){}}
+  else if(c==='next'||c==='prev'){rStopAudio();try{speechSynthesis.cancel();}catch(x){}RI=Math.max(0,Math.min(RQ.length,RI+(c==='next'?1:-1)));if(c==='prev')while(RI>0&&RQ[RI].k==='clip'&&RQ[RI-1].k==='clip')RI--;RPAUSE=false;$('rPP').textContent='❚❚';rStep(++RGEN);}
   else if(c==='list'){const L2=$('rList');L2.hidden=!L2.hidden;if(!L2.hidden){L2.innerHTML=rListHtml();const on=L2.querySelector('.on');if(on)on.scrollIntoView({block:'center'});}}});
 document.addEventListener('keydown',e=>{const o=$('rShow');if(!o||o.hidden)return;if(e.key==='Escape'){rClose();}else if(e.key===' '){e.preventDefault();o.querySelector('[data-rc=pp]').click();}else if(e.key==='ArrowRight')o.querySelector('[data-rc=next]').click();else if(e.key==='ArrowLeft')o.querySelector('[data-rc=prev]').click();});
 if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{RVOICE=null;};
 document.addEventListener('change',e=>{if(e.target.id==='rVoiceSel'){RS.voiceName=e.target.value;RVOICE=null;rsave();}});
 document.addEventListener('input',e=>{if(e.target.id==='rRate'){RS.rate=+e.target.value;rsave();}});
-document.addEventListener('click',e=>{if(e.target.id==='rTest'){rSay("Good evening, and welcome to The Arena Tonight. Big night across the league, so let's get right to it.",null);}});
+document.addEventListener('click',e=>{if(e.target.id==='rTest'){rSay("Good evening, and WELCOME to The Arena Tonight! What a night across the league, folks! Let's get right to it!",null);}});
 if(window.speechSynthesis&&speechSynthesis.getVoices().length===0)speechSynthesis.addEventListener('voiceschanged',()=>{if(S.desk==='recap'&&!document.getElementById('rShow')?.offsetParent)render();},{once:true});
 
 render();
 }
 </script>
+<script>/* Shows home 'Today' line (Dec 8 2026): mark The Arena as opened today in shows.progress (only its own entry) */
+(function(){try{var d=new Date(),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');var p=JSON.parse(localStorage.getItem('shows.progress')||'{}');p.arena={date:k,done:true,at:Date.now()};localStorage.setItem('shows.progress',JSON.stringify(p))}catch(e){}})();</script>
 </body>
 </html>

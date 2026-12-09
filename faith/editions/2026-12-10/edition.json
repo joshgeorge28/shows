@@ -15,8 +15,8 @@
    "label": "Welcome",
    "voice": "anchor",
    "text": "This is the Faith Channel for Thursday, December tenth. Heart Dive 365, Day 275: Matthew 1 and Luke 2, with Kanoe Gibson and Holly Rigos. Here is the full episode.",
-   "audio": "audio/b01.mp3",
    "hash": "0ba2d91c18",
+   "audio": "audio/b01.mp3",
    "sec": 12.6
   },
   {
@@ -30,7 +30,105 @@
    "channel": "Heart Dive",
    "title": "Day 275 | Matthew 1; Luke 2",
    "source": "heartdive",
-   "url": "https://www.youtube.com/watch?v=Psad6El5rYY"
+   "url": "https://www.youtube.com/watch?v=Psad6El5rYY",
+   "verses": [
+    {
+     "at": 685,
+     "ref": "Matthew 1:7",
+     "text": "And Solomon begat Roboam; and Roboam begat Abia; and Abia begat Asa;",
+     "dur": 28
+    },
+    {
+     "at": 766,
+     "ref": "Matthew 1:12",
+     "text": "And after they were brought to Babylon, Jechonias begat Salathiel; and Salathiel begat Zorobabel;",
+     "dur": 28
+    },
+    {
+     "at": 985,
+     "ref": "Matthew 1:18",
+     "text": "Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.",
+     "dur": 28
+    },
+    {
+     "at": 1085,
+     "ref": "Matthew 1:21",
+     "text": "And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.",
+     "dur": 28
+    },
+    {
+     "at": 1126,
+     "ref": "Isaiah 7:14",
+     "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+     "dur": 28
+    },
+    {
+     "at": 1223,
+     "ref": "Matthew 1:24",
+     "text": "Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:",
+     "dur": 28
+    },
+    {
+     "at": 1371,
+     "ref": "Micah 5:2",
+     "text": "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+     "dur": 28
+    },
+    {
+     "at": 1568,
+     "ref": "Luke 2:15",
+     "text": "And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.",
+     "dur": 28
+    },
+    {
+     "at": 1672,
+     "ref": "Luke 2:22",
+     "text": "And when the days of her purification according to the law of Moses were accomplished, they brought him to Jerusalem, to present him to the Lord;",
+     "dur": 28
+    },
+    {
+     "at": 1744,
+     "ref": "Luke 2:25",
+     "text": "And, behold, there was a man in Jerusalem, whose name was Simeon; and the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him.",
+     "dur": 28
+    },
+    {
+     "at": 1828,
+     "ref": "Luke 2:33",
+     "text": "And Joseph and his mother marvelled at those things which were spoken of him.",
+     "dur": 28
+    },
+    {
+     "at": 1891,
+     "ref": "Luke 2:36",
+     "text": "And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser: she was of a great age, and had lived with an husband seven years from her virginity;",
+     "dur": 28
+    },
+    {
+     "at": 1971,
+     "ref": "Luke 2:39",
+     "text": "And when they had performed all things according to the law of the Lord, they returned into Galilee, to their own city Nazareth.",
+     "dur": 28
+    },
+    {
+     "at": 1995,
+     "ref": "Luke 2:41",
+     "text": "Now his parents went to Jerusalem every year at the feast of the passover.",
+     "dur": 28
+    },
+    {
+     "at": 2141,
+     "ref": "Luke 2:46",
+     "text": "And it came to pass, that after three days they found him in the temple, sitting in the midst of the doctors, both hearing them, and asking them questions.",
+     "dur": 28
+    },
+    {
+     "at": 2171,
+     "ref": "Luke 2:47",
+     "text": "And all that heard him were astonished at his understanding and answers.",
+     "dur": 28
+    }
+   ]
   },
   {
    "type": "bridge",
@@ -39,8 +137,8 @@
    "label": "Close",
    "voice": "anchor",
    "text": "That's Day 275. Tomorrow is an Entry and End Times day: The Second Coming, from 2819 Church. Lord, let your word dwell in us richly today. Amen.",
-   "audio": "audio/b03.mp3",
    "hash": "a07b61867a",
+   "audio": "audio/b03.mp3",
    "sec": 11.4
   }
  ],
@@ -50,6 +148,13 @@
    "url": "https://www.youtube.com/watch?v=Psad6El5rYY"
   }
  ],
- "rendered": "2026-12-08T11:39:32",
- "render_failures": 0
+ "memory": {
+  "ref": "Matthew 24:35",
+  "text": "Heaven and earth shall pass away, but my words shall not pass away.",
+  "from": "The Second Coming (Parts 1 and 2), 2819 Church"
+ },
+ "prayer": "Lord, write Matthew 24:35 on my heart this week: Heaven and earth shall pass away, but my words shall not pass away.",
+ "takeaways": [
+  "Memory verse this week: Matthew 24:35."
+ ]
 }

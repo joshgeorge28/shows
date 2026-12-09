@@ -3,6 +3,11 @@
  "title": "Sun Dec 13 · Manager Academy Day 5",
  "chapters": [
   {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes",
+   "at": "06:55"
+  },
+  {
    "id": "ip",
    "title": "Interview Prep · Day 5",
    "at": "07:00"
@@ -27,6 +32,22 @@
   {
    "type": "bridge",
    "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday's Store-Ready",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 4: Retail math lab: build a store's numbers from scratch. Yesterday you learned to Do every core retail calculation without a calculator prompt; Build a week of numbers for a sample store from raw inputs; Explain the story the numbers tell in under a minute. Recap. Run rate projects the week from part of it, adjusted for the shape of the week. Basis points are hundredths of a percent, and they make you sound fluent. The lab method has five steps: sales, drivers, productivity, shrink, and the story. And the story has four parts: headline, why, money and plan, in under a minute. Now open the worked examples and run both stores through the calculators. Write your stories in the say-back box. Tomorrow, Day five: labor. Payroll budgets, labor percent, and building a schedule that matches your customers."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "recap",
+   "label": "Yesterday's books",
+   "voice": "anchor",
+   "text": "From The First 90 Days: A brand-new store is a start-up. A store that's clearly broken is a turnaround. A store growing super fast is accelerated growth. A store that looks fine but is slowly getting worse is a realignment. A store that's doing great is sustaining success. You lead each one differently. And from The One Minute Manager: First you tell the person exactly what they did wrong and why it matters, privately and calmly. Then you tell them you still think they're great and you know they can do better. Then you don't bring it up again."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
@@ -34,7 +55,7 @@
   },
   {
    "type": "bridge",
-   "id": "b002",
+   "id": "b004",
    "chapter": "ip",
    "label": "Your five endings",
    "voice": "anchor",
@@ -42,7 +63,7 @@
   },
   {
    "type": "bridge",
-   "id": "b003",
+   "id": "b005",
    "chapter": "ip",
    "label": "Memorize",
    "voice": "anchor",
@@ -50,7 +71,7 @@
   },
   {
    "type": "bridge",
-   "id": "b004",
+   "id": "b006",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -58,7 +79,7 @@
   },
   {
    "type": "gap",
-   "id": "g005",
+   "id": "g007",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -66,7 +87,7 @@
   },
   {
    "type": "bridge",
-   "id": "b006",
+   "id": "b008",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -74,7 +95,7 @@
   },
   {
    "type": "bridge",
-   "id": "b007",
+   "id": "b009",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -82,7 +103,7 @@
   },
   {
    "type": "gap",
-   "id": "g008",
+   "id": "g010",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -90,7 +111,7 @@
   },
   {
    "type": "bridge",
-   "id": "b009",
+   "id": "b011",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -98,7 +119,7 @@
   },
   {
    "type": "bridge",
-   "id": "b010",
+   "id": "b012",
    "chapter": "ip",
    "label": "Card · Pay",
    "voice": "anchor",
@@ -106,7 +127,7 @@
   },
   {
    "type": "gap",
-   "id": "g011",
+   "id": "g013",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -114,7 +135,7 @@
   },
   {
    "type": "bridge",
-   "id": "b012",
+   "id": "b014",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -122,7 +143,7 @@
   },
   {
    "type": "bridge",
-   "id": "b013",
+   "id": "b015",
    "chapter": "ip",
    "label": "Card · Pay",
    "voice": "anchor",
@@ -130,7 +151,7 @@
   },
   {
    "type": "gap",
-   "id": "g014",
+   "id": "g016",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -138,7 +159,7 @@
   },
   {
    "type": "bridge",
-   "id": "b015",
+   "id": "b017",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -146,7 +167,7 @@
   },
   {
    "type": "bridge",
-   "id": "b016",
+   "id": "b018",
    "chapter": "ip",
    "label": "Card · Pay",
    "voice": "anchor",
@@ -154,7 +175,7 @@
   },
   {
    "type": "gap",
-   "id": "g017",
+   "id": "g019",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -162,7 +183,7 @@
   },
   {
    "type": "bridge",
-   "id": "b018",
+   "id": "b020",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -170,7 +191,7 @@
   },
   {
    "type": "bridge",
-   "id": "b019",
+   "id": "b021",
    "chapter": "ip",
    "label": "Card · Situational",
    "voice": "anchor",
@@ -178,7 +199,7 @@
   },
   {
    "type": "gap",
-   "id": "g020",
+   "id": "g022",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -186,7 +207,7 @@
   },
   {
    "type": "bridge",
-   "id": "b021",
+   "id": "b023",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -194,7 +215,7 @@
   },
   {
    "type": "bridge",
-   "id": "b022",
+   "id": "b024",
    "chapter": "ip",
    "label": "Card · Situational",
    "voice": "anchor",
@@ -202,7 +223,7 @@
   },
   {
    "type": "gap",
-   "id": "g023",
+   "id": "g025",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -210,7 +231,7 @@
   },
   {
    "type": "bridge",
-   "id": "b024",
+   "id": "b026",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -218,7 +239,7 @@
   },
   {
    "type": "bridge",
-   "id": "b025",
+   "id": "b027",
    "chapter": "ip",
    "label": "Card · Situational",
    "voice": "anchor",
@@ -226,7 +247,7 @@
   },
   {
    "type": "gap",
-   "id": "g026",
+   "id": "g028",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -234,7 +255,7 @@
   },
   {
    "type": "bridge",
-   "id": "b027",
+   "id": "b029",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -242,7 +263,7 @@
   },
   {
    "type": "bridge",
-   "id": "b028",
+   "id": "b030",
    "chapter": "ip",
    "label": "Mock interview",
    "voice": "anchor",
@@ -250,7 +271,7 @@
   },
   {
    "type": "bridge",
-   "id": "b029",
+   "id": "b031",
    "chapter": "ip",
    "label": "Q1 · Numbers",
    "voice": "interviewer",
@@ -259,7 +280,7 @@
   },
   {
    "type": "gap",
-   "id": "g030",
+   "id": "g032",
    "chapter": "ip",
    "sec": 35,
    "label": "Numbers",
@@ -267,7 +288,7 @@
   },
   {
    "type": "bridge",
-   "id": "b031",
+   "id": "b033",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -275,7 +296,7 @@
   },
   {
    "type": "bridge",
-   "id": "b032",
+   "id": "b034",
    "chapter": "ip",
    "label": "Q2 · Company",
    "voice": "interviewer",
@@ -284,7 +305,7 @@
   },
   {
    "type": "gap",
-   "id": "g033",
+   "id": "g035",
    "chapter": "ip",
    "sec": 35,
    "label": "Company",
@@ -292,7 +313,7 @@
   },
   {
    "type": "bridge",
-   "id": "b034",
+   "id": "b036",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -300,7 +321,7 @@
   },
   {
    "type": "bridge",
-   "id": "b035",
+   "id": "b037",
    "chapter": "ip",
    "label": "Q3 · Hard question",
    "voice": "interviewer",
@@ -309,7 +330,7 @@
   },
   {
    "type": "gap",
-   "id": "g036",
+   "id": "g038",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -317,7 +338,7 @@
   },
   {
    "type": "bridge",
-   "id": "b037",
+   "id": "b039",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -325,7 +346,7 @@
   },
   {
    "type": "bridge",
-   "id": "b038",
+   "id": "b040",
    "chapter": "ip",
    "label": "Q4 · Situational",
    "voice": "interviewer",
@@ -334,7 +355,7 @@
   },
   {
    "type": "gap",
-   "id": "g039",
+   "id": "g041",
    "chapter": "ip",
    "sec": 35,
    "label": "Situational",
@@ -342,7 +363,7 @@
   },
   {
    "type": "bridge",
-   "id": "b040",
+   "id": "b042",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -350,7 +371,7 @@
   },
   {
    "type": "bridge",
-   "id": "b041",
+   "id": "b043",
    "chapter": "ip",
    "label": "Q5 · Role",
    "voice": "interviewer",
@@ -359,7 +380,7 @@
   },
   {
    "type": "gap",
-   "id": "g042",
+   "id": "g044",
    "chapter": "ip",
    "sec": 35,
    "label": "Role",
@@ -367,7 +388,7 @@
   },
   {
    "type": "bridge",
-   "id": "b043",
+   "id": "b045",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -375,7 +396,7 @@
   },
   {
    "type": "bridge",
-   "id": "b044",
+   "id": "b046",
    "chapter": "ip",
    "label": "Q6 · Situational",
    "voice": "interviewer",
@@ -384,7 +405,7 @@
   },
   {
    "type": "gap",
-   "id": "g045",
+   "id": "g047",
    "chapter": "ip",
    "sec": 35,
    "label": "Situational",
@@ -392,7 +413,7 @@
   },
   {
    "type": "bridge",
-   "id": "b046",
+   "id": "b048",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -400,7 +421,7 @@
   },
   {
    "type": "bridge",
-   "id": "b047",
+   "id": "b049",
    "chapter": "ip",
    "label": "Q7 · Hard question",
    "voice": "interviewer",
@@ -409,7 +430,7 @@
   },
   {
    "type": "gap",
-   "id": "g048",
+   "id": "g050",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -417,7 +438,7 @@
   },
   {
    "type": "bridge",
-   "id": "b049",
+   "id": "b051",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -425,7 +446,7 @@
   },
   {
    "type": "bridge",
-   "id": "b050",
+   "id": "b052",
    "chapter": "ip",
    "label": "Q8 · Hard question",
    "voice": "interviewer",
@@ -434,7 +455,7 @@
   },
   {
    "type": "gap",
-   "id": "g051",
+   "id": "g053",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -442,7 +463,7 @@
   },
   {
    "type": "bridge",
-   "id": "b052",
+   "id": "b054",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -450,7 +471,7 @@
   },
   {
    "type": "bridge",
-   "id": "b053",
+   "id": "b055",
    "chapter": "ip",
    "label": "Q9 · Situational",
    "voice": "interviewer",
@@ -459,7 +480,7 @@
   },
   {
    "type": "gap",
-   "id": "g054",
+   "id": "g056",
    "chapter": "ip",
    "sec": 35,
    "label": "Situational",
@@ -467,7 +488,7 @@
   },
   {
    "type": "bridge",
-   "id": "b055",
+   "id": "b057",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -475,7 +496,7 @@
   },
   {
    "type": "bridge",
-   "id": "b056",
+   "id": "b058",
    "chapter": "ip",
    "label": "Q10 · Team",
    "voice": "interviewer",
@@ -484,7 +505,7 @@
   },
   {
    "type": "gap",
-   "id": "g057",
+   "id": "g059",
    "chapter": "ip",
    "sec": 35,
    "label": "Team",
@@ -492,7 +513,7 @@
   },
   {
    "type": "bridge",
-   "id": "b058",
+   "id": "b060",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -500,7 +521,7 @@
   },
   {
    "type": "bridge",
-   "id": "b059",
+   "id": "b061",
    "chapter": "ip",
    "label": "Q11 · About you",
    "voice": "interviewer",
@@ -509,7 +530,7 @@
   },
   {
    "type": "gap",
-   "id": "g060",
+   "id": "g062",
    "chapter": "ip",
    "sec": 35,
    "label": "About you",
@@ -517,7 +538,7 @@
   },
   {
    "type": "bridge",
-   "id": "b061",
+   "id": "b063",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -525,7 +546,7 @@
   },
   {
    "type": "bridge",
-   "id": "b062",
+   "id": "b064",
    "chapter": "ip",
    "label": "Q12 · About you",
    "voice": "interviewer",
@@ -534,7 +555,7 @@
   },
   {
    "type": "gap",
-   "id": "g063",
+   "id": "g065",
    "chapter": "ip",
    "sec": 35,
    "label": "About you",
@@ -542,7 +563,7 @@
   },
   {
    "type": "bridge",
-   "id": "b064",
+   "id": "b066",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -550,7 +571,7 @@
   },
   {
    "type": "bridge",
-   "id": "b065",
+   "id": "b067",
    "chapter": "ip",
    "label": "Q13 · About you",
    "voice": "interviewer",
@@ -559,7 +580,7 @@
   },
   {
    "type": "gap",
-   "id": "g066",
+   "id": "g068",
    "chapter": "ip",
    "sec": 35,
    "label": "About you",
@@ -567,7 +588,7 @@
   },
   {
    "type": "bridge",
-   "id": "b067",
+   "id": "b069",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -575,7 +596,7 @@
   },
   {
    "type": "bridge",
-   "id": "b068",
+   "id": "b070",
    "chapter": "ip",
    "label": "Q14 · Hard question",
    "voice": "interviewer",
@@ -584,7 +605,7 @@
   },
   {
    "type": "gap",
-   "id": "g069",
+   "id": "g071",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -592,7 +613,7 @@
   },
   {
    "type": "bridge",
-   "id": "b070",
+   "id": "b072",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -600,7 +621,7 @@
   },
   {
    "type": "bridge",
-   "id": "b071",
+   "id": "b073",
    "chapter": "ip",
    "label": "Q15 · Pay",
    "voice": "interviewer",
@@ -609,7 +630,7 @@
   },
   {
    "type": "gap",
-   "id": "g072",
+   "id": "g074",
    "chapter": "ip",
    "sec": 25,
    "label": "Pay",
@@ -617,7 +638,7 @@
   },
   {
    "type": "bridge",
-   "id": "b073",
+   "id": "b075",
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
@@ -625,7 +646,7 @@
   },
   {
    "type": "bridge",
-   "id": "b074",
+   "id": "b076",
    "chapter": "ip",
    "label": "Q16 · Pay",
    "voice": "interviewer",
@@ -634,7 +655,7 @@
   },
   {
    "type": "gap",
-   "id": "g075",
+   "id": "g077",
    "chapter": "ip",
    "sec": 25,
    "label": "Pay",
@@ -642,7 +663,7 @@
   },
   {
    "type": "bridge",
-   "id": "b076",
+   "id": "b078",
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
@@ -650,15 +671,16 @@
   },
   {
    "type": "bridge",
-   "id": "b077",
+   "id": "b079",
    "chapter": "ip",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine."
+   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
+   "done_id": "ip-05"
   },
   {
    "type": "bridge",
-   "id": "b078",
+   "id": "b080",
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
@@ -666,7 +688,7 @@
   },
   {
    "type": "bridge",
-   "id": "b079",
+   "id": "b081",
    "chapter": "sr",
    "label": "Day 5: labor",
    "voice": "anchor",
@@ -674,7 +696,7 @@
   },
   {
    "type": "bridge",
-   "id": "b080",
+   "id": "b082",
    "chapter": "sr",
    "label": "Warm-up",
    "voice": "anchor",
@@ -682,7 +704,7 @@
   },
   {
    "type": "bridge",
-   "id": "b081",
+   "id": "b083",
    "chapter": "sr",
    "label": "From forecast to hours",
    "voice": "anchor",
@@ -690,7 +712,7 @@
   },
   {
    "type": "bridge",
-   "id": "b082",
+   "id": "b084",
    "chapter": "sr",
    "label": "Where the forecast comes from",
    "voice": "anchor",
@@ -698,7 +720,7 @@
   },
   {
    "type": "bridge",
-   "id": "b083",
+   "id": "b085",
    "chapter": "sr",
    "label": "Average wage matters",
    "voice": "anchor",
@@ -706,7 +728,7 @@
   },
   {
    "type": "bridge",
-   "id": "b084",
+   "id": "b086",
    "chapter": "sr",
    "label": "Worked example: when wages rise",
    "voice": "anchor",
@@ -714,7 +736,7 @@
   },
   {
    "type": "bridge",
-   "id": "b085",
+   "id": "b087",
    "chapter": "sr",
    "label": "Schedule to traffic",
    "voice": "anchor",
@@ -722,7 +744,7 @@
   },
   {
    "type": "bridge",
-   "id": "b086",
+   "id": "b088",
    "chapter": "sr",
    "label": "Reading a transactions-by-hour report",
    "voice": "anchor",
@@ -730,7 +752,7 @@
   },
   {
    "type": "bridge",
-   "id": "b087",
+   "id": "b089",
    "chapter": "sr",
    "label": "Tasks have time standards",
    "voice": "anchor",
@@ -738,7 +760,7 @@
   },
   {
    "type": "bridge",
-   "id": "b088",
+   "id": "b090",
    "chapter": "sr",
    "label": "Building the schedule: step by step",
    "voice": "anchor",
@@ -746,7 +768,7 @@
   },
   {
    "type": "bridge",
-   "id": "b089",
+   "id": "b091",
    "chapter": "sr",
    "label": "Worked example: placing 35 hours",
    "voice": "anchor",
@@ -754,7 +776,7 @@
   },
   {
    "type": "bridge",
-   "id": "b090",
+   "id": "b092",
    "chapter": "sr",
    "label": "Overtime and call-outs",
    "voice": "anchor",
@@ -762,7 +784,7 @@
   },
   {
    "type": "bridge",
-   "id": "b091",
+   "id": "b093",
    "chapter": "sr",
    "label": "Worked example: the real cost of an extra shift",
    "voice": "anchor",
@@ -770,7 +792,7 @@
   },
   {
    "type": "bridge",
-   "id": "b092",
+   "id": "b094",
    "chapter": "sr",
    "label": "The call-out plan",
    "voice": "anchor",
@@ -778,7 +800,7 @@
   },
   {
    "type": "bridge",
-   "id": "b093",
+   "id": "b095",
    "chapter": "sr",
    "label": "Protect the pharmacy",
    "voice": "anchor",
@@ -786,7 +808,7 @@
   },
   {
    "type": "bridge",
-   "id": "b094",
+   "id": "b096",
    "chapter": "sr",
    "label": "Flex during the week",
    "voice": "anchor",
@@ -794,7 +816,7 @@
   },
   {
    "type": "bridge",
-   "id": "b095",
+   "id": "b097",
    "chapter": "sr",
    "label": "Fair schedules keep people",
    "voice": "anchor",
@@ -802,7 +824,7 @@
   },
   {
    "type": "bridge",
-   "id": "b096",
+   "id": "b098",
    "chapter": "sr",
    "label": "Breaks and meal periods",
    "voice": "anchor",
@@ -810,7 +832,7 @@
   },
   {
    "type": "bridge",
-   "id": "b097",
+   "id": "b099",
    "chapter": "sr",
    "label": "Reading the labor report",
    "voice": "anchor",
@@ -818,7 +840,7 @@
   },
   {
    "type": "bridge",
-   "id": "b098",
+   "id": "b100",
    "chapter": "sr",
    "label": "Your weekly labor routine",
    "voice": "anchor",
@@ -826,7 +848,7 @@
   },
   {
    "type": "bridge",
-   "id": "b099",
+   "id": "b101",
    "chapter": "sr",
    "label": "Coaching shift leads on labor",
    "voice": "anchor",
@@ -834,7 +856,7 @@
   },
   {
    "type": "bridge",
-   "id": "b100",
+   "id": "b102",
    "chapter": "sr",
    "label": "Explain a variance",
    "voice": "anchor",
@@ -842,7 +864,7 @@
   },
   {
    "type": "bridge",
-   "id": "b101",
+   "id": "b103",
    "chapter": "sr",
    "label": "Two views: labor % and SPLH",
    "voice": "anchor",
@@ -850,7 +872,7 @@
   },
   {
    "type": "bridge",
-   "id": "b102",
+   "id": "b104",
    "chapter": "sr",
    "label": "Scenario: under budget but failing",
    "voice": "anchor",
@@ -858,7 +880,7 @@
   },
   {
    "type": "bridge",
-   "id": "b103",
+   "id": "b105",
    "chapter": "sr",
    "label": "Scenario: way over budget",
    "voice": "anchor",
@@ -866,7 +888,7 @@
   },
   {
    "type": "bridge",
-   "id": "b104",
+   "id": "b106",
    "chapter": "sr",
    "label": "Scenario: holiday week",
    "voice": "anchor",
@@ -874,7 +896,7 @@
   },
   {
    "type": "bridge",
-   "id": "b105",
+   "id": "b107",
    "chapter": "sr",
    "label": "Interview tie-in",
    "voice": "anchor",
@@ -882,7 +904,7 @@
   },
   {
    "type": "bridge",
-   "id": "b106",
+   "id": "b108",
    "chapter": "sr",
    "label": "While you're floating",
    "voice": "anchor",
@@ -890,7 +912,7 @@
   },
   {
    "type": "bridge",
-   "id": "b107",
+   "id": "b109",
    "chapter": "sr",
    "label": "Recap",
    "voice": "anchor",
@@ -898,7 +920,7 @@
   },
   {
    "type": "bridge",
-   "id": "b108",
+   "id": "b110",
    "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
@@ -906,7 +928,7 @@
   },
   {
    "type": "gap",
-   "id": "g109",
+   "id": "g111",
    "chapter": "sr",
    "sec": 45,
    "label": "scenario",
@@ -914,7 +936,7 @@
   },
   {
    "type": "bridge",
-   "id": "b110",
+   "id": "b112",
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
@@ -922,7 +944,7 @@
   },
   {
    "type": "bridge",
-   "id": "b111",
+   "id": "b113",
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
@@ -930,7 +952,7 @@
   },
   {
    "type": "gap",
-   "id": "g112",
+   "id": "g114",
    "chapter": "sr",
    "sec": 40,
    "label": "say it back",
@@ -938,7 +960,7 @@
   },
   {
    "type": "bridge",
-   "id": "b113",
+   "id": "b115",
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
@@ -946,7 +968,121 @@
   },
   {
    "type": "bridge",
-   "id": "b114",
+   "id": "b116",
+   "chapter": "sr",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "Forecast $50,000, labor target 12%. Payroll budget?",
+   "o": [
+    "$5,000",
+    "$6,000",
+    "$6,500",
+    "$600"
+   ],
+   "a": 1,
+   "why": "50,000 × 0.12.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Forecast $50,000, labor target 12 percent. Payroll budget? A: $5,000. B: $6,000. C: $6,500. D: $600.",
+    "audio_right": "That's right. 50,000 times 0.12.",
+    "audio_wrong": "The answer is B, $6,000. 50,000 times 0.12."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q118",
+   "chapter": "sr",
+   "label": "Store-Ready Q2",
+   "q": "$6,000 payroll budget, $15 average wage. Hours?",
+   "o": [
+    "300",
+    "400",
+    "450",
+    "90"
+   ],
+   "a": 1,
+   "why": "6,000 ÷ 15.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. $6,000 payroll budget, $15 average wage. Hours? A: 300. B: 400. C: 450. D: 90.",
+    "audio_right": "That's right. 6,000 divided by 15.",
+    "audio_wrong": "The answer is B, 400. 6,000 divided by 15."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q119",
+   "chapter": "sr",
+   "label": "Store-Ready Q3",
+   "q": "Under federal law, non-exempt overtime is paid at…",
+   "o": [
+    "1.25×",
+    "1.5×",
+    "2×",
+    "No premium"
+   ],
+   "a": 1,
+   "why": "FLSA: time and a half over 40 hours/week.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Under federal law, non-exempt overtime is paid at… A: 1.25 times. B: 1.5 times. C: 2 times. D: No premium.",
+    "audio_right": "That's right. flsa: time and a half over 40 hours/week.",
+    "audio_wrong": "The answer is B, 1.5 times . flsa: time and a half over 40 hours/week."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q120",
+   "chapter": "sr",
+   "label": "Store-Ready Q4",
+   "q": "Best basis for a schedule?",
+   "o": [
+    "Last month's schedule",
+    "Who asked for hours",
+    "Transactions by hour and day",
+    "Seniority"
+   ],
+   "a": 2,
+   "why": "Schedule to traffic.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Best basis for a schedule? A: Last month's schedule. B: Who asked for hours. C: Transactions by hour and day. D: Seniority.",
+    "audio_right": "That's right. Schedule to traffic.",
+    "audio_wrong": "The answer is C, Transactions by hour and day. Schedule to traffic."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q121",
+   "chapter": "sr",
+   "label": "Store-Ready Q5",
+   "q": "When trimming hours, protect…",
+   "o": [
+    "Truck hours",
+    "Pharmacy support and peak registers",
+    "Office time",
+    "Resets"
+   ],
+   "a": 1,
+   "why": "Customers and the pharmacy trip first.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. When trimming hours, protect… A: Truck hours. B: Pharmacy support and peak registers. C: Office time. D: Resets.",
+    "audio_right": "That's right. Customers and the pharmacy trip first.",
+    "audio_wrong": "The answer is B, Pharmacy support and peak registers. Customers and the pharmacy trip first."
+   },
+   "done_id": "sr-05"
+  },
+  {
+   "type": "bridge",
+   "id": "b122",
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
@@ -954,7 +1090,7 @@
   },
   {
    "type": "ext",
-   "id": "x115",
+   "id": "x123",
    "chapter": "f90",
    "label": "Listen in Audible",
    "text": "The First 90 Days in Audible: Chapter 3, second half: from where it discusses mixed situations and leading in each one, to the end of the chapter.",
@@ -964,7 +1100,7 @@
   },
   {
    "type": "bridge",
-   "id": "b116",
+   "id": "b124",
    "chapter": "f90",
    "label": "Most stores are a mix",
    "voice": "anchor",
@@ -972,7 +1108,7 @@
   },
   {
    "type": "bridge",
-   "id": "b117",
+   "id": "b125",
    "chapter": "f90",
    "label": "How to diagnose by area",
    "voice": "anchor",
@@ -980,7 +1116,7 @@
   },
   {
    "type": "bridge",
-   "id": "b118",
+   "id": "b126",
    "chapter": "f90",
    "label": "Practice: Store A",
    "voice": "anchor",
@@ -988,7 +1124,7 @@
   },
   {
    "type": "bridge",
-   "id": "b119",
+   "id": "b127",
    "chapter": "f90",
    "label": "Practice: Store B",
    "voice": "anchor",
@@ -996,7 +1132,7 @@
   },
   {
    "type": "bridge",
-   "id": "b120",
+   "id": "b128",
    "chapter": "f90",
    "label": "Practice: Store C",
    "voice": "anchor",
@@ -1004,7 +1140,7 @@
   },
   {
    "type": "bridge",
-   "id": "b121",
+   "id": "b129",
    "chapter": "f90",
    "label": "Your approach in mixed situations",
    "voice": "anchor",
@@ -1012,7 +1148,7 @@
   },
   {
    "type": "bridge",
-   "id": "b122",
+   "id": "b130",
    "chapter": "f90",
    "label": "Your own style matters",
    "voice": "anchor",
@@ -1020,7 +1156,7 @@
   },
   {
    "type": "bridge",
-   "id": "b123",
+   "id": "b131",
    "chapter": "f90",
    "label": "Practice with your floating stores",
    "voice": "anchor",
@@ -1028,7 +1164,7 @@
   },
   {
    "type": "bridge",
-   "id": "b124",
+   "id": "b132",
    "chapter": "f90",
    "label": "Tonight's takeaway",
    "voice": "anchor",
@@ -1036,7 +1172,7 @@
   },
   {
    "type": "bridge",
-   "id": "b125",
+   "id": "b133",
    "chapter": "f90",
    "label": "Say it back",
    "voice": "anchor",
@@ -1044,7 +1180,7 @@
   },
   {
    "type": "gap",
-   "id": "g126",
+   "id": "g134",
    "chapter": "f90",
    "sec": 40,
    "label": "say it back",
@@ -1052,15 +1188,16 @@
   },
   {
    "type": "bridge",
-   "id": "b127",
+   "id": "b135",
    "chapter": "f90",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "I'd check each part of the store. If one part is broken, I fix it fast. If one part is slowly slipping, I show people why it matters and fix it together. If a part is already great, I keep it great and don't mess with it."
+   "text": "I'd check each part of the store. If one part is broken, I fix it fast. If one part is slowly slipping, I show people why it matters and fix it together. If a part is already great, I keep it great and don't mess with it.",
+   "done_id": "f90-05"
   },
   {
    "type": "bridge",
-   "id": "b128",
+   "id": "b136",
    "chapter": "f90",
    "label": "Author talk",
    "voice": "anchor",
@@ -1068,7 +1205,7 @@
   },
   {
    "type": "clip",
-   "id": "c129",
+   "id": "c137",
    "chapter": "f90",
    "video": "RUh2RX496bM",
    "start": 1380,
@@ -1081,7 +1218,7 @@
   },
   {
    "type": "bridge",
-   "id": "b130",
+   "id": "b138",
    "chapter": "f90",
    "label": "Author talk",
    "voice": "anchor",
@@ -1089,7 +1226,7 @@
   },
   {
    "type": "clip",
-   "id": "c131",
+   "id": "c139",
    "chapter": "f90",
    "video": "aLu3NazBbLw",
    "start": 0,
@@ -1102,7 +1239,7 @@
   },
   {
    "type": "bridge",
-   "id": "b132",
+   "id": "b140",
    "chapter": "omm",
    "label": "Today's reading",
    "voice": "anchor",
@@ -1110,7 +1247,7 @@
   },
   {
    "type": "ext",
-   "id": "x133",
+   "id": "x141",
    "chapter": "omm",
    "label": "Listen in Audible",
    "text": "The One Minute Manager in Audible: Finish the book: the sections explaining why each secret works, and the ending where the young man becomes a One Minute Manager himself.",
@@ -1120,7 +1257,7 @@
   },
   {
    "type": "bridge",
-   "id": "b134",
+   "id": "b142",
    "chapter": "omm",
    "label": "Finishing the book",
    "voice": "anchor",
@@ -1128,7 +1265,7 @@
   },
   {
    "type": "bridge",
-   "id": "b135",
+   "id": "b143",
    "chapter": "omm",
    "label": "Why goals work",
    "voice": "anchor",
@@ -1136,7 +1273,7 @@
   },
   {
    "type": "bridge",
-   "id": "b136",
+   "id": "b144",
    "chapter": "omm",
    "label": "Why praisings work",
    "voice": "anchor",
@@ -1144,7 +1281,7 @@
   },
   {
    "type": "bridge",
-   "id": "b137",
+   "id": "b145",
    "chapter": "omm",
    "label": "Why re-directs work",
    "voice": "anchor",
@@ -1152,7 +1289,7 @@
   },
   {
    "type": "bridge",
-   "id": "b138",
+   "id": "b146",
    "chapter": "omm",
    "label": "One system",
    "voice": "anchor",
@@ -1160,7 +1297,7 @@
   },
   {
    "type": "bridge",
-   "id": "b139",
+   "id": "b147",
    "chapter": "omm",
    "label": "The ending: passing it on",
    "voice": "anchor",
@@ -1168,7 +1305,7 @@
   },
   {
    "type": "bridge",
-   "id": "b140",
+   "id": "b148",
    "chapter": "omm",
    "label": "Honest limits",
    "voice": "anchor",
@@ -1176,7 +1313,7 @@
   },
   {
    "type": "bridge",
-   "id": "b141",
+   "id": "b149",
    "chapter": "omm",
    "label": "Your nine practice nights",
    "voice": "anchor",
@@ -1184,7 +1321,7 @@
   },
   {
    "type": "bridge",
-   "id": "b142",
+   "id": "b150",
    "chapter": "omm",
    "label": "Tonight's takeaway",
    "voice": "anchor",
@@ -1192,7 +1329,7 @@
   },
   {
    "type": "bridge",
-   "id": "b143",
+   "id": "b151",
    "chapter": "omm",
    "label": "Say it back",
    "voice": "anchor",
@@ -1200,7 +1337,7 @@
   },
   {
    "type": "gap",
-   "id": "g144",
+   "id": "g152",
    "chapter": "omm",
    "sec": 40,
    "label": "say it back",
@@ -1208,15 +1345,16 @@
   },
   {
    "type": "bridge",
-   "id": "b145",
+   "id": "b153",
    "chapter": "omm",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "First you tell people exactly what a good job looks like. When they do it, you tell them right away so they keep doing it. If they mess up, you calmly tell them what went wrong and that you still believe in them. Then you start over with the goal."
+   "text": "First you tell people exactly what a good job looks like. When they do it, you tell them right away so they keep doing it. If they mess up, you calmly tell them what went wrong and that you still believe in them. Then you start over with the goal.",
+   "done_id": "omm-05"
   },
   {
    "type": "bridge",
-   "id": "b146",
+   "id": "b154",
    "chapter": "omm",
    "label": "Author talk",
    "voice": "anchor",
@@ -1224,7 +1362,7 @@
   },
   {
    "type": "clip",
-   "id": "c147",
+   "id": "c155",
    "chapter": "omm",
    "video": "pOCAEGm7_BY",
    "start": 589,
@@ -1237,7 +1375,7 @@
   },
   {
    "type": "bridge",
-   "id": "b148",
+   "id": "b156",
    "chapter": "omm",
    "label": "Close",
    "voice": "anchor",
@@ -1261,6 +1399,40 @@
    "label": "Your Audible library",
    "url": "https://www.audible.com/library/titles"
   }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120
  ],
  "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
 }

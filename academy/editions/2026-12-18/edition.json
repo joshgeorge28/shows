@@ -3,6 +3,11 @@
  "title": "Fri Dec 18 · Manager Academy Day 10",
  "chapters": [
   {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes",
+   "at": "06:55"
+  },
+  {
    "id": "ip",
    "title": "Interview Prep · Day 10",
    "at": "07:00"
@@ -27,6 +32,22 @@
   {
    "type": "bridge",
    "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday's Store-Ready",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 9: People I: hiring, onboarding, scheduling, turnover. Yesterday you learned to Calculate what turnover really costs a store; Hire for attitude and reliability with structured questions; Run a first-week onboarding that keeps new hires. Recap. Turnover costs real money and burns out your best people, and many of its causes are in a manager's control. Hire for reliability and attitude using the same structured questions for everyone, and be honest about the job. Win the first week with a welcome, a buddy, written goals and check-ins. Keep schedules stable and fair. Recognize people often, and use stay interviews. And build a bench of future leaders. Now do the worked examples and the quiz. Tomorrow, Day ten: people, part two. Coaching, accountability and hard conversations."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "recap",
+   "label": "Yesterday's books",
+   "voice": "anchor",
+   "text": "From The First 90 Days: It's like a team where everyone knows the goal, knows their job, knows how to do it, and gets praised for the right things. If one of those is missing, the goal doesn't happen, so I find the missing piece and fix it. And from The One Minute Manager: On day one I tell her exactly what a good job looks like. Then I watch and cheer every time she gets something right. If she messes up, I calmly show her again. After two weeks, we check together and add a new goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
@@ -34,7 +55,7 @@
   },
   {
    "type": "bridge",
-   "id": "b002",
+   "id": "b004",
    "chapter": "ip",
    "label": "Your five endings",
    "voice": "anchor",
@@ -42,7 +63,7 @@
   },
   {
    "type": "bridge",
-   "id": "b003",
+   "id": "b005",
    "chapter": "ip",
    "label": "Memorize",
    "voice": "anchor",
@@ -50,7 +71,7 @@
   },
   {
    "type": "bridge",
-   "id": "b004",
+   "id": "b006",
    "chapter": "ip",
    "label": "Card · Number",
    "voice": "anchor",
@@ -58,7 +79,7 @@
   },
   {
    "type": "gap",
-   "id": "g005",
+   "id": "g007",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -66,7 +87,7 @@
   },
   {
    "type": "bridge",
-   "id": "b006",
+   "id": "b008",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -74,7 +95,7 @@
   },
   {
    "type": "bridge",
-   "id": "b007",
+   "id": "b009",
    "chapter": "ip",
    "label": "Card · Opener",
    "voice": "anchor",
@@ -82,7 +103,7 @@
   },
   {
    "type": "gap",
-   "id": "g008",
+   "id": "g010",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -90,7 +111,7 @@
   },
   {
    "type": "bridge",
-   "id": "b009",
+   "id": "b011",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -98,7 +119,7 @@
   },
   {
    "type": "bridge",
-   "id": "b010",
+   "id": "b012",
    "chapter": "ip",
    "label": "Card · Opener",
    "voice": "anchor",
@@ -106,7 +127,7 @@
   },
   {
    "type": "gap",
-   "id": "g011",
+   "id": "g013",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -114,7 +135,7 @@
   },
   {
    "type": "bridge",
-   "id": "b012",
+   "id": "b014",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -122,7 +143,7 @@
   },
   {
    "type": "bridge",
-   "id": "b013",
+   "id": "b015",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -130,7 +151,7 @@
   },
   {
    "type": "gap",
-   "id": "g014",
+   "id": "g016",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -138,7 +159,7 @@
   },
   {
    "type": "bridge",
-   "id": "b015",
+   "id": "b017",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -146,7 +167,7 @@
   },
   {
    "type": "bridge",
-   "id": "b016",
+   "id": "b018",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -154,7 +175,7 @@
   },
   {
    "type": "gap",
-   "id": "g017",
+   "id": "g019",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -162,7 +183,7 @@
   },
   {
    "type": "bridge",
-   "id": "b018",
+   "id": "b020",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -170,7 +191,7 @@
   },
   {
    "type": "bridge",
-   "id": "b019",
+   "id": "b021",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -178,7 +199,7 @@
   },
   {
    "type": "gap",
-   "id": "g020",
+   "id": "g022",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -186,7 +207,7 @@
   },
   {
    "type": "bridge",
-   "id": "b021",
+   "id": "b023",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -194,7 +215,7 @@
   },
   {
    "type": "bridge",
-   "id": "b022",
+   "id": "b024",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -202,7 +223,7 @@
   },
   {
    "type": "gap",
-   "id": "g023",
+   "id": "g025",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -210,7 +231,7 @@
   },
   {
    "type": "bridge",
-   "id": "b024",
+   "id": "b026",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -218,7 +239,7 @@
   },
   {
    "type": "bridge",
-   "id": "b025",
+   "id": "b027",
    "chapter": "ip",
    "label": "Card · Hard question",
    "voice": "anchor",
@@ -226,7 +247,7 @@
   },
   {
    "type": "gap",
-   "id": "g026",
+   "id": "g028",
    "chapter": "ip",
    "sec": 7,
    "label": "say it",
@@ -234,7 +255,7 @@
   },
   {
    "type": "bridge",
-   "id": "b027",
+   "id": "b029",
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
@@ -242,7 +263,7 @@
   },
   {
    "type": "bridge",
-   "id": "b028",
+   "id": "b030",
    "chapter": "ip",
    "label": "Mock interview",
    "voice": "anchor",
@@ -250,7 +271,7 @@
   },
   {
    "type": "bridge",
-   "id": "b029",
+   "id": "b031",
    "chapter": "ip",
    "label": "Q1 · Situational",
    "voice": "interviewer",
@@ -259,7 +280,7 @@
   },
   {
    "type": "gap",
-   "id": "g030",
+   "id": "g032",
    "chapter": "ip",
    "sec": 35,
    "label": "Situational",
@@ -267,7 +288,7 @@
   },
   {
    "type": "bridge",
-   "id": "b031",
+   "id": "b033",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -275,7 +296,7 @@
   },
   {
    "type": "bridge",
-   "id": "b032",
+   "id": "b034",
    "chapter": "ip",
    "label": "Q2 · Situational",
    "voice": "interviewer",
@@ -284,7 +305,7 @@
   },
   {
    "type": "gap",
-   "id": "g033",
+   "id": "g035",
    "chapter": "ip",
    "sec": 35,
    "label": "Situational",
@@ -292,7 +313,7 @@
   },
   {
    "type": "bridge",
-   "id": "b034",
+   "id": "b036",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -300,7 +321,7 @@
   },
   {
    "type": "bridge",
-   "id": "b035",
+   "id": "b037",
    "chapter": "ip",
    "label": "Q3 · Role",
    "voice": "interviewer",
@@ -309,7 +330,7 @@
   },
   {
    "type": "gap",
-   "id": "g036",
+   "id": "g038",
    "chapter": "ip",
    "sec": 35,
    "label": "Role",
@@ -317,7 +338,7 @@
   },
   {
    "type": "bridge",
-   "id": "b037",
+   "id": "b039",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -325,7 +346,7 @@
   },
   {
    "type": "bridge",
-   "id": "b038",
+   "id": "b040",
    "chapter": "ip",
    "label": "Q4 · Company",
    "voice": "interviewer",
@@ -334,7 +355,7 @@
   },
   {
    "type": "gap",
-   "id": "g039",
+   "id": "g041",
    "chapter": "ip",
    "sec": 35,
    "label": "Company",
@@ -342,7 +363,7 @@
   },
   {
    "type": "bridge",
-   "id": "b040",
+   "id": "b042",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -350,7 +371,7 @@
   },
   {
    "type": "bridge",
-   "id": "b041",
+   "id": "b043",
    "chapter": "ip",
    "label": "Q5 · Numbers",
    "voice": "interviewer",
@@ -359,7 +380,7 @@
   },
   {
    "type": "gap",
-   "id": "g042",
+   "id": "g044",
    "chapter": "ip",
    "sec": 35,
    "label": "Numbers",
@@ -367,7 +388,7 @@
   },
   {
    "type": "bridge",
-   "id": "b043",
+   "id": "b045",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -375,7 +396,7 @@
   },
   {
    "type": "bridge",
-   "id": "b044",
+   "id": "b046",
    "chapter": "ip",
    "label": "Q6 · Numbers",
    "voice": "interviewer",
@@ -384,7 +405,7 @@
   },
   {
    "type": "gap",
-   "id": "g045",
+   "id": "g047",
    "chapter": "ip",
    "sec": 35,
    "label": "Numbers",
@@ -392,7 +413,7 @@
   },
   {
    "type": "bridge",
-   "id": "b046",
+   "id": "b048",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -400,7 +421,7 @@
   },
   {
    "type": "bridge",
-   "id": "b047",
+   "id": "b049",
    "chapter": "ip",
    "label": "Q7 · About you",
    "voice": "interviewer",
@@ -409,7 +430,7 @@
   },
   {
    "type": "gap",
-   "id": "g048",
+   "id": "g050",
    "chapter": "ip",
    "sec": 35,
    "label": "About you",
@@ -417,7 +438,7 @@
   },
   {
    "type": "bridge",
-   "id": "b049",
+   "id": "b051",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -425,7 +446,7 @@
   },
   {
    "type": "bridge",
-   "id": "b050",
+   "id": "b052",
    "chapter": "ip",
    "label": "Q8 · Hard question",
    "voice": "interviewer",
@@ -434,7 +455,7 @@
   },
   {
    "type": "gap",
-   "id": "g051",
+   "id": "g053",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -442,7 +463,7 @@
   },
   {
    "type": "bridge",
-   "id": "b052",
+   "id": "b054",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -450,7 +471,7 @@
   },
   {
    "type": "bridge",
-   "id": "b053",
+   "id": "b055",
    "chapter": "ip",
    "label": "Q9 · About you",
    "voice": "interviewer",
@@ -459,7 +480,7 @@
   },
   {
    "type": "gap",
-   "id": "g054",
+   "id": "g056",
    "chapter": "ip",
    "sec": 35,
    "label": "About you",
@@ -467,7 +488,7 @@
   },
   {
    "type": "bridge",
-   "id": "b055",
+   "id": "b057",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -475,7 +496,7 @@
   },
   {
    "type": "bridge",
-   "id": "b056",
+   "id": "b058",
    "chapter": "ip",
    "label": "Q10 · Hard question",
    "voice": "interviewer",
@@ -484,7 +505,7 @@
   },
   {
    "type": "gap",
-   "id": "g057",
+   "id": "g059",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -492,7 +513,7 @@
   },
   {
    "type": "bridge",
-   "id": "b058",
+   "id": "b060",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -500,7 +521,7 @@
   },
   {
    "type": "bridge",
-   "id": "b059",
+   "id": "b061",
    "chapter": "ip",
    "label": "Q11 · Hard question",
    "voice": "interviewer",
@@ -509,7 +530,7 @@
   },
   {
    "type": "gap",
-   "id": "g060",
+   "id": "g062",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -517,7 +538,7 @@
   },
   {
    "type": "bridge",
-   "id": "b061",
+   "id": "b063",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -525,7 +546,7 @@
   },
   {
    "type": "bridge",
-   "id": "b062",
+   "id": "b064",
    "chapter": "ip",
    "label": "Q12 · Company",
    "voice": "interviewer",
@@ -534,7 +555,7 @@
   },
   {
    "type": "gap",
-   "id": "g063",
+   "id": "g065",
    "chapter": "ip",
    "sec": 35,
    "label": "Company",
@@ -542,7 +563,7 @@
   },
   {
    "type": "bridge",
-   "id": "b064",
+   "id": "b066",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -550,7 +571,7 @@
   },
   {
    "type": "bridge",
-   "id": "b065",
+   "id": "b067",
    "chapter": "ip",
    "label": "Q13 · Hard question",
    "voice": "interviewer",
@@ -559,7 +580,7 @@
   },
   {
    "type": "gap",
-   "id": "g066",
+   "id": "g068",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -567,7 +588,7 @@
   },
   {
    "type": "bridge",
-   "id": "b067",
+   "id": "b069",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -575,7 +596,7 @@
   },
   {
    "type": "bridge",
-   "id": "b068",
+   "id": "b070",
    "chapter": "ip",
    "label": "Q14 · Hard question",
    "voice": "interviewer",
@@ -584,7 +605,7 @@
   },
   {
    "type": "gap",
-   "id": "g069",
+   "id": "g071",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -592,7 +613,7 @@
   },
   {
    "type": "bridge",
-   "id": "b070",
+   "id": "b072",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
@@ -600,7 +621,7 @@
   },
   {
    "type": "bridge",
-   "id": "b071",
+   "id": "b073",
    "chapter": "ip",
    "label": "Q15 · Pay",
    "voice": "interviewer",
@@ -609,7 +630,7 @@
   },
   {
    "type": "gap",
-   "id": "g072",
+   "id": "g074",
    "chapter": "ip",
    "sec": 25,
    "label": "Pay",
@@ -617,7 +638,7 @@
   },
   {
    "type": "bridge",
-   "id": "b073",
+   "id": "b075",
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
@@ -625,7 +646,7 @@
   },
   {
    "type": "bridge",
-   "id": "b074",
+   "id": "b076",
    "chapter": "ip",
    "label": "Q16 · Pay",
    "voice": "interviewer",
@@ -634,7 +655,7 @@
   },
   {
    "type": "gap",
-   "id": "g075",
+   "id": "g077",
    "chapter": "ip",
    "sec": 25,
    "label": "Pay",
@@ -642,7 +663,7 @@
   },
   {
    "type": "bridge",
-   "id": "b076",
+   "id": "b078",
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
@@ -650,15 +671,16 @@
   },
   {
    "type": "bridge",
-   "id": "b077",
+   "id": "b079",
    "chapter": "ip",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine."
+   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
+   "done_id": "ip-10"
   },
   {
    "type": "bridge",
-   "id": "b078",
+   "id": "b080",
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
@@ -666,7 +688,7 @@
   },
   {
    "type": "bridge",
-   "id": "b079",
+   "id": "b081",
    "chapter": "sr",
    "label": "Day 10: people, part two",
    "voice": "anchor",
@@ -674,7 +696,7 @@
   },
   {
    "type": "bridge",
-   "id": "b080",
+   "id": "b082",
    "chapter": "sr",
    "label": "Warm-up",
    "voice": "anchor",
@@ -682,7 +704,7 @@
   },
   {
    "type": "bridge",
-   "id": "b081",
+   "id": "b083",
    "chapter": "sr",
    "label": "Coach daily, in small doses",
    "voice": "anchor",
@@ -690,7 +712,7 @@
   },
   {
    "type": "bridge",
-   "id": "b082",
+   "id": "b084",
    "chapter": "sr",
    "label": "Observe, don't assume",
    "voice": "anchor",
@@ -698,7 +720,7 @@
   },
   {
    "type": "bridge",
-   "id": "b083",
+   "id": "b085",
    "chapter": "sr",
    "label": "Ask before you tell",
    "voice": "anchor",
@@ -706,7 +728,7 @@
   },
   {
    "type": "bridge",
-   "id": "b084",
+   "id": "b086",
    "chapter": "sr",
    "label": "Floor coaching: three examples",
    "voice": "anchor",
@@ -714,7 +736,7 @@
   },
   {
    "type": "bridge",
-   "id": "b085",
+   "id": "b087",
    "chapter": "sr",
    "label": "Coaching high performers",
    "voice": "anchor",
@@ -722,7 +744,7 @@
   },
   {
    "type": "bridge",
-   "id": "b086",
+   "id": "b088",
    "chapter": "sr",
    "label": "Accountability that's fair",
    "voice": "anchor",
@@ -730,7 +752,7 @@
   },
   {
    "type": "bridge",
-   "id": "b087",
+   "id": "b089",
    "chapter": "sr",
    "label": "Consistency protects everyone",
    "voice": "anchor",
@@ -738,7 +760,7 @@
   },
   {
    "type": "bridge",
-   "id": "b088",
+   "id": "b090",
    "chapter": "sr",
    "label": "Progressive discipline, simply",
    "voice": "anchor",
@@ -746,7 +768,7 @@
   },
   {
    "type": "bridge",
-   "id": "b089",
+   "id": "b091",
    "chapter": "sr",
    "label": "Attendance",
    "voice": "anchor",
@@ -754,7 +776,7 @@
   },
   {
    "type": "bridge",
-   "id": "b090",
+   "id": "b092",
    "chapter": "sr",
    "label": "Improvement plans",
    "voice": "anchor",
@@ -762,7 +784,7 @@
   },
   {
    "type": "bridge",
-   "id": "b091",
+   "id": "b093",
    "chapter": "sr",
    "label": "The hard conversation: a script",
    "voice": "anchor",
@@ -770,7 +792,7 @@
   },
   {
    "type": "bridge",
-   "id": "b092",
+   "id": "b094",
    "chapter": "sr",
    "label": "Before the conversation",
    "voice": "anchor",
@@ -778,7 +800,7 @@
   },
   {
    "type": "bridge",
-   "id": "b093",
+   "id": "b095",
    "chapter": "sr",
    "label": "During the conversation",
    "voice": "anchor",
@@ -786,7 +808,7 @@
   },
   {
    "type": "bridge",
-   "id": "b094",
+   "id": "b096",
    "chapter": "sr",
    "label": "When they get defensive",
    "voice": "anchor",
@@ -794,7 +816,7 @@
   },
   {
    "type": "bridge",
-   "id": "b095",
+   "id": "b097",
    "chapter": "sr",
    "label": "Never by text",
    "voice": "anchor",
@@ -802,7 +824,7 @@
   },
   {
    "type": "bridge",
-   "id": "b096",
+   "id": "b098",
    "chapter": "sr",
    "label": "Documentation",
    "voice": "anchor",
@@ -810,7 +832,7 @@
   },
   {
    "type": "bridge",
-   "id": "b097",
+   "id": "b099",
    "chapter": "sr",
    "label": "Worked example: opinions into facts",
    "voice": "anchor",
@@ -818,7 +840,7 @@
   },
   {
    "type": "bridge",
-   "id": "b098",
+   "id": "b100",
    "chapter": "sr",
    "label": "Worked example: the skipped safe drop",
    "voice": "anchor",
@@ -826,7 +848,7 @@
   },
   {
    "type": "bridge",
-   "id": "b099",
+   "id": "b101",
    "chapter": "sr",
    "label": "Performance vs conduct",
    "voice": "anchor",
@@ -834,7 +856,7 @@
   },
   {
    "type": "bridge",
-   "id": "b100",
+   "id": "b102",
    "chapter": "sr",
    "label": "When to call HR",
    "voice": "anchor",
@@ -842,7 +864,7 @@
   },
   {
    "type": "bridge",
-   "id": "b101",
+   "id": "b103",
    "chapter": "sr",
    "label": "Investigations: your role",
    "voice": "anchor",
@@ -850,7 +872,7 @@
   },
   {
    "type": "bridge",
-   "id": "b102",
+   "id": "b104",
    "chapter": "sr",
    "label": "Terminations, done right",
    "voice": "anchor",
@@ -858,7 +880,7 @@
   },
   {
    "type": "bridge",
-   "id": "b103",
+   "id": "b105",
    "chapter": "sr",
    "label": "After someone leaves",
    "voice": "anchor",
@@ -866,7 +888,7 @@
   },
   {
    "type": "bridge",
-   "id": "b104",
+   "id": "b106",
    "chapter": "sr",
    "label": "Handling complaints between employees",
    "voice": "anchor",
@@ -874,7 +896,7 @@
   },
   {
    "type": "bridge",
-   "id": "b105",
+   "id": "b107",
    "chapter": "sr",
    "label": "Scenario: top performer, bad behavior",
    "voice": "anchor",
@@ -882,7 +904,7 @@
   },
   {
    "type": "bridge",
-   "id": "b106",
+   "id": "b108",
    "chapter": "sr",
    "label": "Scenario: the employee in crisis",
    "voice": "anchor",
@@ -890,7 +912,7 @@
   },
   {
    "type": "bridge",
-   "id": "b107",
+   "id": "b109",
    "chapter": "sr",
    "label": "Scenario: the no-call, no-show",
    "voice": "anchor",
@@ -898,7 +920,7 @@
   },
   {
    "type": "bridge",
-   "id": "b108",
+   "id": "b110",
    "chapter": "sr",
    "label": "Coaching your shift leads to coach",
    "voice": "anchor",
@@ -906,7 +928,7 @@
   },
   {
    "type": "bridge",
-   "id": "b109",
+   "id": "b111",
    "chapter": "sr",
    "label": "Your weekly people routine",
    "voice": "anchor",
@@ -914,7 +936,7 @@
   },
   {
    "type": "bridge",
-   "id": "b110",
+   "id": "b112",
    "chapter": "sr",
    "label": "Interview tie-in",
    "voice": "anchor",
@@ -922,7 +944,7 @@
   },
   {
    "type": "bridge",
-   "id": "b111",
+   "id": "b113",
    "chapter": "sr",
    "label": "Recap",
    "voice": "anchor",
@@ -930,7 +952,7 @@
   },
   {
    "type": "bridge",
-   "id": "b112",
+   "id": "b114",
    "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
@@ -938,7 +960,7 @@
   },
   {
    "type": "gap",
-   "id": "g113",
+   "id": "g115",
    "chapter": "sr",
    "sec": 45,
    "label": "scenario",
@@ -946,7 +968,7 @@
   },
   {
    "type": "bridge",
-   "id": "b114",
+   "id": "b116",
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
@@ -954,7 +976,7 @@
   },
   {
    "type": "bridge",
-   "id": "b115",
+   "id": "b117",
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
@@ -962,7 +984,7 @@
   },
   {
    "type": "gap",
-   "id": "g116",
+   "id": "g118",
    "chapter": "sr",
    "sec": 40,
    "label": "say it back",
@@ -970,7 +992,7 @@
   },
   {
    "type": "bridge",
-   "id": "b117",
+   "id": "b119",
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
@@ -978,7 +1000,121 @@
   },
   {
    "type": "bridge",
-   "id": "b118",
+   "id": "b120",
+   "chapter": "sr",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+  },
+  {
+   "type": "quiz",
+   "id": "q121",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "First step before holding someone accountable?",
+   "o": [
+    "Write them up",
+    "Make sure the expectation was clear",
+    "Tell the team",
+    "Cut hours"
+   ],
+   "a": 1,
+   "why": "Fairness starts with clarity.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. First step before holding someone accountable? A: Write them up. B: Make sure the expectation was clear. C: Tell the team. D: Cut hours.",
+    "audio_right": "That's right. Fairness starts with clarity.",
+    "audio_wrong": "The answer is B, Make sure the expectation was clear. Fairness starts with clarity."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q122",
+   "chapter": "sr",
+   "label": "Store-Ready Q2",
+   "q": "Which is a fact?",
+   "o": [
+    "He's lazy",
+    "He arrived at 11:40 for an 11:00 shift",
+    "She hates the job",
+    "They don't care"
+   ],
+   "a": 1,
+   "why": "Observable and specific.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which is a fact? A: He's lazy. B: He arrived at 11:40 for an 11:00 shift. C: She hates the job. D: They don't care.",
+    "audio_right": "That's right. Observable and specific.",
+    "audio_wrong": "The answer is B, He arrived at 11:40 for an 11:00 shift. Observable and specific."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q123",
+   "chapter": "sr",
+   "label": "Store-Ready Q3",
+   "q": "A top performer breaks a rule. You…",
+   "o": [
+    "Let it go",
+    "Hold the same standard",
+    "Promote them",
+    "Ignore complaints"
+   ],
+   "a": 1,
+   "why": "Consistency protects fairness.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A top performer breaks a rule. You… A: Let it go. B: Hold the same standard. C: Promote them. D: Ignore complaints.",
+    "audio_right": "That's right. Consistency protects fairness.",
+    "audio_wrong": "The answer is B, Hold the same standard. Consistency protects fairness."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q124",
+   "chapter": "sr",
+   "label": "Store-Ready Q4",
+   "q": "A harassment complaint. You…",
+   "o": [
+    "Handle it quietly",
+    "Contact HR right away",
+    "Ignore it",
+    "Tell the team"
+   ],
+   "a": 1,
+   "why": "Serious issues go to HR early.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A harassment complaint. You… A: Handle it quietly. B: Contact HR right away. C: Ignore it. D: Tell the team.",
+    "audio_right": "That's right. Serious issues go to HR early.",
+    "audio_wrong": "The answer is B, Contact HR right away. Serious issues go to HR early."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q125",
+   "chapter": "sr",
+   "label": "Store-Ready Q5",
+   "q": "Hard conversation order?",
+   "o": [
+    "Impact, blame, fire",
+    "Facts, impact, listen, expectation",
+    "Listen only",
+    "Email it"
+   ],
+   "a": 1,
+   "why": "The script.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Hard conversation order? A: Impact, blame, fire. B: Facts, impact, listen, expectation. C: Listen only. D: Email it.",
+    "audio_right": "That's right. The script.",
+    "audio_wrong": "The answer is B, Facts, impact, listen, expectation. The script."
+   },
+   "done_id": "sr-10"
+  },
+  {
+   "type": "bridge",
+   "id": "b126",
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
@@ -986,7 +1122,7 @@
   },
   {
    "type": "ext",
-   "id": "x119",
+   "id": "x127",
    "chapter": "f90",
    "label": "Listen in Audible",
    "text": "The First 90 Days in Audible: Chapter 7, Build Your Team: read the whole chapter.",
@@ -996,7 +1132,7 @@
   },
   {
    "type": "bridge",
-   "id": "b120",
+   "id": "b128",
    "chapter": "f90",
    "label": "You inherit a team",
    "voice": "anchor",
@@ -1004,7 +1140,7 @@
   },
   {
    "type": "bridge",
-   "id": "b121",
+   "id": "b129",
    "chapter": "f90",
    "label": "How to assess",
    "voice": "anchor",
@@ -1012,7 +1148,7 @@
   },
   {
    "type": "bridge",
-   "id": "b122",
+   "id": "b130",
    "chapter": "f90",
    "label": "Gathering the evidence",
    "voice": "anchor",
@@ -1020,7 +1156,7 @@
   },
   {
    "type": "bridge",
-   "id": "b123",
+   "id": "b131",
    "chapter": "f90",
    "label": "Keep, develop, move, replace",
    "voice": "anchor",
@@ -1028,7 +1164,7 @@
   },
   {
    "type": "bridge",
-   "id": "b124",
+   "id": "b132",
    "chapter": "f90",
    "label": "Timing matters",
    "voice": "anchor",
@@ -1036,7 +1172,7 @@
   },
   {
    "type": "bridge",
-   "id": "b125",
+   "id": "b133",
    "chapter": "f90",
    "label": "Common mistakes",
    "voice": "anchor",
@@ -1044,7 +1180,7 @@
   },
   {
    "type": "bridge",
-   "id": "b126",
+   "id": "b134",
    "chapter": "f90",
    "label": "Your shift leads first",
    "voice": "anchor",
@@ -1052,7 +1188,7 @@
   },
   {
    "type": "bridge",
-   "id": "b127",
+   "id": "b135",
    "chapter": "f90",
    "label": "Scenario: great with customers, misses the truck",
    "voice": "anchor",
@@ -1060,7 +1196,7 @@
   },
   {
    "type": "bridge",
-   "id": "b128",
+   "id": "b136",
    "chapter": "f90",
    "label": "Building team habits",
    "voice": "anchor",
@@ -1068,7 +1204,7 @@
   },
   {
    "type": "bridge",
-   "id": "b129",
+   "id": "b137",
    "chapter": "f90",
    "label": "Tonight's takeaway",
    "voice": "anchor",
@@ -1076,7 +1212,7 @@
   },
   {
    "type": "bridge",
-   "id": "b130",
+   "id": "b138",
    "chapter": "f90",
    "label": "Say it back",
    "voice": "anchor",
@@ -1084,7 +1220,7 @@
   },
   {
    "type": "gap",
-   "id": "g131",
+   "id": "g139",
    "chapter": "f90",
    "sec": 40,
    "label": "say it back",
@@ -1092,15 +1228,16 @@
   },
   {
    "type": "bridge",
-   "id": "b132",
+   "id": "b140",
    "chapter": "f90",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "I don't fire everyone and I don't keep everyone without thinking. I watch how each person works, then I help the good ones shine, teach the ones who can grow, move people to jobs that fit them, and only replace someone the right, fair way."
+   "text": "I don't fire everyone and I don't keep everyone without thinking. I watch how each person works, then I help the good ones shine, teach the ones who can grow, move people to jobs that fit them, and only replace someone the right, fair way.",
+   "done_id": "f90-10"
   },
   {
    "type": "bridge",
-   "id": "b133",
+   "id": "b141",
    "chapter": "f90",
    "label": "Author talk",
    "voice": "anchor",
@@ -1108,7 +1245,7 @@
   },
   {
    "type": "clip",
-   "id": "c134",
+   "id": "c142",
    "chapter": "f90",
    "video": "aLu3NazBbLw",
    "start": 2597,
@@ -1121,7 +1258,7 @@
   },
   {
    "type": "bridge",
-   "id": "b135",
+   "id": "b143",
    "chapter": "omm",
    "label": "Today's reading",
    "voice": "anchor",
@@ -1129,7 +1266,7 @@
   },
   {
    "type": "bridge",
-   "id": "b136",
+   "id": "b144",
    "chapter": "omm",
    "label": "Case study: the struggling shift lead",
    "voice": "anchor",
@@ -1137,7 +1274,7 @@
   },
   {
    "type": "bridge",
-   "id": "b137",
+   "id": "b145",
    "chapter": "omm",
    "label": "Goal, skill or will?",
    "voice": "anchor",
@@ -1145,7 +1282,7 @@
   },
   {
    "type": "bridge",
-   "id": "b138",
+   "id": "b146",
    "chapter": "omm",
    "label": "Clues in the case",
    "voice": "anchor",
@@ -1153,7 +1290,7 @@
   },
   {
    "type": "bridge",
-   "id": "b139",
+   "id": "b147",
    "chapter": "omm",
    "label": "The conversation",
    "voice": "anchor",
@@ -1161,7 +1298,7 @@
   },
   {
    "type": "bridge",
-   "id": "b140",
+   "id": "b148",
    "chapter": "omm",
    "label": "If he's going through something",
    "voice": "anchor",
@@ -1169,7 +1306,7 @@
   },
   {
    "type": "bridge",
-   "id": "b141",
+   "id": "b149",
    "chapter": "omm",
    "label": "If it's a will problem",
    "voice": "anchor",
@@ -1177,7 +1314,7 @@
   },
   {
    "type": "bridge",
-   "id": "b142",
+   "id": "b150",
    "chapter": "omm",
    "label": "The follow-up week",
    "voice": "anchor",
@@ -1185,7 +1322,7 @@
   },
   {
    "type": "bridge",
-   "id": "b143",
+   "id": "b151",
    "chapter": "omm",
    "label": "What the team is watching",
    "voice": "anchor",
@@ -1193,7 +1330,7 @@
   },
   {
    "type": "bridge",
-   "id": "b144",
+   "id": "b152",
    "chapter": "omm",
    "label": "Tonight's takeaway",
    "voice": "anchor",
@@ -1201,7 +1338,7 @@
   },
   {
    "type": "bridge",
-   "id": "b145",
+   "id": "b153",
    "chapter": "omm",
    "label": "Say it back",
    "voice": "anchor",
@@ -1209,7 +1346,7 @@
   },
   {
    "type": "gap",
-   "id": "g146",
+   "id": "g154",
    "chapter": "omm",
    "sec": 40,
    "label": "say it back",
@@ -1217,15 +1354,16 @@
   },
   {
    "type": "bridge",
-   "id": "b147",
+   "id": "b155",
    "chapter": "omm",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "Sometimes people don't know what to do, so I tell them clearly. Sometimes they don't know how, so I teach them. Sometimes they know and can but don't, so I find out why, help if I can, and make the standard clear."
+   "text": "Sometimes people don't know what to do, so I tell them clearly. Sometimes they don't know how, so I teach them. Sometimes they know and can but don't, so I find out why, help if I can, and make the standard clear.",
+   "done_id": "omm-10"
   },
   {
    "type": "bridge",
-   "id": "b148",
+   "id": "b156",
    "chapter": "omm",
    "label": "Author talk",
    "voice": "anchor",
@@ -1233,7 +1371,7 @@
   },
   {
    "type": "clip",
-   "id": "c149",
+   "id": "c157",
    "chapter": "omm",
    "video": "pOCAEGm7_BY",
    "start": 2375,
@@ -1246,7 +1384,7 @@
   },
   {
    "type": "bridge",
-   "id": "b150",
+   "id": "b158",
    "chapter": "omm",
    "label": "Close",
    "voice": "anchor",
@@ -1270,6 +1408,43 @@
    "label": "Your Audible library",
    "url": "https://www.audible.com/library/titles"
   }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124
  ],
  "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
 }
