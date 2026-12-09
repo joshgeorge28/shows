@@ -433,7 +433,9 @@ async function rExtras(){
   let ufcX=null,nas=null;
   try{const u=await J(W+'site/v2/sports/mma/ufc/scoreboard',300000);ufcX=near((u.events||[])[0]);}catch(e){}
   try{const n=await J(W+'site/v2/sports/racing/nascar-premier/scoreboard',300000);nas=near((n.events||[])[0]);}catch(e){}
-  return RECAP_EXTRAS={heads:heads.slice(0,6),rumors:rum.slice(0,6),moves,ufc:ufcX,nascar:nas};}
+  /* light nights: the best games of the previous two days ("In case you missed it") fill the show toward 30 minutes */
+  const icymi=[];await Promise.all(['nfl','cfb','nba','mlb'].filter(lg=>RS.lgs.includes(lg)).flatMap(lg=>[1,2].map(async k=>{const [sp,l]=RL[lg];try{const j=await J(W+`site/v2/sports/${sp}/${l}/scoreboard?dates=${ymd(addD(day,-k))}`+(lg==='cfb'?'&groups=80&limit=300':'&limit=300'),600000);(j.events||[]).forEach(ev=>{if(ev.status&&ev.status.type&&ev.status.type.completed){const it={lg,ev,fav:rFav(lg,ev),clips:hlOf(ev),icymi:k};if(it.clips.length)icymi.push(it);}});}catch(e){}})));
+  return RECAP_EXTRAS={heads:heads.slice(0,8),rumors:rum.slice(0,6),moves,ufc:ufcX,nascar:nas,icymi};}
 function rFighter(f){return (f&&f.athlete&&(f.athlete.shortName||f.athlete.displayName))||'';}
 function rUfcSeg(x){const ev=x.ev;const bouts=[...(ev.competitions||[])].reverse().slice(0,5);const day=new Date(ev.date).toLocaleDateString(undefined,{weekday:'long'});
   if(x.done){const rows=bouts.map(b=>{const w=(b.competitors||[]).find(f=>f.winner),l=(b.competitors||[]).find(f=>f!==w);return w?`${rFighter(w)} def. ${rFighter(l)}`:`${(b.competitors||[]).map(rFighter).join(' vs. ')}`;});
@@ -467,6 +469,12 @@ function rBuild(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';cons
     blocks++;if(blocks===2&&!midDone){Q.push(...headSeg);midDone=true;}});
   if(!midDone)Q.push(...headSeg);
   Q.push(...fightSeg,...rumSeg);
+  if(!full){let left=budget-used;
+    /* light night: more clips from tonight's best games first, then "In case you missed it" */
+    for(const it of cand.filter(x=>chosen.has(x))){if(left<90)break;const more=rClips(it).filter(h=>!(it._cl||[]).includes(h)).slice(0,2);more.forEach(h=>{if(left>=(h.duration||60)){const at=Q.lastIndexOf(Q.filter(x=>x.it===it).slice(-1)[0]);Q.splice(at+1,0,{k:'clip',it,h});(it._cl=it._cl||[]).push(h);left-=(h.duration||60);}});}
+    const ic=(X.icymi||[]).sort((a,b)=>rWeight(b)-rWeight(a));const icq=[];
+    for(const it of ic){if(left<120)break;const cl=rClips(it).slice(0,it.fav?2:1);const t=9+cl.reduce((s,h)=>s+(h.duration||60),0);if(t>left)continue;icq.push({k:'card',it,say:rSpoken(it)});cl.forEach(h=>icq.push({k:'clip',it,h}));left-=t;}
+    if(icq.length){const at=Q.findIndex(x=>x.k==='bump'&&x.title==='Big headlines');const seg=[{k:'bump',title:'In case you missed it',sub:'The last two days',say:"In case you missed it, the best of the last couple of days."},...icq];if(at>0)Q.splice(at,0,...seg);else Q.push(...seg);}}
   const fr=items.filter(x=>x.fav);const wins=fr.filter(x=>{const {w}=rTeams(x.ev);return isFav(RFAVLG[x.lg],w.team&&w.team.id);}).length;
   Q.push({k:'close',say:`That's the show.${fr.length?` Your teams went ${wins} and ${fr.length-wins}.`:''} That's your night in sports. Keep your head up and your heart right. Good night, and God bless.`});return Q;}
 
