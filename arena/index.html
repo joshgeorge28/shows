@@ -124,6 +124,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .rHd{margin-top:8px;font-size:clamp(15px,2vw,19px);color:#e8e2d4}
 .rBoard{background:#0d0d0f;border:2px solid #3a3326;border-radius:14px;padding:20px 24px}
 .rRows{display:grid;gap:6px;text-align:left}
+.rNImg{max-width:100%;max-height:40vh;border-radius:10px;margin:0 auto 12px;display:block;object-fit:cover}.rNH{font:700 clamp(22px,3.6vw,40px) Inter,sans-serif;color:#fff;margin:8px 0;line-height:1.2}.rNRow{font:600 clamp(15px,2vw,21px) Inter,sans-serif;padding:7px 10px;border-bottom:1px solid #2a2824;text-align:left;animation:rIn .4s both}
 .rRow{display:grid;grid-template-columns:1fr 50px 1fr 50px 120px;gap:10px;align-items:center;font:600 clamp(14px,2vw,20px) Inter,sans-serif;padding:6px 10px;border-bottom:1px solid #2a2824;animation:rIn .4s both}
 .rRow b{text-align:right;font-variant-numeric:tabular-nums}.rRow b.m{color:#9b958a}.rRow em{font-style:normal;font-size:.75em;color:#a49d8e;text-align:right}
 .rRow.isFav{color:var(--gold)}
@@ -409,25 +410,75 @@ function rSpoken(it){const {c,w,l}=rTeams(it.ev);const m=Math.abs((+w.score||0)-
   if(sl&&sl.length<220&&!/^\s*$/.test(sl))line+=' '+sl.replace(/\s*-\s*ESPN.*$/,'').replace(/\.?$/,'.');
   else{const ld=(w.leaders||[]).find(x=>x.leaders&&x.leaders[0]);if(ld){const a=ld.leaders[0];if(a.athlete&&a.displayValue)line+=` ${a.athlete.shortName||a.athlete.displayName}: ${a.displayValue}.`;}}
   return line;}
-function rBuild(items){const by={};items.forEach(it=>{(by[it.lg]=by[it.lg]||[]).push(it);});const Q=[];const favs=items.filter(x=>x.fav&&x.clips.length).sort((a,b)=>rWeight(b)-rWeight(a));
-  const date=rDateLab(rDate());const nClip=items.filter(x=>x.clips.length).length;
-  Q.push({k:'open',say:`Good evening from the press box, and welcome to The Arena Tonight! Here's everything that happened ${RS.day===-1?'yesterday':RS.day===0?'today':'on '+date}, ${date}. ${nClip} games with highlights. Let's get to it.`});
-  if(favs.length){Q.push({k:'bump',title:'Your teams',sub:'First up',say:'We start with your teams.'});favs.forEach(it=>{Q.push({k:'card',it,say:rSpoken(it)});rClips(it).forEach(h=>Q.push({k:'clip',it,h}));});}
-  RS.lgs.forEach(lg=>{const all=(by[lg]||[]);const withC=all.filter(x=>x.clips.length&&!(x.fav&&favs.includes(x))).sort((a,b)=>rWeight(b)-rWeight(a));const rest=all.filter(x=>!x.clips.length).sort((a,b)=>rWeight(b)-rWeight(a));
-    if(!withC.length&&!rest.length)return;Q.push({k:'bump',title:RL[lg][2],sub:all.length+' final'+(all.length>1?'s':''),say:[`Now let's head over to ${RL[lg][3]}.`,`Next up: ${RL[lg][3]}.`,`Plenty going on in ${RL[lg][3]} tonight.`,`Let's swing over to ${RL[lg][3]}.`][Math.floor(Math.random()*4)]});
-    withC.slice(0,RS.mode==='quick'?8:99).forEach(it=>{Q.push({k:'card',it,say:rSpoken(it)});rClips(it).forEach(h=>Q.push({k:'clip',it,h}));});
-    const more=rest.concat(withC.slice(RS.mode==='quick'?8:99));for(let i=0;i<more.length;i+=8){const chunk=more.slice(i,i+8);Q.push({k:'board',lg,list:chunk,say:(i===0?'Around '+RL[lg][3]+'. ':'')+chunk.slice(0,4).map(it=>{const {w,l}=rTeams(it.ev);return `${rName(w)} ${w.score}, ${rName(l)} ${l.score}`;}).join('. ')+'.'});}});
+/* Dec 9 2026 (Josh): SportsCenter style - about 30 minutes, mostly highlights (his teams first), plus the big headlines,
+   the rumor mill (reported vs official), UFC and NASCAR when they have something. "Full show" keeps every clip. */
+const RTARGET=30*60;
+const rWords=t=>String(t||'').split(/\s+/).length;
+const rEst=x=>x.k==='clip'?(x.h.duration||60):x.k==='card'?9:x.k==='board'?9:x.k==='bump'?4:(x.k==='news'||x.k==='list')?Math.min(40,5+rWords(x.say)/2.6):10;
+const rCut=(t,n)=>{const w=String(t||'').replace(/\s+/g,' ').trim().split(' ');return w.length>n?w.slice(0,n).join(' ').replace(/[,;:]$/,'')+'.':w.join(' ');};
+const rNewsSay=a=>{const h=String(a.headline||'').replace(/\s*-\s*ESPN.*$/,'').trim();const d=rCut(a.description,32);return h.replace(/\.?$/,'.')+(d&&d.toLowerCase().indexOf(h.toLowerCase().slice(0,30))<0?' '+d:'');};
+let RECAP_EXTRAS={heads:[],rumors:[],moves:[],ufc:null,nascar:null};
+async function rExtras(){
+  const day=rDate();const from=day.getTime()-6*3600e3,to=addD(day,1).getTime()+14*3600e3;
+  const src=[['NFL','football','nfl'],['NBA','basketball','nba'],['MLB','baseball','mlb'],['College','football','college-football'],['UFC','mma','ufc']];
+  const lists=await Promise.all(src.map(([k,sp,l])=>news(sp,l,40).then(a=>a.map(x=>Object.assign({lg:k},x))).catch(()=>[])));
+  const seen=new Set();const all=lists.flat().filter(a=>{const t=new Date(a.published).getTime();if(!a.headline||!(t>=from&&t<=to))return false;const k=a.headline.toLowerCase().slice(0,60);if(seen.has(k))return false;seen.add(k);return true;});
+  const pri=a=>({NFL:0,MLB:1,NBA:2,UFC:3,College:4}[a.lg]??5);const ord=(a,b)=>pri(a)-pri(b)||new Date(b.published)-new Date(a.published);
+  const rum=all.filter(a=>a.type!=='Media'&&RUM.test(a.headline+' '+(a.description||''))).sort(ord);
+  const heads=all.filter(a=>!rum.includes(a)&&(a.type==='Story'||a.type==='HeadlineNews')).sort(ord);
+  let moves=[];try{const iso=d=>d.toISOString().slice(0,10);const tx=await J(`https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=${iso(addD(day,-1))}&endDate=${iso(addD(day,1))}`,600000);
+    moves=(tx.transactions||[]).filter(t=>['TR','SFA','SGN'].includes(t.typeCode)&&t.toTeam&&!/minor league/i.test(t.description||'')).sort((a,b)=>((b.toTeam&&b.toTeam.id)===144)-((a.toTeam&&a.toTeam.id)===144)).slice(0,3);}catch(e){}
+  const near=(ev)=>{if(!ev)return null;const t=new Date(ev.date).getTime();const done=ev.status&&ev.status.type&&ev.status.type.completed;
+    if(done&&t>=from-86400e3&&t<=to)return {done:true,ev};if(!done&&t>Date.now()&&t-Date.now()<8*86400e3)return {done:false,ev};return null;};
+  let ufcX=null,nas=null;
+  try{const u=await J(W+'site/v2/sports/mma/ufc/scoreboard',300000);ufcX=near((u.events||[])[0]);}catch(e){}
+  try{const n=await J(W+'site/v2/sports/racing/nascar-premier/scoreboard',300000);nas=near((n.events||[])[0]);}catch(e){}
+  return RECAP_EXTRAS={heads:heads.slice(0,6),rumors:rum.slice(0,6),moves,ufc:ufcX,nascar:nas};}
+function rFighter(f){return (f&&f.athlete&&(f.athlete.shortName||f.athlete.displayName))||'';}
+function rUfcSeg(x){const ev=x.ev;const bouts=[...(ev.competitions||[])].reverse().slice(0,5);const day=new Date(ev.date).toLocaleDateString(undefined,{weekday:'long'});
+  if(x.done){const rows=bouts.map(b=>{const w=(b.competitors||[]).find(f=>f.winner),l=(b.competitors||[]).find(f=>f!==w);return w?`${rFighter(w)} def. ${rFighter(l)}`:`${(b.competitors||[]).map(rFighter).join(' vs. ')}`;});
+    return [{k:'bump',title:'UFC',sub:ev.name,say:'To the octagon.'},{k:'list',title:ev.name,sub:'UFC results',rows,say:`At ${ev.name}: `+rows.slice(0,3).join('. ').replace(/def\./g,'beat')+'.'}];}
+  const rows=bouts.slice(0,3).map(b=>(b.competitors||[]).map(rFighter).join(' vs. '));
+  return [{k:'list',title:ev.name,sub:'UFC this '+day,rows,say:`Circle ${day} on the calendar: ${ev.name}. Main event, ${rows[0]||''}.`.replace(/ vs\. /g,' versus ')}];}
+function rNasSeg(x){const ev=x.ev;const comp=(ev.competitions||[]).find(c=>(c.type&&c.type.abbreviation)==='Race')||(ev.competitions||[]).slice(-1)[0]||{};
+  if(x.done){const cs=[...(comp.competitors||[])].sort((a,b)=>(a.order||99)-(b.order||99)).slice(0,5);const rows=cs.map(c=>`${c.order||''}. ${c.athlete&&c.athlete.displayName||''}`);const win=cs[0]&&cs[0].athlete&&cs[0].athlete.displayName;
+    return [{k:'list',title:ev.name,sub:'NASCAR Cup',rows,say:`In NASCAR, ${win||'the checkered flag'} takes the ${ev.name}!`}];}
+  const day=new Date(ev.date).toLocaleDateString(undefined,{weekday:'long'});return [{k:'list',title:ev.name,sub:'NASCAR this '+day,rows:[],say:`NASCAR is back ${day}: the ${ev.name}.`}];}
+function rBuild(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';const Q=[];const date=rDateLab(rDate());
+  const when=RS.day===-1?'last night':RS.day===0?'today':'on '+date;
+  Q.push({k:'open',say:`Good evening, and welcome to The Arena! Everything that happened ${when}: the best highlights, the big headlines and the rumor mill. Let's go!`});
+  const heads=(X.heads||[]).slice(0,full?6:4).map(a=>({k:'news',a,tag:a.lg,say:rNewsSay(a)}));
+  const headSeg=heads.length?[{k:'bump',title:'Big headlines',sub:'Around sports',say:"Let's hit the big headlines."},...heads]:[];
+  const rum=[...(X.moves||[]).map(t=>({k:'news',a:{headline:t.description,lg:'MLB'},tag:'MLB · OFFICIAL',say:t.description})),...(X.rumors||[]).slice(0,full?6:4).map(a=>({k:'news',a,tag:a.lg+' · REPORTED',say:rNewsSay(a)}))];
+  const rumSeg=rum.length?[{k:'bump',title:'Rumor mill',sub:'Reported is not done',say:"Time for the rumor mill. Remember, reported is not done."},...rum]:[];
+  const fightSeg=[...(X.ufc?rUfcSeg(X.ufc):[]),...(X.nascar?rNasSeg(X.nascar):[])];
+  const extraT=[...headSeg,...rumSeg,...fightSeg].reduce((t,x)=>t+rEst(x),0);
+  const budget=full?1e9:Math.max(12*60,RTARGET-extraT-45);
+  const cand=items.filter(x=>x.clips.length).sort((a,b)=>rWeight(b)-rWeight(a));const chosen=new Set();let used=0;
+  for(const it of cand){const cl=rClips(it).slice(0,full?4:it.fav?3:1);const t=9+cl.reduce((s,h)=>s+(h.duration||60),0);if(used+t>budget&&chosen.size>=3)continue;it._cl=cl;chosen.add(it);used+=t;}
+  const favs=cand.filter(x=>x.fav&&chosen.has(x));
+  const addGame=it=>{Q.push({k:'card',it,say:rSpoken(it)});(it._cl||[]).forEach(h=>Q.push({k:'clip',it,h}));};
+  if(favs.length){Q.push({k:'bump',title:'Your teams',sub:'First up',say:'We start with your teams.'});favs.forEach(addGame);}
+  let blocks=0,midDone=false;
+  RS.lgs.forEach(lg=>{const all=items.filter(x=>x.lg===lg);if(!all.length)return;const pick=all.filter(x=>chosen.has(x)&&!favs.includes(x)).sort((a,b)=>rWeight(b)-rWeight(a));const rest=all.filter(x=>!chosen.has(x)).sort((a,b)=>rWeight(b)-rWeight(a));
+    Q.push({k:'bump',title:RL[lg][2],sub:all.length+' final'+(all.length>1?'s':''),say:rPick([`Now let's head over to ${RL[lg][3]}.`,`Next up: ${RL[lg][3]}.`,`Plenty going on in ${RL[lg][3]}.`,`Let's swing over to ${RL[lg][3]}.`])});
+    pick.forEach(addGame);
+    const boards=full?rest:rest.slice(0,16);for(let i=0;i<boards.length;i+=8){const chunk=boards.slice(i,i+8);Q.push({k:'board',lg,list:chunk,say:(i===0?'Around '+RL[lg][3]+'. ':'')+chunk.slice(0,4).map(it=>{const {w,l}=rTeams(it.ev);return `${rName(w)} ${w.score}, ${rName(l)} ${l.score}`;}).join('. ')+'.'});}
+    blocks++;if(blocks===2&&!midDone){Q.push(...headSeg);midDone=true;}});
+  if(!midDone)Q.push(...headSeg);
+  Q.push(...fightSeg,...rumSeg);
   const fr=items.filter(x=>x.fav);const wins=fr.filter(x=>{const {w}=rTeams(x.ev);return isFav(RFAVLG[x.lg],w.team&&w.team.id);}).length;
   Q.push({k:'close',say:`That's the show.${fr.length?` Your teams went ${wins} and ${fr.length-wins}.`:''} That's your night in sports. Keep your head up and your heart right. Good night, and God bless.`});return Q;}
+
 function rClips(it){const cs=it.clips.slice().sort((a,b)=>{const r=h=>/recap|highlights|top plays/i.test(h.headline||'')?0:1;return r(a)-r(b);});return RS.mode==='quick'?cs.slice(0,1):cs.slice(0,4);}
-async function recapDesk(){const items=await rLoad();RECAP_ITEMS=items;const d=rDate();const withC=items.filter(x=>x.clips.length);const clips=withC.reduce((s,x)=>s+rClips(x).length,0);const secs=withC.reduce((s,x)=>s+rClips(x).reduce((t,h)=>t+(h.duration||60),0)+9,0)+items.filter(x=>!x.clips.length).length*2+30;
+async function recapDesk(){const [items]=await Promise.all([rLoad(),rExtras().catch(()=>null)]);RECAP_ITEMS=items;const d=rDate();const withC=items.filter(x=>x.clips.length);const _q=rBuild(items);const clips=_q.filter(x=>x.k==='clip').length;const secs=_q.reduce((t,x)=>t+rEst(x),0);
   const lgBtn=lg=>`<button class="sub" data-rlg="${lg}" aria-pressed="${RS.lgs.includes(lg)}">${RL[lg][2]}</button>`;
   const fav=items.filter(x=>x.fav);
   return `<div class="card recapHero"><div class="rhTop"><div><div class="rhKick">${rKick()}</div><div class="rhDate">${E(rDateLab(d))}</div></div>
     <div class="row"><button class="btn" data-rday="-1">‹ Day before</button><button class="btn" data-rday="1" ${RS.day>=0?'disabled':''}>Day after ›</button></div></div>
     <p class="note">${items.length} finals · ${withC.length} with highlights · ${clips} clip${clips===1?'':'s'} · about ${Math.max(1,Math.round(secs/60))} minutes${fav.length?' · your teams: '+fav.map(x=>{const {w,l}=rTeams(x.ev);return E(rName(w)+' '+w.score+'–'+l.score+' '+rName(l));}).join(', '):''}</p>
     <div class="subs" style="margin:10px 0">${Object.keys(RL).map(lgBtn).join('')}</div>
-    <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sub" data-rmode="quick" aria-pressed="${RS.mode==='quick'}">Quick show (1 clip a game)</button><button class="sub" data-rmode="full" aria-pressed="${RS.mode==='full'}">Full show (every clip)</button><button class="sub" data-rvoice="1" aria-pressed="${RS.voice}">🎙 Announcer voice ${RS.voice?'on':'off'}</button></div>
+    <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sub" data-rmode="quick" aria-pressed="${RS.mode==='quick'}">SportsCenter (~30 min)</button><button class="sub" data-rmode="full" aria-pressed="${RS.mode==='full'}">Full show (every clip)</button><button class="sub" data-rvoice="1" aria-pressed="${RS.voice}">🎙 Announcer voice ${RS.voice?'on':'off'}</button></div>
     <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center"><label class="note" style="margin:0">Voice <select id="rVoiceSel" style="background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px;max-width:260px">${RNEURAL.map(([k,id,l])=>`<option value="neural:${k}" ${rNeural()===k?'selected':''}>${E(l)}</option>`).join('')}<optgroup label="Browser voices (offline)">${rVoices().map(v=>`<option value="${E(v.name)}" ${!rNeural()&&rVoice()&&rVoice().name===v.name?'selected':''}>${E(v.name)}</option>`).join('')}</optgroup></select></label>
       <label class="note" style="margin:0">Speed <input id="rRate" type="range" min="0.85" max="1.35" step="0.05" value="${RS.rate||1.08}"></label><button class="sub" id="rTest">▶ Test voice</button></div>
     <button class="btn rhGo" id="rGo" ${items.length?'':'disabled'}>▶ Start the show</button>
@@ -481,6 +532,8 @@ async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;const
       <div class="rTeams"><div class="rT" style="--tc:${rCol(w)}">${rLogo(w)}<div class="rTn">${rRank(w)?'<small>#'+rRank(w)+'</small> ':''}${E(rName(w))}</div><div class="rTs win">${E(w.score)}</div></div>
       <div class="rT" style="--tc:${rCol(l)}">${rLogo(l)}<div class="rTn">${rRank(l)?'<small>#'+rRank(l)+'</small> ':''}${E(rName(l))}</div><div class="rTs">${E(l.score)}</div></div></div>
       <div class="rDet">${E(det)}${venue?' · '+E(venue):''}</div>${hd?`<div class="rHd">${E(hd)}</div>`:''}</div>`;await rSay(it.say,g);}
+  else if(it.k==='news'){const a=it.a;const img=a.images&&a.images[0]&&a.images[0].url;body.innerHTML=`<div class="rCard rBoard rNews">${img?`<img class="rNImg" src="${E(img)}" alt="">`:''}<div class="rLg">${E(it.tag||a.lg||'')}</div><div class="rNH">${E(a.headline||'')}</div>${a.description?`<div class="rHd">${E(rCut(a.description,40))}</div>`:''}</div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,600));}
+  else if(it.k==='list'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">${E(it.sub||'')}</div><div class="rNH">${E(it.title||'')}</div>${(it.rows||[]).map(r=>`<div class="rNRow">${E(r)}</div>`).join('')}</div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,1000));}
   else if(it.k==='board'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">Around ${E(RL[it.lg][2].toLowerCase())}</div><div class="rRows">${it.list.map(x=>{const {w,l}=rTeams(x.ev);return `<div class="rRow ${x.fav?'isFav':''}"><span>${E(rName(w))}</span><b>${E(w.score)}</b><span>${E(rName(l))}</span><b class="m">${E(l.score)}</b><em>${E(x.ev.status.type.shortDetail||'Final')}</em></div>`;}).join('')}</div></div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,1200));}
   else if(it.k==='clip'){const {w,l}=rTeams(it.it.ev);const src=vsrc(it.h);if(!src){RI++;return rStep(g);}
     body.innerHTML=`<video class="rVid" playsinline autoplay preload="auto" poster="${E(it.h.thumbnail||'')}" src="${E(src)}"></video>`;
@@ -488,7 +541,7 @@ async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;const
     const v=body.querySelector('video');await new Promise(res=>{let done=false;const fin=()=>{if(!done){done=true;clearInterval(t);res();}};v.addEventListener('ended',fin);v.addEventListener('error',fin);
       const t=setInterval(()=>{if(g!==RGEN){v.pause();fin();}else if(RPAUSE&&!v.paused)v.pause();else if(!RPAUSE&&v.paused&&!v.ended&&v.readyState>2)v.play().catch(()=>{});},300);v.play().catch(()=>{});});}
   if(!(await rWait(g)))return;if(g!==RGEN)return;RI++;rStep(g);}
-function rListHtml(){return RQ.map((x,i)=>{const t=x.k==='card'?(()=>{const {w,l}=rTeams(x.it.ev);return rName(w)+' '+w.score+', '+rName(l)+' '+l.score;})():x.k==='clip'?'   ▸ '+(x.h.headline||'clip'):x.k==='bump'?'— '+x.title+' —':x.k==='board'?'Around '+RL[x.lg][2].toLowerCase():x.k==='open'?'Opening':'Closing';return `<button class="rLi ${i===RI?'on':''} ${x.k}" data-rgo="${i}">${E(t)}</button>`;}).join('');}
+function rListHtml(){return RQ.map((x,i)=>{const t=x.k==='card'?(()=>{const {w,l}=rTeams(x.it.ev);return rName(w)+' '+w.score+', '+rName(l)+' '+l.score;})():x.k==='clip'?'   ▸ '+(x.h.headline||'clip'):x.k==='bump'?'— '+x.title+' —':x.k==='board'?'Around '+RL[x.lg][2].toLowerCase():x.k==='news'?'   • '+(x.a.headline||''):x.k==='list'?'— '+x.title+' —':x.k==='open'?'Opening':'Closing';return `<button class="rLi ${i===RI?'on':''} ${x.k}" data-rgo="${i}">${E(t)}</button>`;}).join('');}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='rGo'){rWhoosh();try{if(window.speechSynthesis){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(''));}}catch(x){}rOpen();return;}
   if(b.dataset.rday){const v=+b.dataset.rday;RS.day=Math.min(0,RS.day+v);rsave();render();return;}
