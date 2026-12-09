@@ -278,7 +278,7 @@ async function runLab(lg){const msg=$('labMsg'),out=$('labOut');msg.textContent=
 /* Dec 8 2026 (Josh): Tomorrow's slate - your teams first, plus the big college matchups, with time and TV */
 async function tomorrowCard(){
   const t=addD(new Date(),1),d=ymd(t);
-  const legs=[['nfl','football','nfl','NFL'],['cfb','football','college-football','College football'],['nba','basketball','nba','NBA'],['mlb','baseball','mlb','MLB'],['cbb','basketball','mens-college-basketball','College hoops']];
+  const legs=[['nfl','football','nfl','NFL'],['cfb','football','college-football','College football'],['nba','basketball','nba','NBA'],['mlb','baseball','mlb','MLB']];
   const res=await Promise.all(legs.map(([lg,sp,l])=>J(W+`site/v2/sports/${sp}/${l}/scoreboard?dates=${d}`+(lg==='cfb'?'&groups=80&limit=300':lg==='cbb'?'&groups=50&limit=300':''),600000).then(j=>j.events||[]).catch(()=>[])));
   const rows=[];
   legs.forEach(([lg,,,name],i)=>{(res[i]||[]).forEach(ev=>{const c=ev.competitions&&ev.competitions[0];if(!c)return;const cs=c.competitors||[];
@@ -373,10 +373,13 @@ setInterval(()=>{const live=document.querySelector('.st .live');if(live&&!docume
    then the clips; "around the league" scoreboards for games without clips; a scrolling ticker of every final. ---------- */
 const RL={nfl:['football','nfl','Pro football','the N F L'],cfb:['football','college-football','College football','college football'],nba:['basketball','nba','Pro basketball','the N B A'],cbb:['basketball','mens-college-basketball','College hoops','college hoops'],nhl:['hockey','nhl','Hockey','the N H L'],mlb:['baseball','mlb','Baseball','baseball']};
 const RFAVLG={nfl:'nfl',cfb:'cfb',nba:'nba',mlb:'mlb'};
-let RS=Object.assign({day:-1,lgs:['nfl','cfb','nba','cbb','nhl','mlb'],mode:'quick',voice:true,rate:1.08},ls.get('recap')||{});
+let RS=Object.assign({day:-1,lgs:['nfl','cfb','nba','mlb'],mode:'quick',voice:true,rate:1.08},ls.get('recap')||{});
+/* Dec 9 2026 (Josh): doesn't watch college hoops and not much hockey - both off by default (tap their buttons to add them back for a night) */
+if(!RS.focus1209){RS.lgs=(RS.lgs||[]).filter(x=>x!=='cbb'&&x!=='nhl');RS.focus1209=1;try{ls.set('recap',RS)}catch(e){}}
 const rsave=()=>ls.set('recap',RS);
 const rFav=(lg,ev)=>!!RFAVLG[lg]&&ev.competitions[0].competitors.some(x=>isFav(RFAVLG[lg],x.team&&x.team.id));
 const rDate=()=>addD(new Date(),RS.day);
+const rKick=()=>RS.day===0?'THE ARENA TONIGHT':RS.day===-1?'LAST NIGHT IN THE ARENA':'THE ARENA · REPLAY';
 const rDateLab=d=>d.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'});
 async function rLoad(){const d=ymd(rDate());const out=[];
   await Promise.all(RS.lgs.map(async lg=>{const [sp,l]=RL[lg];let u=W+`site/v2/sports/${sp}/${l}/scoreboard?dates=${d}`+(lg==='cfb'||lg==='cbb'?'&groups='+(lg==='cfb'?'80':'50')+'&limit=300':'&limit=300');
@@ -420,7 +423,7 @@ function rClips(it){const cs=it.clips.slice().sort((a,b)=>{const r=h=>/recap|hig
 async function recapDesk(){const items=await rLoad();RECAP_ITEMS=items;const d=rDate();const withC=items.filter(x=>x.clips.length);const clips=withC.reduce((s,x)=>s+rClips(x).length,0);const secs=withC.reduce((s,x)=>s+rClips(x).reduce((t,h)=>t+(h.duration||60),0)+9,0)+items.filter(x=>!x.clips.length).length*2+30;
   const lgBtn=lg=>`<button class="sub" data-rlg="${lg}" aria-pressed="${RS.lgs.includes(lg)}">${RL[lg][2]}</button>`;
   const fav=items.filter(x=>x.fav);
-  return `<div class="card recapHero"><div class="rhTop"><div><div class="rhKick">THE ARENA TONIGHT</div><div class="rhDate">${E(rDateLab(d))}</div></div>
+  return `<div class="card recapHero"><div class="rhTop"><div><div class="rhKick">${rKick()}</div><div class="rhDate">${E(rDateLab(d))}</div></div>
     <div class="row"><button class="btn" data-rday="-1">‹ Day before</button><button class="btn" data-rday="1" ${RS.day>=0?'disabled':''}>Day after ›</button></div></div>
     <p class="note">${items.length} finals · ${withC.length} with highlights · ${clips} clip${clips===1?'':'s'} · about ${Math.max(1,Math.round(secs/60))} minutes${fav.length?' · your teams: '+fav.map(x=>{const {w,l}=rTeams(x.ev);return E(rName(w)+' '+w.score+'–'+l.score+' '+rName(l));}).join(', '):''}</p>
     <div class="subs" style="margin:10px 0">${Object.keys(RL).map(lgBtn).join('')}</div>
@@ -471,7 +474,7 @@ async function rWait(g){while(RPAUSE&&g===RGEN)await new Promise(r=>setTimeout(r
 async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;const body=$('rBody'),low=$('rLower');$('rPos').textContent=`${Math.min(RI+1,RQ.length)} / ${RQ.length}`;
   if(RI>=RQ.length){body.innerHTML='<div class="rCard rEnd"><div class="rBig">Good night</div><div class="rSub">The Arena Tonight</div></div>';return;}
   const it=RQ[RI];low.hidden=true;
-  if(it.k==='open'||it.k==='close'){body.innerHTML=`<div class="rCard rOpenC"><div class="rKick">THE ARENA TONIGHT</div><div class="rBig">${it.k==='open'?E(rDateLab(rDate())):"That's the show"}</div><div class="rSub">${it.k==='open'?RECAP_ITEMS.length+' finals · every highlight':'Thanks for watching'}</div></div>`;rWhoosh();await rSay(it.say,g);}
+  if(it.k==='open'||it.k==='close'){body.innerHTML=`<div class="rCard rOpenC"><div class="rKick">${rKick()}</div><div class="rBig">${it.k==='open'?E(rDateLab(rDate())):"That's the show"}</div><div class="rSub">${it.k==='open'?RECAP_ITEMS.length+' finals · every highlight':'Thanks for watching'}</div></div>`;rWhoosh();await rSay(it.say,g);}
   else if(it.k==='bump'){body.innerHTML=`<div class="rCard rBump"><div class="rSub">${E(it.sub||'')}</div><div class="rBig">${E(it.title)}</div><div class="rBar"></div></div>`;rWhoosh();await rSay(it.say,g);await new Promise(r=>setTimeout(r,400));}
   else if(it.k==='card'){const {w,l,c}=rTeams(it.it.ev);const det=it.it.ev.status.type.detail||'Final';const venue=(c.venue&&c.venue.fullName)||'';const hd=(c.headlines&&c.headlines[0]&&(c.headlines[0].shortLinkText||c.headlines[0].description))||'';
     body.innerHTML=`<div class="rCard rScore ${it.it.fav?'isFav':''}"><div class="rLg">${E(RL[it.it.lg][2])}${it.it.fav?' · <span class="gold">YOUR TEAM</span>':''}</div>
