@@ -1,9 +1,10 @@
 /* Shows offline helper (Dec 8 2026): keeps today's spoken anchor audio and quiz audio on the phone so a dead zone
    doesn't stop the show. Only this site's own small mp3s are cached; official video/podcast streams are never touched. */
-const C='shows-anchors-v1';
+const C='shows-anchors-v2';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
   await self.clients.claim();
+  for(const k of await caches.keys())if(k!==C)await caches.delete(k);   // Dec 9 2026: drop the old cache (it held this morning's voice)
   const c=await caches.open(C),keys=await c.keys(),cut=Date.now()-3*864e5;   // drop anchors older than 3 days
   for(const k of keys){const m=k.url.match(/editions\/(\d{4}-\d{2}-\d{2})\//);if(m&&Date.parse(m[1])<cut)await c.delete(k)}
 })()));

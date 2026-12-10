@@ -255,7 +255,7 @@ $('pick').onchange=e=>{location.hash=e.target.value;loadDay(e.target.value)};
 function buildOrder(){order=ed.items.map((_,n)=>n).filter(visible);if(!order.length)order=ed.items.map((_,n)=>n)}
 
 /* offline: hand today's anchor audio to the service worker so a dead zone doesn't stop the show */
-function cacheToday(){try{const urls=ed.items.filter(x=>x.type==='bridge'&&x.audio).map(x=>new URL(`${base}editions/${day}/${x.audio}`,location.href).href)
+function cacheToday(){try{const urls=ed.items.filter(x=>x.type==='bridge'&&x.audio).map(x=>new URL(`${base}editions/${day}/${x.audio}?v=${encodeURIComponent(x.hash||ed.rendered||'')}`,location.href).href)
   .concat(ed.items.filter(x=>x.type==='quiz').flatMap(x=>[x.audio_q,x.audio_right,x.audio_wrong]).filter(Boolean).map(a=>new URL(`${base}editions/${day}/${a}`,location.href).href));
   navigator.serviceWorker?.ready.then(r=>r.active&&r.active.postMessage({cache:urls}))}catch(e){}}
 
@@ -328,7 +328,7 @@ function playItem(offset){
   showCard(it);renderList();playing=true;paintPP();clearInterval(tick);clearInterval(gapTimer);hideVerse();
   if(it.type!=='clip'||usePod(it)){if(ytReady)try{yt.pauseVideo()}catch(e){}}
   if(it.type==='bridge'){
-    if(it.audio)playSrc(`${base}editions/${day}/${it.audio}`,offset,speed);else speakFallback(it);
+    if(it.audio)playSrc(`${base}editions/${day}/${it.audio}?v=${encodeURIComponent(it.hash||ed.rendered||'')}`,offset,speed); /* Dec 9 2026: ?v=hash so a rebuilt show never plays old cached voice */else speakFallback(it);
   }else if(it.type==='gap'){runGap(Math.max(0.5,it.sec-(offset||0)));
   }else if(it.type==='ext'){playing=false;paintPP();$('tItem').textContent=`waiting: press ✓ Done or ⏭ when you're finished`;mediaSession(it);return;
   }else if(it.type==='quiz'){askQuiz(it);
@@ -446,7 +446,7 @@ function prepQuiz(){ /* put up to 3 questions missed on earlier days in front of
   const rev=missed.map(m=>Object.assign({},m.item,{id:'r_'+m.item.id,review:true,from:m.day,chapter:ed.items[first].chapter}));
   ed.items.splice(first,0,...rev);
 }
-function quizSrc(it,k){const d=it.review?it.from:day;return it[k]?`${base}editions/${d}/${it[k]}`:null}
+function quizSrc(it,k){const d=it.review?it.from:day;return it[k]?`${base}editions/${d}/${it[k]}?v=${encodeURIComponent((it.tts_hash&&it.tts_hash[k.replace('audio_','')])||'')}`:null}
 function askQuiz(it){quizPhase='ask';$('heard').textContent='';const s=quizSrc(it,'audio_q');
   if(s)playSrc(s,0,speed);else{const u=new SpeechSynthesisUtterance(it.q+' '+it.o.map((o,k)=>'ABCD'[k]+'. '+o).join('. '));u.onend=quizAudioDone;speechSynthesis.speak(u)}}
 function quizAudioDone(){const it=cur();if(!it||it.type!=='quiz')return;
