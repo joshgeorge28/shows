@@ -229,6 +229,10 @@ async function loadIndex(want){
   want=want||location.hash.slice(1);
   loadDay(days.includes(want)?want:(days.includes(today)?today:(days.filter(d=>d<=today).pop()||days[0])));
 }
+/* Dec 9 2026 (Josh): a player left open since yesterday moves to today's show by itself (never while something is playing) */
+async function checkNewDay(){if(playing||drive)return;try{const r=await fetch('../editions/index.json?'+Date.now());if(!r.ok)return;const days=(await r.json()).days||[];const t=localDay();
+  if(days.includes(t)&&day!==t)loadIndex(t);else if(days.includes(t)&&![...$('pick').options].some(o=>o.value===t))loadIndex(day);}catch(e){}}
+setInterval(checkNewDay,5*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkNewDay()});addEventListener('focus',checkNewDay);
 async function loadDay(d,ch){
   stopAll();day=d;base=ch?baseOf(ch):'../';$('pick').value=d;started=false;
   try{const r=await fetch(`${base}editions/${d}/edition.json?`+Date.now());if(!r.ok)throw 0;ed=await r.json()}
