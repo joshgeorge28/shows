@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Channel</title>
+<meta name="claude:search" content="Shared player for The Watchman, The Faith Channel and The Academy Channel (v2, Dec 8 2026). Official YouTube embeds and official podcast audio in order with spoken anchor bridges, answer pauses, a spoken car quiz, verses on screen, thumbs votes, takeaways, cross-device resume, a Drive queue across the channels, a 20-minute catch-up mode, offline anchor audio and lock-screen controls. Onyx and gold.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* One player for all three channels; each channel's config.json (also copied to editions/config.json for the phone site) names it.
+   COLOUR onyx ground, bone ink, gold for on-air/chapters, blue for the interviewer and quiz, oxblood for skips.
+   TYPE Cinzel title, Inter everything else. LAYOUT stage + controls left, rundown right; phone stacks. */
+:root{--bg:#0F0F10;--panel:#17171a;--panel2:#1e1e22;--line:#2c2b29;--ink:#F4F1EA;--mute:#a49d8e;--gold:#D4AF37;--blue:#9fc3ff;--ox:#8b2c2c;--good:#5cc48a;--bad:#e07a6e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,.row:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;padding:calc(12px + env(safe-area-inset-top,0px)) max(3vw,14px) 12px;border-bottom:1px solid var(--line)}
+header h1{font:700 24px/1 Cinzel,Georgia,serif;color:var(--gold);margin:0;letter-spacing:.02em}
+header .sub{color:var(--mute);font-size:13px;flex:1 1 220px}
+header select,.pill{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 10px;font-size:15px}
+.pill{border-radius:999px;font-size:14px;font-weight:600}
+.pill.on{border-color:var(--gold);color:var(--gold)}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px;padding:16px max(3vw,14px);max-width:1500px;margin:0 auto}
+@media(max-width:980px){.app{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#yt,#yt iframe{position:absolute;inset:0;width:100%;height:100%}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:clamp(16px,5vw,52px);background:radial-gradient(120% 90% at 20% 0%,#2a2414 0%,#121212 55%,#0b0b0c 100%);transition:opacity .3s;overflow:auto}
+.card.off{opacity:0;pointer-events:none}
+.card .who{display:flex;align-items:center;gap:10px;color:var(--gold);font-weight:600;font-size:14px}
+.card.q .who{color:var(--blue)}.card.q .dot{background:var(--blue)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--gold);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(212,175,55,0)}0%{box-shadow:0 0 0 0 rgba(212,175,55,.6)}}
+.card .txt{font-size:clamp(17px,2.2vw,24px);line-height:1.45;max-width:62ch;text-wrap:pretty}
+.card .chap{font:700 clamp(19px,3vw,32px)/1.1 Cinzel,Georgia,serif}
+.card .count{font:700 clamp(40px,8vw,84px)/1 Inter,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.card .opts{display:grid;gap:8px;max-width:60ch}
+.card .opts button{text-align:left;background:transparent;border:1px solid rgba(244,241,234,.25);border-radius:10px;padding:10px 14px;font-size:16px}
+.card .opts button.right{border-color:var(--good);background:rgba(92,196,138,.15)}.card .opts button.wrong{border-color:var(--bad);background:rgba(224,122,110,.15)}
+.card .heard{color:var(--blue);font-size:15px;min-height:1.4em}
+.card .acts{display:flex;flex-wrap:wrap;gap:8px}
+.card .acts a,.card .acts button,.go{background:var(--gold);color:#111;border:0;border-radius:999px;padding:12px 20px;font-weight:700;font-size:16px;text-decoration:none}
+.card .acts button.ghost{background:transparent;color:var(--ink);border:1px solid rgba(244,241,234,.3)}
+.card ul{margin:0;padding-left:1.2em;font-size:clamp(16px,2vw,21px)}.card li{margin:.35em 0}
+.lower{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);background:rgba(10,10,11,.86);border-left:3px solid var(--gold);padding:8px 12px;border-radius:6px;pointer-events:none;transition:opacity .3s}
+.lower.off{opacity:0}.lower b{display:block;font-size:12px;color:var(--gold);font-weight:600}.lower span{font-size:15px}
+.verse{position:absolute;left:14px;right:14px;top:14px;background:rgba(10,10,11,.9);border:1px solid rgba(212,175,55,.5);border-radius:10px;padding:10px 14px;font-size:clamp(15px,1.9vw,19px);line-height:1.45;transition:opacity .4s;max-height:60%;overflow:auto}
+.verse.off{opacity:0;pointer-events:none}.verse b{color:var(--gold);display:block;font-size:13px;letter-spacing:.04em}
+.start{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:rgba(0,0,0,.55)}
+.start.off{display:none}
+.big{background:var(--gold);color:#111;border:0;border-radius:999px;padding:16px 28px;font-weight:700;font-size:18px}
+.big.alt{background:transparent;color:var(--ink);border:1px solid rgba(244,241,234,.35);font-size:15px;padding:10px 20px}
+.ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ctl button{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:48px;height:48px;padding:0 12px;font-size:17px}
+.ctl .pp{background:var(--gold);color:#111;border-color:var(--gold);min-width:64px;font-weight:700}
+.ctl .now{font-size:14px;font-weight:600;color:var(--gold);border-color:var(--gold)}
+.ctl .vote.on{border-color:var(--gold);background:rgba(212,175,55,.15)}
+.ctl .sp{margin-left:auto;font-size:14px;color:var(--mute);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ctl .sp button{min-width:44px;height:40px;font-size:14px}.ctl .sp button.on{border-color:var(--gold);color:var(--gold)}
+.bar{height:6px;background:var(--panel2);border-radius:3px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gold)}
+.times{display:flex;justify-content:space-between;gap:8px;color:var(--mute);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+.note{margin-top:10px;color:var(--mute);font-size:13px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-top:14px;padding-bottom:4px}
+.chips button{flex:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;white-space:nowrap}
+.chips button.on{border-color:var(--gold);color:var(--gold)}.chips button i{font-style:normal;color:var(--mute);margin-right:6px}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:12px;max-height:calc(100vh - 110px);overflow:auto;position:sticky;top:12px}
+@media(max-width:980px){aside{max-height:none;position:static}}
+aside h2{font:700 15px Cinzel,Georgia,serif;color:var(--gold);margin:0;padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel);z-index:1}
+.ch{padding:12px 14px 4px;color:var(--gold);font-size:12px;font-weight:600;display:flex;gap:8px}.ch i{font-style:normal;color:var(--mute)}
+.row{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:8px;align-items:start;padding:8px 14px;border-left:3px solid transparent;cursor:pointer}
+.row:hover{background:var(--panel2)}.row.now{border-left-color:var(--gold);background:var(--panel2)}.row.done{opacity:.55}.row.hide{display:none}
+.row .k{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:2px}
+.row .t{font-size:14px}.row .s{font-size:12px;color:var(--mute)}.row .d{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.row.skip .t{color:#d99}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:4px;color:var(--mute)}
+.tag.pod{border-color:var(--gold);color:var(--gold)}
+.empty{padding:20px 14px;color:var(--mute)}
+.links{border-top:1px solid var(--line);padding:10px 14px 14px}.links h3{font:700 13px Cinzel,Georgia,serif;color:var(--gold);margin:4px 0 8px}
+.links a{display:block;padding:6px 0;font-size:14px}.links p{margin:4px 0 8px;color:var(--mute);font-size:13px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#222;border:1px solid var(--gold);color:var(--ink);padding:10px 16px;border-radius:10px;font-size:14px;z-index:50;transition:opacity .3s}
+.toast.off{opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="show">Channel</h1><span class="sub" id="sub">Loading today's edition…</span>
+  <button class="pill" id="drive" title="Play your day in order: Watchman, then Academy, then Faith">🚗 Drive</button>
+  <button class="pill" id="catch" title="A 20-minute version of today">⚡ Catch me up</button>
+  <button class="pill" id="mode" title="Audio keeps playing when the phone locks">🎧 Audio</button>
+  <select id="pick" aria-label="Edition"></select>
+</header>
+<main class="app">
+<section>
+<div class="stage" id="stage">
+  <div id="yt"></div>
+  <div class="card" id="card"><div class="who"><span class="dot"></span><span id="who"></span></div><div class="chap" id="cchap"></div><div class="count" id="ccount" hidden></div><div class="txt" id="ctxt"></div><div id="cx"></div></div>
+  <div class="verse off" id="verse"><b id="vref"></b><span id="vtxt"></span></div>
+  <div class="lower off" id="lower"><b id="lsrc"></b><span id="lhead"></span></div>
+  <p id="memTop" hidden style="margin:.3em 0 .6em;font-size:.95em"></p><div class="start" id="start"><button class="big" id="go">▶ Start today's show</button></div>
+</div>
+<div class="ctl">
+  <button id="prev" title="Previous (P)" aria-label="Previous">⏮</button>
+  <button id="back" title="Back 15s (←)" aria-label="Back 15 seconds">↺15</button>
+  <button id="pp" class="pp" title="Play/Pause (Space)" aria-label="Play or pause">▶</button>
+  <button id="fwd" title="Forward 15s (→)" aria-label="Forward 15 seconds">15↻</button>
+  <button id="next" title="Next (N)" aria-label="Next">⏭</button>
+  <button id="nowb" class="now" title="Jump to the segment for this time of day">Now</button>
+  <button id="up" class="vote" title="More like this" aria-label="Thumbs up">👍</button>
+  <button id="down" class="vote" title="Less like this" aria-label="Thumbs down">👎</button>
+  <button id="pray" title="Add to tonight's prayer list in The Altar" aria-label="Add to prayer list" hidden>🙏</button>
+  <span class="sp">Anchor <span id="speeds"></span></span>
+</div>
+<div class="bar"><i id="barI"></i></div>
+<div class="times"><span id="tNow">0:00</span><span id="tItem"></span><span id="tAll">0:00</span></div>
+<div class="chips" id="chips"></div>
+<div class="note" id="note"></div>
+</section>
+<aside><h2>Rundown</h2><div id="list"><p class="empty">No edition loaded yet.</p></div><div class="links" id="links" hidden></div></aside>
+</main>
+<div class="toast off" id="toast"></div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+{
+/* ================= basics ================= */
+const $=id=>document.getElementById(id);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{s=Math.max(0,Math.round(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const localDay=()=>ymd(new Date());
+const clock=at=>{if(!at)return '';const [h,m]=at.split(':').map(Number);return ((h+11)%12+1)+':'+String(m).padStart(2,'0')+(h<12?' AM':' PM')};
+const SPEEDS=[1,1.15,1.3,1.5];
+const TOUCH=matchMedia('(pointer:coarse)').matches;
+let toastT=null;function toast(m){$('toast').textContent=m;$('toast').classList.remove('off');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.add('off'),2600)}
+
+/* the three channels, wherever this page is served (phone site: sibling folders; PC: one port each) */
+const SITE=/github\.io$/.test(location.hostname)||location.pathname.split('/').filter(Boolean).length>2;
+const CH={watchman:{name:'The Watchman',port:8722,dir:'watchman'},academy:{name:'The Academy Channel',port:8724,dir:'academy'},faith:{name:'The Faith Channel',port:8723,dir:'faith'}};
+const DRIVE_ORDER=['watchman','academy','faith'];
+function baseOf(ch){ /* URL of a channel's root folder (has editions/ and player/) */
+  if(location.protocol==='http:'&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname))return `http://localhost:${CH[ch].port}/`;
+  return new URL(`../../${CH[ch].dir}/`,location.href).href;
+}
+
+/* ================= shared sync (Josh's existing Firebase, same as The Scroll and The Foundry) ================= */
+const FB={apiKey:'AIzaSyDhDLp9jRz2Hv2dHjbDNRm1G1l2HJbsp_k',db:'https://josh-s-checklist-default-rtdb.firebaseio.com'};
+let tok=null,tokAt=0;
+async function token(){if(tok&&Date.now()-tokAt<50*60e3)return tok;
+  const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+FB.apiKey,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({returnSecureToken:true})});
+  const j=await r.json();if(!j.idToken)throw new Error('auth');tok=j.idToken;tokAt=Date.now();return tok}
+async function fb(path,method='GET',body){try{const t=await token();
+  const r=await fetch(`${FB.db}/checklist/${path}.json?auth=${encodeURIComponent(t)}`,{method,headers:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});
+  if(!r.ok)throw new Error(r.status);return await r.json()}catch(e){return undefined}}
+
+/* ================= state ================= */
+let CFG={show:'Channel',anchor:'Andrew',prefix:'ch',channel:'channel'};
+let ed=null,day=null,base='../',i=0,playing=false,started=false,yt=null,ytReady=false,tick=null,speed=1,gapLeft=0,gapTimer=null;
+let audioMode=true,catchup=false,drive=false,driveQueue=[],order=[];
+const audio=new Audio();audio.preload='auto';audio.setAttribute('playsinline','');
+const K=k=>CFG.prefix+'_'+k;
+const usePod=it=>it&&it.type==='clip'&&it.pod&&audioMode&&!it.podFailed;
+const durOf=it=>it.type==='clip'?(usePod(it)?(it.pod.end-it.pod.start):(it.end-it.start)):(it.type==='gap'||it.type==='ext')?it.sec:it.type==='quiz'?(it.sec||40):(it.sec||Math.max(4,(it.text||'').split(/\s+/).length/2.6));
+const cur=()=>ed&&ed.items[i];
+const visible=n=>!catchup||(ed.catchup&&ed.catchup.includes(n));
+
+/* ================= YouTube ================= */
+function initYT(){
+  if(yt||!(window.YT&&YT.Player))return;
+  yt=new YT.Player('yt',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,modestbranding:1,controls:1,origin:location.origin},
+    events:{onReady:()=>{ytReady=true},
+      onStateChange:e=>{const it=cur();if(!it||it.type!=='clip'||usePod(it))return;
+        if(e.data===YT.PlayerState.ENDED)advance();
+        if(e.data===YT.PlayerState.PLAYING&&!playing){playing=true;paintPP()}
+        if(e.data===YT.PlayerState.PAUSED&&!document.hidden){playing=false;paintPP()}},
+      onError:e=>{const it=cur();if(it&&it.type==='clip'&&!usePod(it)){it.failed='Player error '+e.data+(e.data==101||e.data==150?' (embedding blocked)':'');renderList();setTimeout(advance,800)}}}});
+}
+window.onYouTubeIframeAPIReady=initYT;if(window.YT&&YT.loaded)initYT();setInterval(()=>{if(!yt)initYT()},1000);
+
+/* ================= positions ================= */
+const elapsedBefore=n=>order.filter(k=>k<n).reduce((a,k)=>a+(ed.items[k].failed?0:durOf(ed.items[k])),0);
+const total=()=>ed?order.reduce((a,k)=>a+(ed.items[k].failed?0:durOf(ed.items[k])),0):0;
+function itemPos(){const it=cur();if(!it)return 0;
+  if(it.type==='bridge')return audio.currentTime||0;
+  if(it.type==='gap')return it.sec-gapLeft;
+  if(it.type==='quiz')return 0;
+  if(it.type==='clip'&&usePod(it))return Math.max(0,(audio.currentTime||it.pod.start)-it.pod.start);
+  if(ytReady&&yt.getCurrentTime)return Math.max(0,(yt.getCurrentTime()||it.start)-it.start);return 0}
+let lastRemote=0;
+function save(t){if(!day)return;const p={i,t:t||0,at:Date.now()};LS.set(K('pos_'+day),p);
+  progress(false);
+  if(Date.now()-lastRemote>20000){lastRemote=Date.now();fb(`shows/pos/${CFG.channel}/${day}`,'PUT',p)}}
+function progress(done){ /* the Today line on the Shows home page reads shows.progress */
+  if(!ed)return;const all=total(),at=done?all:elapsedBefore(i)+Math.min(itemPos(),durOf(cur()||{}));
+  const p=LS.get('shows.progress')||{};const mine={date:day,min:Math.round(all/60),at:Math.round(at/60),done:!!(done||(p[CFG.channel]&&p[CFG.channel].date===day&&p[CFG.channel].done))};
+  p[CFG.channel]=mine;LS.set('shows.progress',p);
+  if(done)fb(`shows/progress/${day}/${CFG.channel}`,'PUT',mine)}
+
+/* ================= boot ================= */
+async function boot(){
+  for(const u of ['../config.json','../editions/config.json']){try{const r=await fetch(u+'?'+Date.now());if(r.ok){CFG=Object.assign(CFG,await r.json());break}}catch(e){}}
+  document.title=CFG.show;$('show').textContent=CFG.show;speed=LS.get(K('speed'))||1;
+  const m=LS.get('shows.audioMode');audioMode=m===null?true:m;paintMode();
+  $('speeds').innerHTML=SPEEDS.map(s=>`<button data-s="${s}">${s}×</button>`).join(' ');paintSpeed();
+  $('pray').hidden=CFG.channel!=='faith';
+  $('note').textContent=audioMode?'🎧 Audio mode: shows with an official podcast play their podcast audio, so it keeps going when your phone locks. Other clips play as video while the screen is on.':'📺 Video mode: every clip plays as video. Switch to 🎧 Audio for the car.';
+  const q=new URLSearchParams(location.search);drive=q.get('drive')==='1';catchup=q.get('catchup')==='1';paintPills();
+  try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')}catch(e){}
+  loadIndex(q.get('day'));
+}
+const paintSpeed=()=>document.querySelectorAll('#speeds button').forEach(b=>b.classList.toggle('on',+b.dataset.s===speed));
+const paintMode=()=>{$('mode').textContent=audioMode?'🎧 Audio':'📺 Video';$('mode').classList.toggle('on',audioMode)};
+const paintPills=()=>{$('drive').classList.toggle('on',drive);$('catch').classList.toggle('on',catchup)};
+$('speeds').onclick=e=>{const b=e.target.closest('button');if(!b)return;speed=+b.dataset.s;LS.set(K('speed'),speed);if(cur()?.type==='bridge')audio.playbackRate=speed;paintSpeed()};
+$('mode').onclick=()=>{audioMode=!audioMode;LS.set('shows.audioMode',audioMode);paintMode();
+  $('note').textContent=audioMode?'🎧 Audio mode: podcast audio where a show has it (keeps playing when locked).':'📺 Video mode: every clip plays as video.';
+  if(started&&cur()?.type==='clip'){const was=playing;stopAll();renderList();if(was)playItem(0)}else renderList()};
+$('catch').onclick=()=>{if(!ed)return;if(!ed.catchup){toast('No catch-up cut for this day yet');return}catchup=!catchup;paintPills();buildOrder();if(!visible(i)){i=order[0];}renderList();toast(catchup?`⚡ Catch-up: ${Math.round(total()/60)} min`:'Full show')};
+$('drive').onclick=()=>{drive=!drive;paintPills();toast(drive?'🚗 Drive: when this ends, the next channel starts':'Drive off');if(drive)planDrive()};
+
+async function loadIndex(want){
+  let days=[];try{const r=await fetch('../editions/index.json?'+Date.now());if(r.ok)days=(await r.json()).days||[]}catch(e){}
+  const today=localDay();days=[...new Set(days)].sort();if(!days.length)days=[today];
+  const lbl=d=>{const w=new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});return d===today?'Today · '+w:w};
+  $('pick').innerHTML=days.map(d=>`<option value="${E(d)}">${E(lbl(d))}</option>`).join('');
+  want=want||location.hash.slice(1);
+  loadDay(days.includes(want)?want:(days.includes(today)?today:(days.filter(d=>d<=today).pop()||days[0])));
+}
+/* Dec 9 2026 (Josh): a player left open since yesterday moves to today's show by itself (never while something is playing) */
+async function checkNewDay(){if(playing||drive)return;try{const r=await fetch('../editions/index.json?'+Date.now());if(!r.ok)return;const days=(await r.json()).days||[];const t=localDay();
+  if(days.includes(t)&&day!==t)loadIndex(t);else if(days.includes(t)&&![...$('pick').options].some(o=>o.value===t))loadIndex(day);}catch(e){}}
+setInterval(checkNewDay,5*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkNewDay()});addEventListener('focus',checkNewDay);
+async function loadDay(d,ch){
+  stopAll();day=d;base=ch?baseOf(ch):'../';$('pick').value=d;started=false;
+  try{const r=await fetch(`${base}editions/${d}/edition.json?`+Date.now());if(!r.ok)throw 0;ed=await r.json()}
+  catch(e){ed=null;$('sub').textContent='No edition for '+d+' yet.';$('list').innerHTML='<p class="empty">This day\'s edition hasn\'t been built yet.</p>';$('links').hidden=true;return false}
+  if(ch){const c=await fetchJSON(`${base}editions/config.json`)||await fetchJSON(`${base}config.json`);if(c)CFG=Object.assign({},CFG,c);document.title=CFG.show;$('show').textContent=CFG.show;$('pray').hidden=CFG.channel!=='faith'}
+  prepQuiz();buildOrder();
+  let pos=LS.get(K('pos_'+d));const remote=await fb(`shows/pos/${CFG.channel}/${d}`);
+  if(remote&&remote.at&&(!pos||remote.at>pos.at+5000)){pos=remote;LS.set(K('pos_'+d),pos)}
+  i=pos&&pos.i<ed.items.length?pos.i:order[0];if(!visible(i))i=order[0];
+  const mins=Math.round(total()/60),clips=ed.items.filter(x=>x.type==='clip').length,pods=ed.items.filter(x=>x.pod).length;
+  $('sub').textContent=`${ed.title||'Daily edition'} · ${mins} min`+(clips?` · ${clips} video${clips>1?'s':''}`:'')+(pods?` · ${pods} with podcast audio`:'')+(pos&&pos.i?` · resume at item ${pos.i+1}`+(remote&&pos===remote?' (from your other device)':''):'');
+  {const m=$('memTop');m.hidden=!ed.memory;if(ed.memory)m.innerHTML=`<b style="color:var(--gold)">Memory verse this week · ${E(ed.memory.ref)}</b><br>“${E(ed.memory.text)}”`}
+  $('go').textContent=pos&&pos.i?'▶ Resume where you stopped':'▶ Start today\'s show';
+  $('start').classList.remove('off');
+  renderChips();renderList();renderLinks();showCard(cur());cacheToday();
+  return true;
+}
+async function fetchJSON(u){try{const r=await fetch(u+'?'+Date.now());return r.ok?await r.json():null}catch(e){return null}}
+$('pick').onchange=e=>{location.hash=e.target.value;loadDay(e.target.value)};
+function buildOrder(){order=ed.items.map((_,n)=>n).filter(visible);if(!order.length)order=ed.items.map((_,n)=>n)}
+
+/* offline: hand today's anchor audio to the service worker so a dead zone doesn't stop the show */
+function cacheToday(){try{const urls=ed.items.filter(x=>x.type==='bridge'&&x.audio).map(x=>new URL(`${base}editions/${day}/${x.audio}?v=${encodeURIComponent(x.hash||ed.rendered||'')}`,location.href).href)
+  .concat(ed.items.filter(x=>x.type==='quiz').flatMap(x=>[x.audio_q,x.audio_right,x.audio_wrong]).filter(Boolean).map(a=>new URL(`${base}editions/${day}/${a}`,location.href).href));
+  navigator.serviceWorker?.ready.then(r=>r.active&&r.active.postMessage({cache:urls}))}catch(e){}}
+
+/* ================= rundown ================= */
+const chOf=id=>(ed.chapters||[]).find(c=>c.id===id)||{};
+function renderChips(){
+  $('chips').innerHTML=(ed.chapters||[]).map(c=>`<button data-c="${E(c.id)}">${c.at?`<i>${E(clock(c.at))}</i>`:''}${E(c.title)}</button>`).join('');
+  $('nowb').hidden=!(ed.chapters||[]).some(c=>c.at);
+}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=order.find(k=>ed.items[k].chapter===b.dataset.c);if(n!==undefined)jump(n)};
+function nowChapter(){const d=new Date(),m=d.getHours()*60+d.getMinutes();let best=null;
+  (ed.chapters||[]).forEach(c=>{if(!c.at)return;const [h,mm]=c.at.split(':').map(Number);if(h*60+mm-20<=m)best=c});return best||(ed.chapters||[])[0]}
+$('nowb').onclick=()=>{if(!ed)return;const c=nowChapter();if(!c)return;const n=order.find(k=>ed.items[k].chapter===c.id);if(n!==undefined)jump(n)};
+function titleOf(it){
+  if(it.type==='ext')return '📱 '+(it.label||'Open app');
+  if(it.type==='clip')return it.headline||it.title;
+  if(it.type==='gap')return 'Your turn · '+(it.label||'answer out loud');
+  if(it.type==='quiz')return '🎤 Car quiz · '+(it.label||'question');
+  return (it.speaker||CFG.anchor)+' · '+(it.label||'bridge');
+}
+function renderList(){
+  if(!ed)return;let html='',lastCh=null,acc=0;const votes=LS.get('shows.votes')||{};
+  ed.items.forEach((it,n)=>{
+    const vis=order.includes(n);
+    if(vis&&it.chapter!==lastCh){lastCh=it.chapter;const c=chOf(it.chapter);html+=`<div class="ch">${c.at?`<i>${E(clock(c.at))}</i>`:''}${E(c.title||'')}</div>`}
+    const v=votes[`${CFG.channel}|${day}|${it.id}`];
+    const cls=['row',n===i?'now':'',vis&&order.indexOf(n)<order.indexOf(i)?'done':'',it.failed?'skip':'',vis?'':'hide'].join(' ');
+    const sub=it.type==='clip'?`${usePod(it)?'<span class="tag pod">🎧 podcast audio</span>':''}<span class="tag">${E(it.channel||it.source)}</span><a href="${E(it.url)}&t=${it.start}s" target="_blank" rel="noopener" onclick="event.stopPropagation()">original video</a>${it.failed?' · '+E(it.failed):''}${v?` · ${v.v>0?'👍':'👎'}`:''}`:'';
+    html+=`<div class="${cls}" data-n="${n}" tabindex="0"><span class="k">${fmt(acc)}</span><span><div class="t">${E(titleOf(it))}</div><div class="s">${sub}</div></span><span class="d">${fmt(durOf(it))}</span></div>`;
+    if(vis&&!it.failed)acc+=durOf(it);
+  });
+  $('list').innerHTML=html;
+  const now=$('list').querySelector('.row.now');if(now&&started)now.scrollIntoView({block:'nearest'});
+  document.querySelectorAll('#chips button').forEach(b=>b.classList.toggle('on',b.dataset.c===cur()?.chapter));
+  paintVotes();
+}
+function renderLinks(){
+  const L=[...(ed.links||[]),...(CFG.links||[])];const n=ed.notes||'';
+  if(!L.length&&!n){$('links').hidden=true;return}
+  $('links').hidden=false;$('links').innerHTML='<h3>Today\'s links</h3>'+(n?`<p>${E(n)}</p>`:'')+L.map(l=>`<a href="${E(l.url)}" target="_blank" rel="noopener">${E(l.label)} ↗</a>`).join('');
+}
+$('list').onclick=e=>{const r=e.target.closest('.row');if(r)jump(+r.dataset.n)};
+$('list').onkeydown=e=>{if(e.key==='Enter'){const r=e.target.closest('.row');if(r)jump(+r.dataset.n)}};
+
+/* ================= the stage ================= */
+function showCard(it){
+  if(!it)return;$('ccount').hidden=true;$('cx').innerHTML='';$('card').classList.remove('q');
+  const chap=chOf(it.chapter).title||'';
+  if(it.type==='clip'&&!usePod(it)){$('card').classList.add('off');$('lsrc').textContent=it.channel||it.source;$('lhead').textContent=it.headline||it.title;$('lower').classList.remove('off');setTimeout(()=>$('lower').classList.add('off'),9000);return}
+  $('card').classList.remove('off');$('lower').classList.add('off');$('cchap').textContent=chap;
+  if(it.type==='clip'){$('who').textContent='🎧 '+(it.pod.show||it.channel);$('ctxt').textContent=it.headline||it.title;
+    $('cx').innerHTML=`<div class="acts"><button class="ghost" id="watchv">📺 Watch this as video</button></div>`;$('watchv').onclick=()=>{it.podFailed='video';renderList();playItem(0)};return}
+  if(it.type==='ext'){$('who').textContent=it.label||'Your turn';$('ctxt').textContent=it.text;$('cx').innerHTML=`<div class="acts"><a href="${E(it.url)}" target="_blank" rel="noopener">${E(it.button||'Open')} ↗</a><button class="ghost" id="extdone">✓ Done, continue</button></div>`;$('extdone').onclick=()=>advance();return}
+  if(it.type==='gap'){$('who').textContent='Your turn';$('ctxt').textContent=it.text||'Answer out loud.';$('ccount').hidden=false;$('ccount').textContent=Math.ceil(it.sec);return}
+  if(it.type==='quiz'){$('card').classList.add('q');$('who').textContent='🎤 Car quiz'+(it.review?' · review':'');$('ctxt').textContent=it.q;
+    $('cx').innerHTML=`<div class="opts">${it.o.map((o,k)=>`<button data-k="${k}">${'ABCD'[k]}. ${E(o)}</button>`).join('')}</div><div class="heard" id="heard"></div>`;
+    $('cx').querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(b)answerQuiz(it,+b.dataset.k,'tap')};return}
+  $('who').textContent=CFG.show+' · '+(it.speaker||CFG.anchor);if(it.speaker&&it.speaker!==CFG.anchor)$('card').classList.add('q');$('ctxt').textContent=it.text;
+}
+function stopAll(){audio.pause();try{speechSynthesis.cancel()}catch(e){};try{rec&&rec.abort()}catch(e){};if(ytReady)try{yt.pauseVideo()}catch(e){};clearInterval(tick);clearInterval(gapTimer);playing=false;paintPP();hideVerse()}
+function paintPP(){$('pp').textContent=playing?'⏸':'▶';if('mediaSession' in navigator)try{navigator.mediaSession.playbackState=playing?'playing':'paused'}catch(e){}}
+function runGap(from){clearInterval(gapTimer);gapLeft=from;$('ccount').textContent=Math.ceil(gapLeft);
+  gapTimer=setInterval(()=>{gapLeft-=0.25;$('ccount').textContent=Math.max(0,Math.ceil(gapLeft));if(gapLeft<=0){clearInterval(gapTimer);advance()}},250)}
+function playSrc(src,from,rate){audio.src=src;audio.playbackRate=rate||1;
+  const go=()=>{try{audio.currentTime=from||0}catch(e){};audio.play().catch(()=>{playing=false;paintPP();if(!document.hidden)$('start').classList.remove('off')})};
+  if(from)audio.addEventListener('loadedmetadata',go,{once:true});else go();if(from)audio.load()}
+function playItem(offset){
+  const it=cur();if(!it){finish();return}
+  if(it.failed||!visible(i)){advance();return}
+  showCard(it);renderList();playing=true;paintPP();clearInterval(tick);clearInterval(gapTimer);hideVerse();
+  if(it.type!=='clip'||usePod(it)){if(ytReady)try{yt.pauseVideo()}catch(e){}}
+  if(it.type==='bridge'){
+    if(it.audio)playSrc(`${base}editions/${day}/${it.audio}?v=${encodeURIComponent(it.hash||ed.rendered||'')}`,offset,speed); /* Dec 9 2026: ?v=hash so a rebuilt show never plays old cached voice */else speakFallback(it);
+  }else if(it.type==='gap'){runGap(Math.max(0.5,it.sec-(offset||0)));
+  }else if(it.type==='ext'){playing=false;paintPP();$('tItem').textContent=`waiting: press ✓ Done or ⏭ when you're finished`;mediaSession(it);return;
+  }else if(it.type==='quiz'){askQuiz(it);
+  }else if(usePod(it)){playSrc(it.pod.url,it.pod.start+(offset||0),1);
+  }else{
+    if(document.hidden&&audioMode){it.lockedSkip=true;watchLater(it);advance();return} /* a locked phone can't play video: keep the audio going */
+    if(!ytReady){initYT();setTimeout(()=>playItem(offset),400);return}
+    yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
+  }
+  tick=setInterval(onTick,400);mediaSession(it);
+}
+function watchLater(it){const w=LS.get('shows.watchLater')||[];w.push({ch:CFG.channel,day,id:it.id,title:it.headline||it.title,url:`${it.url}&t=${it.start}s`});LS.set('shows.watchLater',w.slice(-40))}
+function speakFallback(it){try{const u=new SpeechSynthesisUtterance(it.text);u.rate=speed;const v=speechSynthesis.getVoices().find(v=>/Andrew/.test(v.name))||speechSynthesis.getVoices().find(v=>/en-US/.test(v.lang));if(v)u.voice=v;u.onend=()=>{if(cur()===it)advance()};speechSynthesis.speak(u)}catch(e){setTimeout(advance,durOf(it)*1000)}}
+audio.onended=()=>{const it=cur();if(!it)return;if(it.type==='bridge'||usePod(it))advance();else if(it.type==='quiz'&&quizPhase)quizAudioDone()};
+audio.onerror=()=>{const it=cur();if(!it)return;
+  if(it.type==='bridge'&&audio.src){audio.removeAttribute('src');it.audio=null;speakFallback(it)}
+  else if(usePod(it)){it.podFailed='podcast audio failed';renderList();playItem(0)}};
+function onTick(){
+  const it=cur();if(!it)return;const p=itemPos(),d=durOf(it);
+  if(it.type==='clip'&&usePod(it)&&p>=d-0.2){advance();return}
+  if(it.type==='clip'&&!usePod(it)&&ytReady&&p>=d-0.25&&yt.getPlayerState&&yt.getPlayerState()===YT.PlayerState.PLAYING){advance();return}
+  if(it.verses)showVerseAt(it,p);
+  const all=total(),done=elapsedBefore(i)+Math.min(p,d);
+  $('barI').style.width=(all?done/all*100:0)+'%';$('tNow').textContent=fmt(done);$('tAll').textContent=fmt(all);
+  $('tItem').textContent=`${order.indexOf(i)+1}/${order.length} · ${fmt(p)} of ${fmt(d)}`;
+  if(it.type==='bridge'||usePod(it))try{navigator.mediaSession.setPositionState({duration:Math.max(d,0.1),playbackRate:it.type==='bridge'?speed:1,position:Math.min(p,d)})}catch(e){}
+  save(p);
+}
+function advance(){if(!ed)return;clearInterval(gapTimer);markDone(cur());const k=order.indexOf(i);if(k<order.length-1){i=order[k+1];save(0);playItem(0)}else finish()}
+function finish(){stopAll();LS.set(K('pos_'+day),{i:order[0],t:0,done:true,at:Date.now()});fb(`shows/pos/${CFG.channel}/${day}`,'PUT',{i:order[0],t:0,done:true,at:Date.now()});progress(true);
+  if(drive&&nextDrive())return;
+  endCard();i=order[0];renderList()}
+function jump(n){if(!ed)return;stopAll();i=n;started=true;$('start').classList.add('off');save(0);playItem(0)}
+function toggle(){
+  if(!ed)return;if(!started){start();return}
+  const it=cur();if(it.type==='ext'){advance();return}
+  if(playing){const p=itemPos();stopAll();save(p);if(it.type==='gap')gapLeft=it.sec-p;return}
+  playing=true;paintPP();
+  if(it.type==='bridge'||usePod(it)){if(audio.src)audio.play();else playItem(0)}
+  else if(it.type==='gap'){runGap(Math.max(0.5,gapLeft||it.sec))}else if(it.type==='quiz'){askQuiz(it)}else{yt.playVideo()}
+  clearInterval(tick);tick=setInterval(onTick,400);
+}
+function seek(delta){const it=cur();if(!it)return;
+  if(it.type==='bridge'){audio.currentTime=Math.max(0,audio.currentTime+delta)}
+  else if(usePod(it)){audio.currentTime=Math.min(it.pod.end-0.5,Math.max(it.pod.start,audio.currentTime+delta))}
+  else if(it.type==='gap'){if(delta>0)advance();else{gapLeft=it.sec;if(playing)runGap(gapLeft)}}
+  else if(ytReady&&it.type==='clip'){const t=Math.min(it.end-0.5,Math.max(it.start,yt.getCurrentTime()+delta));yt.seekTo(t,true)}}
+function start(){started=true;$('start').classList.add('off');const pos=LS.get(K('pos_'+day));playItem(pos&&pos.i===i?pos.t:0)}
+$('go').onclick=start;$('pp').onclick=toggle;$('next').onclick=()=>{stopAll();started=true;$('start').classList.add('off');advance()};
+$('prev').onclick=()=>{const k=order.indexOf(i);jump(order[Math.max(0,k-1)])};$('back').onclick=()=>seek(-15);$('fwd').onclick=()=>seek(15);
+document.addEventListener('keydown',e=>{if(/SELECT|INPUT|TEXTAREA/.test(e.target.tagName))return;
+  if(e.code==='Space'){e.preventDefault();toggle()}else if(e.key==='ArrowLeft')seek(-15);else if(e.key==='ArrowRight')seek(15);
+  else if(e.key==='n'||e.key==='N')$('next').click();else if(e.key==='p'||e.key==='P')$('prev').click()});
+function mediaSession(it){
+  if(!('mediaSession' in navigator))return;
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:titleOf(it).replace(/^📱 |^🎤 /,''),artist:it.type==='clip'?(it.pod?it.pod.show:(it.channel||it.source)):(it.speaker||CFG.anchor),
+      album:CFG.show+' · '+day,artwork:[{src:new URL('icon-512.png',location.href).href,sizes:'512x512',type:'image/png'}]});
+    const h={play:()=>{if(!playing)toggle()},pause:()=>{if(playing)toggle()},nexttrack:()=>$('next').click(),previoustrack:()=>$('prev').click(),
+      seekbackward:()=>seek(-15),seekforward:()=>seek(15),seekto:d=>{const it=cur();if(it&&it.type==='bridge')audio.currentTime=d.seekTime;else if(usePod(it))audio.currentTime=it.pod.start+d.seekTime}};
+    for(const k in h)try{navigator.mediaSession.setActionHandler(k,h[k])}catch(e){}}catch(e){}
+}
+window.addEventListener('pagehide',()=>{if(started)save(itemPos())});
+document.addEventListener('visibilitychange',()=>{if(started)save(itemPos())});
+
+/* Academy: finishing a lesson here marks it done for Manager Academy too (synced into it by the Academy sync) */
+function markDone(it){if(!it||!it.done_id)return;const d=LS.get('ac.done')||{};if(d[it.done_id])return;d[it.done_id]=Date.now();LS.set('ac.done',d);
+  fb(`shows/academy/done/${it.done_id}`,'PUT',{at:Date.now(),day,from:'Academy Channel'});toast('✓ Marked done for Manager Academy')}
+
+/* ================= 👍 👎 votes (the Watchman clip finder weights shows and topics by them) ================= */
+function paintVotes(){const it=cur();const v=it&&(LS.get('shows.votes')||{})[`${CFG.channel}|${day}|${it.id}`];
+  $('up').classList.toggle('on',!!(v&&v.v>0));$('down').classList.toggle('on',!!(v&&v.v<0));
+  const ok=it&&(it.type==='clip'||it.type==='bridge');$('up').disabled=$('down').disabled=!ok}
+function vote(val){const it=cur();if(!it)return;const key=`${CFG.channel}|${day}|${it.id}`;const all=LS.get('shows.votes')||{};
+  const prev=all[key];if(prev&&prev.v===val){delete all[key];LS.set('shows.votes',all);fb(`shows/votes/${CFG.channel}/${day}/${it.id}`,'DELETE');paintVotes();renderList();return}
+  const rec={v:val,source:it.source||'',topic:it.topic||'',chapter:it.chapter,headline:(it.headline||it.label||'').slice(0,120),at:Date.now()};
+  all[key]=rec;LS.set('shows.votes',all);fb(`shows/votes/${CFG.channel}/${day}/${it.id}`,'PUT',rec);paintVotes();renderList();
+  toast(val>0?'👍 More like this':'👎 Less like this');if(val<0&&it.type==='clip')setTimeout(()=>{if(cur()===it)$('next').click()},700)}
+$('up').onclick=()=>vote(1);$('down').onclick=()=>vote(-1);
+
+/* ================= end card: takeaways → The Scroll, market notes → The Dispatch ================= */
+function endCard(){
+  $('card').classList.remove('off','q');$('lower').classList.add('off');$('ccount').hidden=true;$('cchap').textContent='';
+  $('who').textContent=CFG.show;$('ctxt').textContent=CFG.finish||'That\'s the show.';
+  const tk=ed.takeaways||[],mn=ed.market_notes||[];let h='';
+  if(tk.length)h+=`<b style="color:var(--gold)">Three takeaways</b><ul>${tk.map(t=>`<li>${E(t)}</li>`).join('')}</ul>`;
+  if(ed.memory)h+=`<p style="margin:.4em 0"><b style="color:var(--gold)">Memory verse:</b> ${E(ed.memory.ref)}: “${E(ed.memory.text)}”</p>`;
+  h+=`<div class="acts">${tk.length?'<button id="toScroll">📖 Save to The Scroll</button>':''}${mn.length?'<button id="toDispatch">📰 Market notes to The Dispatch</button>':''}${tk.length?'<button class="ghost" id="copyTk">Copy</button>':''}${nextDriveName()?`<button class="ghost" id="nextCh">▶ Next: ${E(nextDriveName())}</button>`:''}</div>`;
+  $('cx').innerHTML=h;
+  const btn=(id,fn)=>{const b=$(id);if(b)b.onclick=fn};
+  btn('toScroll',async()=>{const r=await fb(`journalinbox/${day}/${CFG.channel==='watchman'?'watchman':CFG.channel}`,'PUT',{kind:CFG.channel,title:`${CFG.show} — 3 takeaways`,highlights:tk,scriptures:ed.memory?[`${ed.memory.ref} — ${ed.memory.text}`]:[],apply:ed.apply?[ed.apply]:[],summary:ed.title||'',url:location.href.split('#')[0],at:new Date().toISOString()});
+    toast(r===undefined?'Couldn\'t reach The Scroll; copied instead':'📖 Saved: it shows in today\'s page in The Scroll');if(r===undefined)copyTk()});
+  btn('toDispatch',async()=>{const r=await fb(`shows/dispatch/${day}`,'PUT',{notes:mn,from:CFG.show,at:new Date().toISOString()});toast(r===undefined?'Couldn\'t reach The Dispatch; copied instead':'📰 Sent: tomorrow\'s Dispatch picks them up');if(r===undefined)navigator.clipboard?.writeText(mn.join('\n'))});
+  btn('copyTk',copyTk);btn('nextCh',()=>nextDrive(true));
+  function copyTk(){navigator.clipboard?.writeText(tk.map(t=>'• '+t).join('\n')).then(()=>toast('Copied'))}
+}
+
+/* ================= 🚗 Drive: Watchman → Academy → Faith in one queue ================= */
+let driveDone={};
+async function planDrive(){const today=localDay();const p=LS.get('shows.progress')||{};const remote=await fb(`shows/progress/${today}`)||{};
+  driveDone={};DRIVE_ORDER.forEach(c=>{const x=p[c]||{},y=remote[c]||{};driveDone[c]=(x.date===today&&x.done)||(y.date===today&&y.done)})}
+function nextDriveName(){const k=DRIVE_ORDER.indexOf(CFG.channel);for(let n=k+1;n<DRIVE_ORDER.length;n++){if(!driveDone[DRIVE_ORDER[n]])return CH[DRIVE_ORDER[n]].name}return ''}
+function nextDrive(force){const k=DRIVE_ORDER.indexOf(CFG.channel);
+  for(let n=k+1;n<DRIVE_ORDER.length;n++){const c=DRIVE_ORDER[n];if(driveDone[c])continue;
+    toast(`🚗 Next: ${CH[c].name}`);driveDone[CFG.channel]=true;
+    loadDay(localDay(),c).then(ok=>{if(!ok)return nextDrive(true);started=true;$('start').classList.add('off');playItem(0)});return true}
+  return false}
+
+/* ================= 🎤 car quiz (Academy): Andrew asks, you answer out loud, it scores you ================= */
+let rec=null,quizPhase=null;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function prepQuiz(){ /* put up to 3 questions missed on earlier days in front of today's first quiz */
+  if(!ed.items.some(x=>x.type==='quiz'))return;
+  const missed=(LS.get('ac.missed')||[]).filter(m=>m.day<day).slice(0,3);
+  if(!missed.length)return;const first=ed.items.findIndex(x=>x.type==='quiz');
+  const rev=missed.map(m=>Object.assign({},m.item,{id:'r_'+m.item.id,review:true,from:m.day,chapter:ed.items[first].chapter}));
+  ed.items.splice(first,0,...rev);
+}
+function quizSrc(it,k){const d=it.review?it.from:day;return it[k]?`${base}editions/${d}/${it[k]}?v=${encodeURIComponent((it.tts_hash&&it.tts_hash[k.replace('audio_','')])||'')}`:null}
+function askQuiz(it){quizPhase='ask';$('heard').textContent='';const s=quizSrc(it,'audio_q');
+  if(s)playSrc(s,0,speed);else{const u=new SpeechSynthesisUtterance(it.q+' '+it.o.map((o,k)=>'ABCD'[k]+'. '+o).join('. '));u.onend=quizAudioDone;speechSynthesis.speak(u)}}
+function quizAudioDone(){const it=cur();if(!it||it.type!=='quiz')return;
+  if(quizPhase==='ask'){quizPhase='listen';listenAnswer(it)}else if(quizPhase==='feedback'){quizPhase=null;advance()}}
+function listenAnswer(it){
+  if(!SR){$('heard').textContent='Tap your answer.';return}
+  try{rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.maxAlternatives=3;let got=false,t=setTimeout(()=>{try{rec.stop()}catch(e){}},9000);
+    $('heard').textContent='🎙 Listening… say A, B, C, D or the answer';
+    rec.onresult=e=>{const txt=[...e.results].map(r=>r[0].transcript).join(' ');$('heard').textContent='Heard: “'+txt+'”';
+      if(e.results[e.results.length-1].isFinal&&!got){got=true;clearTimeout(t);const alts=[...e.results[e.results.length-1]].map(a=>a.transcript);answerQuiz(it,scoreSpoken(it,alts),'voice',txt)}};
+    rec.onend=()=>{if(!got&&cur()===it&&quizPhase==='listen'){got=true;answerQuiz(it,-1,'voice','')}};
+    rec.onerror=()=>{};rec.start()}catch(e){$('heard').textContent='Tap your answer.'}
+}
+function scoreSpoken(it,alts){
+  const W=s=>String(s).toLowerCase().replace(/[^a-z0-9.% ]/g,' ').split(/\s+/).filter(Boolean);
+  const LET={a:0,ay:0,hey:0,eh:0,b:1,be:1,bee:1,c:2,see:2,sea:2,si:2,d:3,dee:3,de:3};
+  for(const a of alts){const w=W(a);if(w.length<=3){for(const x of w){const y=x.replace(/^(answer|option|letter)$/,'');if(y in LET)return LET[y]}}
+    let best=-1,bs=0;it.o.forEach((o,k)=>{const ow=W(o);const hit=ow.filter(x=>w.includes(x)).length/Math.max(1,ow.length);if(hit>bs){bs=hit;best=k}});
+    if(bs>=0.6)return best;
+    for(const x of w)if(x in LET&&w.length<=5)return LET[x]}
+  return -1}
+function answerQuiz(it,k,how,heard){
+  if(quizPhase==='feedback'||quizPhase===null&&how!=='tap')return;try{rec&&rec.abort()}catch(e){};audio.pause();
+  const ok=k===it.a;quizPhase='feedback';
+  document.querySelectorAll('#cx .opts button').forEach((b,n)=>{b.classList.toggle('right',n===it.a);b.classList.toggle('wrong',n===k&&!ok)});
+  $('heard').textContent=(ok?'✅ Right':'❌ '+(k<0?'Didn\'t catch an answer':'Not quite'))+' · '+it.why;
+  const sc=LS.get('ac.scores')||{};const dk=day;sc[dk]=sc[dk]||{right:0,asked:0};sc[dk].asked++;if(ok)sc[dk].right++;LS.set('ac.scores',sc);
+  let missed=LS.get('ac.missed')||[];const baseId=it.id.replace(/^r_/,'');missed=missed.filter(m=>m.item.id!==baseId);
+  if(!ok)missed.push({day:it.review?day:dk,item:Object.assign({},it,{id:baseId,review:false,from:undefined,chapter:undefined}),n:1});
+  LS.set('ac.missed',missed.slice(-30));fb(`shows/academy/quiz/${dk}/${it.id}`,'PUT',{ok,heard:heard||'',how,at:Date.now()});
+  const s=quizSrc(it,ok?'audio_right':'audio_wrong');if(s)playSrc(s,0,speed);else{const u=new SpeechSynthesisUtterance((ok?'Right. ':'The answer is '+it.o[it.a]+'. ')+it.why);u.onend=quizAudioDone;speechSynthesis.speak(u)}
+}
+
+/* ================= ✝️ verses on screen + 🙏 prayer hand-off (Faith) ================= */
+let vShown=null;
+function showVerseAt(it,p){const v=[...it.verses].reverse().find(x=>p>=x.at&&p<x.at+(x.dur||25));
+  if(v&&v!==vShown){vShown=v;$('vref').textContent=v.ref+' (KJV)';$('vtxt').textContent=v.text;$('verse').classList.remove('off')}
+  else if(!v&&vShown){hideVerse()}}
+function hideVerse(){vShown=null;$('verse').classList.add('off')}
+$('pray').onclick=async()=>{const it=cur();const text=(it&&it.prayer)||ed.prayer||(vShown?`${vShown.ref}: ${vShown.text}`:(it&&(it.headline||it.label))||CFG.show);
+  const id=Date.now().toString(36);const r=await fb(`shows/prayer/${localDay()}/${id}`,'PUT',{text,from:CFG.show,ref:vShown?vShown.ref:(ed.memory&&ed.memory.ref)||'',at:new Date().toISOString()});
+  toast(r===undefined?'Couldn\'t reach The Altar right now':'🙏 Added to tonight\'s prayer list in The Altar')};
+
+boot();
+}
+</script>
+</body>
+</html>
