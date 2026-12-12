@@ -2048,7 +2048,7 @@ function walkMakeupOn(d){ return !!(d && S.walkMakeup && S.walkMakeup[keyOf(d)])
 function restDayOf(d){ var mk=keyOf(mondayOf(d)), o=(S.walkRest||{})[mk];
   if(o && o.none) return null; if(o && o.d) return parseKey(o.d); return addDays(mondayOf(d),3); }
 function isRestDay(d){ var r=restDayOf(d); return !!r && keyOf(r)===keyOf(d) && !walkMakeupOn(d); }
-function walkDueOn(d){ if(keyOf(d||today())<"2026-12-12") return false;   /* Dec 11 2026 (Josh): walk Day 1 is Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
+function walkDueOn(d){ if(keyOf(d||today())<"2026-12-13") return false;   /* Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
   if(S.settings.walkStart && keyOf(d||today())<S.settings.walkStart) return false;   /* Nov 25 2026: nothing before walk Day 1 (Mon Nov 30) */
   return walkMakeupOn(d) || !isRestDay(d); }
 function walkedOn(d){ return isDone("walk",d) || taskDone(WALK_TASK,d); }
@@ -2078,7 +2078,7 @@ function nextThursday(d){ var x=new Date(d.getFullYear(),d.getMonth(),d.getDate(
 function dueOn(id, d){
   var c=cfg(id);
   if(!c.enabled) return false;
-  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-12") return false; /* Dec 9 2026 (Josh): Bible Study starts Sat Dec 12 */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
+  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-13") return false; /* Dec 12 2026 (Josh): Bible Study starts Sun Dec 13 (was Sat Dec 12) */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
   if(id==="walk"){ if(c.total>0 && cls(id).u>=c.total) return false; return walkDueOn(d); }
   if(c.total>0 && cls(id).u>=c.total && !inReview(id)) return false;
   if(c.cad==="rotA") return rotOf(d)==="A";
@@ -3615,6 +3615,34 @@ function dec4Plan(){
       if(!hasD) addAppt(kS,'🍕 Domino’s shift (12:00–8:00 PM)',720,480,'dominos_20261212');
       S.appt[kS].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); });
     }catch(e){} S.sat1212noon=Date.now(); save(); }
+  /* Dec 12 2026 (Josh): "We will push day 1 to tomorrow... We will start day one tomorrow." Sat Dec 12 is a free day (Steph's car / tires).
+     Everything that had Day 1 = Sat Dec 12 moves to Sun Dec 13. 180-Day Walk Day 1 = Sun Dec 13; Bible Study row (d27ewgjy) held until Sun Dec 13.
+     Manager Academy (Store-Ready, Interview Prep, First 90 Days, One Minute Manager) Day 1 = Sun Dec 13 ... Day 14 = Sat Dec 26 - each block goes to
+     Dec 12 + its Day number and takes that weekday's dominos1212 layout. No Academy blocks left on Dec 12 (Domino's appt untouched).
+     Runs once, after dominos1212 / sat1212noon. Backup: Command Center_BACKUP_20261212_start1213.html */
+  if(!S.start1213){ try{ S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.walkStart="2026-12-13";
+      S.hideTask=S.hideTask||{}; if(!S.hideTask.d27ewgjy || S.hideTask.d27ewgjy<"2026-12-13") S.hideTask.d27ewgjy="2026-12-13";
+      var DMT3={ 1:[400,520,640,670], 4:[400,520,640,670], 5:[400,520,640,670],
+        6:[400,1230,520,550], 0:[400,1050,520,550], 2:[420,540,780,810], 3:[420,540,780,810] }, IX3={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RXO=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MVO=[];
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-01'||k>'2026-12-31') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RXO.test(x.id||'')){ MVO.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      var seenO={};
+      MVO.forEach(function(r){ var x=r[1], c=RXO.exec(x.id)[1], dm=/\bDay (\d+)\b/.exec(String(x.text||'')), n=dm? +dm[1] : 0, d;
+        if(n>=1 && n<=14){ d=new Date(2026,11,12+n,12); }
+        else { d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+1); }
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        if(k2<'2026-12-13'||k2>'2026-12-26') return;
+        var key=c+'|'+k2; if(seenO[key]) return; seenO[key]=1;
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id];
+        x.at=DMT3[d.getDay()][IX3[c]];
+        x.text=String(x.text||'').replace(' · Saturday evening','').replace(' · Sunday evening','');
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+      addAppt('2026-12-12','🚗 Free day: Steph’s car / tires — Day 1 moved to Sun Dec 13',null,0,'free_20261212');
+    }catch(e){} S.start1213=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
@@ -7578,7 +7606,7 @@ function renderWeek(){
 function dueOnDate(id,d){
   var c=cfg(id);
   if(!c.enabled) return false;
-  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-12") return false; /* Dec 9 2026 (Josh): Bible Study starts Sat Dec 12 */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
+  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-13") return false; /* Dec 12 2026 (Josh): Bible Study starts Sun Dec 13 (was Sat Dec 12) */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
   if(id==="walk") return (c.total>0 && (cls(id).u||0)>=c.total)? false : walkDueOn(d);   /* rest day / make-up walk */
   if(c.total>0 && (cls(id).u||0)>=c.total && !inReview(id)) return false;   /* finished, review over */
   if(c.cad==="rotA") return rotOf(d)==="A";
