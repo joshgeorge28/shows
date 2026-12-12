@@ -1,0 +1,1473 @@
+{
+ "date": "2026-12-25",
+ "title": "Fri Dec 25 · Manager Academy Day 14",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes",
+   "at": "06:55"
+  },
+  {
+   "id": "ip",
+   "title": "Interview Prep · Day 14",
+   "at": "07:00"
+  },
+  {
+   "id": "sr",
+   "title": "Store-Ready · Day 14",
+   "at": "09:00"
+  },
+  {
+   "id": "f90",
+   "title": "The First 90 Days · Day 14",
+   "at": "13:00"
+  },
+  {
+   "id": "omm",
+   "title": "One Minute Manager · Day 14",
+   "at": "13:30"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday's Store-Ready",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 13: Store walk and diagnosis lab. Yesterday you learned to Run a structured 20-minute store walk; Read a store's numbers and find the top three problems; Turn the diagnosis into a 30-day action plan. Recap. Use the twenty minute walk: outside, front end, aisles, pharmacy area, and back room, the same way every time. Read the scorecard, and connect each number to what you saw. Ask why until you reach a root cause you can fix. Pick the top three, and build a thirty day plan with problem, cause, action, owner, date and measure. Fix safety issues first, always. And be able to say your plan in two minutes. Tomorrow, Day fourteen: the capstone, your first thirty days, and the final exam."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "recap",
+   "label": "Yesterday's books",
+   "voice": "anchor",
+   "text": "From The First 90 Days: When you start a new job, learn fast, figure out what kind of situation you're in, win a few things early, get on the same page with your boss, set up your team right, make friends who can help, and take care of yourself. Then help your people do the same. And from The One Minute Manager: One book is the big plan for my first three months. The other is how I treat my team every day: clear goals, lots of praise, and quick, kind corrections. The daily habits make the big plan happen."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "ip",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Friday, December twenty-fifth, Day 14 of Manager Academy. Interview prep first: daily mock, set 10. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. If the interview has happened, mark this complete and tell Claude how it went."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "ip",
+   "label": "Your five endings",
+   "voice": "anchor",
+   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, a smooth pharmacy and great service. The Patient: If a prescription is late, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "ip",
+   "label": "Memorize",
+   "voice": "anchor",
+   "text": "Memorize: eight cards from your own lines. I'll give the prompt, you say it out loud, then I'll read it back."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Why Walgreens"
+  },
+  {
+   "type": "gap",
+   "id": "g007",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "invest , then level , then home , then goal"
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Turnover / building a team"
+  },
+  {
+   "type": "gap",
+   "id": "g010",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "listen , then FIX , then measure , then Carrollton"
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Holding someone accountable"
+  },
+  {
+   "type": "gap",
+   "id": "g013",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "talk , then train , then document , then 86 percent"
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Upset customer"
+  },
+  {
+   "type": "gap",
+   "id": "g016",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "move , then listen , then OWN , then patient"
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Busy shift (call-outs and truck and pharmacy line)"
+  },
+  {
+   "type": "gap",
+   "id": "g019",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "safe , then serve , then staff , then tell , then track"
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Pharmacy partner"
+  },
+  {
+   "type": "gap",
+   "id": "g022",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "sprint , then partner , then privacy , then huddle , then rush times"
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Shrink doubled"
+  },
+  {
+   "type": "gap",
+   "id": "g025",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "check , then lock , then greet , then partner , then measure"
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Numbers case (sales minus 3 percent, payroll plus 1.5)"
+  },
+  {
+   "type": "gap",
+   "id": "g028",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "payroll first , then ONE · TWO · three , then measure"
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "ip",
+   "label": "Mock interview",
+   "voice": "anchor",
+   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "ip",
+   "label": "Q1 · Hard question",
+   "voice": "interviewer",
+   "text": "Can you work nights, weekends and holidays, and get registered as a pharmacy technician?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g032",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings at Domino's. Three: yes to tech registration. Four: knowing both sides of the store. Land it with: If a prescription is late, I own it and I fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "ip",
+   "label": "Q2 · Numbers",
+   "voice": "interviewer",
+   "text": "Your store is 3 percent under sales plan and payroll is 1.5 points over. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g035",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: payroll first , check the schedule vs traffic. Two: action one: move hours to the busy times. Three: action two: in-stocks and the weekly ad set. Four: action three: add-ons and service. Five: measure next week. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "ip",
+   "label": "Q3 · Hard question",
+   "voice": "interviewer",
+   "text": "Why did you leave law enforcement?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g038",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b039",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 after seven years moved into running businesses. Two: discipline and judgment came with me; about 30 seconds. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b040",
+   "chapter": "ip",
+   "label": "Q4 · Situational",
+   "voice": "interviewer",
+   "text": "Two call-outs, a truck coming, and a long pharmacy line. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g041",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: safe , safety first. Two: serve , customers and the pharmacy line first, open registers. Three: staff , call people in, move tasks, work the floor myself. Four: tell , update the district manager. Five: track , fix the schedule so it doesn't happen again. Land it with: …and fix the cause so it doesn't happen again."
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "ip",
+   "label": "Q5 · About you",
+   "voice": "interviewer",
+   "text": "Why Walgreens, and why this program?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g044",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: sign-post: three reasons. Two: Walgreens is investing in stores and people (back to the core). Three: right level: a direct path to my own store. Four: Carrollton is home. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "ip",
+   "label": "Q6 · Situational",
+   "voice": "interviewer",
+   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g047",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (price check/honor the ad). Five: thank her, then check on the cashier. Land it with: If a prescription is late, I own it and I fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "ip",
+   "label": "Q7 · Hard question",
+   "voice": "interviewer",
+   "text": "Why did you leave Domino's?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g050",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short, no complaints: 1 the store got so short-staffed my wife and I ended up running it ourselves. Two: I handled it, and it confirmed I'm ready to manage again, with a company that invests in its managers. Three: left to focus fully on this, independent delivery work meanwhile; about 30 seconds. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "ip",
+   "label": "Q8 · Situational",
+   "voice": "interviewer",
+   "text": "You suspect a cashier is stealing. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Standard."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: don't confront or accuse. Two: pull void and return reports. Three: write dates and facts. Four: keep it confidential. Five: take it to the store manager and Asset Protection. Land it with: Same standard for everyone, and that's how I'd lead here."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "ip",
+   "label": "Q9 · Hard question",
+   "voice": "interviewer",
+   "text": "Would you travel or transfer for a store?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g056",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 yes: Carrollton, Villa Rica, Douglasville, Newnan or Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "ip",
+   "label": "Q10 · About you",
+   "voice": "interviewer",
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g059",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: opener: back into store leadership close to home. Two: RadioShack store and district: 6-plus stores, 25-plus associates, several promoted. Three: my own businesses: Way Out Games plus 27 percent, Hilltop Bargains procedures. Four: about 7 years Cobb County deputy: judgment, HIPAA. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "ip",
+   "label": "Q11 · Situational",
+   "voice": "interviewer",
+   "text": "A cashier refused to sell beer without ID and the customer is angry. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g062",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Standard."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: Georgia law, 21, and Walgreens policy. Four: offer to ring up everything else. Five: praise the cashier after. Land it with: Same standard for everyone, and that's how I'd lead here."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "ip",
+   "label": "Q12 · Role",
+   "voice": "interviewer",
+   "text": "In this role you'll float between stores. How do you learn a new store in one shift?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g065",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Role",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: walk it in 15 minutes. Two: meet the lead and the pharmacy manager. Three: read sales, labor, shrink. Four: ask 'what's the one thing that would help most today?'. Five: do it and note it. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "ip",
+   "label": "Q13 · Customer",
+   "voice": "interviewer",
+   "text": "Tell me about a time you handled an upset customer.",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g068",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Customer",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: move it away from the line. Two: listen fully. Three: OWN it , apologize, fix what you can now. Four: follow through. Five: ends on THE patient. Land it with: If a prescription is late, I own it and I fix it."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "ip",
+   "label": "Q14 · Hard question",
+   "voice": "interviewer",
+   "text": "Your last management job was a while ago. Why should we trust you can step back in?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g071",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 true. Two: since then I ran my own businesses , margins and customers. Three: people, standards, numbers haven't changed; about 30 seconds. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "ip",
+   "label": "Q15 · Pay",
+   "voice": "interviewer",
+   "text": "What are your salary expectations?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g074",
+   "chapter": "ip",
+   "sec": 25,
+   "label": "Pay",
+   "text": "Answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b075",
+   "chapter": "ip",
+   "label": "Model answer",
+   "voice": "anchor",
+   "text": "The keys: one sentence: $60,000 based on store and district experience; then stop , no benefits talk. Word for word: Based on my store and district experience, I'm looking for $60,000."
+  },
+  {
+   "type": "bridge",
+   "id": "b076",
+   "chapter": "ip",
+   "label": "Q16 · Pay",
+   "voice": "interviewer",
+   "text": "We'd like to offer you the role at $52,000. What do you think?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g077",
+   "chapter": "ip",
+   "sec": 25,
+   "label": "Pay",
+   "text": "Answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "ip",
+   "label": "Model answer",
+   "voice": "anchor",
+   "text": "The keys: One: thank. Two: ask for it in writing. Three: the full package. Four: 'is there room to come in closer to $60,000?'. Five: stop and listen. Word for word: Thank you , I'm excited about this. Could I see the offer in writing with the full package? Given my district management experience, is there room to come in closer to $60,000?"
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "ip",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
+   "done_id": "ip-14"
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sr",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Store-Ready, Day 14: Capstone: your first 30 days and final exam. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "sr",
+   "label": "Day 14: the capstone",
+   "voice": "anchor",
+   "text": "Welcome to Day fourteen, the capstone. Two weeks ago, we started with the job and the scoreboard. Today we pull everything together. First, a fast review of all thirteen days, so the whole picture is fresh. Then we'll build your first thirty days as a store manager, week by week. Then your scorecard habits. And finally, you'll write your one-page plan and take the final exam. Take a breath before we start. You've done a lot of work these two weeks, and it shows in how you think about a store."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "sr",
+   "label": "Review: Day 1, the job",
+   "voice": "anchor",
+   "text": "Day one: the job. A store manager hits the numbers through a team he builds and keeps, while the store stays safe, legal and clean, and customers want to come back. The pharmacy brings the trip, and the front end earns on it. And the scoreboard has eight numbers: sales and comp, transactions and ticket, labor, shrink, in-stock, customer scores, turnover, and audits. Everything else in the course hangs on that sentence and that scoreboard."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "sr",
+   "label": "Review: Days 2–4, the math",
+   "voice": "anchor",
+   "text": "Days two through four: the math. Sales equals traffic times conversion times average ticket, and every sales problem lives in one of those boxes. Margin divides by price, markup divides by cost. Shrink is expensive because it takes many dollars of sales to replace each dollar lost. On the four-wall P and L, you grow sales and protect the controllables: payroll and overtime, shrink, supplies and damages. And the lab method: sales, drivers, productivity, shrink, then a one minute story with headline, why, money and plan."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "sr",
+   "label": "Review: Days 5–6, labor and inventory",
+   "voice": "anchor",
+   "text": "Days five and six: labor and inventory. Forecast becomes payroll dollars, which become hours. Schedule to traffic, not habit, and protect the coverage that keeps the pharmacy moving. Check weekly hours before adding shifts, because overtime costs time and a half. For inventory: finish the truck within twenty four hours, use the empty peg routine to find the real cause of every out-of-stock, correct on-hands, run cycle counts on risky sections, and keep the back room lean and labeled."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "sr",
+   "label": "Review: Days 7–8, shrink and pharmacy",
+   "voice": "anchor",
+   "text": "Days seven and eight: shrink and the pharmacy. Shrink comes from external theft, internal theft, paperwork and vendors. Safety and policy first: never chase or detain, observe, report and document. Exception reports surface internal problems, and paperwork is the easiest money to recover. For the pharmacy: the pharmacist owns clinical and legal decisions, and you support. Meet the pharmacy manager in week one, ask what they need, set a weekly check-in, help at the peaks, and protect patient privacy."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "sr",
+   "label": "Review: Days 9–10, people",
+   "voice": "anchor",
+   "text": "Days nine and ten: people. Turnover is expensive, and many of its causes are in a manager's control. Hire for reliability and attitude with structured questions, and be honest about the job. Win the first week with a welcome, a buddy, written goals and check-ins. Keep schedules fair, recognize people often, and build a bench. Coach daily in small doses. For hard conversations: facts, impact, listen, expectation, then document. Same standard for everyone, and call HR early for serious issues."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "sr",
+   "label": "Review: Days 11–13",
+   "voice": "anchor",
+   "text": "Days eleven through thirteen. Service is a sales strategy: greet fast, enforce a line standard with named backup, and use last when things go wrong. Run a daily rhythm with checklists, keep cash tight, check ID every time, act on recalls the same day, and treat every day like audit day. And yesterday: the twenty minute walk, connecting the scorecard to what you see, asking why until you reach a fixable cause, and building a thirty day plan with problem, cause, action, owner, date and measure."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "sr",
+   "label": "Review: how it all connects",
+   "voice": "anchor",
+   "text": "Before we plan, one more look at how it all connects, because this is the big idea of the whole course. The schedule drives lines, lines drive traffic, traffic drives sales, and sales drive labor percent. The truck drives in-stock, which drives sales and makes shrink visible. People drive everything: turnover creates errors, missed ID checks, slower trucks and weaker service. That's why great managers fix causes, not symptoms. When you fix the schedule, the truck process or the team, several numbers move at once. That's how a store turns around in ninety days instead of a year."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "sr",
+   "label": "Review: your two book classes",
+   "voice": "anchor",
+   "text": "And remember how your three classes fit together. Store-Ready taught you the business itself: the numbers, the processes and the people. The First 90 Days gave you the strategy for your transition: diagnose with stars, secure early wins, align with your boss, build your team and alliances, and manage yourself. The One Minute Manager gave you the daily people habits: clear goals, specific praise and fair re-directs. Three courses, one plan. Tonight's book capstones will finish the picture."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "sr",
+   "label": "Your first 30 days",
+   "voice": "anchor",
+   "text": "Now let's build your first thirty days as a store manager. It has four parts. Before day one: prepare. Week one: listen and learn. Weeks two through four: diagnose, land an early win, and fix one process at a time. And all the way through: a weekly update to your district manager. This plan matches your First 90 Days class, so the two courses reinforce each other. Let's take each part in turn."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "sr",
+   "label": "Before day 1",
+   "voice": "anchor",
+   "text": "Before day one. If you can, ask for the store's scorecard ahead of time, so you walk in knowing the numbers. Ask your district manager: what are the top three issues in this store, and what does success look like at ninety days? Review your notebook from floating: the best practices you saw, and the mistakes to avoid. Plan your first huddle. And prepare yourself, too: talk with your family about the schedule, and set your personal goals. You'll walk in calm, because you've done this many times in your head already."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "sr",
+   "label": "Day 1",
+   "voice": "anchor",
+   "text": "Day one. Introduce yourself to the team in a short huddle: who you are, that you're here to learn first, that you'll meet each of them this week, that safety and customers come first, and one thing you already noticed they do well. Do your twenty minute walk, and fix any safety issue on the spot. Read the scorecard. If possible, meet the pharmacy manager, even briefly. And end the day by writing your first observations in your notebook. Don't announce big changes on day one. Listen."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "sr",
+   "label": "Week 1: listen and learn",
+   "voice": "anchor",
+   "text": "Week one: listen and learn. Meet every team member one on one with three questions: what's working, what's getting in your way, and what would you change if you were me? Meet the pharmacy manager properly and ask the two questions: what slows you down, and what do you need from the front? Walk the store every day at different times. Learn every name, and learn the scorecard. Fix any safety issue immediately. And hold off on big changes. People will tell you almost everything if you listen first."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "sr",
+   "label": "Week 2: diagnose and choose",
+   "voice": "anchor",
+   "text": "Week two: diagnose and choose. Name the top three problems with root causes, using your walks, the scorecard and what the team told you. Label each area of the store with stars: what's a turnaround, what's a realignment, what's sustaining success. Pick one visible early win, like full shelves in a key category or short lines at the rush. And share the plan with your district manager, in writing, so you're aligned on priorities and measures for thirty, sixty and ninety days."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "sr",
+   "label": "Weeks 3–4: win and fix",
+   "voice": "anchor",
+   "text": "Weeks three and four: win and fix. Deliver the early win, and make sure the team gets the credit. Fix one process per week: the truck, the line standard, the closing checklist, the exception report routine. Coach daily and praise by name, using your One Minute habits. And send your district manager the weekly update: found, did, next, need. By the end of week four, the team should feel the store getting better, and your boss should see it in the numbers and on a visit."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "sr",
+   "label": "Sample weekly update #1",
+   "voice": "anchor",
+   "text": "Here's what your first weekly update might look like at the end of week one. Found: the truck is taking two days, on-hands are off in cough and cold, and there's no line standard at the rush. Did: met all eighteen team members and the pharmacy manager one on one, and cleared a blocked fire exit. Next: staffing the truck on Tuesday mornings and training shift leads on a three-person line standard. Need: your OK to move six hours from mornings to the four to seven PM window. Short, specific, and it shows your boss exactly how you think."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "sr",
+   "label": "What your DM will watch",
+   "voice": "anchor",
+   "text": "What will your district manager watch in your first month? Whether you know your numbers without looking them up. Whether you own problems instead of blaming the previous manager or the team. Whether the store looks visibly better on their visit: cleaner, fuller shelves, shorter lines. Whether the team responds to you, which they'll see in how people act when you're around. And whether there are any surprises, especially bad ones they hear about from someone else. Do those five things well, and your district manager will quickly trust you."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "sr",
+   "label": "Week-by-week measures",
+   "voice": "anchor",
+   "text": "Measure as you go. In week one, record a baseline for every scoreboard number: sales, transactions and ticket, labor, in-stock, shrink signals, survey scores, and the line at five PM. In week two, choose the one measure for your early win. In week three, look for the first movement, usually in in-stock and lines, which respond fastest. In week four, compare everything to your baseline and report it. Numbers that start from a clear baseline make your progress obvious, to your boss and to your team."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "sr",
+   "label": "Your first huddle: a model",
+   "voice": "anchor",
+   "text": "Here's a model for your first huddle. Good morning, everyone. I'm Josh, your new store manager. I'm looking forward to working with you. My first goal is to learn, so this week I'll meet with each of you one on one to hear what's working and what's getting in your way. Two things will always come first here: safety, and taking care of our customers and patients. And I already noticed something you do really well: and then name something real you saw. That's it. Under two minutes. Warm, clear and humble. Then go do the one-on-ones you promised."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "sr",
+   "label": "Your scorecard habits",
+   "voice": "anchor",
+   "text": "Your scorecard habits. Daily: sales against goal, labor, and lines. Weekly: in-stock, exception reports, the schedule, and your update to your district manager. Monthly: the P and L, the shrink trend, and service scores. And always: safety, your people, and the pharmacy partnership. If you keep these habits, you'll know your store better than anyone, and nothing on the scorecard will surprise you."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "sr",
+   "label": "Your daily routine, all together",
+   "voice": "anchor",
+   "text": "Here's your daily routine, all together. Morning: the opening walk and a five minute huddle. Mid-day: a ten minute check of sales, labor and the floor, and a word with the pharmacy. Somewhere quiet: thirty protected minutes for important work, like planning, the schedule, or a development conversation. All day: three specific praisings and a few coaching moments. Evening: make sure the close notes are clear, then five minutes of reflection at home. It's a full day, but it's a calm, organized one."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "sr",
+   "label": "When the plan meets reality",
+   "voice": "anchor",
+   "text": "Your plan will meet reality. Call-outs, broken coolers, a surprise audit, a holiday rush, a key person quitting. On those days, the plan bends, and that's normal. The trick is to protect your top three priorities anyway, even if you do less on them that day. Adjust timing, not priorities, unless something truly changes. And when plans do shift, tell your district manager openly, with the reason and the new timing. Managers who keep their priorities through chaos are the ones who actually deliver at ninety days."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "sr",
+   "label": "Your first hard day",
+   "voice": "anchor",
+   "text": "Your first truly hard day will come. Maybe two call-outs, a holiday rush, a broken register and an angry customer, all at once. Here's how to handle it. Stay calm, because the team takes its emotional cue from you. Prioritize customers and safety first: registers open, aisles safe. Jump in where you're most needed, then step back to manage as soon as you can. And that night, reflect: what went well, what you'd change, what process would prevent it. The next morning, thank the team specifically for how they handled it. Hard days handled well build more trust than easy days."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "sr",
+   "label": "Leading with your values",
+   "voice": "anchor",
+   "text": "Underneath every technique in this course are a few values. Integrity: do what you say, follow the rules even when nobody's watching, and own your mistakes. Fairness: the same standard for everyone. Care: for customers, patients and your team, especially on their hard days. And humility: listen first, and keep learning. You already bring these values from your faith and your life. In a store, they show up in small daily actions, and over time, they're what people remember most about a manager."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "sr",
+   "label": "Common first-month mistakes",
+   "voice": "anchor",
+   "text": "Let's name the most common first-month mistakes, so you can avoid them. Changing too much too fast, before you understand why things are the way they are. Doing instead of leading, spending all day on the register or truck. Criticizing the previous manager, which makes the team defensive. Ignoring the pharmacy, or treating it as a separate business. And neglecting yourself, skipping sleep, training, prayer and family time until your judgment suffers. You now know the remedy for each one. Watch for them in yourself, especially when you're stressed."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "sr",
+   "label": "Taking care of yourself",
+   "voice": "anchor",
+   "text": "Taking care of yourself is part of the plan, not an extra. Protect your sleep, your training, your prayer and your time with family, especially in the first ninety days when it's tempting to give the store every hour. Plan tomorrow the night before, so mornings are calm. Protect your days off, and develop your shift leads so the store can run without you. And ask for help early: from your district manager, a peer store manager, or a mentor. A rested, steady store manager makes better decisions for everyone."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "sr",
+   "label": "Worked example: the big four",
+   "voice": "anchor",
+   "text": "One last calculation, using today's calculator. Weekly sales sixty thousand dollars, gross margin twenty eight percent. Margin dollars: sixteen thousand eight hundred. Labor sixty nine hundred dollars, which is eleven and a half percent. Shrink at two point two percent is about thirteen hundred twenty dollars a week. What's left after labor and shrink? Sixteen eight minus sixty nine hundred minus thirteen twenty, about eighty five hundred eighty dollars, to cover rent, utilities, other costs and profit. Every one of those lines is something you now know how to manage."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "sr",
+   "label": "Write your one-page plan",
+   "voice": "anchor",
+   "text": "Now write your one-page first thirty days plan, using the template in the worked examples. Day one: introduce, walk, safety check, read the scorecard. Week one: one-on-ones, pharmacy manager, learn the numbers. Your top three problems and causes, for your best guess at a first store, or for Store C. Your early win by day fourteen. Your process fixes for weeks two through four. Your weekly district manager update format. And your measures: sales, labor, shrink, in-stock and service. Keep it. You'll actually use it."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "sr",
+   "label": "Preview: days 31 to 90",
+   "voice": "anchor",
+   "text": "A quick preview beyond day thirty. Days thirty one to sixty: make the new processes stick, so they run without you pushing, and set up your team: keep, develop, move, or replace through the proper process. Days sixty one to ninety: show results, especially in the numbers that move slowly, like shrink and turnover. Develop your bench, and strengthen your alliances across the district. Your First 90 Days capstone, which you'll write tonight in that class, covers this in detail. The two plans fit together: thirty days of action inside a ninety day strategy."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "sr",
+   "label": "Celebrate at day 30",
+   "voice": "anchor",
+   "text": "At day thirty, celebrate with your team. Share the progress in a huddle: in-stock went from eighty nine to ninety five percent, the line at five PM is down to two or three most days, and customers are noticing. Thank people by name for specific contributions. Show before and after, maybe photos of the back room or the cough and cold aisle. Then set the next goal together. Celebrating progress builds momentum, and it teaches the team that improvement is something we do together, not something the manager demands."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "sr",
+   "label": "Your first 30 days with the pharmacy",
+   "voice": "anchor",
+   "text": "Since the pharmacy partnership matters so much, let's make sure it's in your thirty day plan. Week one: meet the pharmacy manager and ask what slows them down and what they need from the front. Week two: build their peak-time needs into your schedule. Week three: fix the waiting area and any broken facilities. Week four: agree on one shared goal, like pickup wait at the evening rush, and make sure your ten minute weekly check-in is a habit. By day thirty, the pharmacy team should say the new store manager made their lives easier."
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "sr",
+   "label": "About the final exam",
+   "voice": "anchor",
+   "text": "Next, the final exam: twelve questions across the whole course. Your target is eighty five percent or better. If you miss a question, go back to that day's lesson for ten minutes, then retake it. The exam isn't about memorizing. Each question checks a judgment you'll actually make in a store: what to fix first, how to read a number, what your lane is, how to handle a person. If you can answer them, you can do the job."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "sr",
+   "label": "Interview tie-in: putting it together",
+   "voice": "anchor",
+   "text": "If your second interview ends with a big question like why should we make you a store manager, you now have a full answer. Business: I understand the scoreboard, I can read the numbers and turn them into a clear plan. People: I know how to hire, coach and keep a team, and to hold everyone to the same standard. Operations: I'm consistent, safe and compliant, and I document well. And values: integrity, fairness and care, which I've shown in every role. Say it calmly, with one short example. You're ready."
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "sr",
+   "label": "You're ready",
+   "voice": "anchor",
+   "text": "Two weeks ago, most of this was new. Now you have a store manager's toolkit: the scoreboard, the math, labor, inventory, shrink, the pharmacy partnership, people, customers, operations, and how to walk, diagnose and plan. Keep practicing it while you float, store by store. When they hand you the keys, you won't be starting from zero. You'll be walking in ready. I'm proud of the work you've put in. Now write your plan, take the final, and go get that store."
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "sr",
+   "label": "Recap",
+   "voice": "anchor",
+   "text": "Final recap. Day one: introduce yourself, listen, walk the store, fix safety, read the scorecard. Week one: one-on-ones, the pharmacy manager, and learning the numbers. Weeks two through four: name the top three, deliver an early win, fix one process a week, and send your weekly update. Keep your scorecard habits daily, weekly and monthly. And lead with integrity, fairness, care and humility. Now do the final exam and write your one-page plan. Congratulations on finishing Store-Ready."
+  },
+  {
+   "type": "bridge",
+   "id": "b116",
+   "chapter": "sr",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario. Day one. You walk in and the team is nervous about the new manager. What do you say in your first huddle?"
+  },
+  {
+   "type": "gap",
+   "id": "g117",
+   "chapter": "sr",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "sr",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Keep it short and warm: who you are, that you're here to learn first, that you'll meet each of them this week, that safety and customers come first, and one thing you already noticed they do well. Then go do the one-on-ones you promised."
+  },
+  {
+   "type": "bridge",
+   "id": "b119",
+   "chapter": "sr",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Explain your first 30 days as a store manager, like you're teaching a 10-year-old."
+  },
+  {
+   "type": "gap",
+   "id": "g120",
+   "chapter": "sr",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b121",
+   "chapter": "sr",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "First I listen: I meet everyone, walk the store and learn the numbers, and fix anything unsafe right away. Then I pick the three biggest problems, get one quick win everyone can see, and fix one thing each week. I coach my team every day and tell my boss every week what I found, what I did and what's next."
+  },
+  {
+   "type": "bridge",
+   "id": "b122",
+   "chapter": "sr",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+  },
+  {
+   "type": "quiz",
+   "id": "q123",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "Sales $50,000, COGS $36,000. Gross margin %?",
+   "o": [
+    "72%",
+    "28%",
+    "36%",
+    "14%"
+   ],
+   "a": 1,
+   "why": "14,000 ÷ 50,000.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Sales $50,000, cogs $36,000. Gross margin percent? A: 72 percent. B: 28 percent. C: 36 percent. D: 14 percent.",
+    "audio_right": "That's right. 14,000 divided by 50,000.",
+    "audio_wrong": "The answer is B, 28 percent. 14,000 divided by 50,000."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q124",
+   "chapter": "sr",
+   "label": "Store-Ready Q2",
+   "q": "Labor $6,000 on $50,000 sales?",
+   "o": [
+    "8%",
+    "12%",
+    "6%",
+    "15%"
+   ],
+   "a": 1,
+   "why": "6 ÷ 50.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Labor $6,000 on $50,000 sales? A: 8 percent. B: 12 percent. C: 6 percent. D: 15 percent.",
+    "audio_right": "That's right. 6 divided by 50.",
+    "audio_wrong": "The answer is B, 12 percent. 6 divided by 50."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q125",
+   "chapter": "sr",
+   "label": "Store-Ready Q3",
+   "q": "COGS $1M/yr, average inventory $250K. Turns?",
+   "o": [
+    "2",
+    "4",
+    "25",
+    "0.25"
+   ],
+   "a": 1,
+   "why": "1,000 ÷ 250.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. cogs $1M/yr, average inventory $250K. Turns? A: 2. B: 4. C: 25. D: 0.25.",
+    "audio_right": "That's right. 1,000 divided by 250.",
+    "audio_wrong": "The answer is B, 4. 1,000 divided by 250."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q126",
+   "chapter": "sr",
+   "label": "Store-Ready Q4",
+   "q": "Most common hidden cause of chronic out-of-stocks?",
+   "o": [
+    "Weather",
+    "Wrong on-hands",
+    "Ads",
+    "Rent"
+   ],
+   "a": 1,
+   "why": "Auto-replenishment trusts the on-hand.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Most common hidden cause of chronic out-of-stocks? A: Weather. B: Wrong on-hands. C: Ads. D: Rent.",
+    "audio_right": "That's right. Auto-replenishment trusts the on-hand.",
+    "audio_wrong": "The answer is B, Wrong on-hands. Auto-replenishment trusts the on-hand."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q127",
+   "chapter": "sr",
+   "label": "Store-Ready Q5",
+   "q": "You see a shoplifter. You…",
+   "o": [
+    "Chase",
+    "Observe, report, document per policy",
+    "Block the door",
+    "Detain"
+   ],
+   "a": 1,
+   "why": "Safety and policy first.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. You see a shoplifter. You… A: Chase. B: Observe, report, document per policy. C: Block the door. D: Detain.",
+    "audio_right": "That's right. Safety and policy first.",
+    "audio_wrong": "The answer is B, Observe, report, document per policy. Safety and policy first."
+   },
+   "done_id": "sr-14"
+  },
+  {
+   "type": "bridge",
+   "id": "b128",
+   "chapter": "f90",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The First 90 Days, Day 14: Capstone: your 90-day plan and final exam. Today's reading: No new reading. Skim your notes and the chapter headings."
+  },
+  {
+   "type": "bridge",
+   "id": "b129",
+   "chapter": "f90",
+   "label": "Capstone: your 90-day plan",
+   "voice": "anchor",
+   "text": "Tonight is the capstone of your First 90 Days class. No new reading. Skim your notes and the chapter headings if you like. Tonight you'll write a one-page ninety day plan for your first Walgreens store, then take the final exam. This plan sits on top of your Store-Ready thirty day plan from this morning: Store-Ready gave you the first month's actions, and this gives you the full ninety day strategy around them. Let's walk through the shape of the plan, then you'll write your own."
+  },
+  {
+   "type": "bridge",
+   "id": "b130",
+   "chapter": "f90",
+   "label": "Before day one",
+   "voice": "anchor",
+   "text": "Part one: before day one. Make your clean break from your old role, and review your keep and adjust lists. Learn the company and, if possible, the store's numbers before you arrive. Prepare your five conversation questions for your district manager: situation, expectations, resources, style and development. And set your personal goals and support: sleep, training, prayer and family time, and a mentor or peer manager you can call. A strong start begins before the first shift."
+  },
+  {
+   "type": "bridge",
+   "id": "b131",
+   "chapter": "f90",
+   "label": "Days 1–30: learn, diagnose, early win",
+   "voice": "anchor",
+   "text": "Part two: days one to thirty. Learn fast and on purpose, with a learning agenda covering the technical, cultural and political sides of the store. Diagnose the store by area using stars. Have the five conversations with your district manager and agree on a written plan with measures. And secure one or two early wins that are visible, fast and tied to the bigger goals, like in-stock or lines at the rush. This is where your Store-Ready thirty day plan lives."
+  },
+  {
+   "type": "bridge",
+   "id": "b132",
+   "chapter": "f90",
+   "label": "Days 31–60: align and build",
+   "voice": "anchor",
+   "text": "Part three: days thirty one to sixty. Achieve alignment: run the owner, process, skills test on each goal, and fix the weakest links. Assess your team using competence, judgment, energy, relationships and trust, and decide who to keep, develop, move or, through the proper process, replace. Develop your shift leads, because they multiply your impact. And deepen your alliances: the pharmacy manager, peer store managers, loss prevention and HR. This is when the store starts running better even when you're not there."
+  },
+  {
+   "type": "bridge",
+   "id": "b133",
+   "chapter": "f90",
+   "label": "Days 61–90: results and momentum",
+   "voice": "anchor",
+   "text": "Part four: days sixty one to ninety. Show measurable results on your top three priorities, including the slower numbers like shrink and turnover. Make sure your new processes run without you pushing every day. Have at least one shift lead ready to step up. And reflect: what worked, what didn't, and what's the plan for the next ninety days? By day ninety, you want your district manager to see a store that's clearly better, and a manager who's clearly in control."
+  },
+  {
+   "type": "bridge",
+   "id": "b134",
+   "chapter": "f90",
+   "label": "Throughout: manage yourself",
+   "voice": "anchor",
+   "text": "And throughout all ninety days: manage yourself. Plan tomorrow tonight. Protect thirty minutes a day for important work. Do the daily self-check and a short evening reflection. And send your district manager the four-line weekly update every week: found, did, next, need. These habits are the engine that keeps the whole plan moving. They're also the habits that will carry you through every future transition in your career."
+  },
+  {
+   "type": "bridge",
+   "id": "b135",
+   "chapter": "f90",
+   "label": "Write it now",
+   "voice": "anchor",
+   "text": "Now pause and write your one-page plan using the template in the worked example. Before day one. Your situation by area, using stars. When you'll have the five conversations. Your early win by day fourteen to twenty one. Your process fixes for days thirty one to sixty. Your team decisions. Your alliances. Your day ninety measures. And your personal habits. One page, in plain words, with specific measures and dates. Keep it with your Store-Ready plan. Together, they're your playbook for the first ninety days."
+  },
+  {
+   "type": "bridge",
+   "id": "b136",
+   "chapter": "f90",
+   "label": "Say it in 60 seconds",
+   "voice": "anchor",
+   "text": "Practice saying it out loud in sixty seconds, as if your district manager asked on day one. Here's a model. First thirty days, I'm listening and diagnosing: one-on-ones, daily walks, learning the numbers, and getting aligned with you on priorities. I'll land one visible early win, likely in-stock or lines. Days thirty one to sixty, I fix the processes behind our top three problems and set up the team. By day ninety, I want measurable results on those three, a strong partnership with the pharmacy, and a shift lead ready to step up. I'll send you a weekly update."
+  },
+  {
+   "type": "bridge",
+   "id": "b137",
+   "chapter": "f90",
+   "label": "Final exam",
+   "voice": "anchor",
+   "text": "Now take the final exam: ten questions across the whole book. Your target is eighty five percent or better. Review any chapter you miss. You've worked through the whole book in fourteen nights, and you've connected every chapter to real Walgreens situations. That's exactly what the book is meant for. Keep your one-page plan. You'll use it the week they give you your store."
+  },
+  {
+   "type": "bridge",
+   "id": "b138",
+   "chapter": "f90",
+   "label": "Congratulations",
+   "voice": "anchor",
+   "text": "Congratulations on finishing The First 90 Days. Fourteen nights, one book, one plan. More than a plan for one job, you now have a playbook for every future transition in your career: prepare, learn, diagnose, win early, align with your boss, build your team and alliances, and manage yourself. Use it, and teach it to the people you lead. Then go get that store."
+  },
+  {
+   "type": "bridge",
+   "id": "b139",
+   "chapter": "f90",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Give your 60-second 90-day plan out loud, like you're telling your DM."
+  },
+  {
+   "type": "gap",
+   "id": "g140",
+   "chapter": "f90",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b141",
+   "chapter": "f90",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "First month I listen, learn the numbers, figure out the situation and get one quick win. Second month I fix the processes and set up my team. Third month I show results, build partnerships, and get someone ready to step up. And I update my boss every week.",
+   "done_id": "f90-14"
+  },
+  {
+   "type": "bridge",
+   "id": "b142",
+   "chapter": "f90",
+   "label": "Author talk",
+   "voice": "anchor",
+   "text": "From the author: Michael Watkins with David Lancefield, part 4 of 4. Picking up where we left off."
+  },
+  {
+   "type": "clip",
+   "id": "c143",
+   "chapter": "f90",
+   "video": "bxn-UNqhFRE",
+   "start": 1745,
+   "end": 2383,
+   "headline": "Michael Watkins with David Lancefield · part 4/4",
+   "channel": "David Lancefield",
+   "title": "Michael Watkins with David Lancefield · part 4/4",
+   "source": "David Lancefield",
+   "url": "https://www.youtube.com/watch?v=bxn-UNqhFRE"
+  },
+  {
+   "type": "bridge",
+   "id": "b144",
+   "chapter": "omm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The One Minute Manager, Day 14: Final exam and your game plan. Today's reading: No new reading."
+  },
+  {
+   "type": "bridge",
+   "id": "b145",
+   "chapter": "omm",
+   "label": "Final night",
+   "voice": "anchor",
+   "text": "Tonight is the final night of your One Minute Manager class. No new reading. You'll write your one-page game plan for using all three secrets in your first ninety days, and then take the final exam. Fourteen nights ago, you started a short book. Since then you've read it, practiced each secret out loud, worked through real store cases, and turned the secrets on yourself. Tonight we lock it in."
+  },
+  {
+   "type": "bridge",
+   "id": "b146",
+   "chapter": "omm",
+   "label": "Your game plan",
+   "voice": "anchor",
+   "text": "Your game plan. On day one in your store, write One Minute goals for each role. Every shift, give at least three specific praisings. Within a day, handle mistakes with private re-directs. Every week, check goals with each shift lead. And every day, use the secrets on yourself. Write it on one page, or even an index card, and keep it in your pocket. Read it every morning for your first ninety days, until you don't need to."
+  },
+  {
+   "type": "bridge",
+   "id": "b147",
+   "chapter": "omm",
+   "label": "Your starter kit",
+   "voice": "anchor",
+   "text": "You also have a starter kit from your practice nights. Model goals for cashiers, shift leads and stockers. The praising shape: the specific action and why it helped. The re-direct shape: facts, why it matters, a pause, and reaffirming the person. And the two-week plan for new hires: goals and a buddy on day one, lots of praise in week one, check-ins on day three and day seven, and raising the bar in week two. Gather these into one place, so they're ready the first week in your own store."
+  },
+  {
+   "type": "bridge",
+   "id": "b148",
+   "chapter": "omm",
+   "label": "Teaching your shift leads",
+   "voice": "anchor",
+   "text": "Remember the book's ending: the young man passed the secrets on. Plan to teach your shift leads the three secrets in your first month. Give them the same model goals, role-play a praising and a re-direct with them, and praise them when they lead this way. When your leads use the secrets, the whole store runs on them, even when you're off. That's how a store manager's influence reaches every shift."
+  },
+  {
+   "type": "bridge",
+   "id": "b149",
+   "chapter": "omm",
+   "label": "When it gets hard",
+   "voice": "anchor",
+   "text": "There will be days when the habits slip. On busy days, a praise can take ten seconds. On stressful days, wait until you're calm before a re-direct. When you feel overwhelmed, go back to goals: are people clear on what matters most today? And if you fall off the habits for a week, don't give up. Start again tomorrow. That's the secrets applied to yourself: name it, reaffirm who you are, and move on."
+  },
+  {
+   "type": "bridge",
+   "id": "b150",
+   "chapter": "omm",
+   "label": "Your first week, secret by secret",
+   "voice": "anchor",
+   "text": "Here's what your first week as a store manager could look like, secret by secret. Days one and two: as you meet each person one on one, agree on their three or four One Minute goals and give them a copy. Days three to five: a praise flood. Catch as many people as possible doing something right, specifically, so the team learns that you notice good work. Your first re-direct: do it exactly by the book, private, specific, a pause, and reaffirming the person. The team will hear about it, so make it a model. And on day seven, a goal check with each shift lead. That week sets the tone for months."
+  },
+  {
+   "type": "bridge",
+   "id": "b151",
+   "chapter": "omm",
+   "label": "Measuring whether it's working",
+   "voice": "anchor",
+   "text": "How will you know the secrets are working in your store? Watch a few signals. Turnover and call-outs, which usually fall when people feel clear and appreciated. Customer survey comments about friendly, helpful staff. How often people fix things on their own, before you ask, which is the self-management the book promises. And your own monthly self-check scores. Within ninety days, you should see movement in most of these. If you don't, go back to your lowest-scoring secret and practice it harder."
+  },
+  {
+   "type": "bridge",
+   "id": "b152",
+   "chapter": "omm",
+   "label": "The three secrets in one sentence",
+   "voice": "anchor",
+   "text": "If you remember nothing else, remember the three secrets in one sentence: make it clear, notice the good, and correct with respect. Then repeat, every day. Make it clear is One Minute goals. Notice the good is One Minute praisings. Correct with respect is One Minute re-directs. Simple enough to say on a busy day, strong enough to build a great team."
+  },
+  {
+   "type": "bridge",
+   "id": "b153",
+   "chapter": "omm",
+   "label": "Final exam",
+   "voice": "anchor",
+   "text": "Now take the final. Ten questions, covering all three secrets and the practice cases. Your target is eighty five percent or better. Review anything you miss. You've worked through the whole book and practiced it in nine real situations. You're ready to lead people the way the book describes."
+  },
+  {
+   "type": "bridge",
+   "id": "b154",
+   "chapter": "omm",
+   "label": "Thank you for the work",
+   "voice": "anchor",
+   "text": "Before the final, a word of thanks. You showed up for this class every night for two weeks, on top of your Store-Ready lessons, interview prep and work. You practiced out loud, which most people skip, and you connected every idea to real store situations. That consistency is itself leadership. It's exactly what you'll ask of your team, and now you've modeled it for yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b155",
+   "chapter": "omm",
+   "label": "Congratulations",
+   "voice": "anchor",
+   "text": "Congratulations on finishing the One Minute Manager class. The ideas were simple to learn. The hard part is keeping them going every day, with real people on real busy days. You've already practiced more than most managers ever do. Now live it: clear goals, specific praise, fair and kind correction, and the same grace for yourself. Your future team is going to be glad you did this work."
+  },
+  {
+   "type": "bridge",
+   "id": "b156",
+   "chapter": "omm",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Read your one-page game plan out loud."
+  },
+  {
+   "type": "gap",
+   "id": "g157",
+   "chapter": "omm",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b158",
+   "chapter": "omm",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "Day one: written goals for every role. Every shift: three specific praisings. Within a day: private, kind re-directs. Every week: goal check with each lead. Every day: the secrets on myself.",
+   "done_id": "omm-14"
+  },
+  {
+   "type": "bridge",
+   "id": "b159",
+   "chapter": "omm",
+   "label": "Author talk",
+   "voice": "anchor",
+   "text": "From the author: Ken Blanchard and Randy Conley with Carey Nieuwhof, part 12 of 12. Picking up where we left off."
+  },
+  {
+   "type": "clip",
+   "id": "c160",
+   "chapter": "omm",
+   "video": "pOCAEGm7_BY",
+   "start": 3803,
+   "end": 4160,
+   "headline": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 12/12",
+   "channel": "Carey Nieuwhof",
+   "title": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 12/12",
+   "source": "Carey Nieuwhof",
+   "url": "https://www.youtube.com/watch?v=pOCAEGm7_BY"
+  },
+  {
+   "type": "bridge",
+   "id": "b161",
+   "chapter": "omm",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 14, the end of Manager Academy. Well done."
+  }
+ ],
+ "links": [
+  {
+   "label": "Manager Academy (scored mock, calculators, quizzes)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  },
+  {
+   "label": "Audible: The First 90 Days (your copy)",
+   "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA"
+  },
+  {
+   "label": "Audible: The New One Minute Manager (your copy)",
+   "url": "https://www.audible.com/webplayer?asin=B00UX8MICW"
+  },
+  {
+   "label": "Your Audible library",
+   "url": "https://www.audible.com/library/titles"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126
+ ],
+ "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
+}

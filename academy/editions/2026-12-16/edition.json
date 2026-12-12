@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "title": "Wed Dec 16 · Manager Academy Day 8",
+ "title": "Wed Dec 16 · Manager Academy Day 5",
  "chapters": [
   {
    "id": "recap",
@@ -9,22 +9,22 @@
   },
   {
    "id": "ip",
-   "title": "Interview Prep · Day 8",
+   "title": "Interview Prep · Day 5",
    "at": "07:00"
   },
   {
    "id": "sr",
-   "title": "Store-Ready · Day 8",
+   "title": "Store-Ready · Day 5",
    "at": "09:00"
   },
   {
    "id": "f90",
-   "title": "The First 90 Days · Day 8",
+   "title": "The First 90 Days · Day 5",
    "at": "13:00"
   },
   {
    "id": "omm",
-   "title": "One Minute Manager · Day 8",
+   "title": "One Minute Manager · Day 5",
    "at": "13:30"
   }
  ],
@@ -35,7 +35,10 @@
    "chapter": "recap",
    "label": "Yesterday's Store-Ready",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 7: Loss prevention and shrink. Yesterday you learned to Name the main sources of shrink and the signals for each; Build a store shrink plan without putting anyone at risk; Use cash and register controls to catch internal problems early. Recap. Shrink comes from external theft, internal theft, paperwork and vendors. Safety and company policy come first: never chase or detain, observe, report and document. Deter with presence, greetings, layout and back door control. Let the data surface internal problems and act through the proper process, treating patterns as leads, not proof. Fix paperwork for the easy wins. Use your thirty day shrink plan in any store, and bring the team with you. Now do the worked examples and the quiz. Tomorrow, Day eight: the pharmacy partnership."
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 4: Retail math lab: build a store's numbers from scratch. Yesterday you learned to Do every core retail calculation without a calculator prompt; Build a week of numbers for a sample store from raw inputs; Explain the story the numbers tell in under a minute. Recap. Run rate projects the week from part of it, adjusted for the shape of the week. Basis points are hundredths of a percent, and they make you sound fluent. The lab method has five steps: sales, drivers, productivity, shrink, and the story. And the story has four parts: headline, why, money and plan, in under a minute. Now open the worked examples and run both stores through the calculators. Write your stories in the say-back box. Tomorrow, Day five: labor. Payroll budgets, labor percent, and building a schedule that matches your customers.",
+   "hash": "736731ef50",
+   "audio": "audio/b001.mp3",
+   "sec": 54.5
   },
   {
    "type": "bridge",
@@ -43,7 +46,10 @@
    "chapter": "recap",
    "label": "Yesterday's books",
    "voice": "anchor",
-   "text": "From The First 90 Days: I go to them first. I ask what they think is going on, what a good job looks like, what I'll need, how they like to talk, and how I can grow. I never surprise them with bad news, and I bring ideas to fix problems. And from The One Minute Manager: 'Hey, the way you listened to that customer and fixed her coupon problem was excellent. She left smiling, and that's why people come back. Thank you, keep doing that.'"
+   "text": "From The First 90 Days: A brand-new store is a start-up. A store that's clearly broken is a turnaround. A store growing super fast is accelerated growth. A store that looks fine but is slowly getting worse is a realignment. A store that's doing great is sustaining success. You lead each one differently. And from The One Minute Manager: First you tell the person exactly what they did wrong and why it matters, privately and calmly. Then you tell them you still think they're great and you know they can do better. Then you don't bring it up again.",
+   "hash": "39c8cf0390",
+   "audio": "audio/b002.mp3",
+   "sec": 30.8
   },
   {
    "type": "bridge",
@@ -51,7 +57,7 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Wednesday, December sixteenth, Day 8 of Manager Academy. Interview prep first: daily mock, set 4. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. If the interview has happened, mark this complete and tell Claude how it went."
+   "text": "Good morning. This is the Academy Channel for Wednesday, December sixteenth, Day 5 of Manager Academy. Interview prep first: daily mock, set 1. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. If the interview has happened, mark this complete and tell Claude how it went."
   },
   {
    "type": "bridge",
@@ -59,7 +65,10 @@
    "chapter": "ip",
    "label": "Your five endings",
    "voice": "anchor",
-   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, a smooth pharmacy and great service. The Patient: If a prescription is late, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
+   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, a smooth pharmacy and great service. The Patient: If a prescription is late, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here.",
+   "hash": "3372fb7231",
+   "audio": "audio/b004.mp3",
+   "sec": 23.6
   },
   {
    "type": "bridge",
@@ -67,15 +76,21 @@
    "chapter": "ip",
    "label": "Memorize",
    "voice": "anchor",
-   "text": "Memorize: eight cards from your own lines. I'll give the prompt, you say it out loud, then I'll read it back."
+   "text": "Memorize: eight cards from your own lines. I'll give the prompt, you say it out loud, then I'll read it back.",
+   "hash": "8fad464319",
+   "audio": "audio/b005.mp3",
+   "sec": 6.4
   },
   {
    "type": "bridge",
    "id": "b006",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Hard question",
    "voice": "anchor",
-   "text": "Chain for Why Walgreens"
+   "text": "Pharmacy technician registration?",
+   "hash": "d45698b0b1",
+   "audio": "audio/b006.mp3",
+   "sec": 2.3
   },
   {
    "type": "gap",
@@ -91,15 +106,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "invest , then level , then home , then goal"
+   "text": "Yes. I'm ready to get registered with the Georgia Board of Pharmacy and trained. Knowing both sides of the store is how you run it well.",
+   "hash": "adb7d0d919",
+   "audio": "audio/b008.mp3",
+   "sec": 7.6
   },
   {
    "type": "bridge",
    "id": "b009",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Hard question",
    "voice": "anchor",
-   "text": "Chain for Turnover / building a team"
+   "text": "Would you travel / transfer?",
+   "hash": "f0295c7fbd",
+   "audio": "audio/b009.mp3",
+   "sec": 2.0
   },
   {
    "type": "gap",
@@ -115,15 +136,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "listen , then FIX , then measure , then Carrollton"
+   "text": "Yes: Carrollton, Villa Rica, Douglasville, Newnan or Bremen. Atlanta isn't my first choice, but I'd talk about it.",
+   "hash": "be15bd0278",
+   "audio": "audio/b011.mp3",
+   "sec": 8.3
   },
   {
    "type": "bridge",
    "id": "b012",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Pay",
    "voice": "anchor",
-   "text": "Chain for Holding someone accountable"
+   "text": "Salary expectations?",
+   "hash": "5d6162a1e5",
+   "audio": "audio/b012.mp3",
+   "sec": 1.9
   },
   {
    "type": "gap",
@@ -139,15 +166,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "talk , then train , then document , then 86 percent"
+   "text": "Based on my store and district experience, I'm looking for $60,000. (Then stop.)",
+   "hash": "e4d3d67cf7",
+   "audio": "audio/b014.mp3",
+   "sec": 5.7
   },
   {
    "type": "bridge",
    "id": "b015",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Pay",
    "voice": "anchor",
-   "text": "Chain for Upset customer"
+   "text": "The counter, word for word",
+   "hash": "5610b12188",
+   "audio": "audio/b015.mp3",
+   "sec": 2.0
   },
   {
    "type": "gap",
@@ -163,15 +196,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "move , then listen , then OWN , then patient"
+   "text": "Given my district management experience, is there room to come in closer to $60,000?",
+   "hash": "f1d1ff29bd",
+   "audio": "audio/b017.mp3",
+   "sec": 5.4
   },
   {
    "type": "bridge",
    "id": "b018",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Pay",
    "voice": "anchor",
-   "text": "Chain for Busy shift (call-outs and truck and pharmacy line)"
+   "text": "Manager-in-waiting pay question (ask once, when pay comes up)",
+   "hash": "af640a34a9",
+   "audio": "audio/b018.mp3",
+   "sec": 4.6
   },
   {
    "type": "gap",
@@ -187,15 +226,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "safe , then serve , then staff , then tell , then track"
+   "text": "Is pay different while I'm training versus once I'm assigned a store, and when does it change?",
+   "hash": "d05d0f1763",
+   "audio": "audio/b020.mp3",
+   "sec": 4.9
   },
   {
    "type": "bridge",
    "id": "b021",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "Chain for Pharmacy partner"
+   "text": "Situational: the priority order to say out loud",
+   "hash": "9ae5e31491",
+   "audio": "audio/b021.mp3",
+   "sec": 3.6
   },
   {
    "type": "gap",
@@ -211,15 +256,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "sprint , then partner , then privacy , then huddle , then rush times"
+   "text": "Safety, then customers and patients, then compliance, then tasks.",
+   "hash": "a1859d854c",
+   "audio": "audio/b023.mp3",
+   "sec": 4.9
   },
   {
    "type": "bridge",
    "id": "b024",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "Chain for Shrink doubled"
+   "text": "Suspected employee theft",
+   "hash": "eb1d1937dc",
+   "audio": "audio/b024.mp3",
+   "sec": 1.9
   },
   {
    "type": "gap",
@@ -235,15 +286,21 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "check , then lock , then greet , then partner , then measure"
+   "text": "I don't confront or accuse. I pull the void and return reports, write down dates and facts, keep it confidential, and take it to the store manager and Asset Protection.",
+   "hash": "cf8a2d6b61",
+   "audio": "audio/b026.mp3",
+   "sec": 10.4
   },
   {
    "type": "bridge",
    "id": "b027",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "Chain for Numbers case (sales minus 3 percent, payroll plus 1.5)"
+   "text": "Cashier refused ID for beer, customer angry",
+   "hash": "7248a2bd7f",
+   "audio": "audio/b027.mp3",
+   "sec": 3.3
   },
   {
    "type": "gap",
@@ -259,7 +316,10 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "payroll first , then ONE · TWO · three , then measure"
+   "text": "No alcohol sale without ID. I back my cashier, calmly explain it's Georgia law, 21, and Walgreens policy, offer to ring up everything else, then praise the cashier.",
+   "hash": "ca4db9645e",
+   "audio": "audio/b029.mp3",
+   "sec": 11.4
   },
   {
    "type": "bridge",
@@ -267,24 +327,30 @@
    "chapter": "ip",
    "label": "Mock interview",
    "voice": "anchor",
-   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on."
+   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on.",
+   "hash": "c30d4a0466",
+   "audio": "audio/b030.mp3",
+   "sec": 9.9
   },
   {
    "type": "bridge",
    "id": "b031",
    "chapter": "ip",
-   "label": "Q1 · Customer",
+   "label": "Q1 · Numbers",
    "voice": "interviewer",
-   "text": "Tell me about a time you handled an upset customer.",
-   "speaker": "Interviewer"
+   "text": "Your store is 3 percent under sales plan and payroll is 1.5 points over. What do you do?",
+   "speaker": "Interviewer",
+   "hash": "91e77cdf2b",
+   "audio": "audio/b031.mp3",
+   "sec": 7.6
   },
   {
    "type": "gap",
    "id": "g032",
    "chapter": "ip",
    "sec": 35,
-   "label": "Customer",
-   "text": "Answer out loud. Land on: The Patient."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -292,24 +358,30 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: move it away from the line. Two: listen fully. Three: OWN it , apologize, fix what you can now. Four: follow through. Five: ends on THE patient. Land it with: If a prescription is late, I own it and I fix it."
+   "text": "The keys: One: payroll first , check the schedule vs traffic. Two: action one: move hours to the busy times. Three: action two: in-stocks and the weekly ad set. Four: action three: add-ons and service. Five: measure next week. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service.",
+   "hash": "cde99e53f3",
+   "audio": "audio/b033.mp3",
+   "sec": 24.6
   },
   {
    "type": "bridge",
    "id": "b034",
    "chapter": "ip",
-   "label": "Q2 · About you",
+   "label": "Q2 · Company",
    "voice": "interviewer",
-   "text": "Why should we hire you?",
-   "speaker": "Interviewer"
+   "text": "What do you know about Walgreens right now?",
+   "speaker": "Interviewer",
+   "hash": "adf0cb5867",
+   "audio": "audio/b034.mp3",
+   "sec": 3.0
   },
   {
    "type": "gap",
    "id": "g035",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -317,95 +389,26 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: I've done this job: store and district. Two: numbers: 6-plus stores, 25-plus associates, promoted, plus 27 percent. Three: I know Walgreens now and the pharmacy partnership. Four: law enforcement judgment / loss prevention. Five: goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: number-2 drugstore chain, about 8,000 stores. Two: private since Aug 2025 (Sycamore). Three: CEO Mike Motz: back to the core , pharmacy, stores, customer experience. Four: what it means for a store manager. Five: ends on this store. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service.",
+   "hash": "6102209f01",
+   "audio": "audio/b036.mp3",
+   "sec": 26.4
   },
   {
    "type": "bridge",
    "id": "b037",
    "chapter": "ip",
-   "label": "Q3 · Situational",
+   "label": "Q3 · Hard question",
    "voice": "interviewer",
-   "text": "You suspect a cashier is stealing. What do you do?",
-   "speaker": "Interviewer"
+   "text": "Your last management job was a while ago. Why should we trust you can step back in?",
+   "speaker": "Interviewer",
+   "hash": "119c858b0c",
+   "audio": "audio/b037.mp3",
+   "sec": 6.3
   },
   {
    "type": "gap",
    "id": "g038",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Situational",
-   "text": "Answer out loud. Land on: The Standard."
-  },
-  {
-   "type": "bridge",
-   "id": "b039",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: One: don't confront or accuse. Two: pull void and return reports. Three: write dates and facts. Four: keep it confidential. Five: take it to the store manager and Asset Protection. Land it with: Same standard for everyone, and that's how I'd lead here."
-  },
-  {
-   "type": "bridge",
-   "id": "b040",
-   "chapter": "ip",
-   "label": "Q4 · About you",
-   "voice": "interviewer",
-   "text": "Why Walgreens, and why this program?",
-   "speaker": "Interviewer"
-  },
-  {
-   "type": "gap",
-   "id": "g041",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Goal."
-  },
-  {
-   "type": "bridge",
-   "id": "b042",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: One: sign-post: three reasons. Two: Walgreens is investing in stores and people (back to the core). Three: right level: a direct path to my own store. Four: Carrollton is home. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
-  },
-  {
-   "type": "bridge",
-   "id": "b043",
-   "chapter": "ip",
-   "label": "Q5 · Team",
-   "voice": "interviewer",
-   "text": "Tell me about a time you built a team that stayed.",
-   "speaker": "Interviewer"
-  },
-  {
-   "type": "gap",
-   "id": "g044",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Team",
-   "text": "Answer out loud. Land on: The Standard."
-  },
-  {
-   "type": "bridge",
-   "id": "b045",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: One: result first: retention ~25 percent to 80 percent. Two: listen , asked why people left. Three: FIX , schedules, training, recognition. Four: measure , tracked it monthly. Five: Carrollton tie-back. Land it with: Same standard for everyone, and that's how I'd lead here."
-  },
-  {
-   "type": "bridge",
-   "id": "b046",
-   "chapter": "ip",
-   "label": "Q6 · Hard question",
-   "voice": "interviewer",
-   "text": "Why did you leave law enforcement?",
-   "speaker": "Interviewer"
-  },
-  {
-   "type": "gap",
-   "id": "g047",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -413,27 +416,126 @@
   },
   {
    "type": "bridge",
+   "id": "b039",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 true. Two: since then I ran my own businesses , margins and customers. Three: people, standards, numbers haven't changed; about 30 seconds. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "9317e9e616",
+   "audio": "audio/b039.mp3",
+   "sec": 15.0
+  },
+  {
+   "type": "bridge",
+   "id": "b040",
+   "chapter": "ip",
+   "label": "Q4 · Situational",
+   "voice": "interviewer",
+   "text": "Two call-outs, a truck coming, and a long pharmacy line. What do you do?",
+   "speaker": "Interviewer",
+   "hash": "7d5286ba17",
+   "audio": "audio/b040.mp3",
+   "sec": 6.1
+  },
+  {
+   "type": "gap",
+   "id": "g041",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: safe , safety first. Two: serve , customers and the pharmacy line first, open registers. Three: staff , call people in, move tasks, work the floor myself. Four: tell , update the district manager. Five: track , fix the schedule so it doesn't happen again. Land it with: …and fix the cause so it doesn't happen again.",
+   "hash": "6ef48caa10",
+   "audio": "audio/b042.mp3",
+   "sec": 24.6
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "ip",
+   "label": "Q5 · Role",
+   "voice": "interviewer",
+   "text": "What would your first 90 days look like in this program?",
+   "speaker": "Interviewer",
+   "hash": "7a50cbeef2",
+   "audio": "audio/b043.mp3",
+   "sec": 3.7
+  },
+  {
+   "type": "gap",
+   "id": "g044",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Role",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: 30 learn , training, store walks, pharmacy managers. Two: 60 RUN , shifts solo, own one number per store. Three: 90 ready , plan with the DM. Four: measure labor, shrink, service, turnover. Five: goal. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "1eeb4ab7b2",
+   "audio": "audio/b045.mp3",
+   "sec": 21.7
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "ip",
+   "label": "Q6 · Situational",
+   "voice": "interviewer",
+   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
+   "speaker": "Interviewer",
+   "hash": "3df1173e43",
+   "audio": "audio/b046.mp3",
+   "sec": 5.9
+  },
+  {
+   "type": "gap",
+   "id": "g047",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Situational",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
    "id": "b048",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short: 1 after seven years moved into running businesses. Two: discipline and judgment came with me; about 30 seconds. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (price check/honor the ad). Five: thank her, then check on the cashier. Land it with: If a prescription is late, I own it and I fix it.",
+   "hash": "d506d079f8",
+   "audio": "audio/b048.mp3",
+   "sec": 19.3
   },
   {
    "type": "bridge",
    "id": "b049",
    "chapter": "ip",
-   "label": "Q7 · Role",
+   "label": "Q7 · Hard question",
    "voice": "interviewer",
-   "text": "In this role you'll float between stores. How do you learn a new store in one shift?",
-   "speaker": "Interviewer"
+   "text": "Why did you leave law enforcement?",
+   "speaker": "Interviewer",
+   "hash": "b38fc0e0c7",
+   "audio": "audio/b049.mp3",
+   "sec": 2.7
   },
   {
    "type": "gap",
    "id": "g050",
    "chapter": "ip",
    "sec": 35,
-   "label": "Role",
+   "label": "Hard question",
    "text": "Answer out loud. Land on: The Goal."
   },
   {
@@ -442,24 +544,30 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: walk it in 15 minutes. Two: meet the lead and the pharmacy manager. Three: read sales, labor, shrink. Four: ask 'what's the one thing that would help most today?'. Five: do it and note it. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: short: 1 after seven years moved into running businesses. Two: discipline and judgment came with me; about 30 seconds. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "719dd3c1a8",
+   "audio": "audio/b051.mp3",
+   "sec": 11.7
   },
   {
    "type": "bridge",
    "id": "b052",
    "chapter": "ip",
-   "label": "Q8 · Numbers",
+   "label": "Q8 · Hard question",
    "voice": "interviewer",
-   "text": "Your store is 3 percent under sales plan and payroll is 1.5 points over. What do you do?",
-   "speaker": "Interviewer"
+   "text": "Would you travel or transfer for a store?",
+   "speaker": "Interviewer",
+   "hash": "0487dbcebd",
+   "audio": "audio/b052.mp3",
+   "sec": 3.2
   },
   {
    "type": "gap",
    "id": "g053",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -467,7 +575,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: payroll first , check the schedule vs traffic. Two: action one: move hours to the busy times. Three: action two: in-stocks and the weekly ad set. Four: action three: add-ons and service. Five: measure next week. Land it with: For this store, that means tight labor, low shrink, a smooth pharmacy and great service."
+   "text": "The keys: short: 1 yes: Carrollton, Villa Rica, Douglasville, Newnan or Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "e1cab620d9",
+   "audio": "audio/b054.mp3",
+   "sec": 13.1
   },
   {
    "type": "bridge",
@@ -475,8 +586,11 @@
    "chapter": "ip",
    "label": "Q9 · Situational",
    "voice": "interviewer",
-   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
-   "speaker": "Interviewer"
+   "text": "You suspect a cashier is stealing. What do you do?",
+   "speaker": "Interviewer",
+   "hash": "39404a12fa",
+   "audio": "audio/b055.mp3",
+   "sec": 4.7
   },
   {
    "type": "gap",
@@ -484,7 +598,7 @@
    "chapter": "ip",
    "sec": 35,
    "label": "Situational",
-   "text": "Answer out loud. Land on: The Patient."
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -492,24 +606,30 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (price check/honor the ad). Five: thank her, then check on the cashier. Land it with: If a prescription is late, I own it and I fix it."
+   "text": "The keys: One: don't confront or accuse. Two: pull void and return reports. Three: write dates and facts. Four: keep it confidential. Five: take it to the store manager and Asset Protection. Land it with: Same standard for everyone, and that's how I'd lead here.",
+   "hash": "c7fa62e0d6",
+   "audio": "audio/b057.mp3",
+   "sec": 18.6
   },
   {
    "type": "bridge",
    "id": "b058",
    "chapter": "ip",
-   "label": "Q10 · Role",
+   "label": "Q10 · Team",
    "voice": "interviewer",
-   "text": "What would your first 90 days look like in this program?",
-   "speaker": "Interviewer"
+   "text": "Tell me about a time you built a team that stayed.",
+   "speaker": "Interviewer",
+   "hash": "d91ba484a9",
+   "audio": "audio/b058.mp3",
+   "sec": 3.4
   },
   {
    "type": "gap",
    "id": "g059",
    "chapter": "ip",
    "sec": 35,
-   "label": "Role",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Team",
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -517,23 +637,29 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: 30 learn , training, store walks, pharmacy managers. Two: 60 RUN , shifts solo, own one number per store. Three: 90 ready , plan with the DM. Four: measure labor, shrink, service, turnover. Five: goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: result first: retention ~25 percent to 80 percent. Two: listen , asked why people left. Three: FIX , schedules, training, recognition. Four: measure , tracked it monthly. Five: Carrollton tie-back. Land it with: Same standard for everyone, and that's how I'd lead here.",
+   "hash": "52e99eaba8",
+   "audio": "audio/b060.mp3",
+   "sec": 21.7
   },
   {
    "type": "bridge",
    "id": "b061",
    "chapter": "ip",
-   "label": "Q11 · Hard question",
+   "label": "Q11 · About you",
    "voice": "interviewer",
-   "text": "You applied with us before and weren't selected. What's different?",
-   "speaker": "Interviewer"
+   "text": "Why should we hire you?",
+   "speaker": "Interviewer",
+   "hash": "e8659da502",
+   "audio": "audio/b061.mp3",
+   "sec": 2.2
   },
   {
    "type": "gap",
    "id": "g062",
    "chapter": "ip",
    "sec": 35,
-   "label": "Hard question",
+   "label": "About you",
    "text": "Answer out loud. Land on: The Goal."
   },
   {
@@ -542,70 +668,26 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short: 1 honest: applied at another location in October. Two: came back because serious about this path. Three: Carrollton is home. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: I've done this job: store and district. Two: numbers: 6-plus stores, 25-plus associates, promoted, plus 27 percent. Three: I know Walgreens now and the pharmacy partnership. Four: law enforcement judgment / loss prevention. Five: goal. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "9dee7a738f",
+   "audio": "audio/b063.mp3",
+   "sec": 23.2
   },
   {
    "type": "bridge",
    "id": "b064",
    "chapter": "ip",
-   "label": "Q12 · Hard question",
+   "label": "Q12 · About you",
    "voice": "interviewer",
-   "text": "Can you work nights, weekends and holidays, and get registered as a pharmacy technician?",
-   "speaker": "Interviewer"
+   "text": "Why Walgreens, and why this program?",
+   "speaker": "Interviewer",
+   "hash": "70583c3bd2",
+   "audio": "audio/b064.mp3",
+   "sec": 3.3
   },
   {
    "type": "gap",
    "id": "g065",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Hard question",
-   "text": "Answer out loud. Land on: The Patient."
-  },
-  {
-   "type": "bridge",
-   "id": "b066",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings at Domino's. Three: yes to tech registration. Four: knowing both sides of the store. Land it with: If a prescription is late, I own it and I fix it."
-  },
-  {
-   "type": "bridge",
-   "id": "b067",
-   "chapter": "ip",
-   "label": "Q13 · Situational",
-   "voice": "interviewer",
-   "text": "Two call-outs, a truck coming, and a long pharmacy line. What do you do?",
-   "speaker": "Interviewer"
-  },
-  {
-   "type": "gap",
-   "id": "g068",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Situational",
-   "text": "Answer out loud. Land on: The Fix."
-  },
-  {
-   "type": "bridge",
-   "id": "b069",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: One: safe , safety first. Two: serve , customers and the pharmacy line first, open registers. Three: staff , call people in, move tasks, work the floor myself. Four: tell , update the district manager. Five: track , fix the schedule so it doesn't happen again. Land it with: …and fix the cause so it doesn't happen again."
-  },
-  {
-   "type": "bridge",
-   "id": "b070",
-   "chapter": "ip",
-   "label": "Q14 · About you",
-   "voice": "interviewer",
-   "text": "Tell me about yourself.",
-   "speaker": "Interviewer"
-  },
-  {
-   "type": "gap",
-   "id": "g071",
    "chapter": "ip",
    "sec": 35,
    "label": "About you",
@@ -613,11 +695,76 @@
   },
   {
    "type": "bridge",
+   "id": "b066",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: sign-post: three reasons. Two: Walgreens is investing in stores and people (back to the core). Three: right level: a direct path to my own store. Four: Carrollton is home. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "fc2da25bf8",
+   "audio": "audio/b066.mp3",
+   "sec": 18.6
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "ip",
+   "label": "Q13 · About you",
+   "voice": "interviewer",
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer",
+   "hash": "59743a0d01",
+   "audio": "audio/b067.mp3",
+   "sec": 2.3
+  },
+  {
+   "type": "gap",
+   "id": "g068",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: opener: back into store leadership close to home. Two: RadioShack store and district: 6-plus stores, 25-plus associates, several promoted. Three: my own businesses: Way Out Games plus 27 percent, Hilltop Bargains procedures. Four: about 7 years Cobb County deputy: judgment, HIPAA. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "94705ab90b",
+   "audio": "audio/b069.mp3",
+   "sec": 27.5
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "ip",
+   "label": "Q14 · Hard question",
+   "voice": "interviewer",
+   "text": "Can you work nights, weekends and holidays, and get registered as a pharmacy technician?",
+   "speaker": "Interviewer",
+   "hash": "9dba62ea99",
+   "audio": "audio/b070.mp3",
+   "sec": 5.8
+  },
+  {
+   "type": "gap",
+   "id": "g071",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Patient."
+  },
+  {
+   "type": "bridge",
    "id": "b072",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: opener: back into store leadership close to home. Two: RadioShack store and district: 6-plus stores, 25-plus associates, several promoted. Three: my own businesses: Way Out Games plus 27 percent, Hilltop Bargains procedures. Four: about 7 years Cobb County deputy: judgment, HIPAA. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings at Domino's. Three: yes to tech registration. Four: knowing both sides of the store. Land it with: If a prescription is late, I own it and I fix it.",
+   "hash": "78e0885bec",
+   "audio": "audio/b072.mp3",
+   "sec": 16.1
   },
   {
    "type": "bridge",
@@ -626,7 +773,10 @@
    "label": "Q15 · Pay",
    "voice": "interviewer",
    "text": "What are your salary expectations?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "hash": "86ea4b0960",
+   "audio": "audio/b073.mp3",
+   "sec": 2.9
   },
   {
    "type": "gap",
@@ -642,7 +792,10 @@
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
-   "text": "The keys: one sentence: $60,000 based on store and district experience; then stop , no benefits talk. Word for word: Based on my store and district experience, I'm looking for $60,000."
+   "text": "The keys: one sentence: $60,000 based on store and district experience; then stop , no benefits talk. Word for word: Based on my store and district experience, I'm looking for $60,000.",
+   "hash": "03a7c515e1",
+   "audio": "audio/b075.mp3",
+   "sec": 13.8
   },
   {
    "type": "bridge",
@@ -651,7 +804,10 @@
    "label": "Q16 · Pay",
    "voice": "interviewer",
    "text": "We'd like to offer you the role at $52,000. What do you think?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "hash": "4cc38f0283",
+   "audio": "audio/b076.mp3",
+   "sec": 5.8
   },
   {
    "type": "gap",
@@ -667,7 +823,10 @@
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
-   "text": "The keys: One: thank. Two: ask for it in writing. Three: the full package. Four: 'is there room to come in closer to $60,000?'. Five: stop and listen. Word for word: Thank you , I'm excited about this. Could I see the offer in writing with the full package? Given my district management experience, is there room to come in closer to $60,000?"
+   "text": "The keys: One: thank. Two: ask for it in writing. Three: the full package. Four: 'is there room to come in closer to $60,000?'. Five: stop and listen. Word for word: Thank you , I'm excited about this. Could I see the offer in writing with the full package? Given my district management experience, is there room to come in closer to $60,000?",
+   "hash": "6e885016ec",
+   "audio": "audio/b078.mp3",
+   "sec": 23.8
   },
   {
    "type": "bridge",
@@ -676,7 +835,10 @@
    "label": "Close",
    "voice": "anchor",
    "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
-   "done_id": "ip-08"
+   "done_id": "ip-05",
+   "hash": "f86238b5f1",
+   "audio": "audio/b079.mp3",
+   "sec": 8.3
   },
   {
    "type": "bridge",
@@ -684,15 +846,21 @@
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Store-Ready, Day 8: The pharmacy partnership. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+   "text": "Store-Ready, Day 5: Labor: payroll budget, labor percent and the schedule. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy.",
+   "hash": "103fa4fb11",
+   "audio": "audio/b080.mp3",
+   "sec": 11.5
   },
   {
    "type": "bridge",
    "id": "b081",
    "chapter": "sr",
-   "label": "Day 8: the pharmacy partnership",
+   "label": "Day 5: labor",
    "voice": "anchor",
-   "text": "Welcome to Day eight: the pharmacy partnership. If there's one relationship that most decides whether a Walgreens store succeeds, it's the one between the store manager and the pharmacy manager. Today we'll cover why the pharmacy drives the store's traffic and profit, exactly where your lane begins and ends, how to build a strong partnership from week one, how the front end can support the pharmacy at peak times, why patient privacy matters so much, and several real scenarios. Let's start with the numbers."
+   "text": "Welcome to Day five: labor. This is the biggest cost a store manager controls, and it's the number district managers check every single week. Today you'll learn how a sales forecast turns into a payroll budget and then into hours. How to build a schedule that matches your customers instead of habit. How to control overtime and call-outs. How to protect the pharmacy when hours are tight. And how to explain a labor miss in one sentence. Labor is where a lot of new managers struggle, because it's a balance. Too many hours kills profit. Too few kills service and sales. By the end of today, you'll know how to find the balance.",
+   "hash": "173edf2fb4",
+   "audio": "audio/b081.mp3",
+   "sec": 35.3
   },
   {
    "type": "bridge",
@@ -700,251 +868,322 @@
    "chapter": "sr",
    "label": "Warm-up",
    "voice": "anchor",
-   "text": "Warm-up. If pharmacy is sixty five percent of a three million dollar store, that's one point nine five million. Four hundred prescriptions a day, thirty percent of those patients buy something up front at twelve dollars: one hundred twenty shoppers times twelve, one thousand four hundred forty dollars a day of front-end sales that walked in because of the pharmacy. And cutting wait time from twenty five to fifteen minutes is a ten minute improvement on twenty five, forty percent better. Keep that fourteen forty a day in mind. Over a year, it's more than half a million dollars."
+   "text": "Warm-up. Forecast is forty four thousand dollars at a twelve point five percent labor target. Payroll budget? Forty four thousand times point one two five is five thousand five hundred dollars. Average wage fifteen fifty. Hours budget? Five thousand five hundred divided by fifteen fifty is about three hundred fifty five hours. You scheduled three hundred twenty. How much room? About thirty five hours. Now, what you do with those thirty five hours is today's lesson. Put them in the wrong place and they're wasted. Put them at the evening rush and they protect sales.",
+   "hash": "6ffcaeb549",
+   "audio": "audio/b082.mp3",
+   "sec": 33.9
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sr",
-   "label": "Why the pharmacy matters",
+   "label": "From forecast to hours",
    "voice": "anchor",
-   "text": "At most big drugstore chains, the pharmacy is a large share of total sales, often well over half. And it brings people back every month for refills, which is the most loyal traffic in retail. Those patients also shop the front end while they wait. So the pharmacy isn't a department inside your store. In many ways it's the reason the store exists. And a bad pharmacy experience can cost you a whole family's business: the prescriptions, the front-end shopping, the photo orders, everything. Protecting the pharmacy experience is protecting the store."
+   "text": "Here's the chain. Payroll budget equals forecast sales times the labor percent target. Hours budget equals payroll budget divided by average wage. Many companies, likely including Walgreens, hand the store an hours budget directly from their own system. The logic is still this chain, and knowing it lets you explain why hours go up in a busy week and down in a slow one. Remember, these are sample percentages. Use the targets your district gives you. If the forecast goes up, hours go up. If you give raises and the average wage rises, the same payroll budget buys fewer hours. That's why managers watch both.",
+   "hash": "a550660466",
+   "audio": "audio/b083.mp3",
+   "sec": 36.2
   },
   {
    "type": "bridge",
    "id": "b084",
    "chapter": "sr",
-   "label": "The pharmacy business, simply",
+   "label": "Where the forecast comes from",
    "voice": "anchor",
-   "text": "Here's the pharmacy business in simple terms. Most prescriptions are paid mostly by insurance. Insurance companies and pharmacy benefit managers, often called PBMs, set what they'll pay the pharmacy, and those payments have been squeezed for years. So the margin on many prescriptions is thin. That's one reason drugstore chains have been closing stores and looking for efficiency. It also explains why front-end shopping matters so much. The pharmacy brings the trip, and the front end earns on it. When you understand this, you see why a long pharmacy line isn't just a pharmacy problem. It's a whole-store problem."
+   "text": "Where does the sales forecast come from? Usually the company's system builds it from last year's same week, adjusted for the store's recent trend, plus known events like promotions, holidays and seasons. You won't usually set it, but you should sanity check it, because you know things the system doesn't. Maybe a big employer nearby just closed, or road construction will block your entrance for two weeks, or a new competitor opened. If the forecast looks wrong, raise it with your district manager early, with your reasons. A forecast that's too high gives you hours you can't afford. One that's too low leaves you short when customers show up.",
+   "hash": "15b77cc6de",
+   "audio": "audio/b084.mp3",
+   "sec": 34.7
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sr",
-   "label": "Who's who in the pharmacy",
+   "label": "Average wage matters",
    "voice": "anchor",
-   "text": "Let's get the roles straight. The pharmacy manager is a licensed pharmacist who leads the pharmacy team. There may be other staff pharmacists, and pharmacy technicians who help fill prescriptions, handle insurance, and serve patients under the pharmacist's supervision. Technicians need their own training and, in most states, registration or certification. Every clinical and legal decision, like what gets filled, patient counseling and controlled substances, belongs to the pharmacist. Exact reporting lines differ by company, so learn how Walgreens structures it in your district. But the principle is constant: the pharmacist's license and judgment are in charge of the pharmacy."
+   "text": "Let's spend a minute on average wage, because it surprises people. Average wage is total payroll dollars divided by total hours. If your store has a lot of long-tenured people with higher pay, your average is higher, and your budget buys fewer hours. That's not bad. Experienced people are often faster and more accurate. But it means you need to place every hour carefully. The mix of full-time and part-time also matters. Part-timers give you flexibility to cover peaks. Full-timers give you stability and leadership. A good store usually needs both, and the schedule is where you balance them.",
+   "hash": "fadd02977b",
+   "audio": "audio/b085.mp3",
+   "sec": 34.0
   },
   {
    "type": "bridge",
    "id": "b086",
    "chapter": "sr",
-   "label": "Your lane",
+   "label": "Worked example: when wages rise",
    "voice": "anchor",
-   "text": "Know your lane. The pharmacist owns all clinical and legal decisions: what gets filled, counseling, controlled substances, and pharmacy compliance. You never cross into anything that requires a license. Your job is support: helping with customer flow, covering the register and front when the line backs up, fixing facilities issues, and making sure the store side doesn't create problems for them. If you have a concern about the pharmacy, raise it with the pharmacy manager first, and then through the proper channel, never by overriding them. Respecting this lane is the foundation of trust."
+   "text": "Quick example. Same five thousand five hundred dollar payroll budget. At an average wage of fifteen fifty, that's about three hundred fifty five hours. Now say raises bring the average to sixteen twenty five. Five thousand five hundred divided by sixteen twenty five is about three hundred thirty eight hours. You just lost seventeen hours a week without anything else changing. Where do you cut? Not at the evening rush, and not the coverage that helps the pharmacy. Look first at the slowest hours, tasks that can move, and any overlap between shifts. This is the kind of trade-off you'll make every week as a store manager.",
+   "hash": "969f3a7755",
+   "audio": "audio/b086.mp3",
+   "sec": 35.6
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sr",
-   "label": "What the pharmacy needs from you",
+   "label": "Schedule to traffic",
    "voice": "anchor",
-   "text": "What does the pharmacy usually need from the store manager? Front-end help at peak times, where policy allows: ringing pickups, managing the line, answering general questions. Facilities that work: phones, lights, the drive-thru window, the computers' power, the temperature. A clean, stocked waiting area with the over the counter items patients need. And no surprises from the store side, like a reset that blocks the pharmacy aisle at five PM, or a schedule change that leaves them without front support. Ask the pharmacy manager for their list. It's usually short, specific and very fixable."
+   "text": "The big skill is scheduling to traffic. Pull transactions by hour and by day. Put more people where the customers are: registers at peak, someone ready to help the pharmacy pickup line, and enough floor coverage. Put tasks like truck, resets and recovery in the slow hours. The most common mistake new managers inherit is a schedule built by habit, the same shifts every week, or built around who asked for what hours. Habit schedules are how stores end up with three people standing around at nine in the morning and one cashier drowning at five thirty.",
+   "hash": "c37c0a4698",
+   "audio": "audio/b087.mp3",
+   "sec": 31.9
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sr",
-   "label": "Building the partnership",
+   "label": "Reading a transactions-by-hour report",
    "voice": "anchor",
-   "text": "Build the partnership early. Meet the pharmacy manager in your first week, before any problem comes up. Ask two questions: what slows you down, and what do you need from the front of the store? Agree on how you'll help at peak times, like the after-work rush. Share wins and problems openly, and never let them be surprised by something you knew. Store managers and pharmacy managers who trust each other run the best stores in a district. The ones who compete or ignore each other run stores where both sides struggle."
+   "text": "Let's make scheduling to traffic concrete. Take a transactions by hour report and find the top three hours for each day of the week. For each peak hour, ask how many registers need to be open to keep the line at three or fewer. A rough rule many stores use is that one cashier can handle a certain number of transactions an hour, depending on basket size. Your company will have its own guidelines. Then compare that need to who's actually scheduled at that hour. You'll almost always find one or two hours each day where the gap is biggest. Fix those first. You don't need a perfect schedule overnight, just steadily better coverage where customers are.",
+   "hash": "15f6594051",
+   "audio": "audio/b088.mp3",
+   "sec": 36.9
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sr",
-   "label": "Your first meeting: a simple script",
+   "label": "Tasks have time standards",
    "voice": "anchor",
-   "text": "Here's a simple script for your first meeting with the pharmacy manager. Start by thanking them and asking about their team: who's on it, how long they've been there, what they're proud of. Then ask: what slows you down most? Listen fully, and write it down. Ask: what do you need from the front of the store? Then agree on one concrete thing, like a peak-time help plan for the evening rush, and set a ten minute weekly check-in. Finish by telling them how to reach you, and that you want no surprises in either direction. That meeting takes twenty minutes and can shape the whole relationship."
+   "text": "Tasks need hours too, and most companies have rough time standards for them. How many cases per hour a stocker can work off the truck. How long a planogram reset should take. How long recovery, which is straightening and facing the store, takes at close. Plan task hours the same way you plan customer hours. If the truck is two hundred cases and a stocker averages around fifty cases an hour, that's about four hours of work, plus breakdown and backstock. When you don't plan task hours, tasks spill into peak times, and people end up stocking while customers wait at the register. Planning task hours protects your rush.",
+   "hash": "83ec7440dc",
+   "audio": "audio/b089.mp3",
+   "sec": 35.6
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sr",
-   "label": "A weekly 10-minute check-in",
+   "label": "Building the schedule: step by step",
    "voice": "anchor",
-   "text": "A simple habit that keeps the partnership strong: a ten minute weekly check-in with the pharmacy manager. Same time each week, at a quiet hour. Talk about what went well and what didn't. Look ahead: holidays, flu shot season, vaccine clinics, staffing changes on either side. And end with one thing each of you will do before next week. It sounds small, but it prevents most of the friction that builds up between store and pharmacy, and it gives you both a regular place to solve problems before they grow."
+   "text": "Here's a step by step way to build a schedule. Step one: know your hours budget for the week. Step two: lock in the must-cover hours: opening and closing coverage, and enough people at each peak. Step three: place the tasks, like truck, resets and cycle counts, into slow hours. Step four: fill the shifts using people's agreed availability. Step five: check every person's weekly hours for overtime risk, and check fairness: are weekends and closes spread across the team? Then post it as early as you can. A schedule built this way protects customers, budget and people at the same time.",
+   "hash": "4e35bb5b78",
+   "audio": "audio/b090.mp3",
+   "sec": 35.7
   },
   {
    "type": "bridge",
    "id": "b091",
    "chapter": "sr",
-   "label": "Peak-time support",
+   "label": "Worked example: placing 35 hours",
    "voice": "anchor",
-   "text": "Peak-time support is where you earn the pharmacy's trust. Know the peaks: weekday evenings after work, Mondays after the weekend, and flu and vaccine season. Where policy allows, have trained front-end team members help with the pickup line. Keep the waiting area clean and stocked with the things patients need: cold and flu items, vitamins, water. And greet patients who are waiting. A five minute wait feels shorter when someone acknowledges you. Build these peaks into your schedule, the same way you built the evening register rush on Day five."
+   "text": "Let's place those thirty five spare hours from the warm-up. Your transaction report shows the four to seven PM window is the busiest of the day, and lines run long. Add a three hour cashier shift there on five weeknights: fifteen hours. Truck arrives Tuesday, and it's been taking two days to work. Add ten hours Tuesday morning so it's done before the evening rush. Saturday mid-day is your biggest peak of the week: add eight hours there. Keep two hours as a small buffer for surprises. Every hour now has a reason tied to customers or in-stock. When your district manager asks how you used your hours, you can explain each one.",
+   "hash": "e0229a1bc5",
+   "audio": "audio/b091.mp3",
+   "sec": 36.0
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sr",
-   "label": "Worked example: what pharmacy traffic is worth",
+   "label": "Overtime and call-outs",
    "voice": "anchor",
-   "text": "Let's run the calculator from today's worked example. Four hundred prescriptions a day. Thirty percent of patients also buy up front, with a twelve dollar average basket. That's fourteen hundred forty dollars a day, and over three hundred sixty days, about five hundred eighteen thousand dollars a year. Now, each extra one percent of patients who shop up front adds four more shoppers a day, times twelve, times three sixty, about seventeen thousand dollars a year. How do you raise that attachment? A short wait, a clean and full waiting area, the right products nearby, and friendly front-end staff. All execution, all in your control."
+   "text": "Overtime and call-outs are where labor budgets die. Before adding anyone to a shift, check their hours for the week. Under the federal Fair Labor Standards Act, non-exempt employees earn time and a half for hours over forty in a workweek, so a casual extra shift can cost fifty percent more. Have a call-out plan written down: who can be called, and which tasks drop first so customers and the pharmacy are protected. And follow Walgreens' approval rules for overtime. Georgia generally follows the federal overtime standard, but your company's policy is the playbook.",
+   "hash": "ed3c688ef0",
+   "audio": "audio/b092.mp3",
+   "sec": 32.4
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sr",
-   "label": "The waiting area as a store",
+   "label": "Worked example: the real cost of an extra shift",
    "voice": "anchor",
-   "text": "Think about the pharmacy waiting area as its own little store. Patients often wait five to fifteen minutes. What do they need? Cold and flu relief, pain relievers, allergy products, vitamins, water, tissues, maybe a snack. Make sure those are stocked, faced and easy to see from the waiting spot, following the planogram. Keep the area clean and bright. In flu season, seasonal health items should be front and center. A well-run waiting area makes the wait feel shorter, helps patients, and raises front-end sales. It's one of the easiest wins in the whole store."
+   "text": "Here's the overtime math. An associate who already has thirty eight hours this week picks up an eight hour shift. Two of those hours are straight time, and six are overtime. At fifteen dollars an hour, that's two times fifteen, thirty dollars, plus six times twenty two fifty, one hundred thirty five. One hundred sixty five dollars for the shift. A part-timer with room in their week would cost eight times fifteen, one hundred twenty dollars. Forty five dollars cheaper, for the same shift. Do that a few times a week, and it's thousands a year. That's why you check hours before you say yes.",
+   "hash": "133fd00bd5",
+   "audio": "audio/b093.mp3",
+   "sec": 34.4
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sr",
-   "label": "Phones and drive-thru",
+   "label": "The call-out plan",
    "voice": "anchor",
-   "text": "Two pressure points often hurt pharmacies: phones and the drive-thru. Pharmacy phones can ring constantly, pulling staff away from filling prescriptions. Where policy allows, the front end can help with general calls, like store hours or product questions, and route pharmacy calls properly. The drive-thru is another line of customers, and a slow one frustrates patients just like a long counter line. If any equipment breaks, like a phone system, drive-thru speaker or window, treat it as urgent and report it right away. Fixing facilities fast is one of the clearest ways to show the pharmacy you're on their side."
+   "text": "Let's build a call-out plan, because call-outs will happen. First, clear rules: how team members call out and how much notice they give, following company policy. Second, an on-call list for each shift, people who've said they're willing to pick up hours, preferably part-timers with room in their week. Third, a drop order: if you're short, what stops first? Usually tasks like resets and recovery drop before register coverage and pharmacy support. Customers come last in the drop order. Fourth, cross training, so more people can cover more roles. A store where only one person can close is one call-out away from a crisis.",
+   "hash": "7219f361b8",
+   "audio": "audio/b094.mp3",
+   "sec": 37.2
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sr",
-   "label": "Restricted OTC items",
+   "label": "Protect the pharmacy",
    "voice": "anchor",
-   "text": "Some over the counter products have legal limits on how much someone can buy, and some must be kept behind the counter or tracked when sold. A common example is certain cold and allergy medicines with pseudoephedrine. The rules come from federal and state law and company policy, and the pharmacy team usually handles these sales. As store manager, make sure front-end staff know which items they can't ring or must send to the pharmacy, and what to say politely when a customer asks. Get the details from your pharmacy manager and company training, because these rules are specific and important."
+   "text": "One Walgreens-specific point. Pharmacy staffing is usually planned separately, but the front end affects the pharmacy every day, ringing pickups at the front register when allowed, handling the phones or helping with the line during the rush. When you trim hours, don't cut the coverage that keeps the pharmacy moving. A slow pharmacy hurts customer scores and the very trip that brings people in. Ask your pharmacy manager which hours are hardest for them, and protect front-end support in those hours first.",
+   "hash": "912e95b250",
+   "audio": "audio/b095.mp3",
+   "sec": 27.9
   },
   {
    "type": "bridge",
    "id": "b096",
    "chapter": "sr",
-   "label": "Train the front on pharmacy basics",
+   "label": "Flex during the week",
    "voice": "anchor",
-   "text": "Your front-end team needs some pharmacy basics, taught with the pharmacy manager's input. Where and how pickups can be rung at the front, if policy allows. What never to say out loud, like medication names or anything about a patient's health. How to direct pharmacy questions to the pharmacy team, instead of guessing. And how to help manage the line politely during rushes. A short huddle on these, maybe ten minutes, with the pharmacy manager there to answer questions, prevents a lot of mistakes and shows both teams you're working together."
+   "text": "A schedule isn't fixed once it's posted. Watch sales against forecast every day. If a day is running well under forecast, maybe a storm kept people home, you can release flex hours, letting someone go home early if they want to, following company rules. If a day is running well over, you can add from your on-call list. These small adjustments keep labor percent close to target. But be careful and fair. Constantly cutting people's hours at the last minute hurts morale and turnover. Use flex sparingly, explain why, and rotate who gets the early release or the extra hours.",
+   "hash": "eafe54c4bc",
+   "audio": "audio/b096.mp3",
+   "sec": 32.2
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sr",
-   "label": "Privacy: the law and the trust",
+   "label": "Fair schedules keep people",
    "voice": "anchor",
-   "text": "One more thing that protects you and the company: patient privacy. Health information is protected by federal law, known as HIPAA. Never discuss someone's prescriptions where others can hear. Train front-end team members on what not to say, like reading a medication name out loud at a register, or chatting about a customer's prescriptions. Be careful with paperwork and screens. And when you're not sure, ask the pharmacist. A privacy mistake can be serious for the patient and for the company. Customers trust a pharmacy with very personal information, and that trust is part of what brings them back."
+   "text": "Remember from your people lessons coming up: scheduling is a people tool. Post schedules as early as possible and keep them stable. People have kids, second jobs and school. Spread weekends and closing shifts fairly, and keep track so nobody always gets the worst shifts. Respect the availability you agreed to at hiring. Some cities and states have predictive scheduling laws that require advance notice, so follow company policy. A stable, fair schedule is one of the cheapest retention tools you have. Turnover costs far more than a few hours of careful scheduling.",
+   "hash": "7a9f57a6d7",
+   "audio": "audio/b097.mp3",
+   "sec": 33.3
   },
   {
    "type": "bridge",
    "id": "b098",
    "chapter": "sr",
-   "label": "Vaccines and health services",
+   "label": "Breaks and meal periods",
    "voice": "anchor",
-   "text": "Drugstores also offer health services like flu shots and other vaccines, handled by the pharmacy team under their rules. These create seasonal surges: in the fall, flu shot demand can add a lot of work. The front end can support with flow, signage, directing patients, and stocking related items. Plan these surges together in your weekly check-in. If the pharmacy expects a big vaccine weekend, schedule extra front-end support and make sure the waiting area is ready. Patients who have a smooth experience getting a vaccine tend to come back for everything else."
+   "text": "Breaks and meal periods are part of a schedule too. Rules come from federal law, state law and company policy, and they vary, so follow the company playbook exactly. Schedule breaks on purpose, instead of leaving them to chance, so they don't all land at the five PM rush. Never pressure people to skip breaks to save hours. That's a legal risk and a fast way to burn people out. A practical tip: plan who covers the register when each person goes on break, especially around peaks. Breaks are a small detail that shows your team you respect them, and that you run the store with care.",
+   "hash": "343ce2011d",
+   "audio": "audio/b098.mp3",
+   "sec": 34.0
   },
   {
    "type": "bridge",
    "id": "b099",
    "chapter": "sr",
-   "label": "Pharmacy hours and closures",
+   "label": "Reading the labor report",
    "voice": "anchor",
-   "text": "Pharmacy hours often differ from store hours. Some pharmacies close for a lunch break, close earlier than the store, or have reduced hours when staffing is short. When the pharmacy is closed and the store is open, front-end staff will get questions, and sometimes upset patients. Make sure the hours are clearly posted, that every front-end team member knows them, and that they know what to tell patients. If the pharmacy has to close unexpectedly, coordinate with the pharmacy manager on signage and messaging, and follow company procedures. A confused, uninformed front team makes a closure feel much worse for patients."
+   "text": "When you read a labor report, look at four things. Hours scheduled, hours actually worked, and hours budgeted. Labor percent and sales per labor hour. Overtime hours. And the breakdown by day. If worked hours are well above scheduled, people are clocking in early or staying late, which is a habit to address. If overtime is concentrated in a few people, that's a call-out or cross training problem. If one day is way over, find out what happened that day. The report tells you where the hours went. Your job is to know why.",
+   "hash": "bad722075a",
+   "audio": "audio/b099.mp3",
+   "sec": 31.1
   },
   {
    "type": "bridge",
    "id": "b100",
    "chapter": "sr",
-   "label": "Scenario: 12 people in line at 5:30",
+   "label": "Your weekly labor routine",
    "voice": "anchor",
-   "text": "Scenario. The pickup line has twelve people at five thirty PM and patients are getting angry. The pharmacist is buried. What do you do? Stay in your lane, and help. Send a trained front-end team member to help with pickup per policy, or open another register for front purchases, so non-pharmacy customers aren't in that line. Greet the line, acknowledge the wait, and keep it calm. Don't promise times you can't control. Afterward, sit down with the pharmacy manager in your weekly check-in to plan staffing for that peak, so it doesn't happen every day."
+   "text": "Here's a simple weekly labor routine. Monday, review last week: hours worked against budget, labor percent, sales per labor hour, overtime, and the one sentence explanation for any variance. Mid-week, check the sales run rate, and decide whether to flex hours for the weekend. Thursday or Friday, build and post next week's schedule, as early as company policy allows. And every day, keep clock-in and clock-out discipline: people clocking in early or staying late without approval quietly adds hours. When this routine runs every week, labor rarely surprises you, and your district manager notices.",
+   "hash": "aa484e86c0",
+   "audio": "audio/b100.mp3",
+   "sec": 36.5
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sr",
-   "label": "Scenario: front sends pharmacy items to pharmacy",
+   "label": "Coaching shift leads on labor",
    "voice": "anchor",
-   "text": "Another scenario. The pharmacy team complains that front cashiers keep sending customers with simple front-end items to the pharmacy register, making the pharmacy line longer. What do you do? Thank them for raising it. Check what's happening: maybe the front register is understaffed at that hour, or cashiers aren't sure what can be rung up front. Fix the process together: clear rules on what goes where, per company policy, and enough front coverage at those hours. Then praise the cashiers who follow it. This is a classic small friction that, left alone, poisons the relationship. Fixed quickly, it builds trust."
+   "text": "You won't be in the store every hour, so coach your shift leads on labor. Share the daily hours plan with them: who's scheduled, what the forecast is, and what the priorities are. Teach them the rules for flexing: if it's slow, who can go home early, and if it's slammed, who they can call. Tell them what overtime approvals require. And praise good judgment, like a shift lead who noticed it was dead after a storm and released a flex shift, or who called in help when a bus tour showed up. Shift leads who understand labor make you a much stronger manager, because the store runs well even when you're off.",
+   "hash": "e66eab4976",
+   "audio": "audio/b101.mp3",
+   "sec": 33.4
   },
   {
    "type": "bridge",
    "id": "b102",
    "chapter": "sr",
-   "label": "Scenario: a patient complains to you",
+   "label": "Explain a variance",
    "voice": "anchor",
-   "text": "Scenario. A patient comes to you, the store manager, angry about a prescription issue: their insurance rejected it, or it isn't ready. What do you do? Use last from your customer lesson, which is coming up on Day eleven: listen, apologize for the frustration, then bring in the pharmacy team, because only they can solve prescription problems. Never guess about medications, insurance or timing, and never promise anything on the pharmacy's behalf. Your role is to calm the situation, show the patient someone cares, and connect them to the right person. Then let the pharmacy manager know, privately, what happened."
+   "text": "When labor is off, explain it in one sentence with the cause, the dollars and the fix. For example: we ran twenty two hours over, about three hundred forty dollars, because of two call-outs Saturday covered with overtime. I've added two on-call names and moved the truck to Tuesday morning to absorb it next week. And bring it up before your district manager asks. That builds trust faster than perfect numbers. District managers know labor will sometimes miss. What they're watching is whether you understand why, and whether you fix it.",
+   "hash": "2c0bd66f78",
+   "audio": "audio/b102.mp3",
+   "sec": 29.9
   },
   {
    "type": "bridge",
    "id": "b103",
    "chapter": "sr",
-   "label": "When you disagree with the pharmacy",
+   "label": "Two views: labor % and SPLH",
    "voice": "anchor",
-   "text": "You'll sometimes disagree with the pharmacy manager. Maybe about hours, staffing, how the waiting area is set up, or how the team treats front-end staff. Raise it privately, with facts, not complaints: on Tuesdays the pickup line averaged fifteen people at five thirty, and front sales dropped. Look for shared goals, like shorter waits, that both of you want. If you truly can't resolve something important, escalate through the proper channels, per company structure, calmly and factually. Never undermine the pharmacy manager in front of their team or customers. Partners can disagree and still respect each other."
+   "text": "Use two views of labor together. Labor percent is the dollars view: payroll divided by sales. Sales per labor hour is the hours view: sales divided by hours worked. They usually move together, but not always. If you gave raises, labor percent rises even if your hours were perfectly placed, and sales per labor hour stays the same. If sales dropped because of a storm, both get worse, but the cause isn't your schedule. Using both lets you tell the true story. For example: labor percent is up thirty basis points, but sales per labor hour held steady, so it's the wage increase from last month, not extra hours. That's a precise, credible explanation.",
+   "hash": "fc1e66aa8c",
+   "audio": "audio/b103.mp3",
+   "sec": 39.7
   },
   {
    "type": "bridge",
    "id": "b104",
    "chapter": "sr",
-   "label": "When the pharmacist changes",
+   "label": "Scenario: under budget but failing",
    "voice": "anchor",
-   "text": "Pharmacy managers transfer and float too. If a new pharmacy manager arrives in your store, treat it like their own first ninety days, and help them succeed. Meet them early and ask the same two questions: what slows you down, and what do you need from the front? Share what's working with the current setup and why. Introduce them to your shift leads. And be patient while they learn the store. Helping a new pharmacist get started well is one of the best investments you can make, because the partnership will shape your store for a long time."
+   "text": "Scenario. Your labor is eleven percent against a twelve percent target. Great, right? But lines are long at five PM, the truck takes three days to work, and customer scores are falling. This is the trap of chasing the lowest labor number. You saved hours but you're losing customers and in-stock, which will hurt sales, which will push labor percent back up anyway. The right move is to put hours back where they protect sales: the evening rush and truck day. Then tell your district manager: I was under budget, but service and in-stock suffered, so I'm reinvesting hours at the rush and on the truck, and I'll track transactions and in-stock to prove it pays.",
+   "hash": "4ab65dd433",
+   "audio": "audio/b104.mp3",
+   "sec": 38.0
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "sr",
-   "label": "Measuring the partnership",
+   "label": "Scenario: way over budget",
    "voice": "anchor",
-   "text": "How do you know the partnership is working? Watch a few signals. Pickup wait at the evening peak. Customer survey comments that mention the pharmacy, positive or negative. Front-end sales from pharmacy patients, if your reports show it. And how often the same issues come up in your weekly check-ins. If the same complaint shows up three weeks in a row, the fix isn't working. When these signals improve, tell the pharmacy team and thank them specifically. When they slip, bring it to your check-in with facts and a proposed fix, not blame."
+   "text": "Opposite scenario. Labor is thirteen point eight against a twelve percent target. Morning has four people and very few customers. Overtime is thirty hours. What do you fix first? Overtime, because it's the most expensive hour, and it usually points to a scheduling or call-out problem you can fix this week. Then reshape the morning: move tasks into it, and shift some hours to the busier afternoon or cut them. Don't swing too far and leave the rush short. Fix the structure, not just the total. Then explain it in one sentence with the dollars and your plan.",
+   "hash": "10415af531",
+   "audio": "audio/b105.mp3",
+   "sec": 32.9
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "sr",
-   "label": "Shared goals",
+   "label": "Scenario: holiday week",
    "voice": "anchor",
-   "text": "The strongest partnerships are built on shared goals. Examples: pickup wait under a certain time at the evening peak. Customer scores rising. More patients shopping up front. A clean, safe, compliant store that passes every audit. These are goals both of you benefit from. Agree on one or two in your first month, track them together in your weekly check-in, and celebrate when you hit them. You'll practice this exact idea in your One Minute Manager class on night eleven, with the pharmacy manager as a partner you don't supervise."
+   "text": "One more scenario, and it's timely, because you'll see the holidays soon. The week before Christmas, the forecast is up twenty five percent, so your hours budget rises too. Where do those hours go? Registers at every peak, because that's when lines explode. Support for the pharmacy, which is often slammed before holidays. Recovery at night, because a holiday store gets messy fast. Plan time off requests early and fairly, and expect more call-outs during cold and flu season, so build a deeper on-call list. A holiday week run well wins customers for the whole year. A holiday week run badly is remembered too.",
+   "hash": "a205d040b6",
+   "audio": "audio/b106.mp3",
+   "sec": 36.5
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "sr",
-   "label": "While you're floating",
+   "label": "Interview tie-in",
    "voice": "anchor",
-   "text": "While you're floating, watch the store and pharmacy relationship in every store. In some, they'll work like a team. In others, there'll be tension. Note what the great pairs do differently. If it's appropriate, ask pharmacists: what does a great store manager do for you? You'll get honest, practical answers. And you'll start building pharmacy allies across the district, which helps later when you need advice or when a pharmacist transfers into your store."
+   "text": "If your interview asks how you'd manage labor, here's the shape of a strong answer. I'd start from the hours budget, which comes from the sales forecast and the labor target. I'd schedule to traffic using transactions by hour, putting people at the registers and supporting the pharmacy at peak times, and moving tasks into the slow hours. I'd check weekly hours before adding shifts to control overtime, and keep an on-call list for call-outs. And when labor misses, I'd explain the cause, the dollars and the fix before my district manager has to ask. That answer shows you understand both the math and the people.",
+   "hash": "4b24971d22",
+   "audio": "audio/b107.mp3",
+   "sec": 33.8
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "sr",
-   "label": "Emergencies and the pharmacy",
+   "label": "While you're floating",
    "voice": "anchor",
-   "text": "Emergencies affect the pharmacy differently than the front end. A power outage can threaten temperature-sensitive medications. A computer system outage can stop prescriptions from being filled. Severe weather can close the store. In each case, follow the company's emergency procedures, and coordinate closely with the pharmacist, who has their own rules for medications and patient care. Your role is supporting: facilities, communication with the district, managing the front, and helping patients get clear information. Talk through your store's emergency plan with the pharmacy manager in an early check-in, before you ever need it."
+   "text": "While you're floating, ask each store manager if you can look at their schedule and their transactions by hour. Compare the two. You'll quickly see which stores schedule to traffic and which schedule by habit. Note the managers who do it well and ask them how they built it. How do they handle call-outs? How do they keep weekends fair? How do they plan the truck? Then steal the good ideas. By the time you build your own first schedule, you'll have seen several real examples from your own district, which is far better than learning from scratch.",
+   "hash": "362a72d0f1",
+   "audio": "audio/b108.mp3",
+   "sec": 28.6
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "sr",
-   "label": "Interview tie-in",
+   "label": "Recap",
    "voice": "anchor",
-   "text": "If your interview asks how you'd work with the pharmacy, here's a strong answer shape. I'd respect the pharmacist's lane completely: clinical and legal decisions are theirs. In my first week, I'd meet the pharmacy manager and ask what slows them down and what they need from the front. I'd plan front-end support for peak times, keep the waiting area clean and stocked, and protect patient privacy. And I'd set up a short weekly check-in so we solve problems together. That answer shows you understand that the pharmacy is the heart of the store."
+   "text": "Recap. Forecast leads to payroll dollars, which leads to hours, and average wage changes how many hours your budget buys. Build the schedule in five steps: budget, must-cover, tasks, availability, then overtime and fairness checks. Schedule to traffic, not habit. Check weekly hours before adding shifts, because overtime costs time and a half. Have a written call-out plan. Protect the coverage that keeps the pharmacy moving. And explain any variance before you're asked. Now do the worked examples and the quiz. Tomorrow, Day six: inventory. The truck, out-of-stocks, counts, planograms and turns.",
+   "hash": "3a0f80171a",
+   "audio": "audio/b109.mp3",
+   "sec": 38.0
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "sr",
-   "label": "Your partnership checklist",
-   "voice": "anchor",
-   "text": "Let's turn today into a first-month checklist. Week one: meet the pharmacy manager, ask the two questions, and write down their answers. Week two: build their peak-time needs into your schedule, and train the front team on pharmacy basics with the pharmacy manager's help. Week three: fix the waiting area, make sure it's stocked and clean, and get any broken facilities reported and repaired. Week four: agree on one shared goal, like pickup wait at the evening peak, and make sure the weekly check-in is a habit. By day thirty, the pharmacy team should feel that the new store manager made their lives easier. That feeling is worth more than almost any other early win."
-  },
-  {
-   "type": "bridge",
-   "id": "b111",
-   "chapter": "sr",
-   "label": "Recap",
-   "voice": "anchor",
-   "text": "Recap. The pharmacy drives traffic and loyalty, and patients who shop up front are a big part of profit. The pharmacist owns clinical and legal decisions, and you support. Meet the pharmacy manager in week one, ask what they need, and set a weekly check-in. Help at the peaks, keep the waiting area clean and stocked, and fix facilities fast. Protect patient privacy every time. And build shared goals. Now do the worked examples and the quiz. Tomorrow, Day nine: people, part one. Hiring, onboarding, scheduling and turnover."
-  },
-  {
-   "type": "bridge",
-   "id": "b112",
-   "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario. The pickup line has 12 people at 5:30 PM and patients are getting angry. The pharmacist is buried. What do you do?"
+   "text": "Today's scenario. Saturday 9 AM: two call-outs, the truck is due at noon, and the pharmacy is slammed. You have one cashier, one shift lead and yourself. What do you do?",
+   "hash": "5adda4b893",
+   "audio": "audio/b110.mp3",
+   "sec": 11.4
   },
   {
    "type": "gap",
-   "id": "g113",
+   "id": "g111",
    "chapter": "sr",
    "sec": 45,
    "label": "scenario",
@@ -952,23 +1191,29 @@
   },
   {
    "type": "bridge",
-   "id": "b114",
+   "id": "b112",
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Stay in your lane and help. Send a trained front-end team member to help with pickup per policy, or open another register for front purchases. Greet the line, acknowledge the wait, and keep it calm. Afterwards, sit down with the pharmacy manager to plan staffing for that peak."
+   "text": "Here's a strong answer. Protect customers and the pharmacy first: cashier on register, you or the shift lead backing up the front and pickup line. Call your on-call list, checking weekly hours to avoid overtime where possible. Push the truck work to the slow afternoon window or Sunday morning. Tell the team the plan in one sentence, document the call-outs per policy, and note the labor impact for Monday.",
+   "hash": "2b2d942fad",
+   "audio": "audio/b112.mp3",
+   "sec": 23.8
   },
   {
    "type": "bridge",
-   "id": "b115",
+   "id": "b113",
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Explain the store manager's role with the pharmacy, like you're teaching a 10-year-old."
+   "text": "Explain how you'd build next week's schedule, like you're teaching a 10-year-old.",
+   "hash": "339cf19a7c",
+   "audio": "audio/b113.mp3",
+   "sec": 4.1
   },
   {
    "type": "gap",
-   "id": "g116",
+   "id": "g114",
    "chapter": "sr",
    "sec": 40,
    "label": "say it back",
@@ -976,227 +1221,306 @@
   },
   {
    "type": "bridge",
-   "id": "b117",
+   "id": "b115",
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "The pharmacy is the heart of the store because people come back every month. The pharmacist makes the medicine decisions, not me. My job is to help them: send help when the line is long, keep the waiting area nice, keep patients' information private, and be a good partner."
+   "text": "First I see how much we expect to sell, which tells me how many hours I can use. Then I look at when customers come in, and I put more people at the busy times and do chores at the slow times. I check nobody goes over 40 hours, and I make sure the pharmacy has help when it's busy.",
+   "hash": "cfa92c2209",
+   "audio": "audio/b115.mp3",
+   "sec": 15.6
   },
   {
    "type": "bridge",
-   "id": "b118",
+   "id": "b116",
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
+   "hash": "34f8f0fe86",
+   "audio": "audio/b116.mp3",
+   "sec": 10.5
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "Forecast $50,000, labor target 12%. Payroll budget?",
+   "o": [
+    "$5,000",
+    "$6,000",
+    "$6,500",
+    "$600"
+   ],
+   "a": 1,
+   "why": "50,000 × 0.12.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Forecast $50,000, labor target 12 percent. Payroll budget? A: $5,000. B: $6,000. C: $6,500. D: $600.",
+    "audio_right": "That's right. 50,000 times 0.12.",
+    "audio_wrong": "The answer is B, $6,000. 50,000 times 0.12."
+   },
+   "tts_hash": {
+    "audio_q": "52c38d4982",
+    "audio_right": "d62fcaf9b0",
+    "audio_wrong": "12e6d6c59e"
+   },
+   "audio_q": "audio/q117_audio_q.mp3",
+   "audio_right": "audio/q117_audio_right.mp3",
+   "audio_wrong": "audio/q117_audio_wrong.mp3"
+  },
+  {
+   "type": "quiz",
+   "id": "q118",
+   "chapter": "sr",
+   "label": "Store-Ready Q2",
+   "q": "$6,000 payroll budget, $15 average wage. Hours?",
+   "o": [
+    "300",
+    "400",
+    "450",
+    "90"
+   ],
+   "a": 1,
+   "why": "6,000 ÷ 15.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. $6,000 payroll budget, $15 average wage. Hours? A: 300. B: 400. C: 450. D: 90.",
+    "audio_right": "That's right. 6,000 divided by 15.",
+    "audio_wrong": "The answer is B, 400. 6,000 divided by 15."
+   },
+   "tts_hash": {
+    "audio_q": "20e23aed3a",
+    "audio_right": "b883b96bc5",
+    "audio_wrong": "a07e3a64e0"
+   },
+   "audio_q": "audio/q118_audio_q.mp3",
+   "audio_right": "audio/q118_audio_right.mp3",
+   "audio_wrong": "audio/q118_audio_wrong.mp3"
   },
   {
    "type": "quiz",
    "id": "q119",
    "chapter": "sr",
-   "label": "Store-Ready Q1",
-   "q": "Who makes clinical decisions in the pharmacy?",
+   "label": "Store-Ready Q3",
+   "q": "Under federal law, non-exempt overtime is paid at…",
    "o": [
-    "Store manager",
-    "Pharmacist",
-    "District manager",
-    "Shift lead"
+    "1.25×",
+    "1.5×",
+    "2×",
+    "No premium"
    ],
    "a": 1,
-   "why": "Licensed decisions stay with the pharmacist.",
+   "why": "FLSA: time and a half over 40 hours/week.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Who makes clinical decisions in the pharmacy? A: Store manager. B: Pharmacist. C: District manager. D: Shift lead.",
-    "audio_right": "That's right. Licensed decisions stay with the pharmacist.",
-    "audio_wrong": "The answer is B, Pharmacist. Licensed decisions stay with the pharmacist."
-   }
+    "audio_q": "Question 3. Under federal law, non-exempt overtime is paid at… A: 1.25 times. B: 1.5 times. C: 2 times. D: No premium.",
+    "audio_right": "That's right. flsa: time and a half over 40 hours/week.",
+    "audio_wrong": "The answer is B, 1.5 times . flsa: time and a half over 40 hours/week."
+   },
+   "tts_hash": {
+    "audio_q": "e99f49caf8",
+    "audio_right": "0509ccdbcb",
+    "audio_wrong": "004447a273"
+   },
+   "audio_q": "audio/q119_audio_q.mp3",
+   "audio_right": "audio/q119_audio_right.mp3",
+   "audio_wrong": "audio/q119_audio_wrong.mp3"
   },
   {
    "type": "quiz",
    "id": "q120",
    "chapter": "sr",
-   "label": "Store-Ready Q2",
-   "q": "Why is pharmacy traffic so valuable?",
+   "label": "Store-Ready Q4",
+   "q": "Best basis for a schedule?",
    "o": [
-    "It's quiet",
-    "Patients return monthly and shop the front",
-    "It's cheap",
-    "It's seasonal"
+    "Last month's schedule",
+    "Who asked for hours",
+    "Transactions by hour and day",
+    "Seniority"
    ],
-   "a": 1,
-   "why": "Loyal, repeat traffic.",
+   "a": 2,
+   "why": "Schedule to traffic.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. Why is pharmacy traffic so valuable? A: It's quiet. B: Patients return monthly and shop the front. C: It's cheap. D: It's seasonal.",
-    "audio_right": "That's right. Loyal, repeat traffic.",
-    "audio_wrong": "The answer is B, Patients return monthly and shop the front. Loyal, repeat traffic."
-   }
+    "audio_q": "Question 4. Best basis for a schedule? A: Last month's schedule. B: Who asked for hours. C: Transactions by hour and day. D: Seniority.",
+    "audio_right": "That's right. Schedule to traffic.",
+    "audio_wrong": "The answer is C, Transactions by hour and day. Schedule to traffic."
+   },
+   "tts_hash": {
+    "audio_q": "1e7a3877fa",
+    "audio_right": "9462c64279",
+    "audio_wrong": "cf759a9b58"
+   },
+   "audio_q": "audio/q120_audio_q.mp3",
+   "audio_right": "audio/q120_audio_right.mp3",
+   "audio_wrong": "audio/q120_audio_wrong.mp3"
   },
   {
    "type": "quiz",
    "id": "q121",
    "chapter": "sr",
-   "label": "Store-Ready Q3",
-   "q": "First week priority with the RxM?",
-   "o": [
-    "Audit them",
-    "Meet and ask what they need",
-    "Avoid them",
-    "Change their schedule"
-   ],
-   "a": 1,
-   "why": "Build the partnership before problems.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 3. First week priority with the RxM? A: Audit them. B: Meet and ask what they need. C: Avoid them. D: Change their schedule.",
-    "audio_right": "That's right. Build the partnership before problems.",
-    "audio_wrong": "The answer is B, Meet and ask what they need. Build the partnership before problems."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q122",
-   "chapter": "sr",
-   "label": "Store-Ready Q4",
-   "q": "HIPAA protects…",
-   "o": [
-    "Prices",
-    "Patient health information",
-    "Store layouts",
-    "Payroll"
-   ],
-   "a": 1,
-   "why": "Federal privacy law.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. HIPAA protects… A: Prices. B: Patient health information. C: Store layouts. D: Payroll.",
-    "audio_right": "That's right. Federal privacy law.",
-    "audio_wrong": "The answer is B, Patient health information. Federal privacy law."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q123",
-   "chapter": "sr",
    "label": "Store-Ready Q5",
-   "q": "400 scripts, 25% buy up front, $10 basket: daily front sales?",
+   "q": "When trimming hours, protect…",
    "o": [
-    "$100",
-    "$1,000",
-    "$4,000",
-    "$250"
+    "Truck hours",
+    "Pharmacy support and peak registers",
+    "Office time",
+    "Resets"
    ],
    "a": 1,
-   "why": "400 × 0.25 × 10.",
+   "why": "Customers and the pharmacy trip first.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. 400 scripts, 25 percent buy up front, $10 basket: daily front sales? A: $100. B: $1,000. C: $4,000. D: $250.",
-    "audio_right": "That's right. 400 times 0.25 times 10.",
-    "audio_wrong": "The answer is B, $1,000. 400 times 0.25 times 10."
+    "audio_q": "Question 5. When trimming hours, protect… A: Truck hours. B: Pharmacy support and peak registers. C: Office time. D: Resets.",
+    "audio_right": "That's right. Customers and the pharmacy trip first.",
+    "audio_wrong": "The answer is B, Pharmacy support and peak registers. Customers and the pharmacy trip first."
    },
-   "done_id": "sr-08"
+   "done_id": "sr-05",
+   "tts_hash": {
+    "audio_q": "e27512e8e3",
+    "audio_right": "d0ed676b7b",
+    "audio_wrong": "4c5ff9e51d"
+   },
+   "audio_q": "audio/q121_audio_q.mp3",
+   "audio_right": "audio/q121_audio_right.mp3",
+   "audio_wrong": "audio/q121_audio_wrong.mp3"
   },
   {
    "type": "bridge",
-   "id": "b124",
+   "id": "b122",
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The First 90 Days, Day 8: Ch5: Making the plan with your boss. Today's reading: Chapter 5, second half: from the five conversations through the 90-day plan and the end of the chapter. Listen to it now in Audible. The button opens your copy; come back and press Continue when you finish."
+   "text": "The First 90 Days, Day 5: stars at Walgreens: reading your store's situation. Today's reading: Chapter 3, second half: from where it discusses mixed situations and leading in each one, to the end of the chapter. Listen to it now in Audible. The button opens your copy; come back and press Continue when you finish.",
+   "hash": "33044fff28",
+   "audio": "audio/b122.mp3",
+   "sec": 19.6
   },
   {
    "type": "ext",
-   "id": "x125",
+   "id": "x123",
    "chapter": "f90",
    "label": "Listen in Audible",
-   "text": "The First 90 Days in Audible: Chapter 5, second half: from the five conversations through the 90-day plan and the end of the chapter.",
+   "text": "The First 90 Days in Audible: Chapter 3, second half: from where it discusses mixed situations and leading in each one, to the end of the chapter.",
    "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
    "button": "Open in Audible",
    "sec": 900
   },
   {
    "type": "bridge",
+   "id": "b124",
+   "chapter": "f90",
+   "label": "Most stores are a mix",
+   "voice": "anchor",
+   "text": "Tonight, finish chapter three. Read from where it discusses mixed situations and leading in each one, to the end of the chapter. The second half makes a practical point: real situations are usually mixed. A store can be sustaining success at the front end, a turnaround on shrink, and a realignment on team morale, all at once. So instead of one label for the whole store, you diagnose each area, then apply the right approach to each. Tonight we'll practice on three sample stores, the way you'd do it in your first week.",
+   "hash": "3ef3cc9c7f",
+   "audio": "audio/b124.mp3",
+   "sec": 29.5
+  },
+  {
+   "type": "bridge",
+   "id": "b125",
+   "chapter": "f90",
+   "label": "How to diagnose by area",
+   "voice": "anchor",
+   "text": "Here's a simple way to diagnose a store by area. Take five areas. Sales and traffic. In-stock and the truck. Shrink. People and morale. And the pharmacy partnership. For each one, ask two questions. Is it working or not? And do people know? If it's clearly broken and everyone knows, that's a turnaround. If it's slipping but people don't see it, that's a realignment. If it's working well, that's sustaining success, and your job is to protect it. If it's brand new, like a new program launching, that's a start-up. Five areas, two questions each. It takes about ten minutes once you know the store's numbers.",
+   "hash": "e1b342f623",
+   "audio": "audio/b125.mp3",
+   "sec": 37.4
+  },
+  {
+   "type": "bridge",
    "id": "b126",
    "chapter": "f90",
-   "label": "From conversations to a plan",
+   "label": "Practice: Store A",
    "voice": "anchor",
-   "text": "Tonight, finish chapter five: from the five conversations through the ninety day plan and the end of the chapter. The second half turns the conversations into a plan. In my own words: first agree on the diagnosis, what kind of situation this is. Then agree on priorities and how you'll measure them. Write it down and share it so there's no confusion later. And revisit it at thirty and sixty days, because things change. A plan both of you agreed to is your protection: when you deliver it, there's no doubt you succeeded."
+   "text": "Practice. Store A: sales up four percent, customer scores strong, but shrink is three point one percent and rising, and two shift leads quit this month. Pause and diagnose each area. Here's my read. Sales and service are sustaining success, so protect them. Don't change what's driving them. Shrink is a turnaround: it's bad and getting worse, so act fast and visibly, with deterrence, exception reports and cycle counts. The team is a realignment. People may not see why the leads are leaving, so you listen, gather evidence, and fix the cause before it spreads. Three areas, three different approaches, in one store.",
+   "hash": "1180c8ec7a",
+   "audio": "audio/b126.mp3",
+   "sec": 39.2
   },
   {
    "type": "bridge",
    "id": "b127",
    "chapter": "f90",
-   "label": "Why a written plan matters",
+   "label": "Practice: Store B",
    "voice": "anchor",
-   "text": "Why write it down? Because memories differ. Three weeks from now, you and your boss may remember the conversation very differently. A short written plan prevents that. It also shows you're organized, which builds confidence. It lets your boss defend you to their own boss: here's what we agreed, and here's the progress. And it makes every check-in easy, because you just walk through the plan. It doesn't need to be fancy. A one-page document or a short email works. What matters is that you both saw it and agreed."
+   "text": "Store B: sales down six percent, in-stock at eighty eight percent, a long-tenured team with almost no turnover, and the manager left suddenly. Diagnosis: sales and in-stock are a turnaround. The shelves are empty and customers notice. The team is an asset in sustaining success, so you lean on their knowledge rather than replace them. They know the store, the customers and the history. Your first move: get the replenishment process working, with the team's help, and show them quick results. A stable team plus a clear, fast fix is a great combination. Don't waste it by making big people changes early.",
+   "hash": "bbe9a67d26",
+   "audio": "audio/b127.mp3",
+   "sec": 36.2
   },
   {
    "type": "bridge",
    "id": "b128",
    "chapter": "f90",
-   "label": "Manage expectations",
+   "label": "Practice: Store C",
    "voice": "anchor",
-   "text": "Manage expectations. Promise what you're confident you can beat, not the most optimistic number. Flag risks early, before they become excuses. If a key shift lead might leave, say so in week two, not after they're gone. When you ask for resources, tie each request to a result: two more truck hours on Tuesdays gets in-stock from eighty nine to ninety five percent. And report checkpoints honestly, good and bad. A boss who trusts your bad news will also trust your good news."
+   "text": "Store C: everything looks fine. Comp has been flat for eighteen months, the team is comfortable, scores are average, and a big competitor is opening right next door in three months. This is the classic realignment. Nothing is on fire, so people don't feel urgency. But the competitor will take customers, and flat isn't safe. Your approach: lead with evidence and conversation. Show the team the flat trend, and talk honestly about the new competitor. Ask them: what would make customers choose us over the new store? Let them help shape the plan. People resist change they don't understand, and support change they helped design.",
+   "hash": "d783666679",
+   "audio": "audio/b128.mp3",
+   "sec": 36.3
   },
   {
    "type": "bridge",
    "id": "b129",
    "chapter": "f90",
-   "label": "The resource conversation",
+   "label": "Your approach in mixed situations",
    "voice": "anchor",
-   "text": "Let's go deeper on asking for resources, because new managers often get this wrong. Tie every ask to a result. Start small and prove it: give me four extra hours on truck day for three weeks, and I'll show you the in-stock improvement. Offer trade-offs: I can fund it by trimming two slow morning hours. And if the answer is no, accept it gracefully and make the best of what you have. Your boss has limits too. A manager who asks smartly, proves results and handles a no well gets more yes answers over time."
+   "text": "So in a mixed situation: label each area, act fast where it's a turnaround, persuade where it's a realignment, and protect what's working. When you explain your plan to a district manager this way, you're showing exactly the judgment they're hiring a store manager for. And notice something: this framework also keeps you from the classic new manager mistake of changing everything at once. You only move fast where speed is needed. Everywhere else, you learn, persuade, or protect.",
+   "hash": "db2ef7af16",
+   "audio": "audio/b129.mp3",
+   "sec": 26.9
   },
   {
    "type": "bridge",
    "id": "b130",
    "chapter": "f90",
-   "label": "Your weekly update",
+   "label": "Your own style matters",
    "voice": "anchor",
-   "text": "Here's a simple weekly update format for your district manager. Found: what I learned this week. Did: what I fixed. Next: what's coming. Need: what I need from you. Four short lines, every week, same day. It keeps you aligned, and it shows a boss you're in control of your store. You've seen this format in Store-Ready too. That's on purpose. It's one of the most powerful habits a new manager can build, and it takes about ten minutes a week."
+   "text": "The chapter also asks you to think about your own style. Some leaders naturally love turnarounds: they're decisive, energized by crisis, and great at fixing obvious problems. Others are better at steady improvement and persuasion. Your background in leadership and investigations probably makes you strong in turnaround mode: assess fast, act decisively, document. That's a strength. The risk is treating a realignment or a sustaining success like a turnaround, and moving too fast where patience is needed. Know your natural pull, and consciously adjust to what each area needs.",
+   "hash": "e8875bf323",
+   "audio": "audio/b130.mp3",
+   "sec": 33.8
   },
   {
    "type": "bridge",
    "id": "b131",
    "chapter": "f90",
-   "label": "Example weekly update",
+   "label": "Practice with your floating stores",
    "voice": "anchor",
-   "text": "Here's an example. Found: the truck is taking two days, and on-hands are off in cough and cold. Did: staffed the truck on Tuesday morning, and fixed forty on-hand counts. Next: starting cycle counts in health and beauty, and training shift leads on the line standard. Need: your OK to move six hours from mornings to the four to seven PM window. That's the whole update. Your district manager can read it in thirty seconds and knows exactly where the store stands and what you need."
+   "text": "Make this a practice while you float. In each store, label the five areas: sales and traffic, in-stock, shrink, people, and the pharmacy partnership. Write one first move you'd make for each. Then watch what the actual store manager does, and if it's appropriate, ask about it. You'll learn a lot from the gaps between your diagnosis and theirs. Sometimes they'll know something you don't. Sometimes you'll see something they've stopped noticing. Either way, by the time you get your own store, this diagnosis will take you minutes, not weeks.",
+   "hash": "0858ab7fa3",
+   "audio": "audio/b131.mp3",
+   "sec": 30.9
   },
   {
    "type": "bridge",
    "id": "b132",
    "chapter": "f90",
-   "label": "Practice: your 30/60/90",
+   "label": "Tonight's takeaway",
    "voice": "anchor",
-   "text": "Practice. For the store you diagnosed in Store-Ready, write a thirty, sixty, ninety day plan: three priorities with one measure each. Day thirty might be in-stock at ninety five percent. Day sixty, labor at goal. Day ninety, shrink trending down at the next count. Add one people goal too, like a shift lead trained to close on their own. Then write the first weekly update you'd send. Pause and do it now, or tonight with a pen. You'll use this exact plan as the base for your capstone in six days."
+   "text": "Tonight's takeaway. Most stores are a mix of situations, so diagnose by area. Move fast where it's a turnaround, persuade with evidence where it's a realignment, and protect what's working. Know your own natural style, and adjust. Now take the quiz and do the say-back: diagnose your dream first store by area, out loud. Tomorrow night: chapter four, securing early wins.",
+   "hash": "dca4394b01",
+   "audio": "audio/b132.mp3",
+   "sec": 23.3
   },
   {
    "type": "bridge",
    "id": "b133",
    "chapter": "f90",
-   "label": "When the plan changes",
-   "voice": "anchor",
-   "text": "Plans change. A key person leaves, the region shifts focus, a remodel gets scheduled, a competitor opens. When that happens, don't quietly drift from the plan. Update it openly. Explain the trade-off: with the remodel coming in six weeks, I'm pushing the cosmetics reset to after the remodel and focusing on the truck process instead. Then re-agree with your boss. A plan that changes openly keeps trust. A plan that's silently abandoned looks like failure, even when the reasons were good."
-  },
-  {
-   "type": "bridge",
-   "id": "b134",
-   "chapter": "f90",
-   "label": "Tonight's takeaway",
-   "voice": "anchor",
-   "text": "Tonight's takeaway. Turn your conversations into a written plan: agreed diagnosis, priorities, measures, and checkpoints at thirty, sixty and ninety days. Promise what you can beat, flag risks early, and tie every resource request to a result. Send the four-line weekly update: found, did, next, need. And when the plan changes, update it openly. Now take the quiz and do the say-back. Tomorrow night: chapter six, achieving alignment."
-  },
-  {
-   "type": "bridge",
-   "id": "b135",
-   "chapter": "f90",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Explain how you'd make a plan with your boss, like you're teaching a 10-year-old."
+   "text": "Diagnose your 'dream' first store by area using stars, like you're teaching a 10-year-old.",
+   "hash": "ac73359d37",
+   "audio": "audio/b133.mp3",
+   "sec": 5.3
   },
   {
    "type": "gap",
-   "id": "g136",
+   "id": "g134",
    "chapter": "f90",
    "sec": 40,
    "label": "say it back",
@@ -1204,12 +1528,39 @@
   },
   {
    "type": "bridge",
-   "id": "b137",
+   "id": "b135",
    "chapter": "f90",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "We agree on what's going on, pick the most important things to fix, write it down, and check it every month. I promise what I know I can do, and I tell my boss every week what I found, what I did, what's next and what I need.",
-   "done_id": "f90-08"
+   "text": "I'd check each part of the store. If one part is broken, I fix it fast. If one part is slowly slipping, I show people why it matters and fix it together. If a part is already great, I keep it great and don't mess with it.",
+   "done_id": "f90-05",
+   "hash": "f04c05d8d7",
+   "audio": "audio/b135.mp3",
+   "sec": 13.3
+  },
+  {
+   "type": "bridge",
+   "id": "b136",
+   "chapter": "f90",
+   "label": "Author talk",
+   "voice": "anchor",
+   "text": "From the author: Michael Watkins with IMD President David Bach, part 4 of 4. Picking up where we left off.",
+   "hash": "23ad7ad465",
+   "audio": "audio/b136.mp3",
+   "sec": 7.3
+  },
+  {
+   "type": "clip",
+   "id": "c137",
+   "chapter": "f90",
+   "video": "RUh2RX496bM",
+   "start": 1380,
+   "end": 1971,
+   "headline": "Michael Watkins with IMD President David Bach · part 4/4",
+   "channel": "IMD Business School",
+   "title": "Michael Watkins with IMD President David Bach · part 4/4",
+   "source": "IMD Business School",
+   "url": "https://www.youtube.com/watch?v=RUh2RX496bM"
   },
   {
    "type": "bridge",
@@ -1217,18 +1568,21 @@
    "chapter": "f90",
    "label": "Author talk",
    "voice": "anchor",
-   "text": "From the author: Michael Watkins at MIT Sloan Alumni, part 4 of 7. Picking up where we left off."
+   "text": "From the author: Michael Watkins at MIT Sloan Alumni, part 1 of 7.",
+   "hash": "e2f248ba9a",
+   "audio": "audio/b138.mp3",
+   "sec": 5.1
   },
   {
    "type": "clip",
    "id": "c139",
    "chapter": "f90",
    "video": "aLu3NazBbLw",
-   "start": 1322,
-   "end": 1960,
-   "headline": "Michael Watkins at MIT Sloan Alumni · part 4/7",
+   "start": 0,
+   "end": 47,
+   "headline": "Michael Watkins at MIT Sloan Alumni · part 1/7",
    "channel": "MIT Sloan Alumni",
-   "title": "Michael Watkins at MIT Sloan Alumni · part 4/7",
+   "title": "Michael Watkins at MIT Sloan Alumni · part 1/7",
    "source": "MIT Sloan Alumni",
    "url": "https://www.youtube.com/watch?v=aLu3NazBbLw"
   },
@@ -1238,14 +1592,17 @@
    "chapter": "omm",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The One Minute Manager, Day 8: Practice: the hard re-direct. Today's reading: Re-read the One Minute Re-Directs section (about 5 minutes). Listen to it now in Audible. The button opens your copy; come back and press Continue when you finish."
+   "text": "The One Minute Manager, Day 5: Why it works and finish the book. Today's reading: Finish the book: the sections explaining why each secret works, and the ending where the young man becomes a One Minute Manager himself. Listen to it now in Audible. The button opens your copy; come back and press Continue when you finish.",
+   "hash": "80486ea551",
+   "audio": "audio/b140.mp3",
+   "sec": 18.8
   },
   {
    "type": "ext",
    "id": "x141",
    "chapter": "omm",
    "label": "Listen in Audible",
-   "text": "The One Minute Manager in Audible: Re-read the One Minute Re-Directs section (about 5 minutes).",
+   "text": "The One Minute Manager in Audible: Finish the book: the sections explaining why each secret works, and the ending where the young man becomes a One Minute Manager himself.",
    "url": "https://www.audible.com/webplayer?asin=B00UX8MICW",
    "button": "Open in Audible",
    "sec": 900
@@ -1254,65 +1611,89 @@
    "type": "bridge",
    "id": "b142",
    "chapter": "omm",
-   "label": "Practice night: the hard re-direct",
+   "label": "Finishing the book",
    "voice": "anchor",
-   "text": "Tonight is practice night for the hardest of the three secrets: the re-direct. Re-read the third secret section in your edition, about five minutes. Then we'll practice re-directs out loud for real store mistakes. Most people avoid correcting others because it feels uncomfortable, so they wait until they're angry, and then it comes out badly. Practicing out loud, calmly, ahead of time, is how you break that pattern."
+   "text": "Tonight you finish the book: the sections explaining why each secret works, and the ending, where the young man becomes a One Minute Manager himself. After tonight, we shift from reading to practice. For the next nine nights, we'll use the three secrets in real Walgreens situations: writing goals, praising, re-directing, a new hire, a struggling shift lead, the pharmacy partnership, and yourself. The goal is to move from knowing these ideas to doing them automatically. Let's pull together why each one works.",
+   "hash": "1b811a3b89",
+   "audio": "audio/b142.mp3",
+   "sec": 29.7
   },
   {
    "type": "bridge",
    "id": "b143",
    "chapter": "omm",
-   "label": "The shape of a re-direct",
+   "label": "Why goals work",
    "voice": "anchor",
-   "text": "The re-direct in my words. Do it soon and in private. Confirm the facts first. Say specifically what went wrong and why it matters. Pause, let it sink in. Then reaffirm the person: you're better than this mistake, I value you. And when it's over, it's over. No grudges. The pause is the part people skip, because silence feels uncomfortable. But that moment of silence is when the person actually takes it in. Practice holding it for two or three seconds."
+   "text": "Goals work because people can't hit a target they can't see. Once the target is clear and written down, people start managing themselves, and you don't have to hover. That gives you back time, which in a busy Walgreens is everything. There's also a fairness benefit. When goals are clear, praise and correction are based on something everyone agreed to, not on the manager's mood that day. People trust a manager whose expectations are clear and consistent. And trust is what keeps good people from leaving.",
+   "hash": "fe6e94e0dc",
+   "audio": "audio/b143.mp3",
+   "sec": 27.7
   },
   {
    "type": "bridge",
    "id": "b144",
    "chapter": "omm",
-   "label": "Practice: the skipped safe drop",
+   "label": "Why praisings work",
    "voice": "anchor",
-   "text": "Practice one. A shift lead skipped the six PM safe drop. Say it out loud before my model. Here's a model. Hey, can I grab you for a minute? Last night the six PM safe drop wasn't done. That leaves too much cash in the drawers, which is a safety risk for you and the team, and it's policy. I'm concerned about it. Pause. You're one of my most reliable leads, and that's why it stood out. I need you on this every shift. Thanks. Done. Notice it took under a minute, stayed calm, and ended with confidence in the person."
+   "text": "Praisings work because people repeat what gets noticed. Specific praise teaches exactly which behavior to repeat. And it builds a bank of trust and confidence, so when you do need to correct someone, they know you're on their side. Think about it like a bank account. Every sincere, specific praise is a deposit. A correction is a withdrawal. If the account is full, a withdrawal doesn't break anything. If you've never made a deposit, every correction feels like an attack. Managers who praise often can correct without damaging the relationship.",
+   "hash": "f9bea31bb5",
+   "audio": "audio/b144.mp3",
+   "sec": 30.9
   },
   {
    "type": "bridge",
    "id": "b145",
    "chapter": "omm",
-   "label": "Practice: leaving the register",
+   "label": "Why re-directs work",
    "voice": "anchor",
-   "text": "Practice two. A cashier left the register to restock candy while five people were in line, and two customers walked out. Say yours first. Model: Can I talk to you for a sec? Earlier, you stepped away to restock candy while five people were in line, and two customers left without buying. When the line builds, the register comes first, and the candy can wait. Pause. You're great with customers, and I know you'll stay on the register next time it's busy. Thanks. Then, the next time you see her stay on the register through a rush, praise it."
+   "text": "Re-directs work because they're fast, before a bad habit forms, and because they separate the behavior from the person. People can hear criticism when they know you value them. And the mistake becomes something to learn from instead of something to be ashamed of. The done means done part matters more than people think. When a manager holds a grudge, the employee stops taking risks, hides problems, and disengages. When it's truly over after the conversation, people move on and improve.",
+   "hash": "96c07d5bd3",
+   "audio": "audio/b145.mp3",
+   "sec": 27.5
   },
   {
    "type": "bridge",
    "id": "b146",
    "chapter": "omm",
-   "label": "Practice: rude to a customer",
+   "label": "One system",
    "voice": "anchor",
-   "text": "Practice three, harder. An associate told a customer that's not my job and walked away, and the customer complained to you. Say yours first. Model: I want to talk about something that happened this afternoon. A customer asked you for help finding something, and you said that's not my job and walked away. She was upset, and she told me. Helping customers is everyone's job here, even if it's just walking them to someone who knows. Pause. You're a hard worker, and I know that's not who you want to be with customers. Next time, walk them over or call someone. Done. If it happens again after this, it becomes a formal issue."
+   "text": "Put together, it's one loop. Goals set the target. Praisings reinforce progress toward it. Re-directs correct course. And then you're back to goals. If you leave one out, the loop breaks. Goals without praise feel cold. Praise without goals feels random. Re-directs without goals feel unfair. And goals without re-directs let standards drift. A manager who only praises lets things slide. A manager who only corrects drives people away. The One Minute Manager uses all three in balance, every week.",
+   "hash": "bfd64125f2",
+   "audio": "audio/b146.mp3",
+   "sec": 30.2
   },
   {
    "type": "bridge",
    "id": "b147",
    "chapter": "omm",
-   "label": "Before you re-direct: check yourself",
+   "label": "The ending: passing it on",
    "voice": "anchor",
-   "text": "Before any re-direct, check yourself with four questions. Was the goal clear? If you never set the expectation, start with a goal, not a correction. Were they trained? If not, re-teach. Am I calm? If you're angry, wait an hour. A re-direct given in anger becomes an attack. And do I have the facts? Make sure you know what happened before you speak. These four questions prevent most unfair corrections, and your team will notice that you're fair, which makes them more willing to hear you when you do correct them."
+   "text": "The ending makes a point worth holding onto. The young man doesn't just learn the secrets. He becomes a One Minute Manager himself, and passes the ideas on to others. That's what great leaders do: they develop other leaders. In your Walgreens store, that means teaching your shift leads to set clear goals, praise and re-direct too. When your shift leads lead this way, the whole store runs this way, even when you're not there. And district managers promote store managers who develop people, because it proves you can lead beyond one building.",
+   "hash": "4de5ecca6a",
+   "audio": "audio/b147.mp3",
+   "sec": 30.5
   },
   {
    "type": "bridge",
    "id": "b148",
    "chapter": "omm",
-   "label": "After the re-direct",
+   "label": "Honest limits",
    "voice": "anchor",
-   "text": "What happens after a re-direct matters as much as the re-direct itself. Watch for the next time the person does it right, and praise it specifically: you stayed on the register through that whole rush, that's exactly it, thank you. That praise tells them the correction is truly over and that you noticed the change. Don't hover over them for a week, and don't treat them coldly. That turns a one minute correction into a punishment. When people see that a re-direct is followed by fair treatment and praise, they stop fearing correction, and they start fixing mistakes on their own."
+   "text": "An honest word about limits. The book is simple, but simple isn't the same as easy, and it isn't a complete management system. Serious issues, like safety violations, theft, harassment or repeated problems, follow company policy and HR, not just a one minute talk. And some problems aren't people problems at all. If the scanner is broken or the schedule is wrong, no amount of praise or re-directs will fix it. Use the three secrets for everyday leadership, and use judgment to know when something bigger is needed.",
+   "hash": "da4cfb6ff7",
+   "audio": "audio/b148.mp3",
+   "sec": 30.6
   },
   {
    "type": "bridge",
    "id": "b149",
    "chapter": "omm",
-   "label": "When it becomes formal",
+   "label": "Your nine practice nights",
    "voice": "anchor",
-   "text": "Know the line. If the same issue repeats after clear re-directs, or if it's a serious policy or safety violation, it moves to the company's formal discipline process with documentation and HR. A re-direct is the first, fast tool, not the only one. Keep simple notes of re-directs: date, what happened, what was said. That way, if it does become formal, you have a fair, factual record, and the employee had a clear chance to improve. Consistency and documentation protect everyone."
+   "text": "Here's what the next nine nights look like, so you know where we're going. Night six: writing One Minute goals for a cashier, a shift lead and a stocker. Night seven: practicing praisings out loud. Night eight: the hard re-direct. Then three case studies: a new hire's first two weeks, a struggling shift lead, and the pharmacy manager, a partner you don't supervise. Then the secrets on yourself, a self-check that connects this book to The First 90 Days, and finally your exam and one-page game plan. Each night is short. The power comes from doing it out loud, every night, until it's yours.",
+   "hash": "a17c0183b7",
+   "audio": "audio/b149.mp3",
+   "sec": 35.9
   },
   {
    "type": "bridge",
@@ -1320,7 +1701,10 @@
    "chapter": "omm",
    "label": "Tonight's takeaway",
    "voice": "anchor",
-   "text": "Tonight's takeaway. A re-direct is soon, private and specific, with a pause, and it ends by reaffirming the person. Before you give one, check that the goal was clear, they were trained, you're calm and you have the facts. Practice out loud so it comes out right under pressure. And repeated or serious issues move to the formal process with HR. Now take the quiz and do the say-back: a re-direct to a shift lead who forgot to lock the back door. Tomorrow night: a case study, a new hire's first two weeks."
+   "text": "Tonight's takeaway. Goals work because clarity lets people manage themselves. Praisings work because people repeat what gets noticed, and they build trust. Re-directs work because they're fast and fair, firm on the behavior and warm on the person. Together they form one loop you use every week. Now take the quiz and do the say-back: explain how the three secrets work together, like you're teaching a ten year old. Tomorrow night, practice begins: writing One Minute goals for real store roles.",
+   "hash": "3dc985740d",
+   "audio": "audio/b150.mp3",
+   "sec": 28.7
   },
   {
    "type": "bridge",
@@ -1328,7 +1712,10 @@
    "chapter": "omm",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Give a re-direct to a shift lead who forgot to lock the back door."
+   "text": "Explain how the three secrets work together, like you're teaching a 10-year-old.",
+   "hash": "ad7e2fdbb9",
+   "audio": "audio/b151.mp3",
+   "sec": 4.2
   },
   {
    "type": "gap",
@@ -1344,8 +1731,11 @@
    "chapter": "omm",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "'Can I talk to you for a minute? Last night the back door was left unlocked at close. That's a real safety and theft risk. I'm concerned about it. (pause) You're one of my best leads, and I trust you to lock up right every night. Thanks.'",
-   "done_id": "omm-08"
+   "text": "First you tell people exactly what a good job looks like. When they do it, you tell them right away so they keep doing it. If they mess up, you calmly tell them what went wrong and that you still believe in them. Then you start over with the goal.",
+   "done_id": "omm-05",
+   "hash": "f8ce3b646f",
+   "audio": "audio/b153.mp3",
+   "sec": 12.5
   },
   {
    "type": "bridge",
@@ -1353,18 +1743,21 @@
    "chapter": "omm",
    "label": "Author talk",
    "voice": "anchor",
-   "text": "From the author: Ken Blanchard and Randy Conley with Carey Nieuwhof, part 6 of 12. Picking up where we left off."
+   "text": "From the author: Ken Blanchard and Randy Conley with Carey Nieuwhof, part 3 of 12. Picking up where we left off.",
+   "hash": "c0d09cd25c",
+   "audio": "audio/b154.mp3",
+   "sec": 7.4
   },
   {
    "type": "clip",
    "id": "c155",
    "chapter": "omm",
    "video": "pOCAEGm7_BY",
-   "start": 1661,
-   "end": 2018,
-   "headline": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 6/12",
+   "start": 589,
+   "end": 946,
+   "headline": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 3/12",
    "channel": "Carey Nieuwhof",
-   "title": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 6/12",
+   "title": "Ken Blanchard and Randy Conley with Carey Nieuwhof · part 3/12",
    "source": "Carey Nieuwhof",
    "url": "https://www.youtube.com/watch?v=pOCAEGm7_BY"
   },
@@ -1374,7 +1767,10 @@
    "chapter": "omm",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 8 of the Academy Channel. Tomorrow is Day 9."
+   "text": "That's Day 5 of the Academy Channel. Tomorrow is Day 6.",
+   "hash": "d7a3601123",
+   "audio": "audio/b156.mp3",
+   "sec": 4.2
   }
  ],
  "links": [
@@ -1398,6 +1794,7 @@
  "catchup": [
   0,
   1,
+  2,
   79,
   80,
   81,
@@ -1421,14 +1818,12 @@
   99,
   100,
   101,
-  102,
-  103,
+  115,
+  116,
   117,
   118,
   119,
-  120,
-  121,
-  122
+  120
  ],
  "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
 }
