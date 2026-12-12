@@ -19,10 +19,6 @@
    "title": "Local"
   },
   {
-   "id": "money",
-   "title": "Markets & money"
-  },
-  {
    "id": "close",
    "title": "Close"
   }
@@ -49,7 +45,7 @@
   {
    "bridge": "Tax the rich",
    "ch": "shows",
-   "text": "We start with a fight your shows took on from two angles: New York's push to tax the rich. On PBD episode 905, Patrick Bet-David's panel walks through what higher city taxes would mean for top earners, and compares New York to cities with no income tax."
+   "text": "We start with three from the PBD Podcast. First, a fight your shows took on from two angles: New York's push to tax the rich. On PBD episode 905, Patrick Bet-David's panel walks through what higher city taxes would mean for top earners, and compares New York to cities with no income tax."
   },
   {
    "clip": "A7QqUh0TKpM",
@@ -77,9 +73,55 @@
    "cue_end": "Now of course the real problem here is that no one wants to see the cat lady and they're using the price of a bus ticket"
   },
   {
+   "ch": "shows",
+   "bridge": "Tatum on New York",
+   "text": "Brandon Tatum adds his take on New York's plan: cut the waste and fix crime first, he says, before you raise anyone's taxes."
+  },
+  {
+   "clip": "JQIpdeRHJ2M",
+   "ch": "shows",
+   "start": "4:37",
+   "end": "8:40",
+   "headline": "Officer Tatum: Why New York's tax plan will drive people out",
+   "topic": "NYC taxes",
+   "cue": "And I've been to New York a few times, and I love the history of",
+   "cue_end": "give people free stuff that don't work. I know for a fact New York City is"
+  },
+  {
    "bridge": "Other side",
    "ch": "shows",
    "text": "Supporters of the plan say the city's wealthiest can afford more, and the money would pay for child care, housing and transit. Critics say high earners will simply move to states with lower taxes."
+  },
+  {
+   "ch": "shows",
+   "bridge": "PBD: Netanyahu",
+   "text": "Update on Israel, back on PBD: last night Netanyahu vowed to fight it. Today it's official. A fifty-eight to fifty vote makes Gadi Eisenkot prime minister, and the panel talks about what changes now and the October seventh questions still open."
+  },
+  {
+   "clip": "A7QqUh0TKpM",
+   "ch": "shows",
+   "start": "44:45",
+   "end": "48:42",
+   "headline": "PBD: Update on Israel - Netanyahu is officially out",
+   "topic": "Israel PM change",
+   "cue": "talk about, rough day for Netanyahu. It's finally come to that moment. Okay? The guy",
+   "cue_end": "when there's war, nobody cares about all that other stuff because they want you to",
+   "update": true
+  },
+  {
+   "ch": "shows",
+   "bridge": "PBD: Jack Hibbs",
+   "text": "One more from PBD episode 904. California pastor Jack Hibbs explains why he says everything is politics, and why he and other pastors send their sermon notes to the IRS every year, hoping to be sued over the Johnson Amendment."
+  },
+  {
+   "clip": "CmNPa90aRj4",
+   "ch": "shows",
+   "start": "43:27",
+   "end": "46:13",
+   "headline": "PBD: A California pastor on why everything is politics",
+   "topic": "Pastors & politics",
+   "cue": "it's awesome to see what's happening there. They are really starting to go what we",
+   "cue_end": "know why he thinks he's bound anyway, because I mean, I refuse to be bound."
   },
   {
    "bridge": "Glenn Beck",
@@ -172,6 +214,51 @@
    "cue_end": "Yeah. So good. And even jumping. You jump and kick. Yeah. That was my thing."
   },
   {
+   "ch": "shows",
+   "bridge": "Rogan MMA 3",
+   "text": "And one more from Tsarukyan: why the greatest fighters win on hard work and discipline, not gadgets, and what Khabib really uses to recover."
+  },
+  {
+   "clip": "zBhEoGRhM0s",
+   "ch": "shows",
+   "start": "26:37",
+   "end": "29:21",
+   "headline": "JRE MMA Show: Tsarukyan on what separates the greats",
+   "topic": "Fighter discipline",
+   "cue": "trainings everybody can train like someone someone tell me why brother this guy is training",
+   "cue_end": "but does Habib does he use uh sauna and cold plunge or any of those things?"
+  },
+  {
+   "ch": "shows",
+   "bridge": "Bongino",
+   "text": "Dan Bongino is back with the inflation numbers. He argues prices are running far cooler than they did under the last administration, and lays out why he thinks the purchasing power of your dollar is about to get better."
+  },
+  {
+   "clip": "GC0oJtqG1oo",
+   "ch": "shows",
+   "start": "6:11",
+   "end": "9:31",
+   "headline": "Dan Bongino: Where inflation is headed",
+   "topic": "Inflation outlook",
+   "cue": "popped. We got some inflation indicators come out again this morning. Inflation is a big",
+   "cue_end": "they did under Biden when it peaked at 9%, average 5%. When under the Trump"
+  },
+  {
+   "ch": "shows",
+   "bridge": "Shawn Ryan",
+   "text": "On the Shawn Ryan Show, former NSA officer Alex White gives a practical one: how to lock down your home network, starting with the router your internet company gave you, and how he sets up a separate network for his kids."
+  },
+  {
+   "clip": "RSMnvjTbp6o",
+   "ch": "shows",
+   "start": "2:32",
+   "end": "5:56",
+   "headline": "Shawn Ryan Show: A former NSA officer on securing your home Wi-Fi",
+   "topic": "Home cybersecurity",
+   "cue": "capacity of full tech, excuse me. The everyday man likely lacks the capacity to fully",
+   "cue_end": "cost or it's you already have it. >> Right on. Well, thank you for that."
+  },
+  {
    "bridge": "Milwaukee",
    "ch": "news",
    "text": "Top stories. In Milwaukee, police say one person was killed and another injured in what they call a targeted attack on an Islamic center. The gunman is dead. CBS News reports he wore white supremacist symbols, and sources tell CBS he livestreamed the attack. Details are still coming in."
@@ -190,6 +277,14 @@
    "start": 0,
    "end": 150,
    "headline": "FOX 5: An armed bystander stopped the gunman",
+   "topic": "Milwaukee attack"
+  },
+  {
+   "clip": "PwR88iKTnUs",
+   "ch": "news",
+   "start": 0,
+   "end": 150,
+   "headline": "CBS: Sources say the gunman livestreamed the attack",
    "topic": "Milwaukee attack"
   },
   {
@@ -238,9 +333,53 @@
    "text": "What to watch next: whether Russia agrees to any pause before Christmas. Skeptics point out past ceasefires didn't last."
   },
   {
+   "ch": "news",
+   "bridge": "Stock ban",
+   "text": "On Capitol Hill, lawmakers are again debating a ban on members of Congress trading individual stocks."
+  },
+  {
+   "clip": "SrxYWT_QDQg",
+   "ch": "news",
+   "start": 0,
+   "end": 180,
+   "headline": "C-SPAN: Lawmakers debate a congressional stock trading ban",
+   "topic": "Congress stock ban"
+  },
+  {
+   "ch": "news",
+   "bridge": "Crockett",
+   "text": "Texas congresswoman Jasmine Crockett gave her farewell speech on the House floor after losing her bid for the Senate."
+  },
+  {
+   "clip": "EFKHr_9LsII",
+   "ch": "news",
+   "start": 0,
+   "end": 180,
+   "headline": "C-SPAN: Rep. Crockett's farewell address",
+   "topic": "Crockett farewell"
+  },
+  {
+   "ch": "news",
+   "bridge": "Epstein files",
+   "text": "And a new report says some of the Epstein files are missing. Forbes breaks down the questions lawmakers want answered."
+  },
+  {
+   "clip": "GgL2I6172gU",
+   "ch": "news",
+   "start": 0,
+   "end": 180,
+   "headline": "Forbes: The questions after the 'missing' Epstein files report",
+   "topic": "Epstein files"
+  },
+  {
+   "ch": "news",
+   "bridge": "Epstein next",
+   "text": "What to watch next: whether Congress calls for testimony on the missing files."
+  },
+  {
    "bridge": "Local",
    "ch": "local",
-   "text": "Closer to home. WSB reports seven Forsyth County schools have had accidental Code Red alerts this year."
+   "text": "Now the biggest stories here at home. In Forsyth County, schools have set off seven accidental Code Red lockdown alerts this year, and parents want answers."
   },
   {
    "clip": "c1rfQfzXOs8",
@@ -264,17 +403,18 @@
    "topic": "Georgia politics"
   },
   {
-   "bridge": "Surprise Squad",
    "ch": "local",
-   "text": "Some good news from Atlanta News First: the Surprise Squad replaced Christmas gifts that were stolen from kids in need."
+   "bridge": "ESSENCE vendors",
+   "text": "Update on the ESSENCE Festival's move to Atlanta: the mayor says local vendors will be paid on time."
   },
   {
-   "clip": "N56jV8IbGAA",
+   "clip": "QsfU8NFIRak",
    "ch": "local",
    "start": 0,
-   "end": 150,
-   "headline": "Atlanta News First: Surprise Squad replaces stolen presents",
-   "topic": "Holiday giving"
+   "end": 155,
+   "headline": "WSB: Atlanta mayor says ESSENCE Festival vendors will be paid",
+   "topic": "ESSENCE vendors",
+   "update": true
   },
   {
    "bridge": "Weather",
@@ -290,58 +430,6 @@
    "topic": "Atlanta weather"
   },
   {
-   "bridge": "Market close",
-   "ch": "money",
-   "text": "Markets and money. CNBC's market close: stocks ended the week lower, energy stocks fell hard, and cybersecurity worries weighed on the market."
-  },
-  {
-   "clip": "kpixnHjrIVo",
-   "ch": "money",
-   "start": 0,
-   "end": 201,
-   "headline": "CNBC: Energy and cyber fears drag stocks",
-   "topic": "Friday close"
-  },
-  {
-   "bridge": "Cyber",
-   "ch": "money",
-   "text": "About those cyber worries: a bank CEO tells CNBC your money is still safe. The basics still apply: strong passwords and two-step logins on every bank account."
-  },
-  {
-   "clip": "m9zevoXOUSk",
-   "ch": "money",
-   "start": 0,
-   "end": 150,
-   "headline": "CNBC: Valley Bank CEO on keeping your money safe",
-   "topic": "Bank security"
-  },
-  {
-   "bridge": "401k",
-   "ch": "money",
-   "text": "Personal money from Yahoo Finance: millions of people are locked out of their 401(k)s. Here's why, and what to check in your own account."
-  },
-  {
-   "clip": "rseE70ziags",
-   "ch": "money",
-   "start": 0,
-   "end": 180,
-   "headline": "Yahoo Finance: Millions locked out of their 401(k)s",
-   "topic": "Retirement accounts"
-  },
-  {
-   "bridge": "2027 portfolio",
-   "ch": "money",
-   "text": "And for the long term, Yahoo Finance asks whether your portfolio is ready for 2027. One view, not a forecast."
-  },
-  {
-   "clip": "LHGtdemf0Wk",
-   "ch": "money",
-   "start": 0,
-   "end": 150,
-   "headline": "Yahoo Finance: A year-end portfolio checkup",
-   "topic": "Portfolio check"
-  },
-  {
    "bridge": "Close",
    "ch": "close",
    "text": "That's The Watchman. A deadly attack in Milwaukee, the Senate moving to keep the government open, talk of a Christmas truce, and Tyson Fury on what really matters. Your three takeaways are on screen. Lord, comfort the families in Milwaukee tonight, and renew our strength as we wait on you. Amen. Go with God."
@@ -349,13 +437,10 @@
  ],
  "takeaways": [
   "A gunman attacked a Milwaukee Islamic center; police call it targeted, and the investigation is ongoing.",
-  "Check your 401(k) and bank logins this weekend: make sure you can get in, and turn on two-step login.",
+  "Watch the Senate's funding vote next week: it decides whether the government stays open into the new year.",
   "Fury's point: once you have enough, more money is just numbers on a screen; aim at what lasts."
  ],
- "market_notes": [
-  "Stocks ended the week lower; energy fell hard; cybersecurity worries weighed on markets.",
-  "Senate advanced the funding bill; Zelensky floated a Christmas ceasefire."
- ],
+ "market_notes": [],
  "catchup": [
   "RvxNuO0Lk40",
   "AbhrEOYHfsQ",

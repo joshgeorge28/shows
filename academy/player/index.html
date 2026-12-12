@@ -166,7 +166,12 @@ let ed=null,day=null,base='../',i=0,playing=false,started=false,yt=null,ytReady=
 let audioMode=true,catchup=false,drive=false,driveQueue=[],order=[];
 const audio=new Audio();audio.preload='auto';audio.setAttribute('playsinline','');
 const K=k=>CFG.prefix+'_'+k;
-const usePod=it=>it&&it.type==='clip'&&it.pod&&audioMode&&!it.podFailed;
+/* Dec 11 2026 (Josh: "it just skips the video, or I have to click Show video. I don't want either"): AUTO -
+   clips play as VIDEO while the screen is on, and as the show's official podcast audio only while the phone is locked.
+   A clip with no podcast audio waits for you to unlock instead of being skipped. */
+let podNow=false,waitUnlock=false,ytWatch=null;
+const canPod=it=>!!(it&&it.type==='clip'&&it.pod&&audioMode&&!it.podFailed);
+const usePod=it=>canPod(it)&&(it===cur()?podNow:document.hidden);
 const durOf=it=>it.type==='clip'?(usePod(it)?(it.pod.end-it.pod.start):(it.end-it.start)):(it.type==='gap'||it.type==='ext')?it.sec:it.type==='quiz'?(it.sec||40):(it.sec||Math.max(4,(it.text||'').split(/\s+/).length/2.6));
 const cur=()=>ed&&ed.items[i];
 const visible=n=>!catchup||(ed.catchup&&ed.catchup.includes(n));
@@ -180,7 +185,7 @@ function initYT(){
         if(e.data===YT.PlayerState.ENDED)advance();
         if(e.data===YT.PlayerState.PLAYING&&!playing){playing=true;paintPP()}
         if(e.data===YT.PlayerState.PAUSED&&!document.hidden){playing=false;paintPP()}},
-      onError:e=>{const it=cur();if(it&&it.type==='clip'&&!usePod(it)){it.failed='Player error '+e.data+(e.data==101||e.data==150?' (embedding blocked)':'');renderList();setTimeout(advance,800)}}}});
+      onError:e=>{const it=cur();if(it&&it.type==='clip'&&!podNow&&canPod(it)){podNow=true;playSrc(it.pod.url,it.pod.start+itemPos(),1);return}if(it&&it.type==='clip'&&!usePod(it)){it.failed='Player error '+e.data+(e.data==101||e.data==150?' (embedding blocked)':'');renderList();setTimeout(advance,800)}}}});
 }
 window.onYouTubeIframeAPIReady=initYT;if(window.YT&&YT.loaded)initYT();setInterval(()=>{if(!yt)initYT()},1000);
 
@@ -210,17 +215,17 @@ async function boot(){
   const m=LS.get('shows.audioMode');audioMode=m===null?true:m;paintMode();
   $('speeds').innerHTML=SPEEDS.map(s=>`<button data-s="${s}">${s}×</button>`).join(' ');paintSpeed();
   $('pray').hidden=CFG.channel!=='faith';
-  $('note').textContent=audioMode?'🎧 Audio mode: shows with an official podcast play their podcast audio, so it keeps going when your phone locks. Other clips play as video while the screen is on.':'📺 Video mode: every clip plays as video. Switch to 🎧 Audio for the car.';
+  $('note').textContent=audioMode?'🔄 Auto: every clip plays as video while your screen is on. Lock your phone and shows with an official podcast keep going as audio from the same spot; other clips wait for you to unlock. Nothing is skipped.':'📺 Video only: every clip plays as video and waits for you while the phone is locked.';
   const q=new URLSearchParams(location.search);drive=q.get('drive')==='1';catchup=q.get('catchup')==='1';paintPills();
   try{if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')}catch(e){}
   loadIndex(q.get('day'));
 }
 const paintSpeed=()=>document.querySelectorAll('#speeds button').forEach(b=>b.classList.toggle('on',+b.dataset.s===speed));
-const paintMode=()=>{$('mode').textContent=audioMode?'🎧 Audio':'📺 Video';$('mode').classList.toggle('on',audioMode)};
+const paintMode=()=>{$('mode').textContent=audioMode?'🔄 Auto':'📺 Video only';$('mode').classList.toggle('on',audioMode)};
 const paintPills=()=>{$('drive').classList.toggle('on',drive);$('catch').classList.toggle('on',catchup)};
 $('speeds').onclick=e=>{const b=e.target.closest('button');if(!b)return;speed=+b.dataset.s;LS.set(K('speed'),speed);if(cur()?.type==='bridge')audio.playbackRate=speed;paintSpeed()};
 $('mode').onclick=()=>{audioMode=!audioMode;LS.set('shows.audioMode',audioMode);paintMode();
-  $('note').textContent=audioMode?'🎧 Audio mode: podcast audio where a show has it (keeps playing when locked).':'📺 Video mode: every clip plays as video.';
+  $('note').textContent=audioMode?'🔄 Auto: video while the screen is on, podcast audio while locked.':'📺 Video only: every clip plays as video.';
   if(started&&cur()?.type==='clip'){const was=playing;stopAll();renderList();if(was)playItem(0)}else renderList()};
 $('catch').onclick=()=>{if(!ed)return;if(!ed.catchup){toast('No catch-up cut for this day yet');return}catchup=!catchup;paintPills();buildOrder();if(!visible(i)){i=order[0];}renderList();toast(catchup?`⚡ Catch-up: ${Math.round(total()/60)} min`:'Full show')};
 $('drive').onclick=()=>{drive=!drive;paintPills();toast(drive?'🚗 Drive: when this ends, the next channel starts':'Drive off');if(drive)planDrive()};
@@ -329,6 +334,7 @@ function playSrc(src,from,rate){audio.src=src;audio.playbackRate=rate||1;
 function playItem(offset){
   const it=cur();if(!it){finish();return}
   if(it.failed||!visible(i)){advance();return}
+  podNow=false;waitUnlock=false;clearTimeout(ytWatch);
   showCard(it);renderList();playing=true;paintPP();clearInterval(tick);clearInterval(gapTimer);hideVerse();
   if(it.type!=='clip'||usePod(it)){if(ytReady)try{yt.pauseVideo()}catch(e){}}
   if(it.type==='bridge'){
@@ -336,11 +342,13 @@ function playItem(offset){
   }else if(it.type==='gap'){runGap(Math.max(0.5,it.sec-(offset||0)));
   }else if(it.type==='ext'){playing=false;paintPP();$('tItem').textContent=`waiting: press ✓ Done or ⏭ when you're finished`;mediaSession(it);return;
   }else if(it.type==='quiz'){askQuiz(it);
-  }else if(usePod(it)){playSrc(it.pod.url,it.pod.start+(offset||0),1);
+  }else if(it.type==='clip'&&canPod(it)&&document.hidden){podNow=true;if(ytReady)try{yt.pauseVideo()}catch(e){};playSrc(it.pod.url,it.pod.start+(offset||0),1);
   }else{
-    if(document.hidden&&audioMode){it.lockedSkip=true;watchLater(it);advance();return} /* a locked phone can't play video: keep the audio going */
+    audio.pause();
+    if(document.hidden){waitUnlock=true;playing=false;paintPP();$('tItem').textContent='\ud83d\udcfa Video clip \u2014 it starts as soon as you unlock your phone';mediaSession(it);save(offset||0);return} /* Dec 11 2026: never skipped */
     if(!ytReady){initYT();setTimeout(()=>playItem(offset),400);return}
     yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
+    {const me=it,off=offset||0;ytWatch=setTimeout(()=>ytNudge(me,off,0),2500);}
   }
   tick=setInterval(onTick,400);mediaSession(it);
 }
@@ -396,6 +404,14 @@ function mediaSession(it){
 }
 window.addEventListener('pagehide',()=>{if(started)save(itemPos())});
 document.addEventListener('visibilitychange',()=>{if(started)save(itemPos())});
+/* Dec 11 2026: switch mid-clip - lock the phone: podcast audio picks up at the same spot; unlock: the video picks up at the same spot */
+function ytNudge(it,off,n){if(cur()!==it||podNow||waitUnlock||!ytReady||document.hidden)return;let st=-1;try{st=yt.getPlayerState()}catch(e){}
+  if(st===YT.PlayerState.PLAYING||st===YT.PlayerState.ENDED||st===YT.PlayerState.BUFFERING)return;
+  if(n===0){try{yt.playVideo()}catch(e){};ytWatch=setTimeout(()=>ytNudge(it,off,1),2500);return}
+  try{yt.mute();yt.playVideo();toast('\ud83d\udd07 Your phone started the video muted \u2014 tap the video once for sound')}catch(e){}}
+document.addEventListener('visibilitychange',()=>{const it=cur();if(!started||!it||it.type!=='clip')return;
+  if(document.hidden){if(!podNow&&!waitUnlock&&canPod(it)){const p=itemPos();try{yt.pauseVideo()}catch(e){};podNow=true;playing=true;paintPP();playSrc(it.pod.url,it.pod.start+p,1)}}
+  else if(podNow||waitUnlock){const p=podNow?itemPos():(((LS.get(K('pos_'+day))||{}).i===i)?((LS.get(K('pos_'+day))||{}).t||0):0);audio.pause();playItem(p)}});
 
 /* Academy: finishing a lesson here marks it done for Manager Academy too (synced into it by the Academy sync) */
 function markDone(it){if(!it||!it.done_id)return;const d=LS.get('ac.done')||{};if(d[it.done_id])return;d[it.done_id]=Date.now();LS.set('ac.done',d);
