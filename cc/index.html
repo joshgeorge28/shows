@@ -2048,7 +2048,7 @@ function walkMakeupOn(d){ return !!(d && S.walkMakeup && S.walkMakeup[keyOf(d)])
 function restDayOf(d){ var mk=keyOf(mondayOf(d)), o=(S.walkRest||{})[mk];
   if(o && o.none) return null; if(o && o.d) return parseKey(o.d); return addDays(mondayOf(d),3); }
 function isRestDay(d){ var r=restDayOf(d); return !!r && keyOf(r)===keyOf(d) && !walkMakeupOn(d); }
-function walkDueOn(d){ if(keyOf(d||today())<"2026-12-13") return false;   /* Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
+function walkDueOn(d){ if(keyOf(d||today())<"2026-12-14") return false;   /* Dec 13 2026 (Josh): walk Day 1 is Mon Dec 14 (was Sun Dec 13); Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
   if(S.settings.walkStart && keyOf(d||today())<S.settings.walkStart) return false;   /* Nov 25 2026: nothing before walk Day 1 (Mon Nov 30) */
   return walkMakeupOn(d) || !isRestDay(d); }
 function walkedOn(d){ return isDone("walk",d) || taskDone(WALK_TASK,d); }
@@ -3652,6 +3652,35 @@ function dec4Plan(){
       Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
       addAppt('2026-12-12','🚗 Free day: Steph’s car / tires — Day 1 moved to Sun Dec 13',null,0,'free_20261212');
     }catch(e){} S.start1213=Date.now(); save(); }
+  /* Dec 13 2026 (Josh): "Day 1 will start tomorrow Monday. Today will be focused on returning to Domino's, first day of not smoking and
+     application/assessment blitz starting with Walmart and CVS this morning." Everything that had Day 1 = Sun Dec 13 moves to Mon Dec 14, same lengths.
+     180-Day Walk Day 1 = Mon Dec 14; Bible Study row (d27ewgjy) held until Mon Dec 14 (already, via hd1214).
+     Manager Academy (Store-Ready, Interview Prep, First 90 Days, One Minute Manager) Day 1 = Mon Dec 14 ... Day 14 = Sun Dec 27 - each block goes to
+     Dec 13 + its Day number and takes that weekday's dominos1212 layout. No Academy blocks left on Dec 13 (Domino's appt untouched); a note shows instead.
+     Runs once, after start1213. Backup: Command Center_BACKUP_20261213_start1214.html */
+  if(!S.start1214){ try{ S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.walkStart="2026-12-14";
+      S.hideTask=S.hideTask||{}; if(!S.hideTask.d27ewgjy || S.hideTask.d27ewgjy<"2026-12-14") S.hideTask.d27ewgjy="2026-12-14";
+      var DMT4={ 1:[400,520,640,670], 4:[400,520,640,670], 5:[400,520,640,670],
+        6:[400,1230,520,550], 0:[400,1050,520,550], 2:[420,540,780,810], 3:[420,540,780,810] }, IX4={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RXP=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MVP=[];
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-01'||k>'2026-12-31') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RXP.test(x.id||'')){ MVP.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      var seenP={};
+      MVP.forEach(function(r){ var x=r[1], c=RXP.exec(x.id)[1], dm=/\bDay (\d+)\b/.exec(String(x.text||'')), n=dm? +dm[1] : 0, d;
+        if(n>=1 && n<=14){ d=new Date(2026,11,13+n,12); }
+        else { d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+1); }
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        if(k2<'2026-12-14'||k2>'2026-12-27') return;
+        var key=c+'|'+k2; if(seenP[key]) return; seenP[key]=1;
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id];
+        x.at=DMT4[d.getDay()][IX4[c]];
+        x.text=String(x.text||'').replace(' · Saturday evening','').replace(' · Sunday evening','');
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+      addAppt('2026-12-13','Back to Domino’s 10–5 · Day 1 smoke-free · Assessment blitz: Walmart + CVS this morning',null,0,'note_20261213');
+    }catch(e){} S.start1214=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
