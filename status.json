@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-12T06:30:01",
+ "checked": "2026-12-12T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-11",
-   "title": "Friday, December 11 · Evening",
+   "day": "2026-12-12",
+   "title": "Saturday, December 12 · Week in review",
    "pc": "ok",
    "phone": "ok"
   },
@@ -16,8 +16,8 @@
   "academy": {
    "day": "2026-12-12",
    "title": "Sat Dec 12 · Manager Academy Day 1",
-   "pc": "ok",
-   "phone": "ok"
+   "pc": "not listed in index.json",
+   "phone": "—"
   },
   "arena": {
    "day": "2026-12-12",
@@ -25,7 +25,12 @@
    "phone": "ok"
   }
  },
- "ok": true,
- "fixed": [],
- "problems": {}
+ "ok": false,
+ "fixed": [
+  "academy render",
+  "published to phone"
+ ],
+ "problems": {
+  "academy": "PC: not listed in index.json / phone: —"
+ }
 }
