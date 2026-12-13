@@ -2078,7 +2078,7 @@ function nextThursday(d){ var x=new Date(d.getFullYear(),d.getMonth(),d.getDate(
 function dueOn(id, d){
   var c=cfg(id);
   if(!c.enabled) return false;
-  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-13") return false; /* Dec 12 2026 (Josh): Bible Study starts Sun Dec 13 (was Sat Dec 12) */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
+  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-14") return false; /* Dec 12 2026 (Josh, 3:26 PM): Heart Dive restarts Mon Dec 14 at Day 274 */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
   if(id==="walk"){ if(c.total>0 && cls(id).u>=c.total) return false; return walkDueOn(d); }
   if(c.total>0 && cls(id).u>=c.total && !inReview(id)) return false;
   if(c.cad==="rotA") return rotOf(d)==="A";
@@ -3079,6 +3079,15 @@ function fixBible351(){
     }catch(e){}
     S.wagCourse1125=Date.now(); save();
   }
+  /* Dec 12 2026 (Josh, 3:26 PM): "Heart Dive 365 ... start at Day 274 Monday" + Entry & End Times "restart tomorrow" (Sun Dec 13, The Second Coming).
+     Runs once: the bible class is set so Mon Dec 14 shows Day 274; Bible Study row held until Mon Dec 14; old Entry & End Times ticks move to S.podDoneEetOld1212. */
+  if(!S.hd1214){
+    var h3=cls("bible"); h3.u=273; h3.base=Math.max(0, h3.u - doneSinceStart("bible")); h3.at=Date.now();
+    S.hideTask=S.hideTask||{}; S.hideTask.d27ewgjy="2026-12-14";
+    S.podDone=S.podDone||{}; S.podDoneEetOld1212=S.podDoneEetOld1212||{};
+    Object.keys(S.podDone).forEach(function(k){ if(/^eet_/.test(k)){ S.podDoneEetOld1212[k]=S.podDone[k]; delete S.podDone[k]; } });
+    S.hd1214=Date.now(); save();
+  }
   if(!S.hd274b){
     var h2=cls("bible"), hd=isDone("bible", today());
     h2.u = hd? 274 : 273; h2.base = Math.max(0, h2.u - doneSinceStart("bible")); h2.at=Date.now();
@@ -3938,14 +3947,13 @@ function appUrlFor(text){
 /* 2819 Church - ENTRY & END TIMES (Philip Anthony Mitchell), watched on the Friday/Sunday
    "Entry and end times" row, in order, starting Sun Nov 1 2026 with Signs of the End Pt2.
    The next episode is the first one not yet watched, so a missed day doesn't skip one. */
-var SERIES_EET = { rx:/entry\s*(and|&)\s*end\s*times/i, from:"2026-11-27", eps:[   /* Nov 25 2026 (Josh): restart at Signs of the End Pt2 on Fri Nov 27, then every Fri + Sun */
-  {d:"2026-11-27", t:"Signs of the End Pt2 · Matthew 24:15-28", u:"https://www.youtube.com/watch?v=zuCdBaIPDms"},
-  {d:"2026-11-29", t:"The Second Coming · Matthew 24:29-31",     u:"https://www.youtube.com/watch?v=0hVpu0teUlI"},
-  {d:"2026-12-04", t:"The Second Coming Pt2 · Matthew 24:32-35", u:"https://www.youtube.com/watch?v=fcaq3lyE_U8"},
-  {d:"2026-12-06", t:"Stay Awake · Matthew 24:36-51",            u:"https://www.youtube.com/watch?v=xTGRPLdSb4w"},
-  {d:"2026-12-11", t:"A Cry For Readiness · Matthew 25:1-13",    u:"https://www.youtube.com/watch?v=hWctQdFuIM0"},
-  {d:"2026-12-13", t:"Don't Waste Your Talents · Matthew 25:14-30", u:"https://www.youtube.com/watch?v=hTqF-FZ-GWY"},
-  {d:"2026-12-18", t:"When Christ Comes · Matthew 25:31-46 (series finale)", u:"https://www.youtube.com/watch?v=HN6bOMjClX8"}
+var SERIES_EET = { rx:/entry\s*(and|&)\s*end\s*times/i, from:"2026-12-13", eps:[   /* Dec 12 2026 (Josh): restart at The Second Coming on Sun Dec 13, then every Fri + Sun (matches The Faith Channel) */
+  {d:"2026-12-13", t:"The Second Coming · Matthew 24:29-31",     u:"https://www.youtube.com/watch?v=0hVpu0teUlI"},
+  {d:"2026-12-18", t:"The Second Coming Pt2 · Matthew 24:32-35", u:"https://www.youtube.com/watch?v=fcaq3lyE_U8"},
+  {d:"2026-12-20", t:"Stay Awake · Matthew 24:36-51",            u:"https://www.youtube.com/watch?v=xTGRPLdSb4w"},
+  {d:"2026-12-25", t:"A Cry For Readiness · Matthew 25:1-13",    u:"https://www.youtube.com/watch?v=hWctQdFuIM0"},
+  {d:"2026-12-27", t:"Don't Waste Your Talents · Matthew 25:14-30", u:"https://www.youtube.com/watch?v=hTqF-FZ-GWY"},
+  {d:"2027-01-01", t:"When Christ Comes · Matthew 25:31-46 (series finale)", u:"https://www.youtube.com/watch?v=HN6bOMjClX8"}
 ]};
 /* HEART DIVE 365 (Nov 3 2026) - his Bible study class (id "bible", Day N of 365) is the Heart Dive 365 Bible
    study on YouTube (Kanoe Gibson & Holly Rigos), PHASE 1 (2024) playlist. He was on Day 349. The episode shown
@@ -7606,7 +7614,7 @@ function renderWeek(){
 function dueOnDate(id,d){
   var c=cfg(id);
   if(!c.enabled) return false;
-  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-13") return false; /* Dec 12 2026 (Josh): Bible Study starts Sun Dec 13 (was Sat Dec 12) */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
+  if(id==="bible"){ var bw2=(d||today()).getDay(); if(bw2===5||bw2===0) return false; if(keyOf(d||today())<"2026-12-14") return false; /* Dec 12 2026 (Josh, 3:26 PM): Heart Dive restarts Mon Dec 14 at Day 274 */ }   /* Dec 4 2026 (Josh): Bible Study off Fri/Sun (Entry & End Times days) */
   if(id==="walk") return (c.total>0 && (cls(id).u||0)>=c.total)? false : walkDueOn(d);   /* rest day / make-up walk */
   if(c.total>0 && (cls(id).u||0)>=c.total && !inReview(id)) return false;   /* finished, review over */
   if(c.cad==="rotA") return rotOf(d)==="A";
