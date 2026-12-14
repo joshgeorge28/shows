@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T20:05:01",
+ "checked": "2026-12-13T06:30:01",
  "shows": {
   "watchman": {
    "day": "2026-12-12",
@@ -8,29 +8,24 @@
    "phone": "ok"
   },
   "faith": {
-   "day": "2026-12-12",
-   "title": "Sat Dec 12 · Heart Dive 365 · Day 276",
+   "day": "2026-12-13",
+   "title": "Sun Dec 13 · 2819 Church: The Second Coming",
    "pc": "ok",
    "phone": "ok"
   },
   "academy": {
-   "day": "2026-12-12",
-   "title": "Sat Dec 12 · Manager Academy Day 1",
-   "pc": "not listed in index.json",
-   "phone": "—"
+   "day": "2026-12-13",
+   "title": "Sun Dec 13 · Manager Academy Day 1",
+   "pc": "ok",
+   "phone": "ok"
   },
   "arena": {
-   "day": "2026-12-12",
+   "day": "2026-12-13",
    "pc": "ok",
    "phone": "ok"
   }
  },
- "ok": false,
- "fixed": [
-  "academy render",
-  "published to phone"
- ],
- "problems": {
-  "academy": "PC: not listed in index.json / phone: —"
- }
+ "ok": true,
+ "fixed": [],
+ "problems": {}
 }
