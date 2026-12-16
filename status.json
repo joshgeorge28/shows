@@ -1,33 +1,36 @@
 {
- "checked": "2026-12-14T20:05:01",
+ "checked": "2026-12-15T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-14",
-   "title": null,
-   "pc": "today's show was not built",
-   "phone": "—"
+   "day": "2026-12-15",
+   "title": "Tuesday, December 15",
+   "pc": "ok",
+   "phone": "ok"
   },
   "faith": {
-   "day": "2026-12-14",
-   "title": "Mon Dec 14 · Heart Dive 365 · Day 274",
+   "day": "2026-12-15",
+   "title": "Tue Dec 15 · Heart Dive 365 · Day 275",
    "pc": "ok",
    "phone": "ok"
   },
   "academy": {
-   "day": "2026-12-14",
-   "title": "Mon Dec 14 · Manager Academy Day 1",
+   "day": "2026-12-15",
+   "title": null,
    "pc": "ok",
-   "phone": "ok"
+   "phone": "—"
   },
   "arena": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "pc": "ok",
    "phone": "ok"
   }
  },
- "ok": false,
- "fixed": [],
- "problems": {
-  "watchman": "PC: today's show was not built / phone: —"
- }
+ "ok": true,
+ "fixed": [
+  "watchman render",
+  "faith render",
+  "arena clips",
+  "published to phone"
+ ],
+ "problems": {}
 }
