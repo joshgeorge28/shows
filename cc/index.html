@@ -1751,7 +1751,7 @@ function mergeState(remoteS){
     S[f]=mergeDayMap(S[f], remoteS[f]);
   });
   /* a mode or rest-day choice is one decision per day/week: the later one wins, whichever device made it */
-  ["tmode","walkRest","habOff","habReset","alias","mt","optional","vlen","wrev"].forEach(function(f){
+  ["tmode","walkRest","habOff","habReset","alias","mt","optional","vlen","wrev","myday","pinDay"].forEach(function(f){
     var a=S[f]=S[f]||{}, b=remoteS[f]||{};
     Object.keys(b).forEach(function(k){ if(!a[k] || ((b[k]&&b[k].at)||0) > ((a[k]&&a[k].at)||0)) a[k]=b[k]; });
   });
@@ -1805,7 +1805,8 @@ function stateSnapshot(){
    "timp","tlink","tpush","tmode","tcond","hab","walkRest","rplan","habDismiss","edgeReset",
    /* Nov 4 2026 */ "habOff","habReset","alias","dstart","dend","hold","dscore","prepArch","mt","optional","vlen","teaMoved",
    /* Nov 15 2026 (Plumbing Batch 2): these were merged on arrival but never sent */ "tplan","tnote","manualBlk","blockName","place","placeV",
-   /* Nov 27 2026: the one-list order */ "olOrder"].forEach(function(f){
+   /* Nov 27 2026: the one-list order */ "olOrder",
+   /* Dec 15 2026: My Day planner */ "myday","pinDay"].forEach(function(f){
     if(S[f]!==undefined) out[f]=S[f];
   });
   out.stamp=Date.now();
@@ -2048,7 +2049,7 @@ function walkMakeupOn(d){ return !!(d && S.walkMakeup && S.walkMakeup[keyOf(d)])
 function restDayOf(d){ var mk=keyOf(mondayOf(d)), o=(S.walkRest||{})[mk];
   if(o && o.none) return null; if(o && o.d) return parseKey(o.d); return addDays(mondayOf(d),3); }
 function isRestDay(d){ var r=restDayOf(d); return !!r && keyOf(r)===keyOf(d) && !walkMakeupOn(d); }
-function walkDueOn(d){ if(keyOf(d||today())<"2026-12-14") return false;   /* Dec 13 2026 (Josh): walk Day 1 is Mon Dec 14 (was Sun Dec 13); Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
+function walkDueOn(d){ if(keyOf(d||today())<"2026-12-16") return false;   /* Dec 13 2026 (Josh): walk Day 1 is Mon Dec 14 (was Sun Dec 13); Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
   if(S.settings.walkStart && keyOf(d||today())<S.settings.walkStart) return false;   /* Nov 25 2026: nothing before walk Day 1 (Mon Nov 30) */
   return walkMakeupOn(d) || !isRestDay(d); }
 function walkedOn(d){ return isDone("walk",d) || taskDone(WALK_TASK,d); }
@@ -3681,6 +3682,63 @@ function dec4Plan(){
       Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
       addAppt('2026-12-13','Back to Domino’s 10–5 · Day 1 smoke-free · Assessment blitz: Walmart + CVS this morning',null,0,'note_20261213');
     }catch(e){} S.start1214=Date.now(); save(); }
+  if(!S.day1215){ try{   /* Dec 15 2026 (Josh): "Day 6 is wrong" - the 194-day program count still started Wed Dec 9. Day 1 of everything = Mon Dec 14,
+     so the program count starts Dec 14 too (Dec 14 = Day 1, Day 194 = Fri Jun 25 2027). Same shape as migration 33.
+     Undo: localStorage cc_day1215_backup. File backup: Command Center_BACKUP_20261215_day1fix.html */
+      try{ if(!localStorage.getItem("cc_day1215_backup")) localStorage.setItem("cc_day1215_backup", JSON.stringify(S)); }catch(e){}
+      S.settings.start="2026-12-14"; S.settings.creditFrom="2026-12-14"; S.settings.total=194;
+      Object.keys(S.cls||{}).forEach(function(id){ var st=S.cls[id]; if(st){ st.missed=0; st.skips=[]; } });
+      CLASSES.forEach(function(c){ var st=S.cls[c.id]; if(!st) return; var cf=cfg(c.id);
+        st.base = c.calendar? 0 : (cf.total>0? (st.u||0) : (st.reps||0)); st.at=Date.now(); });
+      S.settings.p180bank="";
+    }catch(e){} S.day1215=Date.now(); save(); }
+  if(!S.day1216){ try{   /* Dec 15 2026 (Josh): "I will be starting day one tomorrow" - Day 1 of everything = Wed Dec 16 EXCEPT Bible study,
+     which keeps going: "Start on day 275 on it. I did it yesterday" (Heart Dive shows Day 275 on Dec 16).
+     194-day count, 180-Day Walk and Manager Academy Day 1 = Wed Dec 16 ... Academy Day 14 = Tue Dec 29 (each block -> Dec 15 + its Day number,
+     that weekday's dominos1212 layout). Undo: localStorage cc_day1216_backup. File backup: Command Center_BACKUP_20261215_day1216.html */
+      try{ if(!localStorage.getItem("cc_day1216_backup")) localStorage.setItem("cc_day1216_backup", JSON.stringify(S)); }catch(e){}
+      S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.start="2026-12-16"; S.settings.creditFrom="2026-12-16"; S.settings.total=194; S.settings.walkStart="2026-12-16";
+      Object.keys(S.cls||{}).forEach(function(id){ var st=S.cls[id]; if(st){ st.missed=0; st.skips=[]; } });
+      CLASSES.forEach(function(c){ var st=S.cls[c.id]; if(!st) return; var cf=cfg(c.id);
+        st.base = c.calendar? 0 : (cf.total>0? (st.u||0) : (st.reps||0)); st.at=Date.now(); });
+      var bst=cls("bible"); if(bst){ bst.u=274; bst.base=274; bst.at=Date.now(); }
+      S.settings.p180bank="";
+      var DMT5={ 1:[400,520,640,670], 4:[400,520,640,670], 5:[400,520,640,670],
+        6:[400,1230,520,550], 0:[400,1050,520,550], 2:[420,540,780,810], 3:[420,540,780,810] }, IX5={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RX5=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MV5=[];
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-01'||k>'2026-12-31') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RX5.test(x.id||'')){ MV5.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      var seen5={};
+      MV5.forEach(function(r){ var x=r[1], c=RX5.exec(x.id)[1], dm=/\bDay (\d+)\b/.exec(String(x.text||'')), n=dm? +dm[1] : 0, d;
+        if(n>=1 && n<=14){ d=new Date(2026,11,15+n,12); }
+        else { d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+2); }
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        if(k2<'2026-12-16'||k2>'2026-12-29') return;
+        var key=c+'|'+k2; if(seen5[key]) return; seen5[key]=1;
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id];
+        x.at=DMT5[d.getDay()][IX5[c]];
+        x.text=String(x.text||'').replace(' · Saturday evening','').replace(' · Sunday evening','');
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+    }catch(e){} S.day1216=Date.now(); save(); }
+  /* Dec 15 2026 (Josh): "Walk's gonna change from the mornings to ... afternoons before work. After prayer: Store-Ready, then Interview Prep,
+     then job hunt, First 90 Days, then One Minute Manager." Every day, classes start 6:40 right after prayer:
+     Tue/Wed (off): Store-Ready 6:40, Interview Prep 8:40, job hunt 10:40-12:10, First 90 Days 12:10, One Minute Manager 12:40, walk 1:10.
+     Mon/Thu/Fri (12-8): Store-Ready 6:40, Interview Prep 8:40, F90 10:40, OMM 11:10, walk 11:40; job hunt stays 8:30 PM.
+     Sat (10-8): Store-Ready 6:40, F90 8:40, OMM 9:10, walk 9:40; Interview Prep 8:30 PM, job hunt 10:30 PM.
+     Sun (10-5): Store-Ready 6:40, F90 8:40, OMM 9:10, walk 9:40; Interview Prep 5:30 PM, job hunt 7:30 PM.
+     Moves only Academy blocks dated Dec 16-29. Runs once. Backup: Command Center_BACKUP_20261215_order1216.html */
+  if(!S.order1216){ try{ S.appt=S.appt||{};
+      var OT={ /* weekday -> [ip, sr, f90, omm] */ 1:[520,400,640,670], 4:[520,400,640,670], 5:[520,400,640,670],
+        6:[1230,400,520,550], 0:[1050,400,520,550], 2:[520,400,730,760], 3:[520,400,730,760] }, IXO={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RXQ=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/;
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-16'||k>'2026-12-29') return; var wd=new Date(k+'T12:00:00').getDay();
+        (S.appt[k]||[]).forEach(function(x){ var m=x && RXQ.exec(x.id||''); if(!m) return; x.at=OT[wd][IXO[m[1]]];
+          x.text=String(x.text||'').replace(' · Saturday evening','').replace(' · Sunday evening',''); });
+        S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+    }catch(e){} S.order1216=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
@@ -5207,6 +5265,7 @@ function isPreshift(it){ return !!it && it.type==="task" && PRESHIFT_IDS.indexOf
 var WALK_SHIFT_PIN=675, WALK_SHIFT_LATEST=840;
 function pinMap(d){
   var P=Object.assign({}, S.pin||{}), w=workFor(d);
+  var PD=(S.pinDay||{})[keyOf(d)]; if(PD) Object.keys(PD).forEach(function(k){ if(k!=="at" && PD[k]!=null) P[k]=PD[k]; });   /* Dec 15 2026: My Day times for this date */
   if(!fixedTimes() && tradingDay(d) && w && w.start<=WALK_SHIFT_LATEST && w.start>WALK_SHIFT_PIN){
     ["c:walk","t:"+WALK_TASK].forEach(function(k){ if(P[k]==null) P[k]=WALK_SHIFT_PIN; });
   }
@@ -5566,6 +5625,136 @@ function ciPanel(){
     save(); renderAll(); }; });
   return p;
 }
+/* ===== Dec 15 2026 (Josh): MY DAY planner. "Give me an easier way to move tasks within the day, say if my walk will not fit
+   before my work... Plus I need to be able to set my work schedule daily because it changes daily, and it needs to adjust."
+   A panel at the top of Today. For any day this week:
+   - WORK: set the shift (start/end), "Off", or "Usual". Saved in S.wd[day] (the same per-day shift the whole app uses).
+   - The day REFLOWS by itself: classes start 6:40 (right after prayer) in his order; anything that won't fit before
+     work (it must end by the shift start; the walk is 20 min on work days) drops to after work (30 min after the shift ends). Nothing is lost.
+   - Each row: up/down arrows (swap order), tap the time to set it yourself (or back to "auto"), "After work", "Not today".
+     Not today: an Academy class moves to the next day; the job hunt is pushed to tomorrow (S.tpush); the walk is left off the plan.
+   - Times are written where the app already reads them: Academy appointments (.at) and per-day pins (S.pinDay[day], read by pinMap).
+   - Plan + shift are kept in S.myday[day] (synced in checklist/ccstate) so the calendar-sync task can mirror them to Google Calendar.
+   Backup: Command Center_BACKUP_20261215_myday.html */
+var MD_DEF=[{k:"sr",n:"📘 Store-Ready",m:120},{k:"ip",n:"📕 Interview Prep",m:120},{k:"jh",n:"💼 Job hunt",m:90},
+  {k:"f90",n:"📗 First 90 Days",m:30},{k:"omm",n:"📙 One Minute Manager",m:30},{k:"walk",n:"🚶 Walk",m:30}];
+var MD_BY={}; MD_DEF.forEach(function(x){ MD_BY[x.k]=x; });
+var MD_SEL_CSS="background:#1a1a1c;color:inherit;border:1px solid var(--line);padding:2px 4px;font:inherit;font-size:12px";
+var MD_START=400, MD_LEAVE=0, MD_HOME=30, MD_LATE=1350, MD_SEL=null;
+function mdKeyDate(dk){ return new Date(dk+"T12:00:00"); }
+function mdYmd(dk){ return dk.replace(/-/g,""); }
+function mdJobTask(){ try{ if(listById("fz2b3tjd")) return "fz2b3tjd"; if(listById("jobhunt1")) return "jobhunt1"; }catch(e){} return null; }
+function mdState(dk){ S.myday=S.myday||{}; var o=S.myday[dk]; if(!o){ o=S.myday[dk]={order:MD_DEF.map(function(x){return x.k;}), pin:{}, eve:{}, skip:{}, at:0}; }
+  o.order=o.order||[]; o.pin=o.pin||{}; o.eve=o.eve||{}; o.skip=o.skip||{};
+  MD_DEF.forEach(function(x){ if(o.order.indexOf(x.k)<0) o.order.push(x.k); }); return o; }
+/* the Academy appointments for one class on one day (Interview Prep can be ma_ip_ or ma_ip2_) */
+function mdAppts(dk,k){ var rx=new RegExp("^ma_"+(k==="ip"?"ip2?":k)+"_\\d{8}"); return ((S.appt||{})[dk]||[]).filter(function(a){ return a && rx.test(a.id||"") && !(S.apptDel||{})[a.id]; }); }
+function mdHas(dk,k){ if(MD_BY[k] && /^(sr|ip|f90|omm)$/.test(k)) return mdAppts(dk,k).length>0;
+  if(k==="jh") return !!mdJobTask(); return true; }
+function mdMin(dk,k){ if(k==="walk") return mdWork(dk)? 20 : 30; if(/^(sr|ip|f90|omm)$/.test(k)){ var L=mdAppts(dk,k); if(L.length) return L.reduce(function(t,a){ return t+(a.min||MD_BY[k].m); },0); } return MD_BY[k].m; }   /* a class moved in from the day before runs back to back with that day's session */
+function mdWork(dk){ try{ return workFor(mdKeyDate(dk)); }catch(e){ return null; } }
+/* lay the day out: pinned rows first, then his order from 6:40; what won't fit before work goes after work */
+function mdPlan(dk){
+  var o=mdState(dk), w=mdWork(dk), busy=[], out={}, keys=o.order.filter(function(k){ return MD_BY[k] && mdHas(dk,k) && !o.skip[k]; });
+  if(w) busy.push({s:w.start-MD_LEAVE, e:w.end+MD_HOME});
+  function clear(st,m){ var hit=true, g=0; while(hit && g++<200){ hit=false; busy.forEach(function(b){ if(st<b.e && st+m>b.s){ st=b.e; hit=true; } }); } return st; }
+  keys.forEach(function(k){ var p=o.pin[k]; if(p==null) return; var m=mdMin(dk,k); out[k]={s:p, e:p+m, pin:true}; busy.push({s:p,e:p+m}); });
+  var cur=MD_START, late=[];
+  keys.forEach(function(k){ if(out[k]) return; var m=mdMin(dk,k);
+    if(o.eve[k] && w){ late.push(k); return; }
+    var st=clear(cur,m);
+    if(w && st<w.start && st+m>w.start-MD_LEAVE){ late.push(k); return; }      /* won't fit before work */
+    if(w && st>=w.start-MD_LEAVE){ late.push(k); return; }                      /* the morning is full */
+    out[k]={s:st, e:st+m}; busy.push({s:st,e:st+m}); cur=st+m; });
+  var ec= w? w.end+MD_HOME : cur;
+  late.forEach(function(k){ var m=mdMin(dk,k), st=clear(ec,m); out[k]={s:st, e:st+m, eve:true}; busy.push({s:st,e:st+m}); ec=st+m; });
+  keys.forEach(function(k){ if(out[k] && out[k].e>MD_LATE) out[k].late=true; });
+  return {keys:keys, at:out, work:w};
+}
+/* write the plan where the app reads times, and keep a copy for the calendar sync */
+function mdApply(dk){
+  var P=mdPlan(dk), o=mdState(dk), jt=mdJobTask();
+  S.pinDay=S.pinDay||{}; var pd=S.pinDay[dk]={};
+  P.keys.forEach(function(k){ var t=P.at[k]; if(!t) return;
+    if(/^(sr|ip|f90|omm)$/.test(k)){ var c0=t.s; mdAppts(dk,k).forEach(function(a){ a.at=c0; c0+=(a.min||MD_BY[k].m); }); }
+    else if(k==="walk") pd["c:walk"]=t.s;
+    else if(k==="jh" && jt) pd["t:"+jt]=t.s; });
+  if((S.appt||{})[dk]) S.appt[dk].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); });
+  var plan={}; P.keys.forEach(function(k){ var t=P.at[k]; if(t) plan[k]={s:t.s,e:t.e,n:MD_BY[k].n.replace(/^\S+\s/,"")}; });
+  o.plan=plan; o.shift= P.work? {s:P.work.start,e:P.work.end} : null; o.at=Date.now();
+  S.pinDay[dk].at=o.at;
+}
+function mdDone(dk, msg){ try{ mdApply(dk); }catch(e){} save(); renderAll(); if(msg) toast(msg); }
+function mdHH(m){ var h=Math.floor(m/60), mm=m%60, ap=h>=12?"PM":"AM", h12=h%12||12; return h12+":"+(mm<10?"0":"")+mm+" "+ap; }
+function mdTimeOpts(sel, from, to, step){ var h=""; for(var t=from;t<=to;t+=step) h+='<option value="'+t+'"'+(t===sel?' selected':'')+'>'+mdHH(t)+'</option>'; return h; }
+function myDayPanel(){
+  var td=keyOf(today()); if(!MD_SEL || MD_SEL<td) MD_SEL=td;
+  try{ var ch=false; for(var q=0;q<7;q++){ var dq=new Date(today()); dq.setDate(dq.getDate()+q); var kq=keyOf(dq); if(!mdState(kq).at){ mdApply(kq); ch=true; } } if(ch) save(); }catch(e){}
+  var dk=MD_SEL, d=mdKeyDate(dk), o=mdState(dk), P=mdPlan(dk), w=P.work, wa=(S.wd||{})[dk];
+  var p=el("div","panel"); p.id="mydayP"; p.style.borderColor="var(--gold, #D4AF37)";
+  var chips=""; for(var i=0;i<7;i++){ var dd=new Date(today()); dd.setDate(dd.getDate()+i); var k2=keyOf(dd);
+    chips+='<button class="mini'+(k2===dk?' go':'')+'" data-mdday="'+k2+'">'+(i===0?'Today':i===1?'Tmrw':dd.toLocaleDateString(undefined,{weekday:"short"}))+' '+(dd.getMonth()+1)+'/'+dd.getDate()+'</button> '; }
+  var ws= w? w.start : 720, we= w? w.end : 1200;
+  var shift='<div class="row" style="flex-wrap:wrap;gap:6px;align-items:center"><div class="rname" style="min-width:70px">🍕 Work</div>'+
+    (w? '<select data-mdws style="'+MD_SEL_CSS+'">'+mdTimeOpts(ws,300,1320,15)+'</select> to <select data-mdwe style="'+MD_SEL_CSS+'">'+mdTimeOpts(we,360,1439,15)+'</select>' : '<span class="mono" style="color:var(--ink3)">off — the whole day is yours</span>')+
+    ' <button class="mini" data-mdoff>'+(w?'Off today':'Working? set hours')+'</button>'+
+    (wa? ' <button class="mini" data-mdusual title="Go back to the usual shift for this weekday">Usual</button>' : '')+'</div>';
+  var rows=P.keys.slice().sort(function(a,b){ return (P.at[a]?P.at[a].s:1e6)-(P.at[b]?P.at[b].s:1e6); });
+  var list=rows.map(function(k){ var t=P.at[k]||{}, idx=o.order.indexOf(k);
+    var tag= t.pin? '📌 your time' : t.eve? 'after work' : 'auto';
+    return '<div class="row" style="gap:6px;align-items:center'+(t.late?';background:rgba(214,122,143,.12)':'')+'">'+
+      '<button class="mini" data-mdup="'+k+'" title="Move up"'+(idx<=0?' disabled':'')+'>▲</button><button class="mini" data-mddn="'+k+'" title="Move down">▼</button>'+
+      '<select data-mdpin="'+k+'" style="'+MD_SEL_CSS+'" title="Tap to set the time"><option value="">'+(t.s!=null? mdHH(t.s) : '—')+' ('+tag+')</option><option value="auto">↺ auto</option>'+mdTimeOpts(-1,300,1410,10)+'</select>'+
+      '<div class="rmain"><div class="rname">'+esc(MD_BY[k].n)+'</div><div class="rmeta"><span>'+(t.s!=null? mdHH(t.s)+' – '+mdHH(t.e) : '')+' · '+mdMin(dk,k)+' min'+(mdAppts(dk,k).length>1?' (2 sessions)':'')+(t.late?' · runs past 10:30 PM':'')+'</span></div></div>'+
+      (w? '<button class="mini" data-mdeve="'+k+'">'+(o.eve[k]?'Before work':'After work')+'</button>' : '')+
+      '<button class="mini" data-mdskip="'+k+'">Not today</button></div>'; }).join("");
+  var sk=Object.keys(o.skip).filter(function(k){ return o.skip[k] && MD_BY[k]; });
+  var tray= sk.length? '<div class="mono" style="padding:8px 12px;font-size:11px;color:var(--ink3)">Not today: '+sk.map(function(k){ return esc(MD_BY[k].n)+' <button class="mini" data-mdback="'+k+'">put back</button>'; }).join(" · ")+'</div>' : '';
+  p.innerHTML='<div class="ptitle"><h3>🗓 My Day — '+esc(d.toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"}))+'</h3><div class="right">set work · move with ▲▼ · tap a time</div></div>'+
+    '<div class="pbody flush"><div class="row" style="flex-wrap:wrap;gap:4px">'+chips+'</div>'+shift+list+tray+'</div>';
+  function on(sel, fn){ $$(sel,p).forEach(function(b){ b[b.tagName==="SELECT"?"onchange":"onclick"]=function(){ fn(b); }; }); }
+  on("[data-mdday]", function(b){ MD_SEL=b.getAttribute("data-mdday"); renderAll(); });
+  function setShift(s,e){ S.wd=S.wd||{}; if(e<=s) e=s+60; S.wd[dk]={start:s,end:Math.min(e,1439),at:Date.now()}; mdShiftAppt(dk); mdDone(dk,"Work "+mdHH(s)+" – "+mdHH(e)+" — day rebuilt"); }
+  on("[data-mdws]", function(b){ var s=+b.value; setShift(s, Math.max(we, s+60)); });
+  on("[data-mdwe]", function(b){ setShift(ws, +b.value); });
+  on("[data-mdoff]", function(){ S.wd=S.wd||{}; if(w){ S.wd[dk]={off:true,at:Date.now()}; mdShiftAppt(dk); mdDone(dk,"Off work — day rebuilt"); } else setShift(720,1200); });
+  on("[data-mdusual]", function(){ if(S.wd) delete S.wd[dk]; mdShiftAppt(dk); mdDone(dk,"Usual shift — day rebuilt"); });
+  function swap(k,dir){ var a=o.order, i=a.indexOf(k), vis=a.filter(function(x){ return P.keys.indexOf(x)>=0; }), vi=vis.indexOf(k), nb=vis[vi+dir]; if(!nb) return;
+    var j=a.indexOf(nb); a[i]=nb; a[j]=k; delete o.pin[k]; delete o.pin[nb]; mdDone(dk); }
+  on("[data-mdup]", function(b){ swap(b.getAttribute("data-mdup"),-1); });
+  on("[data-mddn]", function(b){ swap(b.getAttribute("data-mddn"),1); });
+  on("[data-mdpin]", function(b){ var k=b.getAttribute("data-mdpin"), v=b.value; if(v==="") return;
+    if(v==="auto") delete o.pin[k]; else { o.pin[k]=+v; delete o.eve[k]; } mdDone(dk, MD_BY[k].n+(v==="auto"?" — back to auto":" → "+mdHH(+v))); });
+  on("[data-mdeve]", function(b){ var k=b.getAttribute("data-mdeve"); if(o.eve[k]) delete o.eve[k]; else o.eve[k]=1; delete o.pin[k]; mdDone(dk); });
+  on("[data-mdskip]", function(b){ mdSkip(dk, b.getAttribute("data-mdskip")); });
+  on("[data-mdback]", function(b){ var k=b.getAttribute("data-mdback"); delete o.skip[k]; var jt=mdJobTask();
+    if(k==="jh" && jt && S.tpush && S.tpush[dk]) delete S.tpush[dk][jt]; mdDone(dk, MD_BY[k].n+" is back on the day"); });
+  return p;
+}
+/* Not today: an Academy class moves to the next day (it runs there too); the job hunt is pushed to tomorrow; the walk is left off */
+function mdSkip(dk,k){
+  var o=mdState(dk), nd=mdKeyDate(dk); nd.setDate(nd.getDate()+1); var nk=keyOf(nd);
+  if(/^(sr|ip|f90|omm)$/.test(k)){ var L=S.appt[dk]||[], mv=mdAppts(dk,k);
+    mv.forEach(function(a){ var i=L.indexOf(a); if(i>=0) L.splice(i,1); a.id=a.id.replace(/_\d{8}.*$/,"_"+mdYmd(nk)+"m"+Date.now().toString(36)); a.at=null;
+      (S.appt[nk]=S.appt[nk]||[]).push(a); });
+    if(!L.length) delete S.appt[dk];
+    var on2=mdState(nk); delete on2.skip[k]; try{ mdApply(nk); }catch(e){}
+    mdDone(dk, MD_BY[k].n+" moved to "+nd.toLocaleDateString(undefined,{weekday:"long"})); return; }
+  o.skip[k]=1; delete o.pin[k];
+  if(k==="jh"){ var jt=mdJobTask(); if(jt){ S.tpush=S.tpush||{}; S.tpush[dk]=S.tpush[dk]||{}; S.tpush[dk][jt]=1; } }
+  mdDone(dk, MD_BY[k].n+" — not today");
+}
+/* keep the Domino's appointment for that day in step with the shift */
+function mdShiftAppt(dk){
+  S.appt=S.appt||{}; var L=S.appt[dk]=S.appt[dk]||[], w=mdWork(dk), ex=null;
+  L.forEach(function(a){ if(a && /^dominos_\d{8}/.test(a.id||"") && !(S.apptDel||{})[a.id]) ex=a; });
+  if(!w){ if(ex){ S.apptDel=S.apptDel||{}; S.apptDel[ex.id]=Date.now(); L.splice(L.indexOf(ex),1); } if(!L.length) delete S.appt[dk]; return; }
+  var txt='🍕 Domino’s shift ('+mdHH(w.start).replace(":00","")+'–'+mdHH(w.end).replace(":00","")+')';
+  if(ex){ ex.at=w.start; ex.min=w.end-w.start; ex.text=txt; }
+  else L.push({id:"dominos_"+mdYmd(dk)+"_md"+Date.now().toString(36), text:txt, at:w.start, min:w.end-w.start});
+  L.sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); });
+}
+
 function olNotTodayPanel(){
   var list=HIDDEN.filter(function(h){ return h.tid && !h.bad; });
   var p=el("div","panel"); p.style.borderStyle="dashed";
@@ -6675,6 +6864,7 @@ function renderTodayCore(){
 
   /* ---- the timeline ---- */
   var tl=$("#timeline"); tl.innerHTML="";
+  try{ tl.appendChild(myDayPanel()); }catch(e){ try{ console.error("My Day", e); }catch(_){} }   /* Dec 15 2026: My Day planner */
   if(SIMPLE && !EDIT){ tl.appendChild(simpleList(rows, t, work)); try{ tl.appendChild(olNotTodayPanel()); }catch(e){} try{ phBar(); }catch(e){} return; }
   window.CC_ROWS={};
   BLOCKS.forEach(function(b){

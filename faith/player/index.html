@@ -334,12 +334,13 @@ function playSrc(src,from,rate){audio.src=src;audio.playbackRate=rate||1;
 function playItem(offset){
   const it=cur();if(!it){finish();return}
   if(it.failed||!visible(i)){advance();return}
-  podNow=false;waitUnlock=false;clearTimeout(ytWatch);
+  podNow=false;waitUnlock=false;silentNow=false;clearTimeout(ytWatch);loadSaved();
+  if(document.hidden&&needsScreen(it)){saveForLater(it);moveOn();return}if(it.type==='clip')sbLoad(it);
   showCard(it);renderList();playing=true;paintPP();clearInterval(tick);clearInterval(gapTimer);hideVerse();
   if(it.type!=='clip'||usePod(it)){if(ytReady)try{yt.pauseVideo()}catch(e){}}
   if(it.type==='bridge'){
     if(it.audio)playSrc(`${base}editions/${day}/${it.audio}?v=${encodeURIComponent(it.hash||ed.rendered||'')}`,offset,speed); /* Dec 9 2026: ?v=hash so a rebuilt show never plays old cached voice */else speakFallback(it);
-  }else if(it.type==='gap'){runGap(Math.max(0.5,it.sec-(offset||0)));
+  }else if(it.type==='gap'){if(document.hidden)playSilence(Math.max(0.5,it.sec-(offset||0)));else runGap(Math.max(0.5,it.sec-(offset||0)));
   }else if(it.type==='ext'){playing=false;paintPP();$('tItem').textContent=`waiting: press ✓ Done or ⏭ when you're finished`;mediaSession(it);return;
   }else if(it.type==='quiz'){askQuiz(it);
   }else if(it.type==='clip'&&canPod(it)&&document.hidden){podNow=true;if(ytReady)try{yt.pauseVideo()}catch(e){};playSrc(it.pod.url,it.pod.start+(offset||0),1);
@@ -354,12 +355,52 @@ function playItem(offset){
 }
 function watchLater(it){const w=LS.get('shows.watchLater')||[];w.push({ch:CFG.channel,day,id:it.id,title:it.headline||it.title,url:`${it.url}&t=${it.start}s`});LS.set('shows.watchLater',w.slice(-40))}
 function speakFallback(it){try{const u=new SpeechSynthesisUtterance(it.text);u.rate=speed;const v=speechSynthesis.getVoices().find(v=>/Andrew/.test(v.name))||speechSynthesis.getVoices().find(v=>/en-US/.test(v.lang));if(v)u.voice=v;u.onend=()=>{if(cur()===it)advance()};speechSynthesis.speak(u)}catch(e){setTimeout(advance,durOf(it)*1000)}}
-audio.onended=()=>{const it=cur();if(!it)return;if(it.type==='bridge'||usePod(it))advance();else if(it.type==='quiz'&&quizPhase)quizAudioDone()};
+audio.onended=()=>{const it=cur();if(!it)return;
+  if(silentNow){silentNow=false;if(it.type==='quiz'&&quizPhase==='bgwait'){quizPhase='feedback';const s=quizSrc(it,'audio_wrong');if(s){playSrc(s,0,speed);return}quizPhase=null}advance();return}if(it.type==='bridge'||usePod(it))advance();else if(it.type==='quiz'&&quizPhase)quizAudioDone()};
 audio.onerror=()=>{const it=cur();if(!it)return;
   if(it.type==='bridge'&&audio.src){audio.removeAttribute('src');it.audio=null;speakFallback(it)}
   else if(usePod(it)){it.podFailed='podcast audio failed';renderList();playItem(0)}};
+/* Dec 15 2026 (Josh): CAR MODE - "everything continues playing when I'm looking at my GPS". While the page is hidden
+   (GPS, another app, locked) nothing stops: podcast-audio clips play, pauses play as silence through the same audio element
+   (keeps the phone's audio session alive), quizzes reveal the answer, and anything that needs the screen (a video-only clip,
+   an "open the app" step) is SAVED FOR LATER - never skipped, never marked done - and offered with one tap when you're back. */
+let saved=[],savedDay=null,backTo=null,backPos=0,silentNow=false,advT=0;
+function loadSaved(){if(savedDay!==day){saved=LS.get(K('saved_'+day))||[];savedDay=day}}
+function silenceURL(sec){const r=8000,n=Math.max(1,Math.round(sec*r)),b=new ArrayBuffer(44+n),v=new DataView(b);
+  const w=(o,s)=>{for(let k=0;k<s.length;k++)v.setUint8(o+k,s.charCodeAt(k))};
+  w(0,'RIFF');v.setUint32(4,36+n,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,r,true);v.setUint32(28,r,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,'data');v.setUint32(40,n,true);
+  new Uint8Array(b,44).fill(128);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+function playSilence(sec){try{if(audio.src&&audio.src.startsWith('blob:'))URL.revokeObjectURL(audio.src)}catch(e){};silentNow=true;playing=true;paintPP();playSrc(silenceURL(sec),0,1)}
+function needsScreen(it){return !!it&&((it.type==='clip'&&!canPod(it))||it.type==='ext')}
+function moveOn(){const k=order.indexOf(i);if(k<order.length-1){i=order[k+1];save(0);playItem(0)}else finish()}
+function saveForLater(it){loadSaved();if(!saved.includes(i))saved.push(i);LS.set(K('saved_'+day),saved);paintSaved()}
+function paintSaved(){loadSaved();let b=$('savedBar');
+  if(!b){b=document.createElement('div');b.id='savedBar';b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#1f2937;color:#fff;border-radius:12px;padding:10px 12px;display:none;gap:10px;align-items:center;box-shadow:0 4px 18px rgba(0,0,0,.45);font:15px system-ui';document.body.appendChild(b)}
+  const n=saved.length;b.style.display=n&&!document.hidden&&backTo===null?'flex':'none';if(!n)return;
+  b.innerHTML=`<span style="flex:1">📺 ${n} saved for when you're parked</span><button id="savedGo" style="padding:8px 12px;border-radius:9px;border:0;background:#f5b301;font-weight:700">▶ Play</button><button id="savedX" style="padding:8px 10px;border-radius:9px;border:0;background:#374151;color:#fff">Later</button>`;
+  $('savedGo').onclick=()=>{backTo=i;backPos=started?itemPos():0;stopAll();i=saved.shift();LS.set(K('saved_'+day),saved);started=true;paintSaved();playItem(0)};
+  $('savedX').onclick=()=>{b.style.display='none'}}
+audio.addEventListener('timeupdate',()=>{const it=cur();if(!it||it.type!=='clip'||!usePod(it))return;  /* timers sleep in the background; media events don't */
+  if(adSkip(it))return;if(audio.currentTime>=it.pod.end-0.2)advance()});
+document.addEventListener('visibilitychange',()=>{const it=cur();
+  if(!document.hidden){paintSaved();return}
+  if(started&&playing&&needsScreen(it)&&!podNow){save(itemPos());saveForLater(it);try{yt.pauseVideo()}catch(e){};moveOn()}});
+/* Dec 15 2026 (Josh): no ads in clips. Sponsor reads = SponsorBlock community marks (fetched per video) + it.skip from the builder;
+   podcast-feed ad breaks inside a clip = it.pod.skip (found by rss_align). */
+const SB={};
+function sbLoad(it){const v=it&&it.video;if(!v||SB[v])return;SB[v]=[];
+  fetch('https://sponsor.ajay.app/api/skipSegments?videoID='+v+'&categories='+encodeURIComponent('["sponsor","selfpromo","interaction"]'))
+    .then(r=>r.ok?r.json():[]).then(a=>{SB[v]=(a||[]).map(x=>x.segment)}).catch(()=>{})}
+function vSkips(it){return [...(it.skip||[]),...(SB[it.video]||[])].filter(s=>s[1]>it.start&&s[0]<it.end)}
+function adSkip(it){try{
+  if(usePod(it)){const t=audio.currentTime,ps=[...(it.pod.skip||[]),...vSkips(it).map(s=>[it.pod.start+(s[0]-it.start),it.pod.start+(s[1]-it.start)])];
+    for(const s of ps)if(t>=s[0]-0.2&&t<s[1]-0.5){if(s[1]>=it.pod.end-1){advance();return true}audio.currentTime=s[1];toast('⏭ Skipped an ad');return true}}
+  else if(ytReady&&yt.getCurrentTime){const t=yt.getCurrentTime();
+    for(const s of vSkips(it))if(t>=s[0]-0.2&&t<s[1]-0.5){if(s[1]>=it.end-1){advance();return true}yt.seekTo(s[1],true);toast('⏭ Skipped an ad');return true}}
+}catch(e){}return false}
 function onTick(){
-  const it=cur();if(!it)return;const p=itemPos(),d=durOf(it);
+  const it=cur();if(!it)return;if(it.type==='clip'&&adSkip(it))return;const p=itemPos(),d=durOf(it);
   if(it.type==='clip'&&usePod(it)&&p>=d-0.2){advance();return}
   if(it.type==='clip'&&!usePod(it)&&ytReady&&p>=d-0.25&&yt.getPlayerState&&yt.getPlayerState()===YT.PlayerState.PLAYING){advance();return}
   if(it.verses)showVerseAt(it,p);
@@ -369,7 +410,8 @@ function onTick(){
   if(it.type==='bridge'||usePod(it))try{navigator.mediaSession.setPositionState({duration:Math.max(d,0.1),playbackRate:it.type==='bridge'?speed:1,position:Math.min(p,d)})}catch(e){}
   save(p);
 }
-function advance(){if(!ed)return;clearInterval(gapTimer);markDone(cur());const k=order.indexOf(i);if(k<order.length-1){i=order[k+1];save(0);playItem(0)}else finish()}
+function advance(){if(!ed)return;{const t=Date.now();if(t-advT<250)return;advT=t}clearInterval(gapTimer);markDone(cur());
+  if(backTo!==null){loadSaved();if(saved.length){i=saved.shift();LS.set(K('saved_'+day),saved);save(0);playItem(0)}else{i=backTo;backTo=null;paintSaved();playItem(backPos)}return}const k=order.indexOf(i);if(k<order.length-1){i=order[k+1];save(0);playItem(0)}else finish()}
 function finish(){stopAll();LS.set(K('pos_'+day),{i:order[0],t:0,done:true,at:Date.now()});fb(`shows/pos/${CFG.channel}/${day}`,'PUT',{i:order[0],t:0,done:true,at:Date.now()});progress(true);
   if(drive&&nextDrive())return;
   endCard();i=order[0];renderList()}
@@ -470,6 +512,7 @@ function quizSrc(it,k){const d=it.review?it.from:day;return it[k]?`${base}editio
 function askQuiz(it){quizPhase='ask';$('heard').textContent='';const s=quizSrc(it,'audio_q');
   if(s)playSrc(s,0,speed);else{const u=new SpeechSynthesisUtterance(it.q+' '+it.o.map((o,k)=>'ABCD'[k]+'. '+o).join('. '));u.onend=quizAudioDone;speechSynthesis.speak(u)}}
 function quizAudioDone(){const it=cur();if(!it||it.type!=='quiz')return;
+  if(quizPhase==='ask'&&document.hidden){quizPhase='bgwait';playSilence(8);return}
   if(quizPhase==='ask'){quizPhase='listen';listenAnswer(it)}else if(quizPhase==='feedback'){quizPhase=null;advance()}}
 function listenAnswer(it){
   if(!SR){$('heard').textContent='Tap your answer.';return}
