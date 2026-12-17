@@ -169,7 +169,7 @@ const K=k=>CFG.prefix+'_'+k;
 /* Dec 11 2026 (Josh: "it just skips the video, or I have to click Show video. I don't want either"): AUTO -
    clips play as VIDEO while the screen is on, and as the show's official podcast audio only while the phone is locked.
    A clip with no podcast audio waits for you to unlock instead of being skipped. */
-let podNow=false,waitUnlock=false,ytWatch=null;
+let podNow=false,waitUnlock=false,ytWatch=null,ytSawPlay=false,ytMutedByUs=false;
 const canPod=it=>!!(it&&it.type==='clip'&&it.pod&&audioMode&&!it.podFailed);
 const usePod=it=>canPod(it)&&(it===cur()?podNow:document.hidden);
 const durOf=it=>it.type==='clip'?(usePod(it)?(it.pod.end-it.pod.start):(it.end-it.start)):(it.type==='gap'||it.type==='ext')?it.sec:it.type==='quiz'?(it.sec||40):(it.sec||Math.max(4,(it.text||'').split(/\s+/).length/2.6));
@@ -181,7 +181,9 @@ function initYT(){
   if(yt||!(window.YT&&YT.Player))return;
   yt=new YT.Player('yt',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0,modestbranding:1,controls:1,origin:location.origin},
     events:{onReady:()=>{ytReady=true},
-      onStateChange:e=>{const it=cur();if(!it||it.type!=='clip'||usePod(it))return;
+      onStateChange:e=>{/* Dec 17 2026 (Josh): a YouTube ad playing counts as sound working - never mute after it; undo our mute once the clip plays */
+        if(e.data===1||e.data===3)ytSawPlay=true;if(e.data===1&&ytMutedByUs){try{yt.unMute()}catch(x){}ytMutedByUs=false}
+        const it=cur();if(!it||it.type!=='clip'||usePod(it))return;
         if(e.data===YT.PlayerState.ENDED)advance();
         if(e.data===YT.PlayerState.PLAYING&&!playing){playing=true;paintPP()}
         if(e.data===YT.PlayerState.PAUSED&&!document.hidden){playing=false;paintPP()}},
@@ -348,7 +350,7 @@ function playItem(offset){
     audio.pause();
     if(document.hidden){waitUnlock=true;playing=false;paintPP();$('tItem').textContent='\ud83d\udcfa Video clip \u2014 it starts as soon as you unlock your phone';mediaSession(it);save(offset||0);return} /* Dec 11 2026: never skipped */
     if(!ytReady){initYT();setTimeout(()=>playItem(offset),400);return}
-    yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
+    ytSawPlay=false;yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
     {const me=it,off=offset||0;ytWatch=setTimeout(()=>ytNudge(me,off,0),2500);}
   }
   tick=setInterval(onTick,400);mediaSession(it);
@@ -449,8 +451,9 @@ document.addEventListener('visibilitychange',()=>{if(started)save(itemPos())});
 /* Dec 11 2026: switch mid-clip - lock the phone: podcast audio picks up at the same spot; unlock: the video picks up at the same spot */
 function ytNudge(it,off,n){if(cur()!==it||podNow||waitUnlock||!ytReady||document.hidden)return;let st=-1;try{st=yt.getPlayerState()}catch(e){}
   if(st===YT.PlayerState.PLAYING||st===YT.PlayerState.ENDED||st===YT.PlayerState.BUFFERING)return;
-  if(n===0){try{yt.playVideo()}catch(e){};ytWatch=setTimeout(()=>ytNudge(it,off,1),2500);return}
-  try{yt.mute();yt.playVideo();toast('\ud83d\udd07 Your phone started the video muted \u2014 tap the video once for sound')}catch(e){}}
+  if(ytSawPlay)return;  /* an ad or the clip already played with sound */
+  if(n<3){try{yt.playVideo()}catch(e){};ytWatch=setTimeout(()=>ytNudge(it,off,n+1),2500);return}
+  try{ytMutedByUs=true;yt.mute();yt.playVideo();toast('\ud83d\udd07 Your phone started the video muted \u2014 tap the video once for sound')}catch(e){}}
 document.addEventListener('visibilitychange',()=>{const it=cur();if(!started||!it||it.type!=='clip')return;
   if(document.hidden){if(!podNow&&!waitUnlock&&canPod(it)){const p=itemPos();try{yt.pauseVideo()}catch(e){};podNow=true;playing=true;paintPP();playSrc(it.pod.url,it.pod.start+p,1)}}
   else if(podNow||waitUnlock){const p=podNow?itemPos():(((LS.get(K('pos_'+day))||{}).i===i)?((LS.get(K('pos_'+day))||{}).t||0):0);audio.pause();playItem(p)}});

@@ -2051,7 +2051,7 @@ function walkMakeupOn(d){ return !!(d && S.walkMakeup && S.walkMakeup[keyOf(d)])
 function restDayOf(d){ var mk=keyOf(mondayOf(d)), o=(S.walkRest||{})[mk];
   if(o && o.none) return null; if(o && o.d) return parseKey(o.d); return addDays(mondayOf(d),3); }
 function isRestDay(d){ var r=restDayOf(d); return !!r && keyOf(r)===keyOf(d) && !walkMakeupOn(d); }
-function walkDueOn(d){ if(keyOf(d||today())<"2026-12-16") return false;   /* Dec 13 2026 (Josh): walk Day 1 is Mon Dec 14 (was Sun Dec 13); Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
+function walkDueOn(d){ if(keyOf(d||today())<"2026-12-20") return false;   /* Dec 17 2026 (Josh): walk Day 1 is Sun Dec 20 (was Wed Dec 16); Dec 13 2026 (Josh): walk Day 1 is Mon Dec 14 (was Sun Dec 13); Dec 12 2026 (Josh): walk Day 1 is Sun Dec 13 (was Sat Dec 12); Dec 11 2026: walk Day 1 was Sat Dec 12 (was Fri Dec 11, Mon Dec 7) - hard floor so an older synced walkStart can't bring it back early */
   if(S.settings.walkStart && keyOf(d||today())<S.settings.walkStart) return false;   /* Nov 25 2026: nothing before walk Day 1 (Mon Nov 30) */
   return walkMakeupOn(d) || !isRestDay(d); }
 function walkedOn(d){ return isDone("walk",d) || taskDone(WALK_TASK,d); }
@@ -3776,6 +3776,37 @@ function dec4Plan(){
       Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
       for(var i=16;i<=30;i++){ var kk='2026-12-'+i; if(S.myday && S.myday[kk]) S.myday[kk].at=0; }
     }catch(e){} S.day1217=Date.now(); save(); }
+  if(!S.day1220){ try{   /* Dec 17 2026 (Josh): Day 1 of everything moves to Sun Dec 20. Thu-Sat Dec 17-19 = Days of Prayer + job-search push (no Academy).
+     194-day count, 180-Day Walk and Manager Academy Day 1 = Sun Dec 20 ... Academy Day 14 = Sat Jan 2 (each block -> Dec 19 + its Day number,
+     that weekday's dominos1212 layout). Bible study (Heart Dive) untouched - keeps its own count.
+     Undo: localStorage cc_day1220_backup. File backup: Command Center_BACKUP_20261217_day1220.html */
+      try{ if(!localStorage.getItem("cc_day1220_backup")) localStorage.setItem("cc_day1220_backup", JSON.stringify(S)); }catch(e){}
+      S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.start="2026-12-20"; S.settings.creditFrom="2026-12-20"; S.settings.total=194; S.settings.walkStart="2026-12-20";
+      Object.keys(S.cls||{}).forEach(function(id){ var st=S.cls[id]; if(st){ st.missed=0; st.skips=[]; } });
+      CLASSES.forEach(function(c){ var st=S.cls[c.id]; if(!st) return; var cf=cfg(c.id);
+        st.base = c.calendar? 0 : (cf.total>0? (st.u||0) : (st.reps||0)); st.at=Date.now(); });
+      S.settings.p180bank="";
+      var DMT6={ 1:[400,520,640,670], 4:[400,520,640,670], 5:[400,520,640,670],
+        6:[400,1230,520,550], 0:[400,1050,520,550], 2:[420,540,780,810], 3:[420,540,780,810] }, IX6={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RX6=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MV6=[];
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-01'||k>'2027-01-31') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RX6.test(x.id||'')){ MV6.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      var seen6={};
+      MV6.forEach(function(r){ var x=r[1], c=RX6.exec(x.id)[1], dm=/\bDay (\d+)\b/.exec(String(x.text||'')), n=dm? +dm[1] : 0, d;
+        if(n>=1 && n<=14){ d=new Date(2026,11,19+n,12); }
+        else { d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+4); }
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        if(k2<'2026-12-20'||k2>'2027-01-02') return;
+        var key=c+'|'+k2; if(seen6[key]) return; seen6[key]=1;
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id];
+        x.at=DMT6[d.getDay()][IX6[c]];
+        x.text=String(x.text||'').replace(' · Saturday evening','').replace(' · Sunday evening','');
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+      ['2026-12-17','2026-12-18','2026-12-19'].forEach(function(dk){ addAppt(dk,'Day of Prayer 🙏 · Job-search push · smoke-free',null,0,'note_'+dk.replace(/-/g,'')); });
+    }catch(e){} S.day1220=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
