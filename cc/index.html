@@ -3739,6 +3739,41 @@ function dec4Plan(){
           x.text=String(x.text||'').replace(' · Saturday evening','').replace(' · Sunday evening',''); });
         S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
     }catch(e){} S.order1216=Date.now(); save(); }
+  /* Dec 16 2026 (Josh): "Set walk to start next Wednesday. I'm focused more on job hunt this week." 180-Day Walk Day 1 = Wed Dec 23
+     (walking log sheet re-dated the same day; this week's calendar walks removed). Clears this week's My Day walk times so the day re-plans.
+     Runs once. Backup: Command Center_BACKUP_20261216_walk1223.html */
+  if(!S.walk1223){ try{ S.settings.walkStart="2026-12-23";
+      ["2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"].forEach(function(k){
+        if(S.pinDay && S.pinDay[k]) delete S.pinDay[k]["c:walk"]; if(S.myday && S.myday[k]) S.myday[k].at=0; });
+    }catch(e){} S.walk1223=Date.now(); save(); }
+  /* Dec 16 2026: Domino's schedule for the week of Dec 14 (store 4113 email, published Dec 15): Thu 12:30-7, Fri 2-8, Sat 1-8, Sun 12-6
+     (Mon 9:30-4:30 done; Tue/Wed off). Sets each day's shift (S.wd), the Domino's appointment, and lets My Day re-plan. Runs once. */
+  if(!S.shifts1214){ try{ S.wd=S.wd||{}; var SH={"2026-12-17":[750,1140],"2026-12-18":[840,1200],"2026-12-19":[780,1200],"2026-12-20":[720,1080]};
+      Object.keys(SH).forEach(function(k){ S.wd[k]={start:SH[k][0],end:SH[k][1],at:Date.now()}; try{ mdShiftAppt(k); }catch(e){} if(S.myday && S.myday[k]) S.myday[k].at=0; });
+    }catch(e){} S.shifts1214=Date.now(); save(); }
+  /* Dec 16 2026 (Josh, 6:48 PM): "We need to move the day one start to tomorrow. I'm gonna focus the rest of the evening on job search."
+     Day 1 of the 194-day count + Manager Academy = Thu Dec 17 (was Wed Dec 16). Bible study keeps its own count (untouched). Walk Day 1 stays Wed Dec 23.
+     Every Academy block dated Dec 16-29 moves one day later (Dec 17-30) at the new weekday's class time (order1216 table); My Day re-plans Dec 16-30.
+     Runs once. Undo: localStorage cc_day1217_backup. File backup: Command Center_BACKUP_20261216_day1217.html */
+  if(!S.day1217){ try{
+      try{ if(!localStorage.getItem("cc_day1217_backup")) localStorage.setItem("cc_day1217_backup", JSON.stringify(S)); }catch(e){}
+      S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.start="2026-12-17"; S.settings.creditFrom="2026-12-17";
+      Object.keys(S.cls||{}).forEach(function(id){ if(id==="bible") return; var st=S.cls[id]; if(st){ st.missed=0; st.skips=[]; } });
+      CLASSES.forEach(function(c){ if(c.id==="bible") return; var st=S.cls[c.id]; if(!st) return; var cf=cfg(c.id);
+        st.base = c.calendar? 0 : (cf.total>0? (st.u||0) : (st.reps||0)); st.at=Date.now(); });
+      var OT7={ 1:[520,400,640,670], 4:[520,400,640,670], 5:[520,400,640,670], 6:[1230,400,520,550], 0:[1050,400,520,550], 2:[520,400,730,760], 3:[520,400,730,760] },
+          IX7={ip2:0,ip:0,sr:1,f90:2,omm:3}, RX7=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MV7=[];
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-16'||k>'2026-12-29') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RX7.test(x.id||'')){ MV7.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      MV7.forEach(function(r){ var x=r[1], c=RX7.exec(x.id)[1], d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+1);
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id]; x.at=OT7[d.getDay()][IX7[c]];
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+      for(var i=16;i<=30;i++){ var kk='2026-12-'+i; if(S.myday && S.myday[kk]) S.myday[kk].at=0; }
+    }catch(e){} S.day1217=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
@@ -5649,7 +5684,8 @@ function mdState(dk){ S.myday=S.myday||{}; var o=S.myday[dk]; if(!o){ o=S.myday[
   MD_DEF.forEach(function(x){ if(o.order.indexOf(x.k)<0) o.order.push(x.k); }); return o; }
 /* the Academy appointments for one class on one day (Interview Prep can be ma_ip_ or ma_ip2_) */
 function mdAppts(dk,k){ var rx=new RegExp("^ma_"+(k==="ip"?"ip2?":k)+"_\\d{8}"); return ((S.appt||{})[dk]||[]).filter(function(a){ return a && rx.test(a.id||"") && !(S.apptDel||{})[a.id]; }); }
-function mdHas(dk,k){ if(MD_BY[k] && /^(sr|ip|f90|omm)$/.test(k)) return mdAppts(dk,k).length>0;
+function mdHas(dk,k){ if(k==="walk" && S.settings && S.settings.walkStart && dk<S.settings.walkStart) return false;   /* Dec 16 2026: no walk before the 180-Day Walk starts */
+  if(MD_BY[k] && /^(sr|ip|f90|omm)$/.test(k)) return mdAppts(dk,k).length>0;
   if(k==="jh") return !!mdJobTask(); return true; }
 function mdMin(dk,k){ if(k==="walk") return mdWork(dk)? 20 : 30; if(/^(sr|ip|f90|omm)$/.test(k)){ var L=mdAppts(dk,k); if(L.length) return L.reduce(function(t,a){ return t+(a.min||MD_BY[k].m); },0); } return MD_BY[k].m; }   /* a class moved in from the day before runs back to back with that day's session */
 function mdWork(dk){ try{ return workFor(mdKeyDate(dk)); }catch(e){ return null; } }
