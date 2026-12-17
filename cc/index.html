@@ -626,8 +626,10 @@ header .brand .mark{font-family:Cinzel,Georgia,serif;letter-spacing:.16em}
 
   <!-- ============ MORNING COCKPIT (Batch 2, Dec 8 2026) - apps are embedded, each keeps its own data ============ -->
   <section class="view" id="v-morning">
-    <div class="ckhead"><h2>🌅 Morning</h2><p>Faith first. Pray, then write in The Scroll. Your full Today list is one tab over.</p></div>
+    <div class="ckhead"><h2>🌅 Morning</h2><p>Faith first. Pray, fire up with your two videos, then write in The Scroll. Your full Today list is one tab over.</p></div>
     <div class="ckrow"><b>Pray</b><a class="ckbtn gold" href="https://claude.ai/artifact/3V1GibUJZ5rLPgtTBEC6Xy" target="_blank" rel="noopener">🔥 The Consecration (morning prayer)</a><a class="ckbtn " href="https://www.youtube.com/watch?v=remYYgfbwKQ&amp;list=PLMjPNdC7ghf0" target="_blank" rel="noopener">🎵 Worship playlist</a><a class="ckbtn " href="https://claude.ai/artifact/SjzmfNC9Ns9n5CMvYnYQ7C" target="_blank" rel="noopener">🪔 The Lamp</a></div>
+    <!-- Dec 16 2026 (Josh): "put them in rotation. Watch two a day." Two a day from shared/fireup_videos.js (Fire Up chat adds to it) -->
+    <div class="ckrow" id="fireRow"><b>Fire up</b><span id="fireBtns">loading…</span></div>
     <div class="cksubs"><button class="cksub" data-ck="morning" data-src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Daily%20Journal.html">📜 The Scroll</button><a class="ckopen" id="ckOpen-morning" target="_blank" rel="noopener" href="#">Open full app ↗</a></div><iframe class="ckframe" id="ckF-morning" title="morning app" loading="lazy"></iframe>
   </section>
   <!-- ============ EVENING COCKPIT ============ -->
@@ -10955,6 +10957,18 @@ window.CC = {
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/pu_media.js"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/pu_feed.js"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/checkin_feed.js"></script>
+<script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/fireup_videos.js"></script>
+<script>/* Dec 16 2026: Fire Up rotation - 2 videos a day, in order through the whole list, same pair all day. */
+(function(){ function draw(){ var box=document.getElementById('fireBtns'); if(!box) return;
+  var L=(window.FIREUP_VIDEOS||[]).filter(function(v){ return v && v.url; }), n=L.length;
+  if(!n){ box.textContent='No videos yet - paste links in the Fire Up chat.'; return; }
+  var t=new Date(), day=Math.floor(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/86400000), st=(day*2)%n, pick=[L[st]];
+  if(n>1) pick.push(L[(st+1)%n]);
+  box.innerHTML=''; pick.forEach(function(v,k){ var a=document.createElement('a'); a.className='ckbtn gold'; a.href=v.url; a.target='_blank'; a.rel='noopener';
+    a.textContent='\ud83d\udd25 '+(k+1)+'. '+(v.title||'Motivation video'); box.appendChild(a); });
+  var c=document.createElement('span'); c.style.cssText='opacity:.6;font-size:12px;margin-left:8px'; c.textContent='2 a day \u00b7 '+n+' in rotation'; box.appendChild(c); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',draw); else draw(); })();
+</script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/vault_feed.js" onerror="0"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/empire-bus.js"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/pu-link.js"></script>
