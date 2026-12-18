@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-17T06:30:01",
+ "checked": "2026-12-17T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-16",
-   "title": "Wednesday, December 16",
+   "day": "2026-12-17",
+   "title": "Thursday, December 17",
    "pc": "ok",
    "phone": "ok"
   },
@@ -26,6 +26,9 @@
   }
  },
  "ok": true,
- "fixed": [],
+ "fixed": [
+  "watchman render",
+  "published to phone"
+ ],
  "problems": {}
 }
