@@ -402,18 +402,41 @@ function rVerb(lg,m){const big=lg==='nba'||lg==='cbb'?20:lg==='nhl'||lg==='mlb'?
   const p=a=>a[Math.floor(Math.random()*a.length)];return m<=close?p(['edge','hold off','survive','slip past']):m>=big?p(['roll past','blow out','run away from','cruise past']):p(['beat','top','take down','handle']);}
 const rAgree=(n,v)=>/s$/i.test(String(n).trim())?v:v.replace(/^(\w+)/,'$1s');
 const rPick=a=>a[Math.floor(Math.random()*a.length)];
-const RFLAV={blow:["That one was over early.","Somebody check on the scoreboard operator.","A statement game, start to finish.","They put this one away and never looked back."],
+const RFLAV0={blow:["That one was over early.","Somebody check on the scoreboard operator.","A statement game, start to finish.","They put this one away and never looked back."],
  close:["Down to the wire!","Nail-biter. Not for the faint of heart.","Ice in the veins when it mattered.","They had to sweat that one out."],
  ot:["Bonus time, and they made it count!","Extra session, extra drama!","Regulation wasn't enough for these two!"],
  upset:["Upset alert!","Throw out the rankings tonight!","Nobody told the underdog!"],
  fav:["Your team!","Here's one you care about.","Pull up a chair for this one."],
  favLoss:["Tough night for your team.","Not the result you wanted.","Shake it off, there's always next game."]};
+/* Dec 17 2026 (Josh): real catchphrases, SportsCenter style */
+const RFLAV={blow:["They took 'em to the woodshed!","Stick a fork in it, this one's done!","That's a butt-whoopin', folks!","Put it in the win column and turn out the lights!","Total domination, start to finish!","Somebody call the mercy rule!"],
+ close:["Hold on to your hats!","Cardiac kids strike again!","Ice water in the veins!","They pulled it out of the fire!","Clutch, clutch, clutch!","Heart attack city!"],
+ ot:["We needed more, and we got more!","Free football, and somebody cashed in!","Bonus time, and they made it count!","Overtime magic!"],
+ upset:["Stop the presses! Upset alert!","Shock the world!","Throw out the rankings tonight!","Nobody told the underdog!"],
+ fav:["Your team!","Here's the one you've been waiting for.","Pull up a chair for this one."],
+ favLoss:["Tough night for your team.","Not the result you wanted.","Shake it off. There's always next game."]};
+const RCALLS=[[/walk-?off/i,["Walk it off! Ballgame!","Ballgame! Walk-off winner!","Bring out the Gatorade bucket, it's a walk-off!"]],
+ [/grand slam/i,["Grand salami!","Bases loaded, bases cleared, grand slam!"]],
+ [/no-hitter|perfect game/i,["History tonight!","Put it in the record books!"]],
+ [/home run|homer|\bHR\b/i,["Touch 'em all!","See ya!","Going, going, gone!","Back, back, back, gone!"]],
+ [/shutout|blanked|shut out/i,["Goose eggs all night long!","Put up a zero and keep it there!"]],
+ [/pick-?six|interception return/i,["Picked off and taken to the house!","Pick six! Six the other way!"]],
+ [/game-winning field goal|walk-off field goal|kick at the gun/i,["It's up, it's good, ballgame!","Right down the middle, ballgame!"]],
+ [/touchdown|TD pass|\bTDs?\b/i,["Touchdown!","He could go all the way!","To the house!"]],
+ [/buzzer|at the horn/i,["At the buzzer, bang!","Beat the clock!"]],
+ [/knockout|\bKO\b|TKO/i,["Lights out!","Down goes the champ!","Good night, Irene!"]],
+ [/submission|tapped/i,["Tap, tap, tap, it's over!","He had to tap!"]],
+ [/triple-double/i,["Triple-double, filling up the stat sheet!"]],
+ [/hat trick/i,["Hats on the ice!"]]];
+const RTEAM={Braves:["Chop on, Braves Country!","Chop, chop, Braves win!"],Seminoles:["Nole Nation, light the spear!","The Seminoles get it done!"],'Florida State':["Nole Nation, light the spear!","Florida State gets it done!"]};
+function rCall(text){for(const [re,arr] of RCALLS)if(re.test(text||''))return rPick(arr);return '';}
 function RFAV_W(){return RFLAV.fav;}
 function rSpoken(it){const {c,w,l}=rTeams(it.ev);const m=Math.abs((+w.score||0)-(+l.score||0));const rk=x=>rRank(x)?'number '+rRank(x)+' ':'';
   const hd=c.headlines&&c.headlines[0];const sl=hd&&(hd.shortLinkText||hd.description)||'';const det=it.ev.status.type.detail||'';const ot=/OT/.test(det)?(/2OT|3OT/.test(det)?' in multiple overtimes':' in overtime'):/SO/.test(det)?' in a shootout':'';
   const close=m<=(it.lg==='nba'||it.lg==='cbb'?4:it.lg==='nhl'||it.lg==='mlb'?1:3);const big=m>=(it.lg==='nba'||it.lg==='cbb'?20:it.lg==='nhl'||it.lg==='mlb'?5:21);
   const upset=rRank(l)&&(!rRank(w)||rRank(w)>rRank(l));const favWon=it.fav&&RFAVLG[it.lg]&&isFav(RFAVLG[it.lg],w.team&&w.team.id);
-  let line=(it.fav?rPick(favWon?RFAV_W():RFLAV.favLoss)+' ':'')+(upset&&!it.fav?rPick(RFLAV.upset)+' ':'')+`${rk(w)}${rName(w)} ${rAgree(rName(w),rVerb(it.lg,m))} ${rk(l)}${rName(l)}, ${w.score} to ${l.score}${ot}${close||ot?'!':'.'}`;
+  const tc=favWon&&Object.keys(RTEAM).find(k=>rName(w).includes(k)||((w.team&&w.team.displayName)||'').includes(k));const call=rCall(sl);
+  let line=(tc?rPick(RTEAM[tc])+' ':it.fav?rPick(favWon?RFAV_W():RFLAV.favLoss)+' ':'')+(call?call+' ':'')+(upset&&!it.fav?rPick(RFLAV.upset)+' ':'')+`${rk(w)}${rName(w)} ${rAgree(rName(w),rVerb(it.lg,m))} ${rk(l)}${rName(l)}, ${w.score} to ${l.score}${ot}${close||ot?'!':'.'}`;
   line=line.replace(/(^|[.!] )number /g,'$1Number ');line+=(ot?' '+rPick(RFLAV.ot):close?' '+rPick(RFLAV.close):big?' '+rPick(RFLAV.blow):'');
   if(sl&&sl.length<220&&!/^\s*$/.test(sl))line+=' '+sl.replace(/\s*-\s*ESPN.*$/,'').replace(/\.?$/,'.');
   else{const ld=(w.leaders||[]).find(x=>x.leaders&&x.leaders[0]);if(ld){const a=ld.leaders[0];if(a.athlete&&a.displayValue)line+=` ${a.athlete.shortName||a.athlete.displayName}: ${a.displayValue}.`;}}
@@ -522,7 +545,7 @@ function rGrade(Q,items){const min=Q.reduce((t,x)=>t+rEst(x),0)/60;const fails=[
   RGRADE={grade:'ABCF'[Math.min(fails.length,3)],min:Math.round(min),fails,deep:rDeep(items)};console.log('[Arena] report card',RGRADE.grade,JSON.stringify(RGRADE));return RGRADE;}
 function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDateLab(rDate());
   const when=RS.day===-1?'last night':RS.day===0?'today':'on '+date;
-  Q.push({k:'open',say:`Good evening, and welcome to The Arena! A lighter night for highlights ${when}, so we're going deep on every sport: the stories, the rumors, the shows and what's coming up next. Let's go!`});
+  Q.push({k:'open',say:`Good evening, and welcome to The Arena! Grab a seat, because it's showtime. A lighter night for highlights ${when}, so we're going deep on every sport: the stories, the rumors, the shows and what's coming up next. Let's go!`});
   const shelf=(X.garage||[]).slice(),usedYT=new Set();const slots=[];
   const slot=(grp,n,title,sub,say)=>{const s={k:'_slot',grp,n,title,sub,say,clips:[]};slots.push(s);return s;};
   const cand=items.filter(x=>x.clips.length).sort((a,b)=>rWeight(b)-rWeight(a));cand.forEach(it=>{it._cl=rClips(it).slice(0,it.fav?4:2);});
@@ -561,7 +584,7 @@ function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDate
   out.push({k:'close',say:`That's the show.${fr.length?` Your teams went ${wins} and ${fr.length-wins}.`:''} That's your night in sports. Keep your head up and your heart right. Good night, and God bless.`});return out;}
 function rBuildDeep(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';const Q=[];const date=rDateLab(rDate());
   const when=RS.day===-1?'last night':RS.day===0?'today':'on '+date;
-  Q.push({k:'open',say:`Good evening, and welcome to The Arena! Everything that happened ${when}: the best highlights, the big headlines and the rumor mill. Let's go!`});
+  Q.push({k:'open',say:`Good evening, and welcome to The Arena! Strap in, it's showtime. Everything that happened ${when}: the best highlights, the big headlines and the rumor mill. Let's go!`});
   const shelf0=(X.garage||[]),usedYT0=new Set();const D=X.desk&&X.desk.length?X.desk:null;
   const heads=D?rStoryItems(rDeskOf(X,s=>s.top||s.desk==='FSU').slice(0,full?7:5),X,usedYT0):(X.heads||[]).slice(0,full?6:4).map(a=>({k:'news',a,tag:a.lg,say:rNewsSay(a)}));
   const headSeg=heads.length?[{k:'bump',title:'Big headlines',sub:'Around sports',say:"Let's hit the big headlines."},...heads]:[];
@@ -629,7 +652,7 @@ function rOpen(){RQ=rBuild(RECAP_ITEMS);RI=0;RPAUSE=false;let o=$('rShow');if(!o
 function rClose(){RGEN++;rStopAudio();try{speechSynthesis.cancel();}catch(e){}const o=$('rShow');if(o){o.querySelectorAll('video').forEach(v=>v.pause());o.hidden=true;o.innerHTML='';}document.body.style.overflow='';}
 /* Dec 8 (Josh: browser voices sound robotic): natural neural voices from the local voice server (shared/tts_server.py, port 8725). Falls back to the browser voice when it isn't running (e.g. on the phone). */
 const RNEURAL=[ /* [key, voice, label, extra speed %, pitch Hz] — "hype" presets push speed and pitch up for an excited, live-announcer feel */
- ['hype-guy','en-US-GuyNeural','🔥 Guy — announcer (default)',2,0],['hype-christopher','en-US-ChristopherNeural','🔥 Christopher — big-game announcer',6,2],['hype-andrew','en-US-AndrewMultilingualNeural','🔥 Andrew — excited',8,2],['hype-brian','en-US-BrianMultilingualNeural','🔥 Brian — excited',8,2],
+ ['hype-guy','en-US-GuyNeural','🔥 Guy — announcer (default)',4,2],['hype-christopher','en-US-ChristopherNeural','🔥 Christopher — big-game announcer',6,2],['hype-andrew','en-US-AndrewMultilingualNeural','🔥 Andrew — excited',8,2],['hype-brian','en-US-BrianMultilingualNeural','🔥 Brian — excited',8,2],
  ['andrew','en-US-AndrewMultilingualNeural','★ Andrew (natural, calm)',0,0],['christopher','en-US-ChristopherNeural','★ Christopher (deep)',0,0],['roger','en-US-RogerNeural','★ Roger (gravelly)',4,0],['eric','en-US-EricNeural','★ Eric (steady)',0,0]];
 const rNeuralPick=()=>{const n=RS.voiceName||'neural:hype-guy';if(!n.startsWith('neural:'))return null;return RNEURAL.find(x=>x[0]===n.slice(7))||RNEURAL[0];};
 const rNeural=()=>{const x=rNeuralPick();return x?x[0]:null;};
@@ -641,6 +664,11 @@ function rSayNeural(text,g,pick){const voice=pick[1];return new Promise(res=>{co
   a.onended=()=>fin(true);a.onerror=()=>fin(false);
   try{for(const k of [1,2]){const nx=typeof RQ!=='undefined'&&RQ[RI+k];if(nx&&nx.say&&!rWarmed.has(nx.say)){rWarmed.add(nx.say);fetch('http://127.0.0.1:8725/tts?v='+encodeURIComponent(voice)+'&r='+rate+'&p='+pick[4]+'&t='+encodeURIComponent(nx.say),{mode:'no-cors'}).catch(()=>{});}}}catch(e){}
   const chk=setInterval(()=>{if(done)return clearInterval(chk);if(g!=null&&g!==RGEN){clearInterval(chk);rStopAudio();fin(true);}},200);
+  a.play().catch(()=>fin(false));});}
+/* Dec 17 2026: play a pre-rendered announcer file (the producer's stories) - same pause/stop handling as the live voice */
+function rPlayFile(url,g){return new Promise(res=>{rStopAudio();try{speechSynthesis.cancel();}catch(e){}const a=new Audio(url);RAUDIO=a;let done=false;
+  const fin=ok=>{if(done)return;done=true;clearInterval(chk);res(ok);};a.onended=()=>fin(true);a.onerror=()=>fin(false);
+  const chk=setInterval(()=>{if(g!=null&&g!==RGEN){rStopAudio();fin(true);}else if(typeof RPAUSE!=='undefined'){if(RPAUSE&&!a.paused)a.pause();else if(!RPAUSE&&a.paused&&!a.ended&&a.currentTime>0)a.play().catch(()=>{});}},250);
   a.play().catch(()=>fin(false));});}
 let RVOICE=null;function rVoices(){return ((window.speechSynthesis&&speechSynthesis.getVoices())||[]).filter(v=>/^en/i.test(v.lang));}
 function rVoice(){if(RVOICE)return RVOICE;const vs=rVoices();if(RS.voiceName){const v=vs.find(v=>v.name===RS.voiceName);if(v)return RVOICE=v;}
@@ -676,7 +704,7 @@ async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;const
   else if(it.k==='story'){const s=it.s;const kk=String(s.kicker||'STORY').toUpperCase();const kc=/BREAK/.test(kk)?'kB':/RUMOR/.test(kk)?'kR':/REPORT/.test(kk)?'kP':/OFFICIAL|FINAL|CONFIRMED/.test(kk)?'kO':'kS';
     body.innerHTML=`<div class="rCard rBoard rNews rStory">${s.img?`<img class="rNImg" src="${E(s.img)}" alt="">`:''}<div class="rLg"><span class="rKick ${kc}">${E(kk)}</span> ${E([s.lg,s.desk&&s.desk!==s.lg?s.desk:''].filter(Boolean).join(' \u00b7 '))}</div><div class="rNH">${E(s.headline)}</div>`+
       `${(s.points||[]).length?`<ul class="rPts">${s.points.map((p,i)=>`<li style="animation-delay:${1.2+i*2.6}s">${E(p)}</li>`).join('')}</ul>`:''}${s.quote&&s.quote.text?`<blockquote class="rQ">\u201c${E(s.quote.text)}\u201d<cite>\u2014 ${E(s.quote.who||'')}</cite></blockquote>`:''}<div class="rSrc">${E(s.source?'Source: '+s.source:'')}</div></div>`;
-    await rSay(it.say,g);await new Promise(r=>setTimeout(r,700));}
+    if(!(s.audio&&RS.voice&&await rPlayFile(RYT+s.audio,g)))await rSay(it.say,g);await new Promise(r=>setTimeout(r,700));}
   else if(it.k==='news'){const a=it.a;const img=a.images&&a.images[0]&&a.images[0].url;body.innerHTML=`<div class="rCard rBoard rNews">${img?`<img class="rNImg" src="${E(img)}" alt="">`:''}<div class="rLg">${E(it.tag||a.lg||'')}</div><div class="rNH">${E(a.headline||'')}</div>${a.card?`<div class="rHd" style="text-align:left;white-space:pre-line;font-size:clamp(14px,1.7vw,18px);line-height:1.45">${E(a.card)}</div>`:a.description?`<div class="rHd">${E(rCut(a.description,40))}</div>`:''}</div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,600));}
   else if(it.k==='list'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">${E(it.sub||'')}</div><div class="rNH">${E(it.title||'')}</div>${(it.rows||[]).map(r=>`<div class="rNRow">${E(r)}</div>`).join('')}</div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,1000));}
   else if(it.k==='board'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">Around ${E(RL[it.lg][2].toLowerCase())}</div><div class="rRows">${it.list.map(x=>{const {w,l}=rTeams(x.ev);return `<div class="rRow ${x.fav?'isFav':''}"><span>${E(rName(w))}</span><b>${E(w.score)}</b><span>${E(rName(l))}</span><b class="m">${E(l.score)}</b><em>${E(x.ev.status.type.shortDetail||'Final')}</em></div>`;}).join('')}</div></div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,1200));}
