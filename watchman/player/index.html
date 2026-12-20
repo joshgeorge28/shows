@@ -457,7 +457,9 @@ function ytNudge(it,off,n){if(cur()!==it||podNow||waitUnlock||!ytReady||document
   if(n<3){try{yt.playVideo()}catch(e){};ytWatch=setTimeout(()=>ytNudge(it,off,n+1),2500);return}
   try{ytMutedByUs=true;yt.mute();yt.playVideo();toast('\ud83d\udd07 Your phone started the video muted \u2014 tap the video once for sound')}catch(e){}}
 document.addEventListener('visibilitychange',()=>{const it=cur();if(!started||!it||it.type!=='clip')return;
-  if(document.hidden){if(!podNow&&!waitUnlock&&canPod(it)){const p=itemPos();try{yt.pauseVideo()}catch(e){};podNow=true;playing=true;paintPP();playSrc(it.pod.url,it.pod.start+p,1)}}
+  /* Dec 19 2026 (Josh: switching tabs/apps started the show by itself): only hand off to podcast audio if it was already playing */
+  if(document.hidden){if(playing&&!podNow&&!waitUnlock&&canPod(it)){const p=itemPos();try{yt.pauseVideo()}catch(e){};podNow=true;playing=true;paintPP();playSrc(it.pod.url,it.pod.start+p,1)}}
+  else if(podNow&&!playing){save(itemPos());podNow=false}  /* paused while away: stay paused */
   else if(podNow||waitUnlock){const p=podNow?itemPos():(((LS.get(K('pos_'+day))||{}).i===i)?((LS.get(K('pos_'+day))||{}).t||0):0);audio.pause();playItem(p)}});
 
 /* Academy: finishing a lesson here marks it done for Manager Academy too (synced into it by the Academy sync) */

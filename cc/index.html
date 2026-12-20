@@ -627,7 +627,7 @@ header .brand .mark{font-family:Cinzel,Georgia,serif;letter-spacing:.16em}
   <!-- ============ MORNING COCKPIT (Batch 2, Dec 8 2026) - apps are embedded, each keeps its own data ============ -->
   <section class="view" id="v-morning">
     <div class="ckhead"><h2>🌅 Morning</h2><p>Faith first. Pray, fire up with your two videos, then write in The Scroll. Your full Today list is one tab over.</p></div>
-    <div class="ckrow"><b>Pray</b><a class="ckbtn gold" href="https://claude.ai/artifact/3V1GibUJZ5rLPgtTBEC6Xy" target="_blank" rel="noopener">🔥 The Consecration (morning prayer)</a><a class="ckbtn " href="https://www.youtube.com/watch?v=remYYgfbwKQ&amp;list=PLMjPNdC7ghf0" target="_blank" rel="noopener">🎵 Worship playlist</a><a class="ckbtn " href="https://claude.ai/artifact/SjzmfNC9Ns9n5CMvYnYQ7C" target="_blank" rel="noopener">🪔 The Lamp</a></div>
+    <div class="ckrow"><b>Pray</b><a class="ckbtn gold" href="https://claude.ai/artifact/3V1GibUJZ5rLPgtTBEC6Xy" target="_blank" rel="noopener">🔥 The Consecration (morning prayer)</a><a class="ckbtn " href="https://www.youtube.com/watch?v=remYYgfbwKQ&amp;list=PLMjPNdC7ghf0" target="_blank" rel="noopener">🎵 Worship playlist</a><a class="ckbtn " href="https://claude.ai/artifact/SjzmfNC9Ns9n5CMvYnYQ7C" target="_blank" rel="noopener">🧭 Prayers for Direction</a></div>
     <!-- Dec 16 2026 (Josh): "put them in rotation. Watch two a day." Two a day from shared/fireup_videos.js (Fire Up chat adds to it) -->
     <div class="ckrow" id="fireRow"><b>Fire up</b><span id="fireBtns">loading…</span></div>
     <div class="cksubs"><button class="cksub" data-ck="morning" data-src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Daily%20Journal.html">📜 The Scroll</button><a class="ckopen" id="ckOpen-morning" target="_blank" rel="noopener" href="#">Open full app ↗</a></div><iframe class="ckframe" id="ckF-morning" title="morning app" loading="lazy"></iframe>
@@ -635,7 +635,7 @@ header .brand .mark{font-family:Cinzel,Georgia,serif;letter-spacing:.16em}
   <!-- ============ EVENING COCKPIT ============ -->
   <section class="view" id="v-evening">
     <div class="ckhead"><h2>🌙 Evening</h2><p>Close the day: write in The Scroll, run your Night Routine, then The Altar.</p></div>
-    <div class="ckrow"><b>Pray</b><a class="ckbtn gold" href="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Prayer_Session_Daily.html" target="_blank" rel="noopener">🕯️ The Altar (evening prayer)</a><a class="ckbtn " href="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/The%20Arena.html" target="_blank" rel="noopener">🏆 The Arena</a></div>
+    <div class="ckrow"><b>Pray</b><a class="ckbtn gold" href="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Prayer_Session_Daily.html" target="_blank" rel="noopener">🕯️ The Altar (evening prayer)</a><a class="ckbtn " href="https://claude.ai/artifact/HC9E66Mahg1ymp4Rw9py5o" target="_blank" rel="noopener">🪔 The Lamp (Bible study)</a><a class="ckbtn " href="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/The%20Arena.html" target="_blank" rel="noopener">🏆 The Arena</a></div>
     <div class="cksubs"><button class="cksub" data-ck="evening" data-src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Night%20Routine.html">🌙 Night Routine</button><button class="cksub" data-ck="evening" data-src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Daily%20Journal.html">📜 The Scroll</button><a class="ckopen" id="ckOpen-evening" target="_blank" rel="noopener" href="#">Open full app ↗</a></div><iframe class="ckframe" id="ckF-evening" title="evening app" loading="lazy"></iframe>
   </section>
   <!-- ============ TODAY ============ -->
@@ -3166,6 +3166,24 @@ function addCord(){
     }, "The Threefold Cord added to your evening (Mon, Wed, Fri)");
   } finally{ EC_KEY=k; }
 }
+/* Dec 19 2026 (Josh via Herald & Social lane, BOARD): a DAILY row in the Foundry, NOT Google Calendar -
+   "The Herald: approve & check" (15 min) at the top of After work, right after his shift. Links The Herald review app. Adds once. */
+var HERALD_ID="herald01", HERALD_URL="https://claude.ai/artifact/Fo74Em7XLt7QfaMBYnbXBH";
+function addHerald(){
+  var p=payload(); if(!p || !p.tasks || !p.tasks.length) return;
+  S.tlink=S.tlink||{}; S.tmin=S.tmin||{};
+  if(!S.tlink[HERALD_ID]){ S.tlink[HERALD_ID]=HERALD_URL; if(S.tmin[HERALD_ID]==null) S.tmin[HERALD_ID]=15; save(); }
+  var A=CID_BY_BLOCK.afterwork; if(!A) return;
+  if(p.tasks.some(function(t){ return t.id===HERALD_ID; })) return;
+  var k=EC_KEY; EC_KEY="dec19:herald-daily";
+  try{
+    editChecklist(function(q){
+      for(var i=0;i<q.tasks.length;i++) if(q.tasks[i].id===HERALD_ID) return;
+      var at=q.tasks.length; for(var j=0;j<q.tasks.length;j++) if(q.tasks[j].blockId===A){ at=j; break; }
+      q.tasks.splice(at,0,{id:HERALD_ID, blockId:A, text:"\uD83D\uDCE3 The Herald: approve & check (15 min) \u2014 approve/skip reply drafts, answer Inbox comments, Connect/Skip in Network, approve Upcoming drafts, glance at Goals. Then tell the Herald & Social chat \u201cpost my replies\u201d / \u201cgrow my network\u201d / \u201cschedule the approved posts\u201d.", sched:{type:"daily",days:[]}});
+    }, "The Herald: approve & check added to After work (every day)");
+  } finally{ EC_KEY=k; }
+}
 function puUndo(){
   if(!confirm("Undo the University move?\n\nThe old class rows go back to their blocks and the old classes switch back on. The University rows move to the Parking Lot.")) return false;
   var u=null; try{ u=JSON.parse(localStorage.getItem("cc_pu28_undo")||"null"); }catch(e){}
@@ -3826,7 +3844,7 @@ function dec4Plan(){
   }catch(e){} }
 }
 function reconcile(){
-  if(!reconciling && S.settings.sync && payload()){ try{ dec4Plan(); }catch(e){} seedDsimRow(); renameAuditRow(); seedEdgeRows(); renameFibRow(); seedDayRules(); fixReadingPlan(); renameMorningReview(); teaRow(); schedRebuild(); v2Rebuild(); park22(); reset180(); cleanW1(); wireW3(); seedRetentionSun(); syncAudioRows(); seedAfterWorkBlock(); puMove(); fixBible351(); addCord(); try{ migrateBlocks3(); }catch(e){} }
+  if(!reconciling && S.settings.sync && payload()){ try{ dec4Plan(); }catch(e){} seedDsimRow(); renameAuditRow(); seedEdgeRows(); renameFibRow(); seedDayRules(); fixReadingPlan(); renameMorningReview(); teaRow(); schedRebuild(); v2Rebuild(); park22(); reset180(); cleanW1(); wireW3(); seedRetentionSun(); syncAudioRows(); seedAfterWorkBlock(); puMove(); fixBible351(); addCord(); try{ addHerald(); }catch(e){} try{ migrateBlocks3(); }catch(e){} }
   if(reconciling || !S.settings.sync || !payload()) return false;
   reconciling=true;
   var t=today(), dk=keyOf(t), rd=remoteDone(dk), changed=false;
