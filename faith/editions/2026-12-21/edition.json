@@ -180,7 +180,15 @@
     "audio_q": "How was a priest chosen to burn incense in the Holy Place? A. By age. B. By lot. C. By the high priest's choice. D. By family.",
     "audio_right": "Right. So many priests served that it was chosen by lot — often once in a lifetime.",
     "audio_wrong": "The answer is B, By lot. So many priests served that it was chosen by lot — often once in a lifetime."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "f949772849",
+    "audio_right": "cf197d1e9c",
+    "audio_wrong": "31c2704176"
+   },
+   "audio_q": "audio/q15_audio_q.mp3",
+   "audio_right": "audio/q15_audio_right.mp3",
+   "audio_wrong": "audio/q15_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -200,7 +208,15 @@
     "audio_q": "Gabriel's words about turning hearts of parents to children echo… A. Genesis 1. B. Psalm 23. C. Malachi chapter 4, verses 5 through 6, the end of the Old Testament. D. Isaiah 53.",
     "audio_right": "Right. The New Testament picks up where the Old Testament left off.",
     "audio_wrong": "The answer is C, Malachi chapter 4, verses 5 through 6, the end of the Old Testament. The New Testament picks up where the Old Testament left off."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "d2d0850aeb",
+    "audio_right": "ac432cf404",
+    "audio_wrong": "629ff2f3db"
+   },
+   "audio_q": "audio/q16_audio_q.mp3",
+   "audio_right": "audio/q16_audio_right.mp3",
+   "audio_wrong": "audio/q16_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -220,7 +236,15 @@
     "audio_q": "What does the name John mean? A. God is mighty. B. The LORD is gracious. C. Prince of peace. D. Son of my right hand.",
     "audio_right": "Right. From the Hebrew Yochanan.",
     "audio_wrong": "The answer is B, The LORD is gracious. From the Hebrew Yochanan."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "3a183d6111",
+    "audio_right": "8af27b8b15",
+    "audio_wrong": "d8ca980481"
+   },
+   "audio_q": "audio/q17_audio_q.mp3",
+   "audio_right": "audio/q17_audio_right.mp3",
+   "audio_wrong": "audio/q17_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -240,7 +264,15 @@
     "audio_q": "Why was Zechariah made unable to speak? A. He was sick. B. He asked for proof instead of believing. C. He told others about the angel. D. He left the temple early.",
     "audio_right": "Right. 'How can I be sure of this?'",
     "audio_wrong": "The answer is B, He asked for proof instead of believing. 'How can I be sure of this?'"
-   }
+   },
+   "tts_hash": {
+    "audio_q": "3a05dca4fb",
+    "audio_right": "85c2d817bf",
+    "audio_wrong": "7a5d7df325"
+   },
+   "audio_q": "audio/q18_audio_q.mp3",
+   "audio_right": "audio/q18_audio_right.mp3",
+   "audio_wrong": "audio/q18_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -260,7 +292,15 @@
     "audio_q": "The Caesarea inscription lists… A. Herod's sons. B. The 24 priestly divisions. C. Roman governors. D. The twelve apostles.",
     "audio_right": "Right. Including Abijah, Zechariah's division.",
     "audio_wrong": "The answer is B, The 24 priestly divisions. Including Abijah, Zechariah's division."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "4ac115d2ef",
+    "audio_right": "0eac5f3793",
+    "audio_wrong": "a81077ad12"
+   },
+   "audio_q": "audio/q19_audio_q.mp3",
+   "audio_right": "audio/q19_audio_right.mp3",
+   "audio_wrong": "audio/q19_audio_wrong.mp3"
   },
   {
    "type": "bridge",
@@ -305,5 +345,7 @@
  "prayer": "Lord, write Matthew 25:21 on my heart this week: His lord said unto him, Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.",
  "takeaways": [
   "Memory verse this week: Matthew 25:21."
- ]
+ ],
+ "rendered": "2026-12-21T04:30:06",
+ "render_failures": 0
 }

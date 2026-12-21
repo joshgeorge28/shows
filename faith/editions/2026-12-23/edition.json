@@ -191,7 +191,15 @@
     "audio_q": "What were Zechariah's first words after his silence? A. Complaints. B. Praise to God. C. A question to Gabriel. D. A blessing on Elizabeth.",
     "audio_right": "Right. His mouth was opened and he praised God.",
     "audio_wrong": "The answer is B, Praise to God. His mouth was opened and he praised God."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "507ac5e1eb",
+    "audio_right": "03ada7f3c6",
+    "audio_wrong": "16bd72f51f"
+   },
+   "audio_q": "audio/q16_audio_q.mp3",
+   "audio_right": "audio/q16_audio_right.mp3",
+   "audio_wrong": "audio/q16_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -211,7 +219,15 @@
     "audio_q": "Zechariah's song is mostly about… A. his son John. B. Elizabeth. C. Jesus, the coming Savior. D. the temple.",
     "audio_right": "Right. Even John's father pointed beyond John.",
     "audio_wrong": "The answer is C, Jesus, the coming Savior. Even John's father pointed beyond John."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "3b659f47f0",
+    "audio_right": "b6930331af",
+    "audio_wrong": "62a71bb7bf"
+   },
+   "audio_q": "audio/q17_audio_q.mp3",
+   "audio_right": "audio/q17_audio_right.mp3",
+   "audio_wrong": "audio/q17_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -231,7 +247,15 @@
     "audio_q": "How does Matthew arrange the genealogy? A. Ten generations. B. Three sets of fourteen generations. C. Twelve tribes. D. Seven groups of seven.",
     "audio_right": "Right. Abraham–David, David–exile, exile–Jesus.",
     "audio_wrong": "The answer is B, Three sets of fourteen generations. Abraham–David, David–exile, exile–Jesus."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "a278e30f3f",
+    "audio_right": "bc7d32364c",
+    "audio_wrong": "bb90e9c812"
+   },
+   "audio_q": "audio/q18_audio_q.mp3",
+   "audio_right": "audio/q18_audio_right.mp3",
+   "audio_wrong": "audio/q18_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -251,7 +275,15 @@
     "audio_q": "Which of these women is NOT named in Matthew's genealogy? A. Tamar. B. Rahab. C. Sarah. D. Ruth.",
     "audio_right": "Right. Tamar, Rahab, Ruth and Uriah's wife are named.",
     "audio_wrong": "The answer is C, Sarah. Tamar, Rahab, Ruth and Uriah's wife are named."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "d1b170f0cb",
+    "audio_right": "39e50c36b1",
+    "audio_wrong": "2744d655ab"
+   },
+   "audio_q": "audio/q19_audio_q.mp3",
+   "audio_right": "audio/q19_audio_right.mp3",
+   "audio_wrong": "audio/q19_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -271,7 +303,15 @@
     "audio_q": "The Great Isaiah Scroll from Qumran is about how much older than the oldest Hebrew Isaiah known before? A. 10 years. B. 100 years. C. 1,000 years. D. 3,000 years.",
     "audio_right": "Right. And remarkably close in wording.",
     "audio_wrong": "The answer is C, 1,000 years. And remarkably close in wording."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "4116e192cd",
+    "audio_right": "a6b39f101f",
+    "audio_wrong": "86872d0eff"
+   },
+   "audio_q": "audio/q20_audio_q.mp3",
+   "audio_right": "audio/q20_audio_right.mp3",
+   "audio_wrong": "audio/q20_audio_wrong.mp3"
   },
   {
    "type": "bridge",
@@ -316,5 +356,7 @@
  "prayer": "Lord, write Matthew 25:21 on my heart this week: His lord said unto him, Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.",
  "takeaways": [
   "Memory verse this week: Matthew 25:21."
- ]
+ ],
+ "rendered": "2026-12-21T04:30:22",
+ "render_failures": 0
 }

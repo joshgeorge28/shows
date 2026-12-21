@@ -191,7 +191,15 @@
     "audio_q": "What's the difference between Zechariah's and Mary's questions? A. There is none. B. Zechariah asked for proof; Mary asked how it would happen. C. Mary doubted; Zechariah believed. D. Only Mary asked a question.",
     "audio_right": "Right. Mary asked how, not whether.",
     "audio_wrong": "The answer is B, Zechariah asked for proof; Mary asked how it would happen. Mary asked how, not whether."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "63e7212e33",
+    "audio_right": "46a1aabae8",
+    "audio_wrong": "0ab8f281ec"
+   },
+   "audio_q": "audio/q16_audio_q.mp3",
+   "audio_right": "audio/q16_audio_right.mp3",
+   "audio_wrong": "audio/q16_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -211,7 +219,15 @@
     "audio_q": "The promise that Jesus would sit on David's throne forever goes back to… A. Genesis 3. B. 2 Samuel 7. C. Psalm 1. D. Isaiah 40.",
     "audio_right": "Right. God's covenant with David.",
     "audio_wrong": "The answer is B, 2 Samuel 7. God's covenant with David."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "f13e94564b",
+    "audio_right": "2d4cf12351",
+    "audio_wrong": "23a5ad2007"
+   },
+   "audio_q": "audio/q17_audio_q.mp3",
+   "audio_right": "audio/q17_audio_right.mp3",
+   "audio_wrong": "audio/q17_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -231,7 +247,15 @@
     "audio_q": "Mary's song closely echoes the song of… A. Miriam. B. Deborah. C. Hannah. D. Ruth.",
     "audio_right": "Right. 1 Samuel chapter 2, verses 1 through 10.",
     "audio_wrong": "The answer is C, Hannah. 1 Samuel chapter 2, verses 1 through 10."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "52f14e95df",
+    "audio_right": "609dcf14d4",
+    "audio_wrong": "40f5ad4110"
+   },
+   "audio_q": "audio/q18_audio_q.mp3",
+   "audio_right": "audio/q18_audio_right.mp3",
+   "audio_wrong": "audio/q18_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -251,7 +275,15 @@
     "audio_q": "The word 'overshadow' links Mary's conception with… A. the cloud of God's glory over the tabernacle. B. the flood. C. the Tower of Babel. D. the burning bush.",
     "audio_right": "Right. God's presence coming down.",
     "audio_wrong": "The answer is A, the cloud of God's glory over the tabernacle. God's presence coming down."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "0d735e1ffb",
+    "audio_right": "88153db1b8",
+    "audio_wrong": "ce4f6fd659"
+   },
+   "audio_q": "audio/q19_audio_q.mp3",
+   "audio_right": "audio/q19_audio_right.mp3",
+   "audio_wrong": "audio/q19_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -271,7 +303,15 @@
     "audio_q": "What first-century find was announced in Nazareth in 2009? A. A synagogue. B. A simple house. C. A Roman fort. D. A temple.",
     "audio_right": "Right. Next to the Basilica of the Annunciation.",
     "audio_wrong": "The answer is B, A simple house. Next to the Basilica of the Annunciation."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "73cfa1aa96",
+    "audio_right": "064a66289c",
+    "audio_wrong": "277f48c5d3"
+   },
+   "audio_q": "audio/q20_audio_q.mp3",
+   "audio_right": "audio/q20_audio_right.mp3",
+   "audio_wrong": "audio/q20_audio_wrong.mp3"
   },
   {
    "type": "bridge",
@@ -316,5 +356,7 @@
  "prayer": "Lord, write Matthew 25:21 on my heart this week: His lord said unto him, Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.",
  "takeaways": [
   "Memory verse this week: Matthew 25:21."
- ]
+ ],
+ "rendered": "2026-12-21T04:30:19",
+ "render_failures": 0
 }
