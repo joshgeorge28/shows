@@ -5754,6 +5754,7 @@ function vaultStrip(){
   return p;
 }
 function ciPanel(){
+  return null; /* Dec 22 2026 (Josh OK'd): check-in box removed - repeats the Dispatch + schedule */
   var F=window.CHECKIN_FEED; if(!F||!F.items) return null;
   var ageH=(Date.now()-new Date(F.at).getTime())/3600000, stale=!(ageH<30);
   S.ciDone=S.ciDone||{}; var dn=S.ciDone[F.at]||{};
