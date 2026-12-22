@@ -552,7 +552,7 @@ function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDate
   const addGame=it=>{Q.push({k:'card',it,say:rSpoken(it)});(it._cl||[]).forEach(h=>Q.push({k:'clip',it,h}));};
   const favs=cand.filter(x=>x.fav);if(favs.length){Q.push({k:'bump',title:'Your teams',sub:'First up',say:'We start with your teams.'});favs.forEach(addGame);}
   const D=X.desk&&X.desk.length?X.desk:null;
-  if(D){const top=rDeskOf(X,s=>s.top).slice(0,4);if(top.length)Q.push({k:'bump',title:'Top stories',sub:'The Arena news desk',say:"Here are tonight's top stories."},...rStoryItems(top,X,usedYT));
+  if(D){const top=rDeskOf(X,s=>s.top).slice(0,6);if(top.length)Q.push({k:'bump',title:'Top stories',sub:'The Arena news desk',say:"Here are tonight's top stories."},...rStoryItems(top,X,usedYT));
     const fsu=rDeskOf(X,s=>s.desk==='FSU');if(fsu.length)Q.push({k:'bump',title:'Seminoles desk',sub:'Florida State',say:"To Tallahassee. Here's the latest on the Seminoles."},...rStoryItems(fsu,X,usedYT));}
   RS.lgs.forEach(lg=>{const all=items.filter(x=>x.lg===lg);const B=((X.byLg||{})[RLGK[lg]])||{heads:[],rum:[]};const sl=rSlate(lg,X);const moves=lg==='mlb'?(X.moves||[]):[];
     const hasShow=shelf.some(c=>RSPORT[c.ch]===lg);const DS=D?rDeskOf(X,s=>s.lg===RLGK[lg]):[];if(!all.length&&!B.heads.length&&!B.rum.length&&!sl&&!moves.length&&!hasShow&&!DS.length)return;
@@ -586,7 +586,7 @@ function rBuildDeep(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';
   const when=RS.day===-1?'last night':RS.day===0?'today':'on '+date;
   Q.push({k:'open',say:`Good evening, and welcome to The Arena! Strap in, it's showtime. Everything that happened ${when}: the best highlights, the big headlines and the rumor mill. Let's go!`});
   const shelf0=(X.garage||[]),usedYT0=new Set();const D=X.desk&&X.desk.length?X.desk:null;
-  const heads=D?rStoryItems(rDeskOf(X,s=>s.top||s.desk==='FSU').slice(0,full?7:5),X,usedYT0):(X.heads||[]).slice(0,full?6:4).map(a=>({k:'news',a,tag:a.lg,say:rNewsSay(a)}));
+  const heads=D?rStoryItems(rDeskOf(X,s=>s.top||s.desk==='FSU').slice(0,full?9:7),X,usedYT0):(X.heads||[]).slice(0,full?6:4).map(a=>({k:'news',a,tag:a.lg,say:rNewsSay(a)}));
   const headSeg=heads.length?[{k:'bump',title:'Big headlines',sub:'Around sports',say:"Let's hit the big headlines."},...heads]:[];
   const rum=[...(X.moves||[]).map(t=>({k:'news',a:{headline:t.description,lg:'MLB'},tag:'MLB · OFFICIAL',say:t.description}))];
   if(D)rum.push(...rStoryItems(rDeskOf(X,s=>/RUMOR|REPORT/.test(s.kicker||'')).slice(0,full?9:5),X,usedYT0));

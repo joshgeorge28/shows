@@ -1,0 +1,1356 @@
+{
+ "date": "2027-01-04",
+ "title": "Mon Jan 4 · Manager Academy Day 13",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes",
+   "at": "06:55"
+  },
+  {
+   "id": "ip",
+   "title": "Interview Prep · Day 13",
+   "at": "07:00"
+  },
+  {
+   "id": "sr",
+   "title": "Store-Ready · Day 13",
+   "at": "09:00"
+  },
+  {
+   "id": "f90",
+   "title": "The First 90 Days · Day 13",
+   "at": "13:00"
+  },
+  {
+   "id": "omm",
+   "title": "One Minute Manager · Day 13",
+   "at": "13:30"
+  },
+  {
+   "id": "lead",
+   "title": "Leadership drive · Day 13"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday's Store-Ready",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 12: Operations and compliance. Yesterday you learned to Run a daily operating rhythm: open, mid-day, close; Handle cash procedures and audits confidently; Know the main compliance areas: age-restricted sales, safety, recalls, pricing. Recap. Run a daily rhythm with checklists for opening, mid-day and closing. Keep cash tight: counts, scheduled drops, and investigate every over and short. Know the compliance areas: ID every time, safety first, recalls the same day, and accurate prices. Treat every day like audit day. And for a district manager visit: know your numbers, own the problems, bring a plan, and be coachable. Now do the worked examples and the quiz. Tomorrow, Day thirteen: the store walk and diagnosis lab, where we put everything together."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "ip",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Monday, January fourth, Day 13 of Manager Academy. Interview prep first: daily mock, set 9. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "ip",
+   "label": "Your five endings",
+   "voice": "anchor",
+   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, full shelves and great service. The Customer: If a customer is let down, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here.",
+   "hash": "82a1b15aab",
+   "audio": "audio/b003.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "ip",
+   "label": "Memorize",
+   "voice": "anchor",
+   "text": "Memorize: eight cards from your own lines. I'll give the prompt, you say it out loud, then I'll read it back.",
+   "hash": "8fad464319",
+   "audio": "audio/b004.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "ip",
+   "label": "Card · Situational",
+   "voice": "anchor",
+   "text": "Customer yelling at a cashier",
+   "hash": "5c75fa6021",
+   "audio": "audio/b005.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g006",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "I step in, move it away from the register, listen, apologize for the experience, fix what I can now, thank her, check on my cashier, then fix the cause.",
+   "hash": "fe4ea8b82e",
+   "audio": "audio/b007.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "ip",
+   "label": "Card · Your questions",
+   "voice": "anchor",
+   "text": "Your question for the hiring manager",
+   "hash": "f6b23b7297",
+   "audio": "audio/b008.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g009",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "What's this store's biggest opportunity right now: staffing, shrink, checkout waits or sales? , then bridge with proof , then close.",
+   "hash": "c63b7182be",
+   "audio": "audio/b010.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "ip",
+   "label": "Card · Your questions",
+   "voice": "anchor",
+   "text": "Your question about the first 90 days",
+   "hash": "7741eb0dc7",
+   "audio": "audio/b011.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g012",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "What does a great first 90 days look like for someone in this role? , then bridge , then close.",
+   "hash": "0f517efe98",
+   "audio": "audio/b013.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for How would you manage / improve a store?",
+   "hash": "f6cd015bb7",
+   "audio": "audio/b014.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g015",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "respect THE system , then ONE OR TWO tweaks , then measure , then adjust · focus zone · on-fire zone , then goal",
+   "hash": "8989a7c358",
+   "audio": "audio/b016.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "ip",
+   "label": "Card · Situational",
+   "voice": "anchor",
+   "text": "Your management approach (say it in ~40 seconds)",
+   "hash": "14aeef4ded",
+   "audio": "audio/b017.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g018",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "This company already has a system that works, so I'm not coming in to overhaul it. I'm coming in to run it well and tune it for this market. I make one or two small changes at a time, measure them, and adjust. If one area is slipping, it becomes a focus zone. If something's on fire, like a safety issue, the checkout line backing up or a big shrink loss, it's all hands, fix it now, then fix the cause. Markets change, customers change; you learn to ride the waves without rocking the boat.",
+   "hash": "55c5107411",
+   "audio": "audio/b019.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "The star shape for any 'tell me about a time'",
+   "hash": "b730cb0ab0",
+   "audio": "audio/b020.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g021",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "situation (1 line) , then task (1 line) , then action (3 steps, 'I') , then result (a number) , then ending",
+   "hash": "9b51d3bb85",
+   "audio": "audio/b022.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Employee not performing",
+   "hash": "a15227533c",
+   "audio": "audio/b023.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g024",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "clear expectation? , then CAN'T (train) or WON'T (document, policy, HR) , then follow UP , then standard",
+   "hash": "5ad694f373",
+   "audio": "audio/b025.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "ip",
+   "label": "Card · Chain",
+   "voice": "anchor",
+   "text": "Chain for Developing a leader",
+   "hash": "3378046932",
+   "audio": "audio/b026.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g027",
+   "chapter": "ip",
+   "sec": 7,
+   "label": "say it",
+   "text": "Say it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "ip",
+   "label": "Card answer",
+   "voice": "anchor",
+   "text": "spot , then stretch tasks , then teach MY JOB , then 20-plus into management over my career , then bench",
+   "hash": "d610f7a377",
+   "audio": "audio/b028.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "ip",
+   "label": "Mock interview",
+   "voice": "anchor",
+   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on.",
+   "hash": "c30d4a0466",
+   "audio": "audio/b029.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "ip",
+   "label": "Q1 · Customer (STAR)",
+   "voice": "interviewer",
+   "text": "Tell me about a time you handled an upset customer.",
+   "speaker": "Interviewer",
+   "hash": "0ece657b0a",
+   "audio": "audio/b030.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g031",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Customer (STAR)",
+   "text": "Answer out loud. Land on: The Customer."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: move it away from the line. Two: listen fully. Three: OWN it: apologize, fix what you can now. Four: follow through. Five: fix the cause; THE customer. Land it with: If a customer is let down, I own it and I fix it.",
+   "hash": "122e7e57ae",
+   "audio": "audio/b032.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "ip",
+   "label": "Q2 · Team (STAR)",
+   "voice": "interviewer",
+   "text": "Tell me about a time you developed someone into a leader.",
+   "speaker": "Interviewer",
+   "hash": "7aac9c9b51",
+   "audio": "audio/b033.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g034",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "c54fdaa176",
+   "audio": "audio/b035.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "ip",
+   "label": "Q3 · Management (STAR)",
+   "voice": "interviewer",
+   "text": "Tell me about how you'd take over a store with problems and turn it around. What's your approach?",
+   "speaker": "Interviewer",
+   "hash": "8e4a874067",
+   "audio": "audio/b036.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g037",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Management (STAR)",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: star: S: a store with problems (shrink up, schedule off, team frustrated); T: stabilize first, then improve; A1 fires first: safety, coverage, what customers feel today; A2 ONE category AT A time: a measured ~1 percent gain in shrink, then loss prevention / dollar protection, then labor and sales; A3 track weekly so each gain holds and they compound; R: why (data work taught small changes add up; used to take big swings) and RadioShack district: 9 stores, 35-plus associates, top of the region. No made-up shrink percentages. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "hash": "6f5432c4ce",
+   "audio": "audio/b038.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b039",
+   "chapter": "ip",
+   "label": "Q4 · Management",
+   "voice": "interviewer",
+   "text": "How would you work with department leads or partners you don't directly run?",
+   "speaker": "Interviewer",
+   "hash": "3781946c01",
+   "audio": "audio/b039.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g040",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Management",
+   "text": "Answer out loud. Land on: The Customer."
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it.",
+   "hash": "faee205dc6",
+   "audio": "audio/b041.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "ip",
+   "label": "Q5 · Hard question",
+   "voice": "interviewer",
+   "text": "Your last management job was a while ago. Why should we trust you can step back in?",
+   "speaker": "Interviewer",
+   "hash": "119c858b0c",
+   "audio": "audio/b042.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g043",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 true. Two: since then I ran my own businesses: margins, payroll, customers. Three: people, standards and numbers haven't changed; about 30 seconds. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "ff03b8b492",
+   "audio": "audio/b044.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "ip",
+   "label": "Q6 · Numbers",
+   "voice": "interviewer",
+   "text": "Walk me through a store P&L.",
+   "speaker": "Interviewer",
+   "hash": "1986f1bf4a",
+   "audio": "audio/b045.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g046",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "hash": "2b84db17ed",
+   "audio": "audio/b047.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "ip",
+   "label": "Q7 · Management",
+   "voice": "interviewer",
+   "text": "What would you do in your first 30 to 90 days?",
+   "speaker": "Interviewer",
+   "hash": "c8a3da8078",
+   "audio": "audio/b048.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g049",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Management",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: week 1: secure keys, cash, safety; one-on-ones with every leader; work an open, close, truck; learn 13 weeks of numbers. Two: end of week 1: one page with the DM (top 3). Three: days 30: quick wins, schedule to traffic. Four: days 60-90: top priority delivered, bench building. Five: goal. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "9a294e1051",
+   "audio": "audio/b050.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "ip",
+   "label": "Q8 · Scenario",
+   "voice": "interviewer",
+   "text": "A cashier refused to sell alcohol to someone without ID, and the customer is angry. What do you do?",
+   "speaker": "Interviewer",
+   "hash": "7b28e568c7",
+   "audio": "audio/b051.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g052",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Standard."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: it's the law and company policy. Four: offer to ring up everything else. Five: praise the cashier afterward. Land it with: Same standard for everyone, and that's how I'd lead here.",
+   "hash": "8b5992c3b7",
+   "audio": "audio/b053.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "ip",
+   "label": "Q9 · Team (STAR)",
+   "voice": "interviewer",
+   "text": "How do you handle an employee who isn't performing?",
+   "speaker": "Interviewer",
+   "hash": "e839a6a172",
+   "audio": "audio/b054.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g055",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Standard."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: check the expectation was clear. Two: can't or won't?. Three: can't: train, practice, support, time. Four: won't: clear expectation, document, follow company progressive discipline with HR. Five: same standard for everyone. Land it with: Same standard for everyone, and that's how I'd lead here.",
+   "hash": "7b15fa2cd5",
+   "audio": "audio/b056.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "ip",
+   "label": "Q10 · About you (STAR)",
+   "voice": "interviewer",
+   "text": "Tell me about a mistake you made and what you learned.",
+   "speaker": "Interviewer",
+   "hash": "3545c47971",
+   "audio": "audio/b057.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g058",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you (STAR)",
+   "text": "Answer out loud. Land on: The Fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: a real, small, work mistake (not health, not personal). Two: owned it quickly. Three: fixed it. Four: what you changed so it wouldn't repeat; about 60-90 seconds. Land it with: …and fix the cause so it doesn't happen again.",
+   "hash": "e7c467efa8",
+   "audio": "audio/b059.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "ip",
+   "label": "Q11 · Hard question",
+   "voice": "interviewer",
+   "text": "Would you travel or transfer to another store?",
+   "speaker": "Interviewer",
+   "hash": "993af74125",
+   "audio": "audio/b060.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g061",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short: 1 yes, within a reasonable drive of Villa Rica: Carrollton, Douglasville, Newnan, Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "0c1ec98cb2",
+   "audio": "audio/b062.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "ip",
+   "label": "Q12 · Scenario",
+   "voice": "interviewer",
+   "text": "Walk our store and tell me what you'd do.",
+   "speaker": "Interviewer",
+   "hash": "ab2d6b3e0c",
+   "audio": "audio/b063.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g064",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "hash": "7d35482fed",
+   "audio": "audio/b065.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "ip",
+   "label": "Q13 · About you",
+   "voice": "interviewer",
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer",
+   "hash": "59743a0d01",
+   "audio": "audio/b066.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g067",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here.",
+   "hash": "f0c14a33fb",
+   "audio": "audio/b068.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "ip",
+   "label": "Q14 · Scenario",
+   "voice": "interviewer",
+   "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
+   "speaker": "Interviewer",
+   "hash": "bfb9d3b75f",
+   "audio": "audio/b069.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g070",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again.",
+   "hash": "77300f154b",
+   "audio": "audio/b071.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "ip",
+   "label": "Q15 · Pay",
+   "voice": "interviewer",
+   "text": "What are your salary expectations?",
+   "speaker": "Interviewer",
+   "hash": "86ea4b0960",
+   "audio": "audio/b072.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g073",
+   "chapter": "ip",
+   "sec": 25,
+   "label": "Pay",
+   "text": "Answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b074",
+   "chapter": "ip",
+   "label": "Model answer",
+   "voice": "anchor",
+   "text": "The keys: one sentence: a number inside the posted range (or ask for the range first), tied to store and district experience; then stop. Word for word: Based on my store and district experience, I'm looking for [a number in the posted range; ask 'What's the range for this role?' first if none is posted].",
+   "hash": "661c6f0c49",
+   "audio": "audio/b074.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b075",
+   "chapter": "ip",
+   "label": "Q16 · Pay",
+   "voice": "interviewer",
+   "text": "We'd like to offer you the role. Here's the number. What do you think?",
+   "speaker": "Interviewer",
+   "hash": "cb9481c1cc",
+   "audio": "audio/b075.mp3"
+  },
+  {
+   "type": "gap",
+   "id": "g076",
+   "chapter": "ip",
+   "sec": 25,
+   "label": "Pay",
+   "text": "Answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "ip",
+   "label": "Model answer",
+   "voice": "anchor",
+   "text": "The keys: One: thank. Two: writing. Three: package. Four: 'is there room to come in closer to [target]?'. Five: stop. Word for word: Thank you, I'm excited about this. Could I see the offer in writing with the full package? Given my store and district management experience, is there room to come in closer to [your target]?",
+   "hash": "d5a226caae",
+   "audio": "audio/b077.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "ip",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
+   "done_id": "ip-13",
+   "hash": "f86238b5f1",
+   "audio": "audio/b078.mp3"
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "sr",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Store-Ready, Day 13: Store walk and diagnosis lab. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sr",
+   "label": "Day 13: store walk + diagnosis lab",
+   "voice": "anchor",
+   "text": "Welcome to Day thirteen, the store walk and diagnosis lab. Today you put the whole course together. You'll learn a twenty minute store walk you can use in any store, how to read a scorecard and connect it to what you see, how to dig from symptoms to root causes, and how to turn all of it into a thirty day plan. Then we'll work a full case, Store C, step by step, and you'll practice explaining your plan to a district manager in under two minutes. This is the closest thing to your real first week we can simulate."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "sr",
+   "label": "Warm-up",
+   "voice": "anchor",
+   "text": "Warm-up. Sales down four percent, transactions down seven, average ticket up three. That means fewer customers are coming, but the ones who come spend a bit more. The problem is traffic, so look at service, in-stock and the pharmacy. And labor at twelve point eight percent versus an eleven point five goal on fifty five thousand dollars a week is one point three percent over, about seven hundred fifteen dollars a week, which is over thirty seven thousand dollars a year. Two quick reads, two clear directions to investigate."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "sr",
+   "label": "Why a structured walk",
+   "voice": "anchor",
+   "text": "Why use a structured walk instead of just looking around? Because a structured walk follows the same route and the same checks every time. That means you notice changes, nothing important gets skipped, and it's fast, about twenty minutes. Without structure, managers tend to look at whatever catches their eye, often the area they already like or worry about, and miss the rest. A good walk is like a pilot's pre-flight checklist: simple, consistent, and it catches problems before they become emergencies."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "sr",
+   "label": "The 20-minute walk",
+   "voice": "anchor",
+   "text": "Here's a twenty minute walk you can use in any store. Start outside: the parking lot, entrance and windows, what a customer sees first. Front end: lines, registers, were you greeted? Aisles: in-stock, faced shelves, correct price tags, cleanliness. The pharmacy area: the pickup line and waiting area. And the back room: backstock, truck progress, safety, blocked exits. Same route every time, so you notice changes. Let's go through what to look for at each stop."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "sr",
+   "label": "Stop 1: outside and entrance",
+   "voice": "anchor",
+   "text": "Stop one: outside and the entrance. Is there trash in the lot? Carts scattered? Is the lighting good, especially at night? Are the windows clean, and are old or faded signs taken down? Are the entrance displays full, current and on time for the season? This stop takes two minutes, and it tells you how the store looks to someone deciding whether to come in. A messy entrance quietly lowers traffic, and it signals to everyone, including potential thieves, that nobody is paying close attention."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "sr",
+   "label": "Stop 2: the front end",
+   "voice": "anchor",
+   "text": "Stop two: the front end. Were you greeted within a few seconds? How long is the line compared to your standard? How many registers are open, compared to how many the line needs right now? Are the impulse and seasonal displays near the registers full and neat? Are the counters clean? The front end is where customers form their last impression, so it gets extra attention. If you walk at the evening rush, this stop often reveals the store's biggest problem."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "sr",
+   "label": "Stop 3: the aisles",
+   "voice": "anchor",
+   "text": "Stop three: the aisles. Count the empty pegs in key aisles, especially high-volume and seasonal ones like cough and cold. Are shelves faced and neat? Do price tags match the products above them? Are floors clean, with no spills, boxes or hazards? Pay special attention to high-theft areas like razors and beauty, where empty pegs can mean theft rather than ordering. You don't have to walk every aisle every time. Pick the key aisles and rotate the rest through the week."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "sr",
+   "label": "Stop 4: the pharmacy area",
+   "voice": "anchor",
+   "text": "Stop four: the pharmacy area. How long is the pickup line? Is the waiting area clean, with the over the counter items patients need nearby and stocked? Are waiting patients being acknowledged? And if the moment is right, have a quick word with the pharmacist or a technician: anything you need from the front today? This stop reminds you that the pharmacy experience is part of the store experience, and it builds the partnership one short conversation at a time."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "sr",
+   "label": "Stop 5: the back room",
+   "voice": "anchor",
+   "text": "Stop five: the back room. How much backstock is there, and is it labeled by aisle? Has the latest truck been worked, and how long did it take? Safety: are exits clear, are stacks stable, are ladders stored properly? Are damages and outdates being recorded or just piling up? Is the back door closed and secure? The back room tells you the truth about how a store really runs. A messy back room almost always means problems on the sales floor, even if the floor looks okay today."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "sr",
+   "label": "Timing your walks",
+   "voice": "anchor",
+   "text": "When you walk matters. A morning walk shows overnight issues, how the close was done, and the truck. A mid-day walk shows in-stock and recovery. A walk at the evening rush shows lines, staffing and the pharmacy pickup line, often the store's biggest problems. If you always walk at nine in the morning, you'll never see the five PM chaos that's costing you customers. Vary your walk times through the week, and always do at least one at the rush. Different times of day reveal different problems."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "sr",
+   "label": "Taking notes on the walk",
+   "voice": "anchor",
+   "text": "Take notes as you walk, not afterward, because you'll forget details. Be specific: aisle seven, cough syrup, four empty pegs, at five fifteen. Take photos where company policy allows, which helps you compare over time and show your district manager progress. Then turn notes into actions the same day: assign the empty pegs to a stocker, fix the tag errors, report the broken light. A walk that doesn't produce actions is just a stroll. A walk that produces three actions a day transforms a store within a month."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "sr",
+   "label": "Read the scorecard",
+   "voice": "anchor",
+   "text": "Then read the scorecard. Sales: is the problem traffic or ticket? Labor: over or under, and why? Shrink: what's the trend, and which categories? In-stock percentage. And service scores, with the comments. Each number points to a part of the walk. Low traffic, plus empty shelves, plus slow lines, tells a story. The scorecard tells you what's happening. The walk shows you why. You need both."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "sr",
+   "label": "Connect numbers to the walk",
+   "voice": "anchor",
+   "text": "Here's how numbers and the walk connect. Transactions down usually shows up on the walk as long lines, empty shelves, or a long pharmacy wait. Labor over budget often shows up as too many people at quiet times and not enough at the rush. High shrink often shows up as empty pegs in theft-prone areas, unrecorded damages, or a back door left open. Low in-stock shows up as a full back room and a slow truck. When the number and the walk agree, you've found something real."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "sr",
+   "label": "Walking with your leads",
+   "voice": "anchor",
+   "text": "Don't always walk alone. Bring a shift lead with you. Ask them what they see at each stop, before you say anything. You'll learn how they think, and you'll teach them the route and the standard at the same time. After a few walks together, they'll start walking it themselves on shifts you're not there. That's how one manager's eyes become a whole team's eyes. It also builds your bench, because seeing the whole store is one of the first skills a future store manager needs."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "sr",
+   "label": "From symptoms to root causes",
+   "voice": "anchor",
+   "text": "Symptoms aren't causes. Ask why until you reach something you can fix. Empty shelves. Why? On-hands are wrong. Why? Nobody's doing cycle counts. Long lines. Why? Nobody backs up the front. Why? There's no line standard, and the evening is understaffed. Then pick your top three, because a plan with ten priorities has none. Your investigation background helps here: follow the evidence, don't stop at the first answer, and don't decide before the facts are in."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "sr",
+   "label": "The 5 whys, practiced",
+   "voice": "anchor",
+   "text": "Let's practice asking why. Problem: the truck takes two days. Why? Only one person works it. Why? Truck day hours are scheduled in the evening instead of the morning. Why? That's how the schedule has always been built, and nobody checked it against the truck arrival time. Root cause: the schedule. Fix: move hours to truck morning. Notice the fix is not tell the stocker to work faster. Most root causes are processes, schedules or training, not people's effort."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "sr",
+   "label": "The 30-day plan",
+   "voice": "anchor",
+   "text": "Turn it into a thirty day plan with six columns: problem, root cause, action, owner, date and how you'll measure it. Week one is for quick wins people can see. Weeks two through four fix the processes. Review it weekly. This one page is exactly what a district manager wants to see from a new store manager, and it's the stars and early wins ideas from your First 90 Days class put into practice."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "sr",
+   "label": "Store C: the case",
+   "voice": "anchor",
+   "text": "Now the lab. Store C. Listen carefully, or read along in the worked example. Sales fifty eight thousand a week, down five percent versus last year. Transactions down eight percent, ticket up three. Labor at twelve point nine percent, against a goal of eleven point five. Shrink two point nine percent, against a district average of two point one, worst in health and beauty and razors. In-stock eighty nine percent. Service scores down six points, with comments saying long lines and nothing on the shelf."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "sr",
+   "label": "Store C: the walk",
+   "voice": "anchor",
+   "text": "Now your walk of Store C, at five PM. Two registers are closed during the rush. Four people are waiting in the pharmacy pickup line. Fourteen cases from Tuesday's truck are still in the back room. Razor peg hooks are empty. And one fire exit is blocked by boxes. Pause here. Before I give you my read, list what you think are the top three problems and their root causes, and what you'd do first, before anything else."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "sr",
+   "label": "Store C: first, safety",
+   "voice": "anchor",
+   "text": "First, before anything else: the blocked fire exit. Clear it immediately. Safety never waits for analysis. Then find out why it happened: probably truck boxes with nowhere to go because backstock is overflowing, which connects to the truck problem. Re-train the closing team on the safety walk, and add exit checks to the closing checklist. If you mentioned this first in your own list, excellent. If you didn't, notice it: a district manager would judge a new store manager harshly for walking past a blocked exit."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "sr",
+   "label": "Store C: problem 1, in-stock and the truck",
+   "voice": "anchor",
+   "text": "Problem one: in-stock and the truck. Tuesday's backstock still sitting there, plus eighty nine percent in-stock, means the truck isn't being worked and on-hands are probably off. Action: staff the truck so it's finished within twenty four hours, work the backstock first, and correct on-hands using the empty peg routine. Start cycle counts in health and beauty. Owner: the lead stocker. Measure: in-stock from eighty nine to ninety five percent within thirty days. This also clears the back room, which fixes the fire exit problem at its root."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "sr",
+   "label": "Store C: problem 2, front end and traffic",
+   "voice": "anchor",
+   "text": "Problem two: the front end and traffic. Long lines at the rush, two registers closed at five PM, transactions down eight percent, and comments about long lines. Root cause: no line standard, and hours in the wrong places. Action: set a line standard of three, with named backup from four to seven PM, and move hours from slow mornings to that window. Owner: the evening shift leads. Measure: transactions trend and survey comments over the next month, plus spot checks of the line at five PM."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "sr",
+   "label": "Store C: problem 3, shrink",
+   "voice": "anchor",
+   "text": "Problem three: shrink. Two point nine percent versus a district average of two point one, concentrated in health and beauty and razors, with empty razor pegs. Action: deterrence through greeting and presence, especially in those aisles, protection for high-risk items per company policy, a weekly exception report review, and a receiving audit. Work with your loss prevention partner. Owner: you, with the shift leads. Measure: cycle count results in those categories, and the next full count."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "sr",
+   "label": "Store C: labor",
+   "voice": "anchor",
+   "text": "What about labor? It's twelve point nine against eleven point five: one point four points over, which on fifty eight thousand dollars is about eight hundred twelve dollars a week, around forty two thousand a year. But notice: labor is over and service is poor at the same time. That means the hours are in the wrong places. Don't just cut. Re-shape: move hours from slow mornings to the truck and the evening rush. As in-stock and lines improve, transactions should recover, and sales growth will help bring labor percent down too."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "sr",
+   "label": "Store C: the pharmacy",
+   "voice": "anchor",
+   "text": "Don't forget the pharmacy. Four people in the pickup line at five PM is part of the traffic story. Pharmacy patients who wait at the counter and then again at a closed register have a bad visit. Meet the pharmacy manager in your first week, ask what slows them down and what they need from the front, and agree on peak-time help. Make pickup wait at the evening rush a shared goal. It may not be one of your top three alone, but it ties directly to problem two."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "sr",
+   "label": "Store C: the one-page plan",
+   "voice": "anchor",
+   "text": "Put it on one page. Safety: fire exit cleared, closers retrained, exit check on the checklist. Priority one: in-stock, with the truck finished in twenty four hours and on-hand corrections, target ninety five percent by day thirty. Priority two: lines, with a standard of three and named backup from four to seven. Priority three: shrink, with deterrence, weekly exception reports, a receiving audit and cycle counts in health and beauty. Supporting moves: re-shape labor toward truck and the rush, and build the pharmacy partnership. That's a plan a district manager can believe in."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "sr",
+   "label": "Say it in 2 minutes",
+   "voice": "anchor",
+   "text": "Now say it out loud in under two minutes, as if your district manager just asked, what's your plan? Here's a model. First, I cleared a blocked fire exit. Then three priorities. One, in-stock is eighty nine percent because the truck isn't being worked and on-hands are off. I've staffed the truck and started counts in health and beauty. Two, transactions are down eight percent with long lines at the rush, so I've set a three-person line standard with backup from four to seven. Three, shrink is two point nine, mostly razors and health and beauty, so we're tightening deterrence and reviewing exception reports weekly. Labor is over, so I'm moving hours from slow times to truck and peak. I'll report in-stock, labor and transactions to you weekly. What would you focus on?"
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "sr",
+   "label": "What great looks like on day 30",
+   "voice": "anchor",
+   "text": "What does success look like at day thirty for Store C? In-stock at or above ninety five percent. The line at five PM at three or fewer most days. The truck finished within twenty four hours. Exception reports reviewed every week. And the team knows the plan and their part in it. Transactions and shrink take longer to move, so at day thirty you're looking for early signs, like better comments and fewer empty theft pegs. The full results show by day sixty and ninety, which is exactly what your First 90 Days plan expects."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "sr",
+   "label": "Common diagnosis mistakes",
+   "voice": "anchor",
+   "text": "A few common diagnosis mistakes. Fixing symptoms instead of causes, like filling empty pegs without fixing the truck process. Too many priorities, so nothing gets done well. Walking past a safety issue because it's not on the scorecard. Blaming people instead of processes, when the schedule or training is the real problem. And not involving the team, who usually know exactly what's wrong if you ask. Avoid these, and your diagnosis will be better than most new managers'."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "sr",
+   "label": "Quick drill: Store D",
+   "voice": "anchor",
+   "text": "Quick drill. Store D: sales up two percent, transactions up three, ticket down one. Labor eleven point two against an eleven point five goal. Shrink one point eight, better than the district. In-stock ninety six. Scores strong. But four of six shift leads left this year. What's your diagnosis? Most of the store is sustaining success, so protect it and don't change what's working. The big risk is leadership turnover: that's a realignment. People may not see the danger because the numbers look fine. Your first move: stay interviews with the remaining leads, exit information if you can get it, and a plan to stabilize and develop the leadership team."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "sr",
+   "label": "Quick drill: Store E",
+   "voice": "anchor",
+   "text": "One more quick drill. Store E is a brand new store opening in six weeks. There's no team yet, and systems aren't set up. What kind of situation is it? A start-up, in stars terms. Your priorities are completely different: hiring and training a whole team, setting up every process from the truck to the closing checklist, building the pharmacy partnership from day one, and creating the culture you want before habits form. There's no scorecard to diagnose yet. You're building one. The walk becomes a readiness check instead of a diagnosis."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "sr",
+   "label": "Floating: practice the walk everywhere",
+   "voice": "anchor",
+   "text": "While you float, do the twenty minute walk in every store you visit, even if nobody asks you to. Write the top three problems and a two minute plan, privately in your notebook. If it's appropriate, compare your view with the store manager's, and learn from the differences. By the time you get your own store, you'll have done this a dozen times. Your first walk as a store manager won't feel new. It'll feel like a skill you already have."
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "sr",
+   "label": "Your walk card",
+   "voice": "anchor",
+   "text": "Put the walk on a small card you can carry. Five stops: outside, front end, aisles, pharmacy area, back room. Up to three notes per stop. At the end: your top three issues, and confirm there's no safety issue left unaddressed. Twenty minutes, every day, at different times. This card, used daily, is one of the most powerful tools a store manager has, because it keeps you seeing the store the way customers, your district manager and an auditor would."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "sr",
+   "label": "Lab instructions",
+   "voice": "anchor",
+   "text": "Now the lab work. Read the Store C case in the worked examples. Write your top three problems and their root causes in your own words. Write your thirty day plan on paper with the six columns: problem, root cause, action, owner, date, measure. Then say it out loud in two minutes, as if your district manager just asked. Compare with the model answer. Then use the labor calculator to check the dollars. Take your time. This is the most important practice of the whole course."
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "sr",
+   "label": "Recap",
+   "voice": "anchor",
+   "text": "Recap. Use the twenty minute walk: outside, front end, aisles, pharmacy area, and back room, the same way every time. Read the scorecard, and connect each number to what you saw. Ask why until you reach a root cause you can fix. Pick the top three, and build a thirty day plan with problem, cause, action, owner, date and measure. Fix safety issues first, always. And be able to say your plan in two minutes. Tomorrow, Day fourteen: the capstone, your first thirty days, and the final exam."
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "sr",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario. Your DM asks: 'You've been in Store C three days. What's your plan?' Answer in under 2 minutes."
+  },
+  {
+   "type": "gap",
+   "id": "g116",
+   "chapter": "sr",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b117",
+   "chapter": "sr",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. 'First, I cleared a blocked fire exit. Then three priorities. One, in-stock is 89 percent because the truck isn't being worked and on-hands are off; I've staffed the truck and started counts in health and beauty. Two, transactions are down 8 percent with long lines at the rush, so I've set a three-person line standard with backup from 4 to 7. Three, shrink is 2.9 percent, mostly razors and HBA, so we're tightening deterrence and reviewing exception reports weekly. Labor is over, so I'm moving hours from slow times to truck and peak. I'll report in-stock, labor and transactions to you weekly. What would you focus on?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "sr",
+   "label": "Say it back",
+   "voice": "anchor",
+   "text": "Explain how you'd figure out what's wrong with a store in your first few days, like you're teaching a 10-year-old."
+  },
+  {
+   "type": "gap",
+   "id": "g119",
+   "chapter": "sr",
+   "sec": 40,
+   "label": "say it back",
+   "text": "Teach it out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b120",
+   "chapter": "sr",
+   "label": "Model say-back",
+   "voice": "anchor",
+   "text": "I walk the whole store the same way every time and look at the numbers. I find the biggest problems, ask why until I find the real reason, and pick the top three to fix. Then I make a plan with who does what by when, and check it every week."
+  },
+  {
+   "type": "bridge",
+   "id": "b121",
+   "chapter": "sr",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
+   "hash": "34f8f0fe86",
+   "audio": "audio/b121.mp3"
+  },
+  {
+   "type": "quiz",
+   "id": "q122",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "Transactions down, ticket up means…",
+   "o": [
+    "Customers spend less",
+    "Fewer customers, spending a bit more",
+    "More customers",
+    "Prices fell"
+   ],
+   "a": 1,
+   "why": "Traffic problem.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Transactions down, ticket up means… A: Customers spend less. B: Fewer customers, spending a bit more. C: More customers. D: Prices fell.",
+    "audio_right": "That's right. Traffic problem.",
+    "audio_wrong": "The answer is B, Fewer customers, spending a bit more. Traffic problem."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q123",
+   "chapter": "sr",
+   "label": "Store-Ready Q2",
+   "q": "First thing to fix on any walk?",
+   "o": [
+    "Displays",
+    "Safety hazards like blocked exits",
+    "Music",
+    "Signs"
+   ],
+   "a": 1,
+   "why": "Safety first, always.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. First thing to fix on any walk? A: Displays. B: Safety hazards like blocked exits. C: Music. D: Signs.",
+    "audio_right": "That's right. Safety first, always.",
+    "audio_wrong": "The answer is B, Safety hazards like blocked exits. Safety first, always."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q124",
+   "chapter": "sr",
+   "label": "Store-Ready Q3",
+   "q": "How many priorities in a 30-day plan?",
+   "o": [
+    "10+",
+    "About 3",
+    "1 only",
+    "None"
+   ],
+   "a": 1,
+   "why": "Focus.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. How many priorities in a 30-day plan? A: 10-plus. B: About 3. C: 1 only. D: None.",
+    "audio_right": "That's right. Focus.",
+    "audio_wrong": "The answer is B, About 3. Focus."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q125",
+   "chapter": "sr",
+   "label": "Store-Ready Q4",
+   "q": "Labor over goal AND service poor usually means…",
+   "o": [
+    "Cut hours",
+    "Hours are in the wrong places",
+    "Hire more",
+    "Close early"
+   ],
+   "a": 1,
+   "why": "Move hours to where they matter.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Labor over goal AND service poor usually means… A: Cut hours. B: Hours are in the wrong places. C: Hire more. D: Close early.",
+    "audio_right": "That's right. Move hours to where they matter.",
+    "audio_wrong": "The answer is B, Hours are in the wrong places. Move hours to where they matter."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q126",
+   "chapter": "sr",
+   "label": "Store-Ready Q5",
+   "q": "Your first action on Store C's walk?",
+   "o": [
+    "Fix the razors",
+    "Clear the blocked fire exit",
+    "Open registers",
+    "Call LP"
+   ],
+   "a": 1,
+   "why": "Safety never waits.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Your first action on Store C's walk? A: Fix the razors. B: Clear the blocked fire exit. C: Open registers. D: Call LP.",
+    "audio_right": "That's right. Safety never waits.",
+    "audio_wrong": "The answer is B, Clear the blocked fire exit. Safety never waits."
+   },
+   "done_id": "sr-13"
+  },
+  {
+   "type": "bridge",
+   "id": "b127",
+   "chapter": "f90",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The First 90 Days, Day 13: Ch10 and Conclusion: Accelerate everyone. Today's reading: Chapter 10, Accelerate Everyone, and the Conclusion. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
+  },
+  {
+   "type": "ext",
+   "id": "x128",
+   "chapter": "f90",
+   "label": "Listen in Audible",
+   "text": "The First 90 Days in Audible: Chapter 10, Accelerate Everyone, and the Conclusion.",
+   "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
+   "button": "Open in Audible",
+   "sec": 900,
+   "done_id": "f90-13"
+  },
+  {
+   "type": "bridge",
+   "id": "b129",
+   "chapter": "omm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The One Minute Manager, Day 13: Self-check and connecting to The First 90 Days. Today's reading: No new reading.",
+   "done_id": "omm-13"
+  },
+  {
+   "type": "bridge",
+   "id": "b130",
+   "chapter": "omm",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 13 of the Academy Channel. Tomorrow is Day 14."
+  },
+  {
+   "type": "bridge",
+   "id": "b131",
+   "chapter": "lead",
+   "label": "Leadership drive",
+   "voice": "anchor",
+   "text": "Leadership drive for Day 13. Ken Blanchard, Randy Conley and Dan Rockwell: Simple Truths of Leadership. Today is working with your district manager and the 20-minute store walk: trust up and down."
+  },
+  {
+   "type": "clip",
+   "id": "c132",
+   "chapter": "lead",
+   "video": "fK-8O2hopgY",
+   "start": 0,
+   "end": 2950,
+   "headline": "Ken Blanchard, Randy Conley and Dan Rockwell: Simple Truths of Leadership",
+   "channel": "Leadership Freak",
+   "title": "Ken Blanchard, Randy Conley and Dan Rockwell: Simple Truths of Leadership",
+   "source": "Leadership Freak",
+   "url": "https://www.youtube.com/watch?v=fK-8O2hopgY"
+  },
+  {
+   "type": "bridge",
+   "id": "b133",
+   "chapter": "lead",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One thing you'll do to build trust with your district manager in week one."
+  }
+ ],
+ "links": [
+  {
+   "label": "Manager Academy (scored mock, calculators, quizzes)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  },
+  {
+   "label": "Audible: The First 90 Days (your copy)",
+   "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA"
+  },
+  {
+   "label": "Audible: The New One Minute Manager (your copy)",
+   "url": "https://www.audible.com/webplayer?asin=B00UX8MICW"
+  },
+  {
+   "label": "Your Audible library",
+   "url": "https://www.audible.com/library/titles"
+  }
+ ],
+ "catchup": [
+  0,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125
+ ],
+ "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
+}

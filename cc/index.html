@@ -1053,7 +1053,7 @@ var CLASSES = [
     return o.total==null && (o.es||0)>=10 && (o.mgc||0)>=10; }},
  {id:"floor", track:"course", adapter:"floor", name:"Retail Management Training — Floor Ready", kind:"course", cad:"daily", total:30, unit:"Session", min:25, block:"wake", task:"3ppoysw6",
   url:"file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Floor%20Ready.html", watch:["floorready_v1"]},
- {id:"bible", track:"course", name:"Bible Study — reading plan", kind:"course", cad:"daily", total:365, unit:"Day", min:30, block:"wake", task:"d27ewgjy"},   /* Nov 19 2026 (Josh): morning, with the Consecration */
+ {id:"bible", track:"course", name:"The Lamp — Bible study", kind:"course", cad:"daily", total:365, unit:"Day", min:30, block:"evening", task:"d27ewgjy"},   /* Nov 19 2026 (Josh): morning, with the Consecration */
  /* Edge Academy (Oct 30 2026): the math, statistics and trade management behind his system + the candle drill + the Sunday review */
  {id:"edge", track:"course", adapter:"edge", name:"Edge Academy — trading math, stats & management", kind:"course", cad:"daily", total:44, unit:"Lesson", min:20, block:"after", task:"edgeacad",
   url:"file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Edge%20Academy.html", watch:["edge_academy_v1"]},
@@ -1063,7 +1063,7 @@ var CLASSES = [
  {id:"wkrev", track:"daily", name:"Weekly Trading Review", kind:"ritual", cad:"daily", total:0, unit:"Review", min:20, block:"after", task:"edgerevw",
   url:"file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/Edge%20Academy.html", watch:["edge_review_v1"],
   doneWhen:function(){ var o=J("edge_review_v1"), t=keyOf(today()); return !!(o && o.weeks && Object.keys(o.weeks).some(function(k){ var w=o.weeks[k]; return w && w.at && keyOf(new Date(w.at))===t; })); }},
- {id:"walk", calendar:true, track:"daily",    name:"180-Day Walking Log",              kind:"sheet",   cad:"daily",   total:180, unit:"Day",       min:45, block:"after",     task:"0mzklc8u",
+ {id:"walk", calendar:true, track:"daily",    name:"180-Day Walking Log",              kind:"sheet",   cad:"daily",   total:180, unit:"Day",       min:45, block:"wake",       task:"0mzklc8u",
   url:WALK_SHEET, sheet:"walk"},
  {id:"nt", calendar:true, track:"daily",      name:"New Testament — Heart Dive",       kind:"sheet",   cad:"daily",   total:184, unit:"Session",   min:30, block:"evening",   task:"e0tqy4qu",
   url:NT_SHEET, sheet:"nt"}
@@ -3857,6 +3857,32 @@ function dec4Plan(){
       for(var i=20;i<=31;i++){ var kk='2026-12-'+i; if(S.myday && S.myday[kk]) S.myday[kk].at=0; }
       ['2027-01-01','2027-01-02','2027-01-03','2027-01-04'].forEach(function(kk){ if(S.myday && S.myday[kk]) S.myday[kk].at=0; });
     }catch(e){} S.day1222=Date.now(); save(); }
+  if(!S.day1223){ try{   /* Dec 22 2026 (Josh, 6:59 AM): "Day one of Manager Academy starts tomorrow" - Day 1 of everything = WED DEC 23 ... Day 14 = Tue Jan 5.
+     Every Academy block dated Dec 22-Jan 4 moves 1 day later at the new weekday's layout; 194-day count + walk start Dec 23. Undo: localStorage cc_day1223_backup.
+     File backup: Command Center_BACKUP_20261222_day1223.html */
+      try{ if(!localStorage.getItem("cc_day1223_backup")) localStorage.setItem("cc_day1223_backup", JSON.stringify(S)); }catch(e){}
+      S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.start="2026-12-23"; S.settings.creditFrom="2026-12-23"; S.settings.walkStart="2026-12-23";
+      Object.keys(S.cls||{}).forEach(function(id){ var st=S.cls[id]; if(st){ st.missed=0; st.skips=[]; } });
+      CLASSES.forEach(function(c){ var st=S.cls[c.id]; if(!st) return; var cf=cfg(c.id);
+        st.base = c.calendar? 0 : (cf.total>0? (st.u||0) : (st.reps||0)); st.at=Date.now(); });
+      var DMT9={ 1:[400,520,640,670], 4:[400,520,640,670], 5:[400,520,640,670],
+        6:[400,1230,520,550], 0:[400,1050,520,550], 2:[420,540,780,810], 3:[420,540,780,810] }, IX9={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RX9=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MV9=[], seen9={};
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-22'||k>'2027-01-04') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RX9.test(x.id||'')){ MV9.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      MV9.forEach(function(r){ var x=r[1], c=RX9.exec(x.id)[1], d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+1);
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        var key=c+'|'+k2; if(seen9[key]) return; seen9[key]=1;
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id];
+        x.at=DMT9[d.getDay()][IX9[c]];
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+      addAppt('2026-12-22','Getting set up 🛠 · Day 1 starts tomorrow',null,0,'note_20261222');
+      for(var i=21;i<=31;i++){ var kk='2026-12-'+i; if(S.myday && S.myday[kk]) S.myday[kk].at=0; }
+      ['2027-01-01','2027-01-02','2027-01-03','2027-01-04','2027-01-05'].forEach(function(kk){ if(S.myday && S.myday[kk]) S.myday[kk].at=0; });
+    }catch(e){} S.day1223=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
@@ -5485,6 +5511,7 @@ function olNudge(k, dir){ b3Nudge(k, dir); }   /* Nov 27 2026: ▲/▼ move insi
    - Phone: the ⋮ button on each row opens Move up / Move down / Move to block (HTML5 drag doesn't work with touch).
    - GUARD: blocksGuard() checks every render - exactly the 3 blocks, in order, no duplicates, no time ranges. */
 var B3=[{id:"wake",label:"Before work",cid:"erqts3cl"},{id:"work",label:"During work",cid:"m4yean3o"},{id:"afterwork",label:"After work",cid:"aftwrk01"}];
+/* Dec 22 2026 (Josh): three blocks named Morning / During work / Evening */ B3.forEach(function(b){ if(b.id==="wake") b.label="Morning"; if(b.id==="afterwork") b.label="Evening"; });
 var B3_LABEL={}; B3.forEach(function(b){ B3_LABEL[b.id]=b.label; });
 var B3_OF={wake:"wake",premarket:"wake",slow:"wake",after:"wake",work:"work",afterwork:"afterwork",evening:"afterwork"};
 var B3_KEY="blocks3:v1", B3_PARK="myrqbarj";
@@ -8766,7 +8793,7 @@ function renderControl(){
         '<div><input data-name value="'+esc(lt? lt.text : (it.type==="class"? it.c.name : ""))+'"'+(locked?" disabled":"")+'>'+
           (it.type==="class"? '<div class="sub">'+esc(it.c.name)+
              (tid&&!lt? ' · <span style="color:var(--amber)">its checklist row is gone</span>' : locked?' · dashboard only':'')+'</div>':'')+'</div>'+
-        '<select data-blk2'+(locked?" disabled":"")+'>'+[{id:"wake",name:"Before work"},{id:"work",name:"During work"},{id:"afterwork",name:"After work"},{id:"parking",name:"Parking Lot"}]
+        '<select data-blk2'+(locked?" disabled":"")+'>'+[{id:"wake",name:"Morning"},{id:"work",name:"During work"},{id:"afterwork",name:"Evening"},{id:"parking",name:"Parking Lot"}]
             .map(function(x){ return '<option value="'+x.id+'"'+(x.id===(B3_OF[b.id]||b.id)?" selected":"")+'>'+esc(x.name)+'</option>'; }).join("")+'</select>'+
         '<select data-sch'+(locked?" disabled":"")+'>'+
           [["daily","Every day"],["rotA","Rotation A"],["rotB","Rotation B"],["days","Certain days"]]
@@ -8782,7 +8809,7 @@ function renderControl(){
 
   /* ---- add-a-row controls ---- */
   var ab2=$("#addBlock");
-  if(ab2 && !ab2.options.length) ab2.innerHTML=[{id:"wake",name:"Before work"},{id:"work",name:"During work"},{id:"afterwork",name:"After work"},{id:"parking",name:"Parking Lot"}]
+  if(ab2 && !ab2.options.length) ab2.innerHTML=[{id:"wake",name:"Morning"},{id:"work",name:"During work"},{id:"afterwork",name:"Evening"},{id:"parking",name:"Parking Lot"}]
     .map(function(x){ return '<option value="'+x.id+'">'+esc(x.name)+'</option>'; }).join("");
   var adWrap=$("#addDaysWrap"), adSel=$("#addSched");
   if(adSel){
@@ -10433,6 +10460,172 @@ window.CC = {
   podShows:function(){ return POD_SHOWS; }, mtOf:mtOf, mtRide:mtRide, setMt:setMt, isOptional:isOptional, freeTime:function(){ return FREETIME; }, videoMin:videoMin, avgInfo:avgInfo,
   optSuggestions:optSuggestions, optList:function(){ return OPT_LIST; }, teaRow:teaRow, impChip:impChip, setTaskDone:setTaskDone, taskDone:taskDone, scanActivity:scanActivity
 };
+/* ===== Dec 22 2026 (Josh): THE HUB. "I want everything in one central place... not so bulky." =====
+   - Top of Today: Work today (one box sets the shift), Today at a glance (from the Vault sync), Waiting on you (ONE list, shared/waiting_feed.js,
+     every item linked, tick to clear). The Vault's glance now lives here; The Vault app is parked.
+   - Hidden: Top priority, Smart Plan panel, My Day panel, the old Vault strip (Josh: not used). Their data is kept.
+   - The Evening tab gets "Waiting on you - for tomorrow". Auto-sync turned on. Bible study row = The Lamp. Scroll stays put when the board redraws.
+   Undo: delete this script block. Backup: Command Center_BACKUP_20261222_hub.html */
+(function(){
+  var LAMP="https://claude.ai/artifact/HC9E66Mahg1ymp4Rw9py5o", DAY1=new Date(2026,11,23);
+  var css=document.createElement("style");
+  css.textContent="#v2fwdWrap,#nowBar,.phchip[data-ph=v2],#prioWrap,#planWrap,#mydayP,#vaultP,.phchip[data-ph=prio],.phchip[data-ph=plan],.phchip[data-ph=vault]{display:none!important}"+
+   ".hub{border:1px solid var(--gold,#D4AF37);border-radius:12px;padding:12px 14px;margin:0 0 14px;background:var(--card,rgba(212,175,55,.04))}"+
+   ".hubslim{padding:8px 12px}.hubslim .hubrow{margin:0}.hub h3{margin:0 0 8px;font-size:15px;color:var(--gold,#D4AF37);letter-spacing:.02em}.hubrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}"+
+   ".hub input[type=time]{font:inherit;padding:4px 6px;border-radius:6px;border:1px solid var(--line,#444);background:transparent;color:inherit}"+
+   ".hub button{font:inherit;padding:5px 10px;border-radius:7px;border:1px solid var(--gold,#D4AF37);background:transparent;color:inherit;cursor:pointer}"+
+   ".hub button.on{background:var(--gold,#D4AF37);color:#0F0F10}.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:10px}"+
+   ".glance div{border-top:2px solid var(--gold,#D4AF37);padding-top:4px}.glance b{display:block;font-size:17px}.glance span{font-size:12px;opacity:.75}"+
+   ".wt{list-style:none;margin:0;padding:0}.wt li{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line,rgba(128,128,128,.25))}"+
+   ".wt li.done{opacity:.45;text-decoration:line-through}.wt .ln{font-size:11px;opacity:.7;white-space:nowrap}.wt a{color:var(--gold,#D4AF37)}.wt .due{font-size:11px;padding:1px 6px;border-radius:9px;border:1px solid currentColor;white-space:nowrap}.wt .late{color:#d0707f}";
+  document.head.appendChild(css);
+  function dk(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+  function real(){ return new Date(); }
+  function hm(m){ return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0"); }
+  function h12(m){ var h=Math.floor(m/60), mm=String(m%60).padStart(2,"0"); return ((h+11)%12+1)+":"+mm+(h<12?" AM":" PM"); }
+  function toMin(v){ var p=String(v||"").split(":"); return p.length<2? null : (+p[0])*60+(+p[1]); }
+  function doneMap(){ try{ return JSON.parse(localStorage.getItem("cc_wait_done")||"{}")||{}; }catch(e){ return {}; } }
+  function waitHTML(forTomorrow){
+    var F=window.WAITING_FEED||{items:[]}, dm=doneMap(), t=real(); if(forTomorrow) t.setDate(t.getDate()+1);
+    var tk=dk(t), items=(F.items||[]).slice().sort(function(a,b){ return String(a.due==="daily"?"0":a.due).localeCompare(String(b.due==="daily"?"0":b.due)); });
+    if(!items.length) return '<p style="margin:0;opacity:.7">Nothing waiting on you. ✅</p>';
+    return '<ul class="wt">'+items.map(function(x){
+      var isDaily=x.due==="daily", done=isDaily? dm[x.id]===tk : !!dm[x.id], late=!isDaily && x.due<tk, soon=!isDaily && x.due<=tk;
+      var due=isDaily? "every day" : (x.due===tk? (forTomorrow?"tomorrow":"today") : late? "overdue" : new Date(x.due+"T12:00:00").toLocaleDateString(undefined,{month:"short",day:"numeric"}));
+      return '<li class="'+(done?"done":"")+'"><input type="checkbox" data-wid="'+esc(x.id)+'" data-daily="'+(isDaily?1:0)+'" '+(done?"checked":"")+' title="Done">'+
+        '<span style="flex:1">'+(x.link? '<a href="'+esc(x.link)+'" target="_blank" rel="noopener">'+esc(x.t)+' ↗</a>' : esc(x.t))+' <span class="ln">· '+esc(x.lane||"")+'</span></span>'+
+        '<span class="due'+((late||(soon&&!isDaily))?" late":"")+'">'+esc(due)+'</span></li>'; }).join("")+'</ul>'+
+      ((F.answered&&F.answered.length)? '<p style="margin:6px 0 0;font-size:12px;opacity:.7">Answered, waiting on Claude: '+esc(F.answered.join(" · "))+'</p>' : '');
+  }
+  function wireWait(root,forTomorrow){
+    Array.prototype.forEach.call(root.querySelectorAll("input[data-wid]"),function(c){ c.onchange=function(){
+      var dm=doneMap(), id=c.getAttribute("data-wid"), t=real(); if(forTomorrow) t.setDate(t.getDate()+1);
+      if(c.checked) dm[id]= c.getAttribute("data-daily")==="1"? dk(t) : dk(real()); else delete dm[id];
+      try{ localStorage.setItem("cc_wait_done",JSON.stringify(dm)); }catch(e){} paint(); }; });
+  }
+  function glance(){
+    var V=window.VAULT_FEED||{}, sh=V.storehouse||{}, wl=V.worklog||{}, cr=V.crucible||{}, F=window.WAITING_FEED||{items:[]};
+    var n=Math.floor((new Date(dk(real())+"T12:00:00")-DAY1)/864e5)+1, acad= n<1? "starts Wed" : n>14? "done" : "Day "+n+" of 14";
+    var open=(F.items||[]).filter(function(x){ var dm=doneMap(); return !(x.due==="daily"? dm[x.id]===dk(real()) : dm[x.id]); }).length;
+    function c(v,l){ return '<div><b>'+v+'</b><span>'+l+'</span></div>'; }
+    function $m(v){ return v==null? "—" : "$"+Number(v).toLocaleString(undefined,{maximumFractionDigits:0}); }
+    return '<div class="glance">'+c(acad,'<a href="https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV" target="_blank">Manager Academy ↗</a>')+
+      c(open,'waiting on you')+c($m(sh.emergency)+" / "+$m(sh.emergencyGoal),'<a href="https://claude.ai/artifact/92cJ2qzwxCRhmhestufrPz" target="_blank">emergency fund ↗</a>')+
+      c($m(wl.payMonth),'work pay this month')+c(cr.survivors!=null? cr.survivors : "—",'<a href="https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt" target="_blank">Crucible survivors ↗</a>')+'</div>'+
+      (V.at? '<p style="margin:-4px 0 10px;font-size:11px;opacity:.6">Numbers as of '+esc(String(V.at).replace("T"," "))+' (nightly sync). Each number is typed only in its own app.</p>':'');
+  }
+  function shiftRow(){
+    var k=dk(real()), w=(S.wd&&S.wd[k])||null;
+    var s=w&&!w.off&&w.start!=null? hm(w.start) : "", e=w&&!w.off&&w.end!=null? hm(w.end) : "";
+    return '<div class="hubrow"><b>Work today:</b> <input type="time" id="hubS" value="'+s+'"> to <input type="time" id="hubE" value="'+e+'">'+
+      '<button id="hubSave">Set my day</button><button id="hubOff" class="'+(w&&w.off?"on":"")+'">Off today</button>'+
+      '<span style="font-size:12px;opacity:.7">'+(w? (w.off? "Off work — the day is yours." : "Shift "+h12(w.start)+" – "+h12(w.end)+". Your list below is built around it.") : "Tell me when you work and the list below lays out the day.")+'</span></div>';
+  }
+  function setShift(v){
+    var k=dk(real()); S.wd=S.wd||{}; S.wd[k]=v; S.wd[k].at=Date.now();
+    try{ mdShiftAppt(k); }catch(e){} try{ if(S.myday&&S.myday[k]) S.myday[k].at=0; }catch(e){} save(); try{ renderToday(); }catch(e){} paint();
+  }
+  function paint(){
+    var vt=document.getElementById("v-today");
+    if(vt){ var h=document.getElementById("hubP"); if(!h){ h=document.createElement("div"); h.id="hubP"; h.className="hub hubslim"; vt.insertBefore(h,vt.firstChild); }
+      /* Dec 22 2026 (Josh: "Remove it"): the Hub box is gone - only the one-line Work today setter stays (he asked for just that). */
+      var html=shiftRow();
+      if(h.contains(document.activeElement) && document.activeElement.tagName==="INPUT" && document.activeElement.type==="time") return;
+      if(h.__last!==html){ h.__last=html; h.innerHTML=html; }
+      wireWait(h,false);
+      var sv=document.getElementById("hubSave"); if(sv) sv.onclick=function(){ var a=toMin(document.getElementById("hubS").value), b=toMin(document.getElementById("hubE").value);
+        if(a==null||b==null){ try{ toast("Pick a start and end time"); }catch(e){} return; } if(b<=a) b=a+60; setShift({start:a,end:Math.min(b,1439)}); try{ toast("Work "+h12(a)+" – "+h12(Math.min(b,1439))+" — day rebuilt"); }catch(e){} };
+      var of=document.getElementById("hubOff"); if(of) of.onclick=function(){ setShift({off:true}); try{ toast("Off today — the day is yours"); }catch(e){} };
+      if(vt.firstChild!==h) vt.insertBefore(h,vt.firstChild); }
+    var ve=document.getElementById("v-evening");
+    if(ve){ var w2=document.getElementById("hubEve"); if(!w2){ w2=document.createElement("div"); w2.id="hubEve"; w2.className="hub"; ve.insertBefore(w2,ve.firstChild); }
+      var h2='<h3>🔔 Waiting on you — for tomorrow</h3>'+waitHTML(true); if(w2.__last!==h2){ w2.__last=h2; w2.innerHTML=h2; } wireWait(w2,true); }
+  }
+  function start(){
+    /* Dec 22 2026 (Josh, 9:45 AM): The Consecration shows Day 10 today; The Lamp = evening; walking log, social media check and Faith Channel = morning. Once. */
+    try{ if(!S.consec1222){ S.settings.consecStart="2026-12-13"; try{ var cst=cls("consec"); if(cst && (cst.u||0)<9){ cst.u=9; cst.at=Date.now(); } }catch(e){} S.consec1222=1; save(); try{ renderToday(); }catch(e){} } }catch(e){}
+    tryBlocks(); tryBiz(); setInterval(function(){ tryBlocks(); tryBiz(); tryAdj(); tryRenewDel(); }, 3000); tryAdj(); tryRenewDel(); start2();
+  }
+var BIZ_APPTS=[["2026-12-22", "🙏 The Renewal — evening reflection: hardest moment today, what helped, tomorrow's plan", 1290, 10, "biz_95ckcqpa_1222"], ["2026-12-23", "🙏 The Renewal — morning prayer (open The Renewal app)", 370, 30, "biz_n3bqnnt7_1223"], ["2026-12-23", "🔁 Empire Lab chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 405, 10, "biz_bf1p7uip_1223"], ["2026-12-23", "🔁 Foundry & Apps chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 410, 5, "biz_qc4q39tt_1223"], ["2026-12-23", "🔁 Academy & Refinery chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 415, 5, "biz_06cktrko_1223"], ["2026-12-23", "🔁 Career chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 420, 5, "biz_fpatafi0_1223"], ["2026-12-23", "🔁 Home & Life chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 425, 5, "biz_lcmecvru_1223"], ["2026-12-23", "🔁 Scheduled Tasks chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 430, 5, "biz_49u4ihjs_1223"], ["2026-12-23", "🎓 Resume Upgrade Day 4: Earn Leadership cert + start OSHA, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 640, 165, "biz_guplhlkt_1223"], ["2026-12-23", "📖 Book — print review cards + pick 3 gift-copy readers (Josh) (Book Marketing HQ)", 1275, 15, "biz_7qbbmjm7_1223"], ["2026-12-23", "🙏 The Renewal — evening reflection: hardest moment today, what helped, tomorrow's plan", 1290, 10, "biz_95ckcqpa_1223"], ["2026-12-24", "🙏 The Renewal — morning prayer (open The Renewal app)", 370, 30, "biz_n3bqnnt7_1224"], ["2026-12-24", "🎓 Resume Upgrade Day 5: OSHA 1 hr, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1230, 90, "biz_51rve04q_1224"], ["2026-12-24", "📖 Book — hand out gift copies with a review card (Both) (Book Marketing HQ)", 1275, 15, "biz_bcbdc80d_1224"], ["2026-12-24", "🙏 The Renewal — evening reflection: hardest moment today, what helped, tomorrow's plan", 1290, 10, "biz_95ckcqpa_1224"], ["2026-12-25", "🙏 The Renewal — morning prayer (open The Renewal app)", 370, 30, "biz_n3bqnnt7_1225"], ["2026-12-25", "📖 Book — Merry Christmas post (Steph, 5 min) (Book Marketing HQ)", 540, 10, "biz_dp761mf8_1225"], ["2026-12-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active", 623, 15, "biz_r33iee9n_1225"], ["2026-12-25", "🙏 The Renewal — evening reflection: hardest moment today, what helped, tomorrow's plan", 1290, 10, "biz_95ckcqpa_1225"], ["2026-12-26", "🙏 The Renewal — morning prayer (open The Renewal app)", 370, 30, "biz_n3bqnnt7_1226"], ["2026-12-26", "📖 Book — send follow-ups (Both) (Book Marketing HQ)", 1275, 15, "biz_5l9a1shb_1226"], ["2026-12-26", "🙏 The Renewal — evening reflection: hardest moment today, what helped, tomorrow's plan", 1290, 10, "biz_95ckcqpa_1226"], ["2026-12-26", "🎓 Resume Upgrade Day 7: Earn Decision Making cert + OSHA, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1350, 150, "biz_fei0jo2b_1226"], ["2026-12-27", "🙏 The Renewal — morning prayer (open The Renewal app)", 370, 30, "biz_n3bqnnt7_1227"], ["2026-12-27", "📖 Book — weekly approval + numbers with Claude (Both, 20 min) (Book Marketing HQ)", 840, 20, "biz_rmbjmjkg_1227"], ["2026-12-27", "🎓 Resume Upgrade Day 8: OSHA 10 push, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1170, 150, "biz_coosgje3_1227"], ["2026-12-27", "🙏 The Renewal — evening reflection: hardest moment today, what helped, tomorrow's plan (last day)", 1290, 10, "biz_7t3nfi02_1227"], ["2026-12-28", "🎓 Resume Upgrade Day 9: OSHA 10 push, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1230, 150, "biz_51rve04q_1228"], ["2026-12-28", "📖 Book — Goodreads author profiles with Claude (Josh, 20 min) (Book Marketing HQ)", 1275, 20, "biz_2a1bqfhi_1228"], ["2026-12-29", "🎓 Resume Upgrade Day 10: OSHA 10 push, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 640, 150, "biz_guplhlkt_1229"], ["2026-12-29", "📖 Book — send the next 10 review texts (Both) (Book Marketing HQ)", 1275, 15, "biz_gqgvpi6g_1229"], ["2026-12-30", "🔁 Empire Lab chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 405, 10, "biz_bf1p7uip_1230"], ["2026-12-30", "🔁 Foundry & Apps chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 410, 5, "biz_qc4q39tt_1230"], ["2026-12-30", "🔁 Academy & Refinery chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 415, 5, "biz_06cktrko_1230"], ["2026-12-30", "🔁 Career chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 420, 5, "biz_fpatafi0_1230"], ["2026-12-30", "🔁 Home & Life chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 425, 5, "biz_lcmecvru_1230"], ["2026-12-30", "🔁 Scheduled Tasks chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 430, 5, "biz_49u4ihjs_1230"], ["2026-12-30", "🎓 Resume Upgrade Day 11: Earn OSHA 10 + start Communication, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 690, 150, "biz_guplhlkt_1230"], ["2026-12-30", "💳 Cancel Databento yourself on their website before it renews Jan 1 ($199) — Claude says first when the last free downloads are done", 705, 15, "biz_frh8s4u2_1230"], ["2026-12-30", "📖 Book — reply to comments + mark any new reviews (Steph, 10 min) (Book Marketing HQ)", 1275, 10, "biz_dnkd686f_1230"], ["2026-12-31", "🎓 Resume Upgrade Day 12: Communication course, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1230, 150, "biz_51rve04q_1231"], ["2026-12-31", "📖 Book — 5 review texts to people who have the book (Both) (Book Marketing HQ)", 1275, 15, "biz_3ns0k5bq_1231"], ["2027-01-01", "🎓 Resume Upgrade Day 13: Earn Communication cert, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1230, 150, "biz_51rve04q_0101"], ["2027-01-01", "📖 Book — reply to comments (Steph, 5 min) (Book Marketing HQ)", 1275, 5, "biz_n38v2aj0_0101"], ["2027-01-02", "📖 Book — send follow-ups (Both) (Book Marketing HQ)", 1275, 15, "biz_ep1g7qj3_0102"], ["2027-01-02", "🎓 Resume Upgrade Day 14: Finish line, then apply to 2 stopgap jobs — steps are on the Job Board, Today tab", 1350, 150, "biz_fei0jo2b_0102"], ["2027-01-03", "📖 Book — weekly approval + numbers with Claude (Both, 20 min) (Book Marketing HQ)", 840, 20, "biz_ua255880_0103"], ["2027-01-04", "📈 Place one small trade in each Topstep and Apex PA account so they stay active", 660, 15, "biz_v5et8nie_0104"], ["2026-12-22", "🏦 Update The Storehouse numbers with Claude in the Storehouse chat (it goes live tomorrow)", 1170, 45, "biz_store122_1222"], ["2026-12-22", "🔔 Week 49 + 50 results: open each card and tap Promote, Hold or Drop, then tell Claude \"49/50 done\"", 1140, 20, "biz_w4950_1222"], ["2027-02-26", "📈 Check how Apex will classify your market data (CME non-professional rule) before you buy a combine", null, 15, "biz_apexdata_0226"]];
+var BIZ_ROWS=[["biz_appr", "W", "daily", [], "🔔 Approvals (10 min): open the Crucible Engine's Waiting on you and tap Approve or Not yet on anything due", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 10, "Approvals \\(10"], ["biz_store", "W", "daily", [], "🏦 The Storehouse (5 min): log yesterday's delivery money and spending, then check the bills due this week", "https://claude.ai/artifact/92cJ2qzwxCRhmhestufrPz", 5, "Storehouse \\(5"], ["biz_cwed", "E", "days", [3], "🔥 Crucible results (20 min): read this week's results page and tap Promote, Hold or Drop on each card", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 20, "Crucible results"], ["biz_cthu", "E", "days", [4], "🔥 Crucible: approve next week's test ideas by 8 PM — open the Crucible Engine and tap Approve or Not yet", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 15, "approve next week|approve this week"], ["biz_forge", "E", "days", [4], "🔥 The Forge: your weekly private trading lesson with Claude (about 1 hr) — open the lesson link Claude sends", "", 60, "The Forge"], ["biz_chunk", "E", "days", [6], "🔥 Crucible weekly run: tell the Empire Lab chat \"go weekly chunk\"", "", 5, "weekly chunk"], ["biz_posts", "E", "days", [0], "📣 Approve next week's posts in The Herald, then tell the Herald & Social chat \"schedule the approved posts\"", "https://claude.ai/artifact/Fo74Em7XLt7QfaMBYnbXBH", 20, "next week's posts"], ["biz_bookwk", "E", "days", [0], "📖 Book weekly check with Claude (20 min): approve next week's book tasks and look at the numbers (Book Marketing HQ)", "", 20, "Book weekly"], ["biz_weekahead", "E", "days", [0], "📰 Read the Sunday Week-Ahead Brief + Company Breakdown (30 min)", "", 30, "Week-Ahead"], ["biz_restart", "E", "days", [3], "💻 Restart the PC (weekly) — save your work first", "", 10, "Restart the PC"]];
+
+  /* Dec 22 2026 (Josh: "anything on a regular schedule that we need to run our business needs to be on my schedule, in plain words"):
+     dated business items Dec 22 - Jan 4 (Renewal, Resume Upgrade, book, handoffs, PA trades, Databento) as Foundry appointments,
+     plus weekly business rows (approvals, Storehouse, Crucible Wed/Thu/Sat, The Forge, Herald posts, book weekly, Week-Ahead, PC restart). Once. */
+  function tryBiz(){
+    try{ if(!S.bizAppt1222){ BIZ_APPTS.forEach(function(x){ addAppt(x[0],x[1],x[2],x[3],x[4]); }); S.bizAppt1222=Date.now(); save(); try{ renderToday(); }catch(e){} } }catch(e){}
+    try{ if(S.bizRows1222) return;
+      var W=CID_BY_BLOCK.wake, E=CID_BY_BLOCK.afterwork; if(!(W && E && payload() && payload().tasks && payload().tasks.length)) return;
+      S.tlink=S.tlink||{}; S.tmin=S.tmin||{};
+      BIZ_ROWS.forEach(function(r){ if(r[5]) S.tlink[r[0]]=r[5]; S.tmin[r[0]]=r[6]; });
+      var k0=EC_KEY; EC_KEY="dec22:biz-rows";
+      try{ editChecklist(function(q){
+        BIZ_ROWS.forEach(function(r){ var rx=new RegExp(r[7],"i");
+          if(q.tasks.some(function(t){ return t.id===r[0] || rx.test(String(t.text||"")); })) return;
+          var blk=r[1]==="W"? W : E, at=q.tasks.length; for(var j=q.tasks.length-1;j>=0;j--) if(q.tasks[j].blockId===blk){ at=j+1; break; }
+          q.tasks.splice(at,0,{id:r[0], blockId:blk, text:r[4], sched: r[2]==="daily"? {type:"daily",days:[]} : {type:"days",days:r[3]}}); });
+      }, "Business rows added to your schedule"); } finally{ EC_KEY=k0; }
+      S.bizRows1222=Date.now(); save(); }catch(e){}
+  }
+
+  /* Dec 22 2026 (Josh, 9:58 AM): V2 test panel + Now bar hidden (CSS above); The Renewal removed; The Siege back (morning) + Siege Night Watch (night);
+     Grooming back (evening); Entry & End Times back on its days (Fri + Sun, evening, with The Lamp); The Forge row becomes a weekly MANAGEMENT lesson. Once. */
+  function tryAdj(){
+    try{ if(!S.adjA1222){ Object.keys(S.appt||{}).forEach(function(k){ S.appt[k]=(S.appt[k]||[]).filter(function(x){ return !(x && /^biz_/.test(x.id||"") && /The Renewal/.test(x.text||"")); }); });
+      S.hideTask=S.hideTask||{}; try{ taskList().forEach(function(t){ if(!t) return; var x=String(t.text||"");
+        if(/siege|night ?watch|grooming|entry\s*(and|&)\s*end\s*time/i.test(x)) delete S.hideTask[t.id];
+        if(/the renewal|fresh start/i.test(x)) S.hideTask[t.id]="9999-12-31"; }); }catch(e){}
+      S.adjA1222=Date.now(); save(); try{ renderToday(); }catch(e){} } }catch(e){}
+    try{ if(S.adjB1222) return;
+      var W=CID_BY_BLOCK.wake, E=CID_BY_BLOCK.afterwork; if(!(W && E && payload() && payload().tasks && payload().tasks.length)) return;
+      var k0=EC_KEY; EC_KEY="dec22:adj";
+      try{ editChecklist(function(q){
+        function has(rx){ return q.tasks.filter(function(t){ return rx.test(String(t.text||"")); }); }
+        function add(id,blk,text,sched){ var at=q.tasks.length; for(var j=q.tasks.length-1;j>=0;j--) if(q.tasks[j].blockId===blk){ at=j+1; break; } q.tasks.splice(at,0,{id:id,blockId:blk,text:text,sched:sched}); }
+        var D={type:"daily",days:[]};
+        var sm=has(/siege/i).filter(function(t){ return !/night ?watch/i.test(t.text||""); }); if(sm.length) sm.forEach(function(t){ t.blockId=W; }); else add("siegeam1","W"===W?W:W,"\u2694\ufe0f The Siege (morning)",D);
+        var sn=has(/night ?watch/i).filter(function(t){ return /siege/i.test(t.text||""); }); if(sn.length) sn.forEach(function(t){ t.blockId=E; }); else add("siegepm1",E,"\ud83c\udf19 The Siege \u2014 Night Watch",D);
+        var gr=has(/grooming/i); if(gr.length) gr.forEach(function(t){ t.blockId=E; }); else add("groom001",E,"\ud83e\udea5 Grooming",D);
+        var ee=has(/entry\s*(and|&)\s*end\s*time/i); if(ee.length) ee.forEach(function(t){ t.blockId=E; t.sched={type:"days",days:[5,0]}; }); else add("eet00001",E,"\u271d\ufe0f Entry & End Times (2819 Church) \u2014 watch this week's episode",{type:"days",days:[5,0]});
+        q.tasks.forEach(function(t){ if(t.id==="biz_forge") t.text="\ud83c\udf93 Weekly private MANAGEMENT lesson with Claude (about 1 hr) \u2014 tell the Academy & Refinery chat \u201cstart my lesson\u201d"; });
+      }, "The Siege, Night Watch, Grooming and Entry & End Times are back"); } finally{ EC_KEY=k0; }
+      S.adjB1222=Date.now(); save(); }catch(e){}
+  }
+
+  /* Dec 22 2026 (Josh, 10:00 AM): "The renewal needs to be deleted." - every Renewal / Fresh Start row is removed from the checklist and every
+     Renewal appointment from the Foundry (Google Calendar Renewal events deleted too). Once. Backup: Command Center_BACKUP_20261222_renewdel.html */
+  function tryRenewDel(){
+    try{ if(S.renewDel1222) return;
+      Object.keys(S.appt||{}).forEach(function(k){ S.appt[k]=(S.appt[k]||[]).filter(function(x){ return !(x && /the renewal|fresh start/i.test(x.text||"")); }); });
+      if(!(payload() && payload().tasks && payload().tasks.length)) { save(); return; }
+      var k0=EC_KEY; EC_KEY="dec22:renewal-delete";
+      try{ editChecklist(function(q){ q.tasks=q.tasks.filter(function(t){ return !(t.id===RENEW_ID || /the renewal|fresh start/i.test(String(t.text||""))); }); }, "The Renewal deleted"); } finally{ EC_KEY=k0; }
+      S.renewDel1222=Date.now(); save(); try{ renderToday(); }catch(e){} }catch(e){}
+  }
+  function tryBlocks(){
+    try{ if(!S.blocks1222){
+      var W=CID_BY_BLOCK.wake, E=CID_BY_BLOCK.afterwork, k0=EC_KEY; EC_KEY="dec22:blocks";
+      if(!(W && E && payload() && payload().tasks && payload().tasks.length)){ EC_KEY=k0; return; }
+      try{ editChecklist(function(q){ q.tasks.forEach(function(t){ var x=String(t.text||"");
+          if(t.id==="d27ewgjy") t.blockId=E;
+          else if(t.id==="0mzklc8u" || t.id==="herald01" || /Faith Channel|Social media check|Walking Log|180-Day Walk/i.test(x)) t.blockId=W; }); },
+        "Morning: walk, social media check, Faith Channel · Evening: The Lamp"); } finally{ EC_KEY=k0; }
+      S.blocks1222=Date.now(); save(); } }catch(e){}
+  }
+  function start2(){
+    /* Dec 22 2026 (Josh OK'd in chat): storage was 86% full - old one-time migration undo copies (full copies of the Foundry, made by Claude)
+       are cleared once. Today's cc_day1223_backup is kept. */
+    try{ if(!localStorage.getItem("cc_clean1222")){ ["cc_day1215_backup","cc_day1216_backup","cc_day1217_backup","cc_day1220_backup","cc_day1222_backup","cc_m26_backup","cc_m27_backup","cc_m29_backup","cc_m32_backup","cc_m33_backup","cc_m34_backup","cc_place_backup_prev","cc_premigr_backup","cc_reset180_backup","cc_pu28_undo"].forEach(function(k){ localStorage.removeItem(k); }); localStorage.setItem("cc_clean1222","1"); } }catch(e){}
+    try{ if(S.settings && !S.settings.sync){ S.settings.sync=1; save(); try{ initSync(); }catch(e){} } }catch(e){}
+    try{ CLASSES.forEach(function(c){ if(c.id==="bible") c.name="The Lamp — Bible study"; }); S.tlink=S.tlink||{}; S.tlink["d27ewgjy"]=LAMP; }catch(e){}
+    try{ hdMeta=function(){ return '<span class="assign">The Lamp — tonight\u2019s lesson is the next one you haven\u2019t finished</span>'; }; }catch(e){}
+    function keep(o){ return function(){ var y=window.scrollY; var r=o.apply(this,arguments); try{ requestAnimationFrame(function(){ if(Math.abs(window.scrollY-y)>4) window.scrollTo(0,y); }); }catch(e){} try{ paint(); }catch(e){} return r; }; }
+    renderToday=keep(renderToday); renderTomorrow=keep(renderTomorrow);
+    paint(); setInterval(function(){ if(!document.getElementById("hubP")||!document.getElementById("hubEve")) paint(); }, 2000);
+  }
+  if(document.readyState==="complete") setTimeout(start,900); else window.addEventListener("load",function(){ setTimeout(start,900); });
+})();
+
 })();
 
 </script>
@@ -11050,6 +11243,7 @@ window.CC = {
   var c=document.createElement('span'); c.style.cssText='opacity:.6;font-size:12px;margin-left:8px'; c.textContent='2 a day \u00b7 '+n+' in rotation'; box.appendChild(c); }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',draw); else draw(); })();
 </script>
+<script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/waiting_feed.js" onerror="0"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/vault_feed.js" onerror="0"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/empire-bus.js"></script>
 <script src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/pu-link.js"></script>

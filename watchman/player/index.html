@@ -310,7 +310,9 @@ function renderLinks(){
   if(!L.length&&!n){$('links').hidden=true;return}
   $('links').hidden=false;$('links').innerHTML='<h3>Today\'s links</h3>'+(n?`<p>${E(n)}</p>`:'')+L.map(l=>`<a href="${E(l.url)}" target="_blank" rel="noopener">${E(l.label)} ↗</a>`).join('');
 }
-$('list').onclick=e=>{const r=e.target.closest('.row');if(r)jump(+r.dataset.n)};
+$('list').onclick=e=>{if(e.target.closest('button,a,input,select'))return;const r=e.target.closest('.row');if(!r)return;const n=+r.dataset.n;
+  if(started&&n===i){if(!playing)$('pp').click();return}  /* Dec 22 2026 (Josh): tapping the rundown restarted the story - tapping the one that's playing never restarts it */
+  jump(n)};
 $('list').onkeydown=e=>{if(e.key==='Enter'){const r=e.target.closest('.row');if(r)jump(+r.dataset.n)}};
 
 /* ================= the stage ================= */
@@ -339,7 +341,7 @@ function playItem(offset){
   const it=cur();if(!it){finish();return}
   if(it.failed||!visible(i)){advance();return}
   podNow=false;waitUnlock=false;silentNow=false;clearTimeout(ytWatch);loadSaved();
-  if(document.hidden&&needsScreen(it)){saveForLater(it);moveOn();return}if(it.type==='clip')sbLoad(it);
+  if(MOBILE&&document.hidden&&needsScreen(it)){saveForLater(it);moveOn();return}if(it.type==='clip')sbLoad(it);
   showCard(it);renderList();playing=true;paintPP();clearInterval(tick);clearInterval(gapTimer);hideVerse();
   if(it.type!=='clip'||usePod(it)){if(ytReady)try{yt.pauseVideo()}catch(e){}}
   if(it.type==='bridge'){
@@ -347,10 +349,10 @@ function playItem(offset){
   }else if(it.type==='gap'){if(document.hidden)playSilence(Math.max(0.5,it.sec-(offset||0)));else runGap(Math.max(0.5,it.sec-(offset||0)));
   }else if(it.type==='ext'){playing=false;paintPP();$('tItem').textContent=`waiting: press ✓ Done or ⏭ when you're finished`;mediaSession(it);return;
   }else if(it.type==='quiz'){askQuiz(it);
-  }else if(it.type==='clip'&&canPod(it)&&document.hidden){podNow=true;if(ytReady)try{yt.pauseVideo()}catch(e){};playSrc(it.pod.url,it.pod.start+(offset||0),1);
+  }else if(it.type==='clip'&&canPod(it)&&document.hidden&&MOBILE){podNow=true;if(ytReady)try{yt.pauseVideo()}catch(e){};playSrc(it.pod.url,it.pod.start+(offset||0),1);
   }else{
     audio.pause();
-    if(document.hidden){waitUnlock=true;playing=false;paintPP();$('tItem').textContent='\ud83d\udcfa Video clip \u2014 it starts as soon as you unlock your phone';mediaSession(it);save(offset||0);return} /* Dec 11 2026: never skipped */
+    if(document.hidden&&MOBILE){waitUnlock=true;playing=false;paintPP();$('tItem').textContent='\ud83d\udcfa Video clip \u2014 it starts as soon as you unlock your phone';mediaSession(it);save(offset||0);return} /* Dec 11 2026: never skipped */
     if(!ytReady){initYT();setTimeout(()=>playItem(offset),400);return}
     ytSawPlay=false;yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
     {const me=it,off=offset||0;ytWatch=setTimeout(()=>ytNudge(me,off,0),2500);}
@@ -368,6 +370,8 @@ audio.onerror=()=>{const it=cur();if(!it)return;
    (GPS, another app, locked) nothing stops: podcast-audio clips play, pauses play as silence through the same audio element
    (keeps the phone's audio session alive), quizzes reveal the answer, and anything that needs the screen (a video-only clip,
    an "open the app" step) is SAVED FOR LATER - never skipped, never marked done - and offered with one tap when you're back. */
+/* Dec 22 2026 (Josh: switching tabs jumped to the next story): car mode (save-for-later, podcast hand-off) is for phones only; a desktop tab keeps playing */
+const MOBILE=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 let saved=[],savedDay=null,backTo=null,backPos=0,silentNow=false,advT=0;
 function loadSaved(){if(savedDay!==day){saved=LS.get(K('saved_'+day))||[];savedDay=day}}
 function silenceURL(sec){const r=8000,n=Math.max(1,Math.round(sec*r)),b=new ArrayBuffer(44+n),v=new DataView(b);
@@ -389,7 +393,7 @@ audio.addEventListener('timeupdate',()=>{const it=cur();if(!it||it.type!=='clip'
   if(adSkip(it))return;if(audio.currentTime>=it.pod.end-0.2)advance()});
 document.addEventListener('visibilitychange',()=>{const it=cur();
   if(!document.hidden){paintSaved();return}
-  if(started&&playing&&needsScreen(it)&&!podNow){save(itemPos());saveForLater(it);try{yt.pauseVideo()}catch(e){};moveOn()}});
+  if(MOBILE&&started&&playing&&needsScreen(it)&&!podNow){save(itemPos());saveForLater(it);try{yt.pauseVideo()}catch(e){};moveOn()}});
 /* Dec 15 2026 (Josh): no ads in clips. Sponsor reads = SponsorBlock community marks (fetched per video) + it.skip from the builder;
    podcast-feed ad breaks inside a clip = it.pod.skip (found by rss_align). */
 const SB={};
@@ -458,7 +462,7 @@ function ytNudge(it,off,n){if(cur()!==it||podNow||waitUnlock||!ytReady||document
   try{ytMutedByUs=true;yt.mute();yt.playVideo();toast('\ud83d\udd07 Your phone started the video muted \u2014 tap the video once for sound')}catch(e){}}
 document.addEventListener('visibilitychange',()=>{const it=cur();if(!started||!it||it.type!=='clip')return;
   /* Dec 19 2026 (Josh: switching tabs/apps started the show by itself): only hand off to podcast audio if it was already playing */
-  if(document.hidden){if(playing&&!podNow&&!waitUnlock&&canPod(it)){const p=itemPos();try{yt.pauseVideo()}catch(e){};podNow=true;playing=true;paintPP();playSrc(it.pod.url,it.pod.start+p,1)}}
+  if(document.hidden){if(MOBILE&&playing&&!podNow&&!waitUnlock&&canPod(it)){const p=itemPos();try{yt.pauseVideo()}catch(e){};podNow=true;playing=true;paintPP();playSrc(it.pod.url,it.pod.start+p,1)}}
   else if(podNow&&!playing){save(itemPos());podNow=false}  /* paused while away: stay paused */
   else if(podNow||waitUnlock){const p=podNow?itemPos():(((LS.get(K('pos_'+day))||{}).i===i)?((LS.get(K('pos_'+day))||{}).t||0):0);audio.pause();playItem(p)}});
 
