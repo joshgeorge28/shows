@@ -3169,18 +3169,23 @@ function addCord(){
 /* Dec 19 2026 (Josh via Herald & Social lane, BOARD): a DAILY row in the Foundry, NOT Google Calendar -
    "The Herald: approve & check" (15 min) at the top of After work, right after his shift. Links The Herald review app. Adds once. */
 var HERALD_ID="herald01", HERALD_URL="https://claude.ai/artifact/Fo74Em7XLt7QfaMBYnbXBH";
+/* Dec 21 2026 (Josh): "Social media check needs to be added to my schedule. In my foundry" - the Herald row is renamed so it reads as the daily social media check. */
+var HERALD_TEXT="\uD83D\uDCE3 Social media check \u2014 The Herald (15 min)";
 function addHerald(){
   var p=payload(); if(!p || !p.tasks || !p.tasks.length) return;
   S.tlink=S.tlink||{}; S.tmin=S.tmin||{};
   if(!S.tlink[HERALD_ID]){ S.tlink[HERALD_ID]=HERALD_URL; if(S.tmin[HERALD_ID]==null) S.tmin[HERALD_ID]=15; save(); }
   var A=CID_BY_BLOCK.afterwork; if(!A) return;
-  if(p.tasks.some(function(t){ return t.id===HERALD_ID; })) return;
+  var hx=null; p.tasks.forEach(function(t){ if(t.id===HERALD_ID) hx=t; });
+  if(hx){ if(String(hx.text||"").indexOf("Social media check")<0){ var k0=EC_KEY; EC_KEY="dec21:social-check";
+      try{ editChecklist(function(q){ q.tasks.forEach(function(t){ if(t.id===HERALD_ID) t.text=String(t.text||"").replace(/^\uD83D\uDCE3 The Herald: approve & check \(15 min\)/, HERALD_TEXT); }); }, "Social media check (The Herald) is on your After work list every day"); } finally{ EC_KEY=k0; } }
+    return; }
   var k=EC_KEY; EC_KEY="dec19:herald-daily";
   try{
     editChecklist(function(q){
       for(var i=0;i<q.tasks.length;i++) if(q.tasks[i].id===HERALD_ID) return;
       var at=q.tasks.length; for(var j=0;j<q.tasks.length;j++) if(q.tasks[j].blockId===A){ at=j; break; }
-      q.tasks.splice(at,0,{id:HERALD_ID, blockId:A, text:"\uD83D\uDCE3 The Herald: approve & check (15 min) \u2014 approve/skip reply drafts, answer Inbox comments, Connect/Skip in Network, approve Upcoming drafts, glance at Goals. Then tell the Herald & Social chat \u201cpost my replies\u201d / \u201cgrow my network\u201d / \u201cschedule the approved posts\u201d.", sched:{type:"daily",days:[]}});
+      q.tasks.splice(at,0,{id:HERALD_ID, blockId:A, text:HERALD_TEXT+" \u2014 approve/skip reply drafts, answer Inbox comments, Connect/Skip in Network, approve Upcoming drafts, glance at Goals. Then tell the Herald & Social chat \u201cpost my replies\u201d / \u201cgrow my network\u201d / \u201cschedule the approved posts\u201d.", sched:{type:"daily",days:[]}});
     }, "The Herald: approve & check added to After work (every day)");
   } finally{ EC_KEY=k; }
 }
@@ -3825,6 +3830,33 @@ function dec4Plan(){
       Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
       ['2026-12-17','2026-12-18','2026-12-19'].forEach(function(dk){ addAppt(dk,'Day of Prayer 🙏 · Job-search push · smoke-free',null,0,'note_'+dk.replace(/-/g,'')); });
     }catch(e){} S.day1220=Date.now(); save(); }
+  if(!S.day1222){ try{   /* Dec 21 2026 (Josh, 6:58 AM): CHS attack Dec 20, couldn't do Day 1; Mon Dec 21 = recovery. Day 1 of everything = TUE DEC 22.
+     194-day count, 180-Day Walk and Manager Academy Day 1 = Tue Dec 22 ... Day 14 = Mon Jan 4. Every Academy block dated Dec 20-Jan 2 moves 2 days later
+     (same Day number) at the new weekday's dominos1212 layout. Christmas Eve/Day stay full ("stay heavy"). Heart Dive / The Lamp untouched.
+     Undo: localStorage cc_day1222_backup. File backup: Command Center_BACKUP_20261221_day1222.html */
+      try{ if(!localStorage.getItem("cc_day1222_backup")) localStorage.setItem("cc_day1222_backup", JSON.stringify(S)); }catch(e){}
+      S.appt=S.appt||{}; S.apptDel=S.apptDel||{};
+      S.settings.start="2026-12-22"; S.settings.creditFrom="2026-12-22"; S.settings.walkStart="2026-12-22";
+      Object.keys(S.cls||{}).forEach(function(id){ var st=S.cls[id]; if(st){ st.missed=0; st.skips=[]; } });
+      CLASSES.forEach(function(c){ var st=S.cls[c.id]; if(!st) return; var cf=cfg(c.id);
+        st.base = c.calendar? 0 : (cf.total>0? (st.u||0) : (st.reps||0)); st.at=Date.now(); });
+      var DMT8={ 1:[400,520,640,670], 4:[400,520,640,670], 5:[400,520,640,670],
+        6:[400,1230,520,550], 0:[400,1050,520,550], 2:[420,540,780,810], 3:[420,540,780,810] }, IX8={ip2:0,ip:0,sr:1,f90:2,omm:3};
+      var RX8=/^ma_(ip2|ip|sr|f90|omm)_\d{8}$/, MV8=[], seen8={};
+      Object.keys(S.appt).forEach(function(k){ if(k<'2026-12-20'||k>'2027-01-02') return;
+        S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && RX8.test(x.id||'')){ MV8.push([k,x]); return false; } return true; });
+        if(!S.appt[k].length) delete S.appt[k]; });
+      MV8.forEach(function(r){ var x=r[1], c=RX8.exec(x.id)[1], d=new Date(r[0]+'T12:00:00'); d.setDate(d.getDate()+2);
+        var k2=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+        var key=c+'|'+k2; if(seen8[key]) return; seen8[key]=1;
+        x.id=x.id.replace(/\d{8}$/,k2.replace(/-/g,'')); delete S.apptDel[x.id];
+        x.at=DMT8[d.getDay()][IX8[c]];
+        (S.appt[k2]=S.appt[k2]||[]).push(x); });
+      Object.keys(S.appt).forEach(function(k){ S.appt[k].sort(function(a,b){ return (a.at==null?1e6:a.at)-(b.at==null?1e6:b.at); }); });
+      addAppt('2026-12-21','Recovery day 🙏 · Day 1 starts tomorrow',null,0,'note_20261221');
+      for(var i=20;i<=31;i++){ var kk='2026-12-'+i; if(S.myday && S.myday[kk]) S.myday[kk].at=0; }
+      ['2027-01-01','2027-01-02','2027-01-03','2027-01-04'].forEach(function(kk){ if(S.myday && S.myday[kk]) S.myday[kk].at=0; });
+    }catch(e){} S.day1222=Date.now(); save(); }
   if(!S.faithwk1208){ try{   /* Dec 8 2026 (Josh): the Faith Channel's ~1-hour Wednesday Review of the week's Josh Howerton + Joby Martin podcasts.
       Every Wednesday evening after the 4:00-8:30 delivery shift: 8:45 PM, 60 min, through Jun 30 2027. Opens the Faith Channel on that day. Runs once.
       Backup: _backups/by_app/Foundry/2026-12-08_faith-academy-channels/ */
