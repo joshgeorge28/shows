@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T20:05:01",
+ "checked": "2026-12-23T06:30:01",
  "shows": {
   "watchman": {
    "day": "2026-12-22",
@@ -8,29 +8,24 @@
    "phone": "ok"
   },
   "faith": {
-   "day": "2026-12-22",
-   "title": "Tue Dec 22 · The Lamp · Lesson 3: Nothing Is Impossible With God",
-   "pc": "not listed in index.json",
-   "phone": "—"
+   "day": "2026-12-23",
+   "title": "Wed Dec 23 · The Lamp · Lesson 1: The Word Became Flesh",
+   "pc": "ok",
+   "phone": "ok"
   },
   "academy": {
-   "day": "2026-12-22",
-   "title": null,
+   "day": "2026-12-23",
+   "title": "Wed Dec 23 · Manager Academy Day 1",
    "pc": "ok",
-   "phone": "—"
+   "phone": "ok"
   },
   "arena": {
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "pc": "ok",
    "phone": "ok"
   }
  },
- "ok": false,
- "fixed": [
-  "faith render",
-  "published to phone"
- ],
- "problems": {
-  "faith": "PC: not listed in index.json / phone: —"
- }
+ "ok": true,
+ "fixed": [],
+ "problems": {}
 }
