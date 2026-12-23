@@ -1792,6 +1792,9 @@ function mergeState(remoteS){
   }
   /* Nov 27 2026: the one-list order - the newer drag wins, whichever device (an older build that doesn't send it never wipes it) */
   if(remoteS.olOrder && remoteS.olOrder.keys && (!S.olOrder || (remoteS.olOrder.at||0) > (S.olOrder.at||0))) S.olOrder=remoteS.olOrder;
+  /* Dec 22 2026 (Josh: yes): "Waiting on you" ticks and the list itself travel between devices. Each tick: newest wins. The list: newest published copy wins. */
+  if(remoteS.waitDone){ S.waitDone=S.waitDone||{}; Object.keys(remoteS.waitDone).forEach(function(k){ var a=S.waitDone[k], b=remoteS.waitDone[k]; if(b && (!a || (b.at||0)>(a.at||0))) S.waitDone[k]=b; }); }
+  if(remoteS.waitFeed && (!S.waitFeed || (remoteS.waitFeed.pub||0)>(S.waitFeed.pub||0))) S.waitFeed=remoteS.waitFeed;
   /* preferences and layout follow whichever device edited last */
   var planMine=Object.assign({}, S.settings||{}), planTheirs=remoteS.settings||{};
   if(!mineNewer){
@@ -1822,7 +1825,7 @@ function stateSnapshot(){
    /* Nov 4 2026 */ "habOff","habReset","alias","dstart","dend","hold","dscore","prepArch","mt","optional","vlen","teaMoved",
    /* Nov 15 2026 (Plumbing Batch 2): these were merged on arrival but never sent */ "tplan","tnote","manualBlk","blockName","place","placeV",
    /* Nov 27 2026: the one-list order */ "olOrder",
-   /* Dec 15 2026: My Day planner */ "myday","pinDay","apHide"].forEach(function(f){
+   /* Dec 15 2026: My Day planner */ "myday","pinDay","apHide","waitDone","waitFeed"].forEach(function(f){
     if(S[f]!==undefined) out[f]=S[f];
   });
   out.stamp=Date.now();
@@ -6864,7 +6867,7 @@ function simpleList(rows, t, work){
     var p=el("div","panel simple b3panel");
     var h='<div class="ptitle"><h3 class="b3head">'+esc(b.label)+'</h3><div class="right">'+dn+'/'+L.length+(b.id==="work"? (work? ' · shift today' : ' · no work today') : '')+'</div></div><div class="pbody flush" data-block="'+b.id+'">';
     L.forEach(function(r){ var i=list.length; list.push(r); window.CC_ROWS[itemKey(r)]=r;
-      var d=itemDone(r,t), cur=(CURRENT===r), st=(r.withWalk? 'walk' : (r.type==="appt"&&r.a.at!=null)? clk(r.a.at) : '');
+      var d=itemDone(r,t), cur=(CURRENT===r), st=(r.withWalk? 'walk' : (r.type==="appt"&&r.a.at!=null)? clk(r.a.at) : (r.type==="task"&&TASK_AT[r.task.id]!=null)? clk(TASK_AT[r.task.id]) : '');
       h+='<div class="srow'+(d?' done':'')+(cur?' now':'')+'" data-key="'+esc(itemKey(r))+'" data-si="'+i+'"><button aria-label="Mark done" class="cb'+(d?' on':'')+'" data-scb="'+i+'"></button>'+
         (st? '<div class="st">'+st+'</div>' : '')+'<div class="sn">'+esc((function(x){ var h=x.split(" — ")[0]; return h.length<12? x : h; })(itemName(r)))+
         '<span>'+(r.withWalk? 'during the walk' : (r.dur||0)+' min')+'</span></div>'+(itemUrl(r)? '<button class="mini go" data-sopen="'+i+'">open</button>' : '')+'</div>'; });
@@ -7383,6 +7386,7 @@ function bzAssign(tk){ if(!bzOn() || (tk.id!=="pucore01" && tk.id!=="puelec01"))
   var L=bzClasses().filter(function(r){ return tk.id==="pucore01"? (r[1]==="swp"||r[1]==="floor") : r[1]==="type"; });
   return L.length? '<span class="assign">'+L.map(function(r){ return esc(r[2])+' ('+r[3]+' min)'; }).join(' \u00b7 ')+'</span>' : ""; }
 window.CC_BZ={on:bzOn, classes:bzClasses};
+var TASK_AT={biz_csat:385,biz_csun:385};   /* checklist rows with a set start time (minutes after midnight) */
 function taskRow(tk, it){
   var t=today(), d=taskDone(tk.id,t);
   var isNow = !d && CURRENT===it;
@@ -7405,7 +7409,7 @@ function taskRow(tk, it){
   var rp=isReadingPlan(tk);
   r.innerHTML='<button aria-label="Mark done" class="cb'+(d?" on":"")+'"></button>'+
     (it.t0!=null?'<div class="rtime">'+(it.nofit? 'today' : hhmm(it.t0)+'–'+hhmm(it.t1))+'</div>':'')+
-    '<div class="rmain"><div class="rname">'+esc(bzText(tk))+' '+tag+'</div>'+
+    '<div class="rmain"><div class="rname">'+(TASK_AT[tk.id]!=null? '<b class="clk">'+clk(TASK_AT[tk.id])+'</b> ' : '')+esc(bzText(tk))+' '+tag+'</div>'+
       '<div class="rmeta"><span>'+(it.withWalk? MT_NAME[it.ride||"walk"]+(it.ride==="task"&&it.host? ' ('+esc(itemName(it.host).split(" \u2014 ")[0])+')' : '')+' \u00b7 no extra time' : (it.dur||0)+' min')+'</span>'+rowInfo(it)+bzAssign(tk)+(function(){ var sp=seriesPick(tk); if(!sp) return ""; if(sp.done) return '<span class="assign">Entry &amp; End Times series complete</span>';
         return '<span class="assign">Ep '+(sp.i+1)+'/'+sp.n+': '+esc(sp.ep.t)+'</span>'+(sp.ep.d!==keyOf(today())?'<span>planned '+esc(fmtShort(parseKey(sp.ep.d)))+'</span>':''); })()+
         (rp? '<span class="assign">Murphy \u2014 brief daily reading \u00b7 pick up at p. '+((S.rplan||{}).page||1)+'</span><label class="mono" style="font-size:10.5px">stopped at p. <input class="ninp" data-rpage value="'+((S.rplan||{}).page||'')+'" style="width:52px"></label>' : '')+'</div>'+
@@ -10551,9 +10555,16 @@ window.CC = {
   function hm(m){ return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0"); }
   function h12(m){ var h=Math.floor(m/60), mm=String(m%60).padStart(2,"0"); return ((h+11)%12+1)+":"+mm+(h<12?" AM":" PM"); }
   function toMin(v){ var p=String(v||"").split(":"); return p.length<2? null : (+p[0])*60+(+p[1]); }
-  function doneMap(){ try{ return JSON.parse(localStorage.getItem("cc_wait_done")||"{}")||{}; }catch(e){ return {}; } }
+  function doneMap(){ var o={}; try{ if(!S.waitMig1222){ S.waitDone=S.waitDone||{}; var old=JSON.parse(localStorage.getItem("cc_wait_done")||"{}")||{}; Object.keys(old).forEach(function(k){ if(!S.waitDone[k]) S.waitDone[k]={v:old[k],at:Date.now()}; }); S.waitMig1222=1; save(); } }catch(e){}
+    var W=S.waitDone||{}; Object.keys(W).forEach(function(k){ if(W[k] && W[k].v) o[k]=W[k].v; }); return o; }
+  function onPC(){ return location.protocol==="file:" && !window.__asPhone; }
+  /* the PC reads the file every 5 min and publishes it; the phone shows the published copy (its own file is only as new as the last Netlify drag) */
+  function feedNow(){ return (!onPC() && S.waitFeed && S.waitFeed.items)? S.waitFeed : (window.WAITING_FEED||{items:[]}); }
+  function feedPub(){ try{ var F=window.WAITING_FEED; if(!onPC() || !F || !F.items || !stateReady) return; var sig=JSON.stringify([F.items,F.answered||[]]);
+    if(!S.waitFeed || S.waitFeed.sig!==sig){ S.waitFeed={items:F.items,answered:F.answered||[],sig:sig,pub:Date.now()}; save(); } }catch(e){} }
+  function feedLoad(){ if(!onPC()) return; var o=document.querySelector('script[src*="waiting_feed.js"]'); if(!o) return; var n=document.createElement("script"); n.src=o.src.split("?")[0]+"?t="+Date.now(); n.onload=function(){ n.remove(); feedPub(); paint(); }; n.onerror=function(){ n.remove(); }; document.body.appendChild(n); }
   function waitHTML(forTomorrow){
-    var F=window.WAITING_FEED||{items:[]}, dm=doneMap(), t=real(); if(forTomorrow) t.setDate(t.getDate()+1);
+    var F=feedNow(), dm=doneMap(), t=real(); if(forTomorrow) t.setDate(t.getDate()+1);
     var tk=dk(t), items=(F.items||[]).slice().sort(function(a,b){ return String(a.due==="daily"?"0":a.due).localeCompare(String(b.due==="daily"?"0":b.due)); });
     if(!items.length) return '<p style="margin:0;opacity:.7">Nothing waiting on you. ✅</p>';
     return '<ul class="wt">'+items.map(function(x){
@@ -10568,10 +10579,10 @@ window.CC = {
     Array.prototype.forEach.call(root.querySelectorAll("input[data-wid]"),function(c){ c.onchange=function(){
       var dm=doneMap(), id=c.getAttribute("data-wid"), t=real(); if(forTomorrow) t.setDate(t.getDate()+1);
       if(c.checked) dm[id]= c.getAttribute("data-daily")==="1"? dk(t) : dk(real()); else delete dm[id];
-      try{ localStorage.setItem("cc_wait_done",JSON.stringify(dm)); }catch(e){} paint(); }; });
+      S.waitDone=S.waitDone||{}; S.waitDone[id]={v:dm[id]||0,at:Date.now()}; save(); paint(); }; });
   }
   function glance(){
-    var V=window.VAULT_FEED||{}, sh=V.storehouse||{}, wl=V.worklog||{}, cr=V.crucible||{}, F=window.WAITING_FEED||{items:[]};
+    var V=window.VAULT_FEED||{}, sh=V.storehouse||{}, wl=V.worklog||{}, cr=V.crucible||{}, F=feedNow();
     var n=Math.floor((new Date(dk(real())+"T12:00:00")-DAY1)/864e5)+1, acad= n<1? "starts Wed" : n>14? "done" : "Day "+n+" of 14";
     var open=(F.items||[]).filter(function(x){ var dm=doneMap(); return !(x.due==="daily"? dm[x.id]===dk(real()) : dm[x.id]); }).length;
     function c(v,l){ return '<div><b>'+v+'</b><span>'+l+'</span></div>'; }
@@ -10613,7 +10624,7 @@ window.CC = {
   function start(){
     /* Dec 22 2026 (Josh, 9:45 AM): The Consecration shows Day 10 today; The Lamp = evening; walking log, social media check and Faith Channel = morning. Once. */
     try{ if(!S.consec1222){ S.settings.consecStart="2026-12-13"; try{ var cst=cls("consec"); if(cst && (cst.u||0)<9){ cst.u=9; cst.at=Date.now(); } }catch(e){} S.consec1222=1; save(); try{ renderToday(); }catch(e){} } }catch(e){}
-    tryBlocks(); tryBiz(); tryResume(); setInterval(function(){ tryBlocks(); tryBiz(); tryAdj(); tryRenewDel(); tryResume(); renewPurge(); tryPlan(); tryAplusA(); tryFit(); tryFb(); tryHand(); tryCal(); tryPa28(); tryChk(); }, 3000); renewPurge(); tryAdj(); tryRenewDel(); start2();
+    tryBlocks(); tryBiz(); tryResume(); setInterval(function(){ tryBlocks(); tryBiz(); tryAdj(); tryRenewDel(); tryResume(); renewPurge(); tryPlan(); tryAplusA(); tryFit(); tryFb(); tryHand(); tryCal(); tryPa28(); tryChk(); tryRhythm(); feedPub(); }, 3000); setInterval(feedLoad,300000); renewPurge(); tryAdj(); tryRenewDel(); start2();
   }
 var BIZ_APPTS=[["2026-12-23", "🔁 Empire Lab chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 405, 10, "biz_bf1p7uip_1223"], ["2026-12-23", "🔁 Foundry & Apps chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 410, 5, "biz_qc4q39tt_1223"], ["2026-12-23", "🔁 Academy & Refinery chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 415, 5, "biz_06cktrko_1223"], ["2026-12-23", "🔁 Career chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 420, 5, "biz_fpatafi0_1223"], ["2026-12-23", "🔁 Home & Life chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 425, 5, "biz_lcmecvru_1223"], ["2026-12-23", "🔁 Scheduled Tasks chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 430, 5, "biz_49u4ihjs_1223"], ["2026-12-23", "📖 Book — print review cards + pick 3 gift-copy readers (Josh) (Book Marketing HQ)", 1275, 15, "biz_7qbbmjm7_1223"], ["2026-12-24", "📖 Book — hand out gift copies with a review card (Both) (Book Marketing HQ)", 1275, 15, "biz_bcbdc80d_1224"], ["2026-12-25", "📖 Book — Merry Christmas post (Steph, 5 min) (Book Marketing HQ)", 540, 10, "biz_dp761mf8_1225"], ["2026-12-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active", 623, 15, "biz_r33iee9n_1225"], ["2026-12-26", "📖 Book — send follow-ups (Both) (Book Marketing HQ)", 1275, 15, "biz_5l9a1shb_1226"], ["2026-12-27", "📖 Book — weekly approval + numbers with Claude (Both, 20 min) (Book Marketing HQ)", 840, 20, "biz_rmbjmjkg_1227"], ["2026-12-28", "📖 Book — Goodreads author profiles with Claude (Josh, 20 min) (Book Marketing HQ)", 1275, 20, "biz_2a1bqfhi_1228"], ["2026-12-29", "📖 Book — send the next 10 review texts (Both) (Book Marketing HQ)", 1275, 15, "biz_gqgvpi6g_1229"], ["2026-12-30", "🔁 Empire Lab chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 405, 10, "biz_bf1p7uip_1230"], ["2026-12-30", "🔁 Foundry & Apps chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 410, 5, "biz_qc4q39tt_1230"], ["2026-12-30", "🔁 Academy & Refinery chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 415, 5, "biz_06cktrko_1230"], ["2026-12-30", "🔁 Career chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 420, 5, "biz_fpatafi0_1230"], ["2026-12-30", "🔁 Home & Life chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 425, 5, "biz_lcmecvru_1230"], ["2026-12-30", "🔁 Scheduled Tasks chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 430, 5, "biz_49u4ihjs_1230"], ["2026-12-30", "💳 Cancel Databento yourself on their website before it renews Jan 1 ($199) — Claude says first when the last free downloads are done", 705, 15, "biz_frh8s4u2_1230"], ["2026-12-30", "📖 Book — reply to comments + mark any new reviews (Steph, 10 min) (Book Marketing HQ)", 1275, 10, "biz_dnkd686f_1230"], ["2026-12-31", "📖 Book — 5 review texts to people who have the book (Both) (Book Marketing HQ)", 1275, 15, "biz_3ns0k5bq_1231"], ["2027-01-01", "📖 Book — reply to comments (Steph, 5 min) (Book Marketing HQ)", 1275, 5, "biz_n38v2aj0_0101"], ["2027-01-02", "📖 Book — send follow-ups (Both) (Book Marketing HQ)", 1275, 15, "biz_ep1g7qj3_0102"], ["2027-01-03", "📖 Book — weekly approval + numbers with Claude (Both, 20 min) (Book Marketing HQ)", 840, 20, "biz_ua255880_0103"], ["2027-01-04", "📈 Place one small trade in each Topstep and Apex PA account so they stay active", 660, 15, "biz_v5et8nie_0104"], ["2026-12-22", "🏦 Update The Storehouse numbers with Claude in the Storehouse chat (it goes live tomorrow)", 1170, 45, "biz_store122_1222"], ["2026-12-22", "🔔 Week 49 + 50 results: open each card and tap Promote, Hold or Drop, then tell Claude \"49/50 done\"", 1140, 20, "biz_w4950_1222"], ["2027-02-26", "📈 Check how Apex will classify your market data (CME non-professional rule) before you buy a combine", null, 15, "biz_apexdata_0226"]];
 var BIZ_ROWS=[["biz_appr", "W", "daily", [], "🔔 Approvals (10 min): open the Crucible Engine's Waiting on you and tap Approve or Not yet on anything due", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 10, "Approvals \\(10"], ["biz_store", "W", "daily", [], "🏦 The Storehouse (5 min): log yesterday's delivery money and spending, then check the bills due this week", "https://claude.ai/artifact/92cJ2qzwxCRhmhestufrPz", 5, "Storehouse \\(5"], ["biz_cwed", "E", "days", [3], "🔥 Crucible results (20 min): read this week's results page and tap Promote, Hold or Drop on each card", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 20, "Crucible results"], ["biz_cthu", "E", "days", [4], "🔥 Crucible: approve next week's test ideas by 8 PM — open the Crucible Engine and tap Approve or Not yet", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 15, "approve next week|approve this week"], ["biz_forge", "E", "days", [4], "🔥 The Forge: your weekly private trading lesson with Claude (about 1 hr) — open the lesson link Claude sends", "", 60, "The Forge"], ["biz_chunk", "E", "days", [6], "🔥 Crucible weekly run: tell the Empire Lab chat \"go weekly chunk\"", "", 5, "weekly chunk"], ["biz_posts", "E", "days", [0], "📣 Approve next week's posts in The Herald, then tell the Herald & Social chat \"schedule the approved posts\"", "https://claude.ai/artifact/Fo74Em7XLt7QfaMBYnbXBH", 20, "next week's posts"], ["biz_bookwk", "E", "days", [0], "📖 Book weekly check with Claude (20 min): approve next week's book tasks and look at the numbers (Book Marketing HQ)", "", 20, "Book weekly"], ["biz_weekahead", "E", "days", [0], "📰 Read the Sunday Week-Ahead Brief + Company Breakdown (30 min)", "", 30, "Week-Ahead"], ["biz_restart", "E", "days", [3], "💻 Restart the PC (weekly) — save your work first", "", 10, "Restart the PC"]];
@@ -10732,6 +10743,12 @@ var BIZ_ROWS=[["biz_appr", "W", "daily", [], "🔔 Approvals (10 min): open the 
       t.text=String(t.text||"").replace(/5:3[05]/,"6:00").replace("(Cowork chat)","(comes to your phone)"); var a=-1; q.tasks.forEach(function(x,j){ if(x.id==="3aitfwha" && x.blockId===t.blockId) a=j; });
       q.tasks.splice(a>=0? a+1 : i,0,t); }, null); } finally{ EC_KEY=k0; }
     if(ecDone1222("dec22:checkin-row")){ S.chk1222=Date.now(); save(); } }catch(e){} }
+  /* Dec 22 2026 (Josh, 7:52 PM: "earlier in the morning"): the fixed Crucible rhythm (charter v0.3 section 17.2), Sat + Sun 6:25 AM, before class and work. */
+  function tryRhythm(){ try{ if(S.rhy1222) return; var W=CID_BY_BLOCK.wake, p=payload(); if(!(W && S.settings.sync && p && p.tasks && p.tasks.length)) return;
+    var L="https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions"; S.tlink=S.tlink||{}; S.tmin=S.tmin||{}; S.tlink.biz_csat=L; S.tlink.biz_csun=L; S.tmin.biz_csat=15; S.tmin.biz_csun=15;
+    var k0=EC_KEY; EC_KEY="dec22:crucible-rhythm"; try{ editChecklist(function(q){ if(q.tasks.some(function(t){ return t.id==="biz_csat"; })) return; var at=0; q.tasks.forEach(function(t,i){ if(t.id==="empire01") at=i+1; });
+      q.tasks.splice(at,0,{id:"biz_csat",blockId:W,text:"🔥 Crucible rules review (15 min): tap the week's rules cards",sched:{type:"days",days:[6]}},{id:"biz_csun",blockId:W,text:"🔥 Crucible results walkthrough with Claude (15 min): say \"walkthrough\" in the Empire Lab chat",sched:{type:"days",days:[0]}}); }, null); } finally{ EC_KEY=k0; }
+    if(taskList().some(function(t){ return t.id==="biz_csat"; })){ S.rhy1222=Date.now(); save(); } }catch(e){} }
   function tryFb(){ try{ if(S.fb1223 || !S.fit1223) return; addAppt("2026-12-23","📖 Book — set up the Facebook Page, Instagram + Pinterest with Claude in the book chat (Josh + Steph)",1305,30,"biz_l3mfcc5s_1223"); S.fb1223=Date.now(); save(); try{ renderToday(); }catch(e){} }catch(e){} }   /* moved here from Google Calendar */
   function tryAplusA(){ try{ if(S.aplusA1222) return;
     var E=CID_BY_BLOCK.afterwork, p=payload(); if(!(E && S.settings.sync && p && p.tasks && p.tasks.length)) return;
