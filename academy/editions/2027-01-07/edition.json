@@ -1,64 +1,60 @@
 {
  "date": "2027-01-07",
- "title": "Thu Jan 7 · 182/365 Day 2",
+ "title": "Thu Jan 7 · 182/365 Day 1",
  "chapters": [
   {
-   "id": "recap",
-   "title": "Yesterday in 2 minutes"
-  },
-  {
    "id": "rm",
-   "title": "Retailing Management · Day 2"
+   "title": "Retailing Management · Day 1"
   },
   {
    "id": "sales",
-   "title": "Sales and Teaching Sales · Day 2"
+   "title": "Sales and Teaching Sales · Day 1"
   },
   {
    "id": "aron",
-   "title": "Evidence-Based Technical Analysis · Day 2"
+   "title": "Evidence-Based Technical Analysis · Day 1"
   }
  ],
  "items": [
   {
    "type": "bridge",
    "id": "b001",
-   "chapter": "recap",
-   "label": "Yesterday",
+   "chapter": "rm",
+   "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 1: What retailing is, and the value a retailer creates. Here's the takeaway in one line. A retailer earns its markup by doing four jobs the customer doesn't want to do: putting many brands in one place, breaking bulk, keeping stock ready and providing service. Your store's profit depends on doing those jobs well and cheaply. Sales and Teaching Sales, Day 1: Everyone sells now. Here's the takeaway in one line. Selling is moving people, with or without a price tag, and in a world where buyers know as much as sellers, the people who win are honest, helpful and practiced. As a manager, you'll sell mostly through the team you teach. Evidence-Based Technical Analysis, Day 1: Why this book, and why now. Here's the takeaway in one line. Technical analysis is a pile of claims, and only exact rules tested fairly against luck can earn trust. The more rules you search, the higher the bar must be. That's the job your Crucible does, and this course teaches you to judge it yourself."
+   "text": "Good morning. This is the Academy Channel for Thursday, January seventh, Day 1 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 1: What retailing is, and the value a retailer creates."
   },
   {
    "type": "bridge",
    "id": "b002",
    "chapter": "rm",
-   "label": "Welcome",
+   "label": "Today's reading",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Thursday, January seventh, Day 2 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 2: Retail's economic and social significance, and the rise of retail analytics."
+   "text": "Today's reading: Chapter 1, pages 4–10, What Is Retailing? through Differences in Distribution Channels around the World. Read it in your own book, before or after this lesson. Pencil in hand."
   },
   {
    "type": "bridge",
    "id": "b003",
    "chapter": "rm",
-   "label": "Today's reading",
+   "label": "Retailing Management · Day 1",
    "voice": "anchor",
-   "text": "Today's reading: Chapter 1, pages 10–16, Economic Significance of Retailing through the Growing Importance of Retail Analytics. Read it in your own book, before or after this lesson. Pencil in hand."
+   "text": "Welcome to Retailing Management, day one of three hundred sixty-five. This is a college course built around your own textbook, Levy and Grewal's Retailing Management. Every day you read a few pages, watch a lesson like this one, work a real example, answer a store scenario and a short quiz. Today's goal is simple: by the end of this lesson you'll be able to explain what a retailer actually does to create value, and why that matters to the store you are about to run."
   },
   {
    "type": "bridge",
    "id": "b004",
    "chapter": "rm",
-   "label": "Retailing Management · Day 2",
+   "label": "How this course works",
    "voice": "anchor",
-   "text": "Welcome back. This is day two of Retailing Management. Yesterday you learned what a retailer is and the four jobs that earn its markup: assortment, breaking bulk, holding inventory and services. Today we zoom out. We'll look at how big retailing really is, how it affects towns and families beyond the things it sells, and the biggest shift in the industry over the last twenty years, which is retail analytics. By the end you'll be able to explain why a single drugstore is a small piece of a giant system, and why the manager who can read numbers wins."
+   "text": "Here is how every day works. First, a few minutes of spaced review, where questions from earlier days come back right before you'd forget them. Then this lesson, about twenty to twenty-five minutes. Then a worked example with real numbers, a store scenario, and a quiz. The quiz questions come back later on a schedule, one day, three days, a week, three weeks and two months out. That schedule is what moves things from short-term memory into long-term memory. If you miss a day, the course waits for you. Nothing piles up."
   },
   {
    "type": "bridge",
    "id": "b005",
    "chapter": "rm",
-   "label": "Quick look back",
+   "label": "The big map",
    "voice": "anchor",
-   "text": "Before anything new, a ten second warm up. Say the four jobs out loud. Assortment, breaking bulk, holding inventory, services. Now say what gross margin is for. It's the money left after paying for the product, and it pays for those four jobs. Good. Today's lesson rests on that, because everything we talk about, from jobs to taxes to data, flows out of retailers doing those four jobs at enormous scale."
+   "text": "Let's look at the whole map before we take the first step. Your book has four big sections. Section one is the world of retailing: what retailers are, the different types, digital and omnichannel selling, and how customers decide what to buy. Section two is strategy: who you serve, how you make money, where you locate, how goods flow and how you keep customers. Section three is merchandise: planning what to carry, buying it, pricing it and promoting it. Section four is the store itself: people, layout, and customer service. Then forty-three real company cases. Over the year we'll go through all of it, with extra time on the chapters a drugstore manager lives in every day."
   },
   {
    "type": "bridge",
@@ -66,227 +62,259 @@
    "chapter": "rm",
    "label": "Question to hold",
    "voice": "anchor",
-   "text": "Hold this question through the lesson. When a drugstore closes in a neighborhood, people get upset in a way they don't when a factory far away closes. They write to the paper, they show up at city council. Why? It's just a store, and there's another one a few miles away. By the end of today you should have at least four good reasons, and they'll tell you a lot about the responsibility that comes with the job you're aiming for."
+   "text": "Hold one question in your head through this whole lesson. A bottle of shampoo costs the manufacturer about a dollar fifty to make. It sits on a drugstore shelf for about six dollars. Why does the customer pay the extra four and a half dollars, and pay it happily? If you can answer that well by the end, you understand the foundation of the entire industry."
   },
   {
    "type": "bridge",
    "id": "b007",
    "chapter": "rm",
-   "label": "Section one",
+   "label": "Definition",
    "voice": "anchor",
-   "text": "Let's start with the economy. Your book makes the case that retailing is one of the biggest parts of the economy in almost every country. In the United States, retail sales run well over seven trillion dollars a year. That's money that moves through cash registers, websites and pharmacy counters. Consumer spending is the largest part of the American economy, around two thirds of it, and a big share of that spending happens through retailers. When economists want to know how the country is doing, one of the first reports they look at is monthly retail sales."
+   "text": "First, a definition. Retailing is the set of business activities that add value to products and services sold to consumers for their own personal or family use. The key word is consumer. When a big drugstore chain sells a box of bandages to a mom for her kids, that's retailing. When Johnson and Johnson sells a truckload of those bandages to a drugstore chain, that is not retailing. That's a business-to-business sale. Retailing is the last step, the one that ends with the product in somebody's house."
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "rm",
-   "label": "Retail and the trader in you",
+   "label": "Not just stores",
    "voice": "anchor",
-   "text": "This part connects to your trading. The Census Bureau releases the advance monthly retail sales report around the middle of each month at eight thirty in the morning Eastern. When retail sales come in much hotter or colder than expected, futures can move hard in seconds, because it tells the market how strong the consumer is. So the same customers buying shampoo and cough drops at your register are, added up across the country, one of the numbers that moves the S and P. You'll be one of the few people who understands both ends of that."
+   "text": "Notice the definition doesn't say store. Retailing happens in a store, on a website, in an app, through a catalog, at a drive-through pharmacy window, and through a delivery driver. A doctor's office and a barbershop are retailers of services. Amazon is a retailer. The thing that makes something retail is who buys and why, not the building."
   },
   {
    "type": "bridge",
    "id": "b009",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "The supply chain",
    "voice": "anchor",
-   "text": "Quick pause. In one sentence, why would a retail sales number move stock futures? Here's a good answer. Because consumer spending is the biggest part of the economy, and retail sales are one of the fastest, clearest readings of it. Strong sales suggest a strong economy, and possibly higher interest rates to cool it down. Weak sales suggest the opposite. Either way, the market has to reprice."
+   "text": "Now picture the chain a product travels. It starts with a manufacturer, the company that makes it. It may go to a wholesaler, a middleman that buys in huge amounts and sells to retailers in smaller amounts. Then it reaches the retailer, and finally the consumer. Each link in this chain is a company doing a job. Your textbook calls this the supply chain, and the retailer sits right at the end, the link that touches the customer."
   },
   {
-   "type": "gap",
-   "id": "g010",
+   "type": "bridge",
+   "id": "b010",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Why the retailer matters",
+   "voice": "anchor",
+   "text": "That end position gives the retailer a special power. The retailer is the only link that sees the customer every day. The manufacturer guesses what people want. The retailer knows, because the register tells them every hour. That's why big manufacturers fight for shelf space and pay retailers for good placement. In a drugstore, you are the person standing at the end of a chain that may stretch back to a factory on the other side of the world."
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "rm",
-   "label": "Retail as an employer",
+   "label": "Value creation",
    "voice": "anchor",
-   "text": "Second, jobs. Retail is one of the largest employers in the country. The National Retail Federation estimates that retail directly and indirectly supports around one in four American jobs, when you count the stores, the warehouses, the trucks, and the suppliers who depend on them. Your book points out something else important. For many people, a retail job is their first job. That's where they learn to show up on time, handle a difficult customer, count a register and work on a team. A good store manager is quietly running a training school."
+   "text": "So back to our question. What does a retailer do that's worth the markup? The book lists four core jobs. Number one, providing an assortment. Number two, breaking bulk. Number three, holding inventory. Number four, providing services. Let's take them one at a time, and for each one I want you to picture your store."
   },
   {
    "type": "bridge",
    "id": "b012",
    "chapter": "rm",
-   "label": "Who works in retail",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Think about who works in a typical drugstore. A high school student on their first paycheck. A parent who needs evening hours. A pharmacy technician building a career. A retiree who wants to stay active. A shift lead working toward assistant manager. Retail hires across ages, backgrounds and education levels more than almost any industry. That variety is a strength, and it's also why managing people well is the hardest and most important part of the job. We'll spend a full section of this course on it."
+   "text": "Quick pause. Before I go on, say out loud: what are the four jobs? Take five seconds. If you got assortment, breaking bulk, holding inventory and services, you're ahead of most people who've worked in retail for years. If you missed one, that's fine. That's exactly the one the spaced review will bring back to you."
   },
   {
-   "type": "bridge",
-   "id": "b013",
+   "type": "gap",
+   "id": "g013",
    "chapter": "rm",
-   "label": "Not just cashiers",
-   "voice": "anchor",
-   "text": "People sometimes think retail jobs are all entry level. They're not. Above the store there are district managers, regional vice presidents, buyers who decide what goes on the shelves, planners who decide how much, analysts who study data, real estate teams who choose locations, loss prevention specialists, supply chain managers and marketing teams. The very top executives of the biggest retailers often started on the sales floor. We'll look at those paths later this week, on day six."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "rm",
-   "label": "The biggest retailers",
+   "label": "Job 1: Assortment",
    "voice": "anchor",
-   "text": "Now the companies. The largest retailer in the world is Walmart, with revenue close to seven hundred billion dollars a year. Amazon is right with it once you count its retail business. Behind them come names like Costco, Kroger, Home Depot, Target, and the big national drugstore chains. Outside the U.S., companies like Schwarz Group, which runs Lidl, Aldi, Carrefour in France and Tesco in the U.K. are giants too. Your book has a table of the biggest retailers. Take a look at it and notice how many of them sell everyday needs."
+   "text": "Job one is assortment. A manufacturer makes its own products. Procter and Gamble doesn't sell Colgate. But a customer with a cold wants to compare Tylenol, Advil and the store brand side by side, grab tissues, cough drops and orange juice, and pick up a prescription, all in one stop. The retailer pulls products from hundreds of manufacturers into one place. That saves the customer hours of driving and searching. Assortment is the reason one trip to a drugstore can solve five problems."
   },
   {
    "type": "bridge",
    "id": "b015",
    "chapter": "rm",
-   "label": "Why scale matters",
+   "label": "Job 2: Breaking bulk",
    "voice": "anchor",
-   "text": "Why does size matter so much in retail? Remember the four jobs. Every one gets cheaper per unit as you get bigger. A chain that buys millions of bottles of shampoo gets a better price from the manufacturer than a single store. It can spread the cost of a distribution center across thousands of stores. It can afford a data team and a national ad campaign. Economists call this economies of scale. It's the main reason the big chains keep getting bigger and many small independents struggle."
+   "text": "Job two is breaking bulk. Manufacturers want to ship in giant amounts because it's cheap: full trucks, full pallets, cases of forty-eight. A customer wants one bottle. The retailer buys in bulk and sells in the quantity a person can actually use. Every time a team member cuts open a case and puts six bottles on a peg, they are breaking bulk. That work costs money, and that cost is part of what the markup pays for."
   },
   {
    "type": "bridge",
    "id": "b016",
    "chapter": "rm",
-   "label": "The flip side of scale",
+   "label": "Job 3: Holding inventory",
    "voice": "anchor",
-   "text": "But scale has a cost. A big chain is slow to change. A decision about a new store layout might take a year to roll out across thousands of locations. A small independent pharmacy can change its hours tomorrow, know every customer by name, and stock what this one neighborhood wants. That's why independents survive in some markets. As a store manager inside a big chain, part of your job is to get the benefits of scale and still act like a local store. That balance comes up again and again."
+   "text": "Job three is holding inventory. A customer doesn't want to order cough medicine and wait three weeks. They want it tonight at eleven p m when their kid is sick. So the retailer buys the product ahead of time and keeps it ready on the shelf. That means the retailer's money is tied up in stock that hasn't sold yet, and some of it gets damaged, stolen or expires. Holding inventory is risky and expensive. In a twenty-four-hour pharmacy, it's also the entire promise of the brand: it's there when you need it."
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "rm",
+   "label": "Job 4: Services",
+   "voice": "anchor",
+   "text": "Job four is providing services. Pharmacists counsel patients on drug interactions. Photo prints. Flu shots. Easy returns. Store hours. A clean, safe store. Help finding an item. Credit and payment options. Each service makes buying easier or makes the customer trust the purchase. Services are where a store manager has the most direct control, because services are delivered by your team."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name one advantage of being a huge chain and one disadvantage. A strong answer: the advantage is lower cost per unit, because you buy in huge volume and spread fixed costs over many stores. The disadvantage is speed and local fit, because big decisions are made far away and take a long time to change. Keep both in mind. A great store manager uses the first and fixes the second."
+   "text": "Another quick check. A team member puts a freshly opened case of forty-eight lip balms onto two pegs. Which job is that? Breaking bulk. A customer asks where the reading glasses are and gets walked right to them. Which job? Services. The store keeps three days of cough medicine on hand in January because flu season spikes demand. Which job? Holding inventory. You'll start seeing these jobs everywhere you look in a store."
   },
   {
    "type": "gap",
-   "id": "g018",
+   "id": "g019",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b019",
-   "chapter": "rm",
-   "label": "Section two",
-   "voice": "anchor",
-   "text": "Now let's go back to our question. Why does a town care when a drugstore closes? Your book talks about the social significance of retailing, meaning the role stores play in people's lives beyond the economy. Retailers give people access to what they need to live. They create places where neighbors run into each other. They pay local taxes that fund schools and roads. And they make choices, about what to sell, how to treat workers and how to source products, that affect the whole community."
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "rm",
-   "label": "Reason one: access",
+   "label": "Jobs in a drugstore",
    "voice": "anchor",
-   "text": "The first reason is access. A drugstore in a neighborhood means an elderly person without a car can walk to get their prescriptions. A parent can grab medicine for a sick child at nine at night. When a store closes, those people don't simply drive somewhere else. Some can't. Researchers have even named the problem. Areas without a nearby grocery store are called food deserts, and areas that lose their pharmacies are sometimes called pharmacy deserts. That's real, and it's part of why a store closing hits so hard."
+   "text": "A drugstore does all four jobs, but with a twist: two businesses under one roof. The pharmacy side does the services job very heavily. A pharmacist's counsel, insurance billing and safety checks are services you can't get from a shelf. The front end leans on assortment and holding inventory: thousands of items, ready any hour. And they feed each other. The prescription brings the customer in, and the front end sells them the tissues, the vitamins and the greeting card on the way out. Many customers walk past your front end two or three times a month because of the pharmacy. Your job is to make that walk count."
   },
   {
    "type": "bridge",
    "id": "b021",
    "chapter": "rm",
-   "label": "Reason two: jobs and taxes",
+   "label": "Answer to the question",
    "voice": "anchor",
-   "text": "The second reason is money that stays local. A store's twenty or thirty employees mostly live nearby, and their paychecks get spent at the restaurant down the street and the barber across the road. The store also pays property taxes and collects sales taxes, which fund the schools, the police, the parks. When it closes, all of that disappears at once. Economists call this a multiplier effect, where one dollar of local wages circulates and supports other local businesses."
+   "text": "Now answer the shampoo question. The extra four and a half dollars pays for assortment, breaking bulk, holding inventory and services. It pays for the rent on a corner lot, the lights, the cashier, the security, the shrink, the damaged bottles, and a profit for the company. The customer pays it happily because doing those four jobs themselves would cost them far more in time and trouble. A retailer's markup is a fee for doing work the customer doesn't want to do."
   },
   {
    "type": "bridge",
    "id": "b022",
    "chapter": "rm",
-   "label": "Reason three: the third place",
+   "label": "A morning in the store",
    "voice": "anchor",
-   "text": "The third reason is softer but real. Stores are part of the social life of a neighborhood. Sociologists talk about the third place, somewhere that isn't home and isn't work where people see each other. For an older customer who lives alone, the pharmacy visit and a friendly word from the technician might be one of the main conversations of their week. You'll see regulars at your store. Knowing their names is good business, and it's also good for them."
+   "text": "Let's walk through one morning to see all four jobs at once. Six a m, the truck arrives with totes from the distribution center. That truck exists because the company integrated the wholesaler's job. The team opens totes and fills shelves: breaking bulk. The order on that truck was set by the system weeks ago, so the store wouldn't run out: holding inventory. The ad set gets built so this week's deals are easy to find: assortment, made visible. At eight the doors open, the pharmacist logs in, a cashier greets the first customer: services. By nine, every job has happened, and it'll happen again tomorrow. Good managers design the morning so these jobs get done before customers arrive, not around them."
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "rm",
-   "label": "Reason four: trust and safety",
+   "label": "Costs of channel activities",
    "voice": "anchor",
-   "text": "The fourth reason is trust. People trust their local store to sell safe products, to fill prescriptions correctly, to keep age-restricted items away from kids, and to treat them fairly. Retailers decide what gets sold in a community. That's a responsibility. Your book talks about corporate social responsibility, the idea that companies should act in ways that benefit society, not just shareholders. In a drugstore, that responsibility is very concrete. A mistake at the pharmacy counter isn't just a bad customer experience."
+   "text": "Here's an important idea the book makes about channel costs. Those four jobs always have to be done by somebody. A warehouse club like Costco makes the customer do some of the work: buy in bulk, carry it out, store it at home. In return, prices are lower. A convenience store does all the work for you, with small sizes and long hours, and charges more. Neither one is wrong. They just split the work differently between the retailer and the customer. Where a big drugstore chain sits on that line is a strategy decision, and you'll see it shows up in prices, pack sizes and hours."
   },
   {
    "type": "bridge",
    "id": "b024",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Worked comparison",
    "voice": "anchor",
-   "text": "Pause again. Can you list the four reasons a town cares when a drugstore closes? Access, people lose easy reach to medicine and essentials. Jobs and taxes, local paychecks and public money disappear. The third place, a part of neighborhood social life goes away. And trust, a business the community relied on is gone. If you got three of four, you're doing well. Say the one you missed out loud twice."
+   "text": "Let's put numbers on that. A forty-eight-pack of AA batteries at a warehouse club might cost about twenty-four dollars, which is fifty cents a battery. A four-pack at a convenience store might cost seven dollars, which is a dollar seventy-five a battery. That's three and a half times more per battery. Is the convenience store ripping people off? No. It does far more of the work: it breaks bulk into small packs, it holds inventory near your house, and it's open at two a m. The warehouse customer does that work themselves, by buying forty-eight, storing them and driving farther. The price difference is the price of the work."
   },
   {
-   "type": "gap",
-   "id": "g025",
+   "type": "bridge",
+   "id": "b025",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Where a big drugstore chain sits",
+   "voice": "anchor",
+   "text": "A big drugstore chain sits closer to the convenience end of that line, with a pharmacist added. Corner locations, long hours, drive-through pharmacy, smaller pack sizes. That's why your prices on many items are higher than a supercenter's, and why customers still come: speed, location and trust. When a customer complains a price is higher than Walmart's, the honest answer is that they're paying for being close, fast and open. Your job is to make sure the store actually delivers that, every single time. A long line or an empty shelf breaks the promise the price is based on."
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "rm",
-   "label": "Responsibility in action",
+   "label": "Who does the work?",
    "voice": "anchor",
-   "text": "Let's make social responsibility practical. Every day a store makes small ethical choices. Do we put the high-sugar candy at a child's eye level by the register? Do we schedule people fairly or change their hours at the last minute? How do we handle a customer who can't quite afford their item? Do we follow every rule on age-restricted products even when the line is long? Your book's view is that doing the right thing and running a good business usually line up over the long run, because trust is the asset that brings customers back."
+   "text": "Retailers can also take over jobs from other links in the chain. A big drugstore chain runs its own distribution centers, so it does the wholesaler's job itself. It makes store brands, which takes over part of the manufacturer's job. When a company does more than one link of the chain, that's called vertical integration. Backward integration is a retailer moving back toward making or distributing products. Forward integration is a manufacturer moving toward selling directly to consumers, like a brand that opens its own website."
   },
   {
    "type": "bridge",
    "id": "b027",
    "chapter": "rm",
-   "label": "Sustainability",
+   "label": "Why it matters to you",
    "voice": "anchor",
-   "text": "Another part of social responsibility is sustainability, meaning reducing waste and environmental harm. For a retailer that includes things like energy-efficient lighting and refrigeration, recycling cardboard from truck deliveries, reducing plastic bags, and cutting food waste. Many chains report on these goals publicly. For a store manager, the practical side is often the same as cost control. Lights off in the stockroom, coolers sealed properly, cardboard baled instead of thrown away. Good for the planet and good for the profit and loss statement."
+   "text": "Why should a store manager care about all this? Because your store's profit and loss statement is basically a bill for the four jobs. Payroll is the cost of services and breaking bulk. Inventory and shrink are the cost of holding inventory. The front-end layout is your assortment made visible. When your district manager asks why labor is high or shrink is up, they are asking how efficiently your store is doing these four jobs."
   },
   {
    "type": "bridge",
    "id": "b028",
    "chapter": "rm",
-   "label": "Section three",
+   "label": "Retail around the world",
    "voice": "anchor",
-   "text": "Now the third big topic, and the one that will shape your whole career. Retail analytics. Your book defines it as using customer, product, store and supply chain data to make better decisions. Twenty years ago many decisions in retail were made on experience and gut feel. Today the winning retailers measure almost everything. What sold, at what price, to which customer, at what time, next to which other product. That information is used to decide what to stock, where to put it, how to price it and who to send offers to."
+   "text": "The book also points out that retail channels differ a lot by country. The United States has big chains, big stores and wide aisles, with strong distribution systems behind them. Many other countries still run on lots of very small, family-run shops. Some countries, like China, jumped straight to mobile shopping. The lesson for you is that our way isn't the only way, and big American chains win partly because their supply chains are very efficient."
   },
   {
    "type": "bridge",
    "id": "b029",
    "chapter": "rm",
-   "label": "Where the data comes from",
+   "label": "The social side",
    "voice": "anchor",
-   "text": "Where does all this data come from? Every time an item is scanned at the register, the system records it. The point of sale, or POS system, captures the item, price, time and store. If the customer uses a loyalty card or app, the purchase gets tied to a person, so the retailer can see that customer's history over years. Add website clicks, app use, inventory counts, delivery times and staffing hours, and a big chain collects billions of data points a week."
+   "text": "Retail is also one of the biggest employers in the country. In the U S it accounts for tens of millions of jobs, and for many people it's the first job they ever have. That's a responsibility. A store manager shapes the first working habits of young people, sometimes their first boss experience. Many leaders started on a register. You will hire some of those future leaders."
   },
   {
    "type": "bridge",
    "id": "b030",
    "chapter": "rm",
-   "label": "Loyalty programs",
+   "label": "Your first job matters",
    "voice": "anchor",
-   "text": "This explains why so many retailers run loyalty programs. Drugstore chains have their rewards programs, grocery chains have their own cards. The points and coupons are real value to customers, but the bigger reason is data. When a customer scans their card, the retailer learns what that person buys, how often, and what offers they respond to. The retailer can then send each customer offers that fit them. A parent who buys diapers gets diaper coupons, not offers on denture cream."
+   "text": "The appendix of chapter one is about careers in retailing, and it applies to you directly. The usual path runs from associate to shift lead, then assistant manager, then store manager, then district manager and beyond. Store managers are measured on results: sales, profit, people. Few jobs give a person as much responsibility as early as retail does. A store manager runs a business that brings in millions of dollars a year and leads dozens of people. That's real executive experience, and it's why so many companies promote leaders out of their stores."
   },
   {
    "type": "bridge",
    "id": "b031",
    "chapter": "rm",
-   "label": "The classic example",
+   "label": "Base of the pyramid",
    "voice": "anchor",
-   "text": "A famous example in retail is the grocery chain Kroger and its data partner dunnhumby. They used loyalty card data to understand which products each household cared about, then sent personalized coupons by mail. The redemption rates on those coupons were far higher than on regular mass mailings, because the offers fit what people actually bought. The lesson is that data turns a generic coupon into a personal one, and personal offers work better. Nearly every big retailer now does some version of this."
+   "text": "Your book talks about the base of the pyramid. That's the billions of people around the world who live on very little money. Smart retailers find ways to serve them with smaller sizes, lower prices and local partners. In your store, think of the customer buying one trial-size bottle because it's the end of the month. Serving that customer with respect and good options is both good business and the right thing to do."
   },
   {
    "type": "bridge",
    "id": "b032",
    "chapter": "rm",
-   "label": "Market basket analysis",
+   "label": "Growth of retail analytics",
    "voice": "anchor",
-   "text": "One of the most useful types of retail analytics is called market basket analysis. It looks at which items show up in the same shopping basket. For example, the data might show that customers who buy cold medicine also often buy tissues, orange juice and cough drops. Then the store can place those items near each other, put them in the same promotion, or train cashiers to suggest one when they see another. You'll use this idea in the sales course too. A good add-on suggestion is really market basket analysis done by a person."
+   "text": "One more big idea from chapter one: retail analytics. Every scan at the register is a data point. Retailers use that data to decide what to carry, where to put it, how much to order and what price to charge. When your store gets an automatic order that's smarter than last year's, that's analytics. In this course you'll learn to read those numbers yourself, so the data works for you and you can tell when it's wrong."
   },
   {
    "type": "bridge",
    "id": "b033",
    "chapter": "rm",
+   "label": "Worked example",
+   "voice": "anchor",
+   "text": "Let's do a worked example. One bottle of shampoo sells for six dollars. The product cost the store three dollars and sixty cents. So gross margin is two dollars forty, which is forty percent of the price. From that two-forty the store has to pay its share of rent, lights, payroll, shrink and everything else. Let's say those costs average a dollar ninety per item sold. That leaves fifty cents of operating profit, about eight percent of the price."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Step 1 in detail",
+   "voice": "anchor",
+   "text": "Let's slow down on gross margin, because you'll use it all year. Gross margin in dollars is sales minus cost of goods. Six dollars minus three-sixty is two-forty. Gross margin percent is that margin divided by sales. Two-forty divided by six is point four, forty percent. When people in retail say a category runs a forty percent margin, that's what they mean. Health and beauty items often carry higher margins than, say, milk or soda, which stores sometimes price low to bring people in."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Step 2",
+   "voice": "anchor",
+   "text": "Notice the difference. Gross margin, two-forty, sounds big. But it isn't profit. It's the money that pays for the four jobs. Profit is what's left after you pay for them. Fifty cents. This is why retail is called a pennies business. If shrink goes up by just twenty-five cents per item, half your profit disappears."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Step 3",
+   "voice": "anchor",
+   "text": "So how does a great store manager win? By doing the same four jobs, at the same quality, for less cost. Faster truck work means cheaper bulk breaking. Better ordering means less money tied up in inventory and fewer out-of-stocks. Better staffing at the right hours means better service without extra payroll. Every one of those is a tweak, and you already have a word for that: the tweak zone."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Quick check. What is market basket analysis, in your own words? Studying which items are bought together, so the store can place them together, promote them together and suggest them together. Now give one drugstore example. Sunscreen with after-sun aloe and water bottles. Greeting cards with gift bags. Allergy medicine with tissues. If you can come up with two pairs on your own, you're thinking like an analyst."
+   "text": "Pause and think. If a store loses one bottle of that shampoo to theft for every ten it sells, what does it cost? The stolen bottle cost three-sixty. Spread over ten sold bottles, that's thirty-six cents per bottle sold. Our profit per bottle was fifty cents. So one theft in ten wipes out more than seventy percent of the profit. That's why shrink control is one of the most important parts of your job, and why the next time you see an empty peg in cosmetics, you'll know what it really costs."
   },
   {
    "type": "gap",
-   "id": "g034",
+   "id": "g038",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
@@ -294,95 +322,47 @@
   },
   {
    "type": "bridge",
-   "id": "b035",
-   "chapter": "rm",
-   "label": "Analytics at the store level",
-   "voice": "anchor",
-   "text": "You might think analytics only happens at headquarters, but a store manager sees it every day. You'll look at reports on sales versus last year, items with low or zero stock, shrink by department, labor hours versus sales, customer survey scores, and pharmacy wait times. The skill isn't building the reports. Headquarters does that. The skill is reading them quickly, spotting what's unusual, and turning it into an action on the floor. That's exactly the skill you use reading a chart before the open."
-  },
-  {
-   "type": "bridge",
-   "id": "b036",
-   "chapter": "rm",
-   "label": "A reading habit",
-   "voice": "anchor",
-   "text": "Here's a simple four-step habit for any report. Step one, the number: what does it say? Step two, compare: compared to what, last week, last year, the district average, the goal? Step three, explain: what's the most likely reason for the difference? Step four, act: what's one thing we'll do on the floor this week? A number without a comparison means nothing. A comparison without an action is just trivia. We'll practice this habit all year."
-  },
-  {
-   "type": "bridge",
-   "id": "b037",
-   "chapter": "rm",
-   "label": "The limits of data",
-   "voice": "anchor",
-   "text": "Now a warning, and this one fits your Aronson course too. Data tells you what happened, but not always why. If sales of a product dropped, the data might not show that a competitor opened across the street, or that the item was in the back room and never made it to the shelf, or that the end cap fell apart on Tuesday. The best managers walk the floor to see the why behind the numbers. Data plus eyes beats either one alone."
-  },
-  {
-   "type": "bridge",
-   "id": "b038",
-   "chapter": "rm",
-   "label": "Privacy and trust",
-   "voice": "anchor",
-   "text": "There's also a responsibility side to analytics. Customers give retailers their data because they trust them. That trust can be broken. There have been well-known cases where a retailer's analysis guessed something private about a customer, and people were upset when it showed up in the mail. In a drugstore, privacy is even more serious, because pharmacy records are protected health information under federal law. The rule for you is simple. Data about customers is used to serve them better, never to embarrass or exploit them, and pharmacy information is never discussed outside its proper use."
-  },
-  {
-   "type": "bridge",
    "id": "b039",
    "chapter": "rm",
-   "label": "Pulling it together",
+   "label": "Key terms recap",
    "voice": "anchor",
-   "text": "Let's put the whole lesson together. Retail is a giant part of the economy, so big that its monthly sales report moves markets. It's one of the largest employers and a first job for millions. It plays a social role in every town through access, local money, community and trust. And more and more, it runs on data, from loyalty cards to market baskets to the store reports you'll read every morning. Your store is one small piece of all of that, but for the people who live near it, it's the piece that matters."
+   "text": "Let's lock in today's words. Retailing: selling to the final consumer for personal use. Supply chain: the links from maker to consumer. Wholesaler: the middle link that buys in bulk and sells to retailers. The four value jobs: assortment, breaking bulk, holding inventory and services. Vertical integration: one company doing more than one link. Gross margin: sales minus the cost of the goods. Say each of those out loud once before the quiz."
   },
   {
    "type": "bridge",
    "id": "b040",
    "chapter": "rm",
-   "label": "Answer to the question",
+   "label": "Connect it to your plan",
    "voice": "anchor",
-   "text": "So, why should a town care when a drugstore closes? Because people lose access to medicine and essentials, especially those without cars. Because local jobs and taxes disappear. Because a piece of neighborhood life goes away. And because a business they trusted with their health is gone. That means the job you're aiming for isn't just running a profitable store. It's taking care of something a community depends on. That's worth taking seriously, and it's worth being proud of."
+   "text": "Tie this back to your own management approach. In the tweak zone, you're making the four jobs a little cheaper or a little better, one or two changes at a time, and measuring. In the focus zone, one job is clearly failing, maybe holding inventory with too many out-of-stocks, and it gets your full attention. On fire is when the store can't do one of the jobs at all, like a broken register on a Saturday, or no pharmacist. Every problem you'll ever face in a store is a problem with one of these four jobs."
   },
   {
    "type": "bridge",
    "id": "b041",
    "chapter": "rm",
-   "label": "Key terms",
+   "label": "Coming up",
    "voice": "anchor",
-   "text": "Here are today's key terms. Economies of scale, costs per unit go down as a company gets bigger. Social significance, the role retail plays in people's lives beyond the economy. Corporate social responsibility, acting in ways that benefit society, not just shareholders. Pharmacy desert, an area that has lost easy access to a pharmacy. Retail analytics, using data to make better retail decisions. Point of sale data, the record of each transaction at the register. Market basket analysis, studying which items are bought together."
+   "text": "Tomorrow we build on today. You'll learn the retail management decision process. It's a roadmap that starts with understanding the world of retailing, then developing a strategy, then putting that strategy to work in merchandise and in the store. Every chapter of this book fits somewhere on that roadmap, so once you have it, you'll always know where you are in the course and why the chapter matters."
   },
   {
    "type": "bridge",
    "id": "b042",
    "chapter": "rm",
-   "label": "Connect it to your plan",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Two quick connections. For your interviews, when you talk to a district manager, mention that you read reports with the four-step habit, number, compare, explain, act. That sounds like a manager, not a candidate. For trading, mark the next retail sales release on your calendar and watch what futures do in the first minute. You'll understand the report from the inside, which very few traders can say."
+   "text": "Here's the takeaway in one line. A retailer earns its markup by doing four jobs the customer doesn't want to do: putting many brands in one place, breaking bulk, keeping stock ready and providing service. Your store's profit depends on doing those jobs well and cheaply."
   },
   {
    "type": "bridge",
    "id": "b043",
    "chapter": "rm",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow we look at management and entrepreneurial opportunities in retail. Who runs these companies, how some of the biggest retailers started as one store, and what it takes to run a store like a business owner, even when you're an employee. It fits your long-term plans perfectly, so come ready."
-  },
-  {
-   "type": "bridge",
-   "id": "b044",
-   "chapter": "rm",
-   "label": "Takeaway",
-   "voice": "anchor",
-   "text": "Here's today's takeaway in one line. Retail is a giant economic engine and a local lifeline at the same time, and the people who run it well are the ones who can read the numbers and still walk the floor. Now head to the worked example. It shows you how one loyalty offer turns into real dollars, and how to read a store report the right way."
-  },
-  {
-   "type": "bridge",
-   "id": "b045",
-   "chapter": "rm",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The district call. On your first district call, the district manager says: \"Your store's front-end sales are down 9 percent vs last year. Everyone else is flat. What's going on?\" You've only been in the store two weeks. Using today's four-step habit, how do you answer honestly and like a manager, in about four sentences?"
+   "text": "Today's scenario: \"Walmart has it cheaper\". A customer at your register holds a $9.49 bottle of vitamins and says, a little annoyed, \"This is two dollars cheaper at Walmart.\" There's a line behind her. What do you say, in one or two sentences, that is honest, respectful and keeps her as a customer?"
   },
   {
    "type": "gap",
-   "id": "g046",
+   "id": "g044",
    "chapter": "rm",
    "sec": 45,
    "label": "scenario",
@@ -390,15 +370,15 @@
   },
   {
    "type": "bridge",
-   "id": "b047",
+   "id": "b045",
    "chapter": "rm",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Own it and use the habit: \"You're right, we're down 9 percent while the district is flat, so it's something in our building, not the market. Over the last week I've seen out-of-stocks on key items and gaps on two end caps. I've started a daily out-of-stock walk and set the end caps to the plan-o-gram. I'll report the numbers to you next Friday.\" Don't make excuses and don't guess. Number, compare, explain, act, and promise a follow-up."
+   "text": "Here's a strong answer. Agree honestly and point to the value or an option: \"You're right, they often are. You're paying for us being right here and open late. If you'd like to save, our store brand has the same active ingredients, it's $6.99, right below it.\" You don't argue the price. You name the value she's getting (location, hours, speed: the four jobs) and offer a cheaper choice. You keep her trust and, often, the sale."
   },
   {
    "type": "bridge",
-   "id": "b048",
+   "id": "b046",
    "chapter": "rm",
    "label": "Car quiz",
    "voice": "anchor",
@@ -406,197 +386,213 @@
   },
   {
    "type": "quiz",
-   "id": "q049",
+   "id": "q047",
    "chapter": "rm",
    "label": "Retailing Q1",
-   "q": "Why can a monthly retail sales report move stock futures?",
+   "q": "Retailing is best defined as:",
    "o": [
-    "Retailers are the biggest companies in the S&P",
-    "Consumer spending is the largest part of the economy, and retail sales are a fast reading of it",
-    "The report includes stock prices",
-    "It's released at the open"
+    "Selling products in a physical store",
+    "Business activities that add value to goods and services sold to consumers for personal or family use",
+    "Any sale between two companies",
+    "Manufacturing consumer goods"
    ],
    "a": 1,
-   "why": "Strong or weak consumer spending changes the outlook for growth and interest rates.",
+   "why": "Retail is about who buys and why, not the building.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Why can a monthly retail sales report move stock futures? A: Retailers are the biggest companies in the S&P. B: Consumer spending is the largest part of the economy, and retail sales are a fast reading of it. C: The report includes stock prices. D: It's released at the open.",
-    "audio_right": "That's right. Strong or weak consumer spending changes the outlook for growth and interest rates.",
-    "audio_wrong": "The answer is B, Consumer spending is the largest part of the economy, and retail sales are a fast reading of it. Strong or weak consumer spending changes the outlook for growth and interest rates."
+    "audio_q": "Question 1. Retailing is best defined as: A: Selling products in a physical store. B: Business activities that add value to goods and services sold to consumers for personal or family use. C: Any sale between two companies. D: Manufacturing consumer goods.",
+    "audio_right": "That's right. Retail is about who buys and why, not the building.",
+    "audio_wrong": "The answer is B, Business activities that add value to goods and services sold to consumers for personal or family use. Retail is about who buys and why, not the building."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q048",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A manufacturer sells a truckload of bandages to a drugstore chain. That sale is:",
+   "o": [
+    "Retailing",
+    "Business-to-business, not retailing",
+    "Breaking bulk",
+    "Vertical integration"
+   ],
+   "a": 1,
+   "why": "Retailing ends with the final consumer.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A manufacturer sells a truckload of bandages to a drugstore chain. That sale is: A: Retailing. B: Business-to-business, not retailing. C: Breaking bulk. D: Vertical integration.",
+    "audio_right": "That's right. Retailing ends with the final consumer.",
+    "audio_wrong": "The answer is B, Business-to-business, not retailing. Retailing ends with the final consumer."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q049",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Cutting open a case of 48 lip balms and putting 6 on each peg is which value job?",
+   "o": [
+    "Assortment",
+    "Breaking bulk",
+    "Holding inventory",
+    "Services"
+   ],
+   "a": 1,
+   "why": "Turning big shipping quantities into amounts one person buys.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Cutting open a case of 48 lip balms and putting 6 on each peg is which value job? A: Assortment. B: Breaking bulk. C: Holding inventory. D: Services.",
+    "audio_right": "That's right. Turning big shipping quantities into amounts one person buys.",
+    "audio_wrong": "The answer is B, Breaking bulk. Turning big shipping quantities into amounts one person buys."
    }
   },
   {
    "type": "quiz",
    "id": "q050",
    "chapter": "rm",
-   "label": "Retailing Q2",
-   "q": "Economies of scale in retail means:",
+   "label": "Retailing Q4",
+   "q": "Keeping cough medicine in stock at 11 PM in flu season is which value job?",
    "o": [
-    "Big stores have more aisles",
-    "Cost per unit falls as the company gets bigger",
-    "Prices rise with size",
-    "Small stores are more efficient"
+    "Holding inventory",
+    "Assortment",
+    "Breaking bulk",
+    "Services"
    ],
-   "a": 1,
-   "why": "Buying, distribution and data costs spread over more units.",
+   "a": 0,
+   "why": "Buying ahead and keeping it ready when the customer needs it.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. Economies of scale in retail means: A: Big stores have more aisles. B: Cost per unit falls as the company gets bigger. C: Prices rise with size. D: Small stores are more efficient.",
-    "audio_right": "That's right. Buying, distribution and data costs spread over more units.",
-    "audio_wrong": "The answer is B, Cost per unit falls as the company gets bigger. Buying, distribution and data costs spread over more units."
+    "audio_q": "Question 4. Keeping cough medicine in stock at 11 PM in flu season is which value job? A: Holding inventory. B: Assortment. C: Breaking bulk. D: Services.",
+    "audio_right": "That's right. Buying ahead and keeping it ready when the customer needs it.",
+    "audio_wrong": "The answer is A, Holding inventory. Buying ahead and keeping it ready when the customer needs it."
    }
   },
   {
    "type": "quiz",
    "id": "q051",
    "chapter": "rm",
-   "label": "Retailing Q3",
-   "q": "A real disadvantage of a giant chain compared to an independent is:",
-   "o": [
-    "Higher cost per unit",
-    "Slower change and weaker fit to one neighborhood",
-    "No loyalty program",
-    "Fewer employees"
-   ],
-   "a": 1,
-   "why": "Big decisions are made far away and take time to roll out.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 3. A real disadvantage of a giant chain compared to an independent is: A: Higher cost per unit. B: Slower change and weaker fit to one neighborhood. C: No loyalty program. D: Fewer employees.",
-    "audio_right": "That's right. Big decisions are made far away and take time to roll out.",
-    "audio_wrong": "The answer is B, Slower change and weaker fit to one neighborhood. Big decisions are made far away and take time to roll out."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q052",
-   "chapter": "rm",
-   "label": "Retailing Q4",
-   "q": "An area that has lost easy access to a pharmacy is called:",
-   "o": [
-    "A food desert",
-    "A pharmacy desert",
-    "A trade area",
-    "A dead zone"
-   ],
-   "a": 1,
-   "why": "Like a food desert, but for medicine.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. An area that has lost easy access to a pharmacy is called: A: A food desert. B: A pharmacy desert. C: A trade area. D: A dead zone.",
-    "audio_right": "That's right. Like a food desert, but for medicine.",
-    "audio_wrong": "The answer is B, A pharmacy desert. Like a food desert, but for medicine."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q053",
-   "chapter": "rm",
    "label": "Retailing Q5",
-   "q": "Which is NOT one of the four reasons from today's lesson that a town cares when a drugstore closes?",
+   "q": "A store sells a $6.00 item that cost $3.60. Its gross margin % is:",
    "o": [
-    "Access to medicine and essentials",
-    "Local jobs and taxes",
-    "Higher stock prices for the chain",
-    "A place neighbors see each other"
+    "60%",
+    "24%",
+    "40%",
+    "8%"
    ],
    "a": 2,
-   "why": "The four: access, jobs and taxes, the third place, and trust.",
+   "why": "$2.40 ÷ $6.00 = 40%.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Which is NOT one of the four reasons from today's lesson that a town cares when a drugstore closes? A: Access to medicine and essentials. B: Local jobs and taxes. C: Higher stock prices for the chain. D: A place neighbors see each other.",
-    "audio_right": "That's right. The four: access, jobs and taxes, the third place, and trust.",
-    "audio_wrong": "The answer is C, Higher stock prices for the chain. The four: access, jobs and taxes, the third place, and trust."
+    "audio_q": "Question 5. A store sells a $6.00 item that cost $3.60. Its gross margin percent is: A: 60 percent. B: 24 percent. C: 40 percent. D: 8 percent.",
+    "audio_right": "That's right. $2.40 divided by $6.00 = 40 percent.",
+    "audio_wrong": "The answer is C, 40 percent. $2.40 divided by $6.00 = 40 percent."
    }
   },
   {
    "type": "bridge",
-   "id": "b054",
+   "id": "b052",
    "chapter": "rm",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: name one number your future store will report, what you'd compare it to, and one action it could lead to.",
-   "done_id": "rm-d2"
+   "text": "Take it into today. One-line takeaway: which of the four jobs will matter most in your store, and why?",
+   "done_id": "rm-d1"
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 1: Everyone sells now."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: To Sell Is Human, Introduction, pages 1–8. Read it in your own book, before or after this lesson. Count, as you read, how many times today you tried to move someone: to do something, agree to something or give you their time."
   },
   {
    "type": "bridge",
    "id": "b055",
    "chapter": "sales",
-   "label": "Sales and Teaching Sales",
+   "label": "Sales + Teaching Sales · Day 1",
    "voice": "anchor",
-   "text": "Next, Sales and Teaching Sales, Day 2: How much of your day is selling."
+   "text": "Welcome to Sales and Teaching Sales, day one of three hundred sixty-five. This course has four parts that weave together all year: selling on the floor, teaching your team to sell, persuasion and influence, and selling yourself and your ideas. Your books are To Sell Is Human by Daniel Pink, The Psychology of Selling by Brian Tracy, Why We Buy by Paco Underhill, and the hospitality lessons in Setting the Table by Danny Meyer. Today's goal: understand why selling is a skill every leader uses all day, and set the foundation the whole year builds on."
   },
   {
    "type": "bridge",
    "id": "b056",
    "chapter": "sales",
-   "label": "Today's reading",
+   "label": "How each day works",
    "voice": "anchor",
-   "text": "Today's reading: To Sell Is Human, Ch 2 Entrepreneurship, Elasticity, and Ed-Med, pages 25–33. Read it in your own book, before or after this lesson. As you read, mark each of the three forces with a letter in the margin: E, E, or EM."
+   "text": "Every day runs the same way. A few minutes of spaced review first, where questions from earlier days come back on a schedule. Then a lesson like this one. Then a worked example, a real scenario from a store or a meeting, and a short quiz. And because this is a sales course, many days end with a short practice line you say out loud. Selling is a spoken skill. You learn it with your mouth, not just your eyes."
   },
   {
    "type": "bridge",
    "id": "b057",
    "chapter": "sales",
-   "label": "Sales + Teaching Sales · Day 2",
+   "label": "Why this course is daily",
    "voice": "anchor",
-   "text": "Welcome to day two of Sales and Teaching Sales. Yesterday you learned Daniel Pink's big idea, that we're all in sales now, and that most of our selling is non-sales selling: moving people to give their time, effort or agreement. Today we ask why that happened. Pink names three forces that pushed selling into almost every job. By the end of this lesson you'll know all three, you'll be able to spot them in a drugstore, and you'll have done an honest audit of how much of your own day is spent moving other people."
+   "text": "You might wonder why sales gets a full year, every day. It's because selling is like a free throw. You can read about it in an afternoon, but you only get good through reps, feedback and more reps. Each day here gives you a small idea, one practice line and a scenario. Over a year, that's hundreds of reps. By next winter, the things that feel awkward today will come out of your mouth without thinking, and you'll know how to put them into your team's mouths too."
   },
   {
    "type": "bridge",
    "id": "b058",
    "chapter": "sales",
-   "label": "Quick look back",
+   "label": "Question to hold",
    "voice": "anchor",
-   "text": "Ten second warm up. What did Pink call non-sales selling? Moving others. What changed from the old world to the new? Buyers now have as much information as sellers, so the rule moved from buyer beware to seller beware. And the new ABCs? Attunement, buoyancy and clarity. If those came back quickly, the spaced review is working. If not, don't worry. They'll come back again on schedule."
+   "text": "Hold one question through this lesson. When was the last time you sold something? Most people think of a car lot or a commission job. But think about the interviews you've been doing. You were selling yourself. Think about asking your son to do his homework, or convincing Steph about a weekend plan, or a manager getting a team to hustle on truck day. Every one of those is selling. You'll see why in a minute."
   },
   {
    "type": "bridge",
    "id": "b059",
    "chapter": "sales",
-   "label": "Question to hold",
+   "label": "Pink's big idea",
    "voice": "anchor",
-   "text": "Hold this question through the lesson. A pharmacist went to school for six years to learn chemistry and medicine. Nobody would call them a salesperson. And yet, a good pharmacist spends a big part of the day persuading. Persuading a patient to take the full course of antibiotics. Persuading someone to get a vaccine. Persuading a doctor's office to change a prescription. Why has a highly trained medical job turned into a job that also requires selling? Today's three forces answer that."
+   "text": "Daniel Pink's main idea is that we're all in sales now. He separates two kinds of selling. Traditional sales is persuading someone to buy something for money. Non-sales selling is persuading someone to give up something else: their time, their attention, their effort, their agreement. He calls all of it moving others. His surveys found that people in ordinary jobs spend a large part of their workday, around forty percent, trying to move other people. A store manager probably spends more than that."
   },
   {
    "type": "bridge",
    "id": "b060",
    "chapter": "sales",
-   "label": "The survey",
+   "label": "Your day as moving others",
    "voice": "anchor",
-   "text": "Pink ran a survey asking thousands of working people how they spend their time. The finding we touched on yesterday is that people spend roughly forty percent of their work time moving others, about twenty-four minutes out of every hour, even when their job has nothing to do with sales. And people reported that this part of the job was one of the most important to their success. So the question isn't whether you sell. It's whether you do it well or badly."
+   "text": "Picture your day as a manager. You move your district manager to approve an extra truck-day shift. You move a cashier to offer an add-on to every customer. You move a frustrated customer from angry to satisfied. You move a pharmacist to try a new pickup flow. You move a new hire to stay past their first month. None of those involve a price tag, and all of them are selling. That's why this course is a leadership course just as much as a sales course."
   },
   {
    "type": "bridge",
    "id": "b061",
    "chapter": "sales",
-   "label": "Force one",
+   "label": "The old world of selling",
    "voice": "anchor",
-   "text": "The first force is entrepreneurship. More people than ever work for themselves or in very small businesses. Technology made it cheap to start something. You can open an online store in an afternoon, sell through Amazon or Etsy, run ads on your phone, and get paid with a card reader the size of a coin. When you work for yourself, nobody sells for you. The founder is also the salesperson, the recruiter and the person who convinces the bank. In a one-person business, every job includes selling."
+   "text": "Pink explains why sales got such a bad reputation. For most of history, the seller knew far more than the buyer. The car salesman knew what the car was really worth, and the buyer didn't. When one side has much more information, that's called information asymmetry. And when the seller has the information, the rule was buyer beware, because the seller could take advantage. That's where the image of the slick, pushy salesman comes from."
   },
   {
    "type": "bridge",
    "id": "b062",
    "chapter": "sales",
-   "label": "Entrepreneurship and you",
+   "label": "The new world",
    "voice": "anchor",
-   "text": "This force applies directly to you. You've talked about building businesses and an empire over time. Every one of those businesses will need someone to sell: to customers, to investors, to partners, to the first employees who take a chance on you. The founder who is comfortable selling grows. The founder who hates selling stalls, even with a great product. So the selling skills you build managing a store are practice for the businesses you'll own later. Nothing you learn here is wasted."
+   "text": "Then the internet changed everything. Today a customer can check reviews, compare prices and read ingredients standing in your aisle. The information gap has closed, and in many cases flipped. Pink says the rule has moved from buyer beware toward seller beware. A seller who tricks people gets found out fast, and the reviews spread. What wins now is honesty, real help and service. That's very good news for someone who wants to lead with integrity."
   },
   {
    "type": "bridge",
    "id": "b063",
    "chapter": "sales",
-   "label": "Force two",
+   "label": "What that means in a drugstore",
    "voice": "anchor",
-   "text": "The second force Pink calls elasticity. In small and modern companies, jobs have stretched. People are no longer just one thing. An engineer helps close deals. A designer meets with clients. A software company might have no traditional sales team at all, because everyone in the company is expected to help sell. When jobs stretch like a rubber band, selling gets pulled into roles that used to be purely technical. Pink's point is that the walls between departments have come down, and selling leaked into every room."
+   "text": "In your store, this means a team member who pushes an item gets an eye-roll, but a team member who helps gets trust. If a customer is holding two cold medicines, the winning move is not to push the expensive one. It's to ask a question, point them to the pharmacist for anything medical, and mention the tissues and cough drops they might need tonight. Help first, and the sale follows. Underhill's research, which we'll study later, found the same thing: shoppers who get approached by a helpful employee tend to buy more."
   },
   {
    "type": "bridge",
    "id": "b064",
    "chapter": "sales",
-   "label": "Elasticity in a drugstore",
+   "label": "The phone in their hand",
    "voice": "anchor",
-   "text": "Look at a drugstore through the elasticity lens. A cashier also stocks shelves, answers the phone, handles photo orders and helps in the pharmacy pickup line. A shift lead counts the safe, opens the store, coaches a new hire and resolves a customer complaint all in one hour. The pharmacy technician is processing insurance and also explaining to a frustrated customer why their prescription isn't ready. Each of those people is persuading or reassuring someone several times an hour. Elasticity is the drugstore's normal state."
+   "text": "Here's the new world in one picture. A customer stands in your aisle with a phone, checking whether the same vitamin is cheaper online. The old-school seller panics or argues. The modern seller helps: 'That one's a great choice. If you need it today it's right here, and if you want to save, our store brand has the same active ingredients, it's on the shelf just below.' You just gave up a little margin on that item and won a customer who'll trust what your team says next time. Trust is the real product in a world where everyone can look things up."
   },
   {
    "type": "bridge",
@@ -604,7 +600,7 @@
    "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Say the first two forces out loud, with one example each. Entrepreneurship: more people run their own businesses, so they have to sell. Example, a barber who books clients on Instagram. Elasticity: jobs have stretched so everyone does a bit of everything, including persuading. Example, a cashier who also helps resolve a complaint. If your examples came from your own life, even better. That's how this sticks."
+   "text": "Quick pause. Say out loud the difference between buyer beware and seller beware. The old rule: the seller knew more, so the buyer had to protect themselves. The new rule: the buyer can know as much, so the seller who isn't honest pays the price. If you can say that in your own words, you've got the foundation of modern selling."
   },
   {
    "type": "gap",
@@ -618,85 +614,133 @@
    "type": "bridge",
    "id": "b067",
    "chapter": "sales",
-   "label": "Force three",
+   "label": "Pink's new ABCs",
    "voice": "anchor",
-   "text": "The third force is what Pink calls Ed-Med, short for education and medicine. These are two of the fastest-growing areas of employment, and both are, at their core, about moving people. A teacher's job is to persuade students to give their attention and effort to learning. A nurse, doctor or pharmacist spends much of the day persuading patients to change behavior: take the medicine, change the diet, come back for the follow-up. These are not sales jobs on paper, but they are full of selling."
+   "text": "Old-school sales training taught A B C: always be closing. Pink replaces it with three new qualities. Attunement: getting in tune with the other person, seeing the situation from their side. Buoyancy: staying afloat through all the no's, keeping your energy and optimism. Clarity: helping people see their situation in a new way and finding the real problem they didn't know they had. Each of those gets its own week later in the course, with practice. For now, just notice that none of them are about pushing. They're about understanding, resilience and insight."
   },
   {
    "type": "bridge",
    "id": "b068",
    "chapter": "sales",
-   "label": "Ed-Med in your store",
+   "label": "Attunement at the register",
    "voice": "anchor",
-   "text": "Here's why that matters to you. A drugstore is part retail store and part health care business. The pharmacy counter is pure Ed-Med. Pharmacists counsel patients, techs explain insurance, and the whole team is part of getting people to stay on their medications and get their vaccines. Those are some of the most important sales the store makes, and they're also good for people's health. As a store manager, you'll support the pharmacy team, so understanding that their job includes persuasion helps you back them up."
+   "text": "Here's attunement in a store. A man walks in at eleven p m in work clothes, looking tired, holding a thermometer. A cashier who's attuned doesn't run a script. They notice: late, tired, worried, probably a sick kid at home. So they say something like, 'Hope everybody's okay. Pharmacy's open till midnight if you need to ask about anything.' That one sentence is service, hospitality and selling all at once. Attunement means reading the person before you speak."
   },
   {
    "type": "bridge",
    "id": "b069",
    "chapter": "sales",
-   "label": "Answer to the question",
+   "label": "Tracy's big idea",
    "voice": "anchor",
-   "text": "So, back to our question. Why does a pharmacist need to sell? Because their real goal is a patient's health, and health depends on behavior. Knowledge isn't enough. A pharmacist can know exactly what a patient should do, but if they can't persuade the patient to do it, the knowledge doesn't help. That's Ed-Med. The more a job is about helping people change, the more selling is built into it."
+   "text": "Now Brian Tracy. His central point is that top salespeople aren't born, they're made. Selling is a set of skills, and skills can be learned like typing or driving. He points out that, in most sales forces, a small group at the top produces a large share of the sales, the old eighty-twenty pattern. The difference between the top group and everyone else usually isn't talent. It's a handful of skills done slightly better, practiced over and over."
   },
   {
    "type": "bridge",
    "id": "b070",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Self-concept",
    "voice": "anchor",
-   "text": "Pause. Name all three forces without looking. Entrepreneurship, elasticity, Ed-Med. Now one sentence each. More people work for themselves and have to sell. Jobs have stretched so everyone does some persuading. And the fastest-growing fields, education and health, are built on moving people to change. Good. These three explain why selling isn't a department anymore. It's a skill everyone needs."
+   "text": "Tracy puts a lot of weight on what he calls self-concept: what you believe about yourself as a seller. If someone believes they're bad at selling, they avoid it, they don't practice, and they stay bad. If they believe it's a skill they're building, they practice and improve. This is one reason this course builds in small wins and daily reps. Every rep is evidence that you can do it, and that evidence changes how you see yourself."
   },
   {
-   "type": "gap",
-   "id": "g071",
+   "type": "bridge",
+   "id": "b071",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Fear of rejection",
+   "voice": "anchor",
+   "text": "Tracy says the biggest thing holding most people back is fear of rejection, the fear of hearing no. In a store that looks like a cashier who skips the add-on offer because they don't want a customer to say no. The cure is to see a no for what it is: the customer saying no to an offer, not to you. If one out of four customers says yes to a pack of batteries, then three no's are just part of getting one yes. When you coach this to a team, the add-on rate goes up because the fear goes down."
   },
   {
    "type": "bridge",
    "id": "b072",
    "chapter": "sales",
-   "label": "Your selling audit",
+   "label": "Buoyancy",
    "voice": "anchor",
-   "text": "Now let's make this personal. Pink invites readers to look honestly at their own day. So here's your audit. Think about yesterday from wake-up to bedtime. Count every time you tried to get someone to do something, agree to something, or see something your way. Your son and homework. A conversation with Steph. A message to a recruiter. Your own self-talk getting you to work out. Most people who honestly do this count more than twenty moments a day."
+   "text": "Buoyancy is how you stay afloat. Pink describes three moments: before, during and after a pitch. Before: instead of hyping yourself up with 'I'm the best,' ask yourself a question, 'Can I do this? What would I say?' Asking yourself a question actually prepares you better than a pep talk, because your brain starts answering it. During: keep a healthy ratio of positive to negative. After: explain a no as temporary, specific and outside you. 'He didn't buy because he'd just bought batteries yesterday,' not 'I'm bad at this.' You'll train each of these."
   },
   {
    "type": "bridge",
    "id": "b073",
    "chapter": "sales",
-   "label": "Three kinds of moves",
+   "label": "The customer's side",
    "voice": "anchor",
-   "text": "It helps to sort those moments into three directions. Selling up: persuading someone with more authority than you, like a district manager or an interviewer. Selling across: persuading a peer, like another department head or a partner at home. Selling down: persuading someone who reports to you, like a cashier or your son. Each direction needs a slightly different approach. Up needs data and respect for their time. Across needs trade and fairness. Down needs clarity and encouragement. We'll build each one this year."
+   "text": "Every sale has two people in it, and the customer is thinking about three things you can't see. Their goal: why they came in. Their worry: price, time, whether this is the right product, whether they look foolish asking. And their energy: rushed, relaxed, sick, stressed. A good seller listens for all three before saying much. Most selling mistakes come from talking to the product instead of to the person."
   },
   {
    "type": "bridge",
    "id": "b074",
    "chapter": "sales",
-   "label": "Selling to yourself",
+   "label": "The four parts of this course",
    "voice": "anchor",
-   "text": "There's a fourth direction people forget: selling to yourself. Every morning you have to persuade yourself to study, to stick to your trading rules, to work out, to stay patient while employers decide. Brian Tracy would say that how you talk to yourself shapes how you sell to others. If the voice in your head says you're not a salesperson, you won't practice. If it says this is a skill I'm building, you will. Notice the inner sales pitch. It's the most important one you make."
+   "text": "Let's map the year. Part one, selling on the floor: customer psychology, how stores are laid out to sell, add-ons, service recovery, and why people buy. Part two, teaching your team to sell: one-line offers, role plays, coaching in the moment, sales huddles and measuring attach rate. Part three, persuasion and influence: how people really decide, handling objections, closing, and negotiating with vendors and bosses. Part four, selling yourself and your ideas: pitching a plan to your district manager, getting promoted, and selling for your future businesses."
   },
   {
    "type": "bridge",
    "id": "b075",
    "chapter": "sales",
-   "label": "What a store manager sells",
+   "label": "Part 2 matters most for you",
    "voice": "anchor",
-   "text": "Let's walk through a store manager's day as a series of sells. Seven AM, you sell the opening crew on getting the truck worked by ten. Nine AM, you sell a vendor on fixing a broken display. Eleven, you sell a customer on staying after a pharmacy delay. One PM, you sell the district manager on extra hours for a holiday weekend. Three PM, you sell a struggling team member on a new way of greeting customers. Five PM, you sell yourself on finishing the paperwork before you leave. That's six sells, and none of them is at a register."
+   "text": "Here's something important. As a store manager, most of your sales won't come from your own register. They'll come from twenty-five people you coach. If you can raise everyone's add-on rate a little, that adds up to far more than you could sell yourself. So in this course, every selling skill you learn, you'll also learn how to teach. The test of whether you understand a skill is whether you can get a nineteen-year-old cashier to do it on a busy Saturday."
   },
   {
    "type": "bridge",
    "id": "b076",
    "chapter": "sales",
+   "label": "The sales huddle",
+   "voice": "anchor",
+   "text": "A preview of a tool you'll use as a manager: the sales huddle. Five minutes at the start of a shift. One number from yesterday, like the add-on rate. One focus for today, like water and snacks with every gas-card sale. One quick role play, two people, ten seconds each. And one shout-out for someone who made a great offer yesterday. Huddles keep selling top of mind, and they make the team feel like a team. You'll learn to run them well, keep them short and keep them fun."
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "sales",
+   "label": "A floor conversation",
+   "voice": "anchor",
+   "text": "Let's sketch the basic floor conversation we'll refine all year. Greet: make the person feel seen in the first few seconds. Discover: ask one question about what they need or what it's for. Suggest: offer the one thing that helps, maybe one add-on that fits. Thank: close warmly, whether or not they bought. Four steps, often under thirty seconds. It's simple to say and hard to do consistently. Consistency is what teaching is for."
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "sales",
+   "label": "Teaching preview",
+   "voice": "anchor",
+   "text": "A quick preview of how you'll teach this. If you only praise cashiers when a customer says yes, most of the time there's nothing to praise, and the behavior dies. Praise the attempt instead. Every time someone offers the add-on, catch it: 'Nice offer on the batteries.' That builds the habit, and the sales follow the habit. That's the One Minute Manager idea you're learning right now in Manager Academy, applied to sales. The two courses fit together on purpose."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "sales",
+   "label": "Worked example",
+   "voice": "anchor",
+   "text": "Let's put numbers on it. Say your store does twenty-two hundred transactions a week. If cashiers offer one simple add-on, like batteries, gum or a bottle of water, and one in ten customers says yes, that's two hundred twenty extra items a week. At an average of three dollars each, that's six hundred sixty dollars a week. Over a year, that's about thirty-four thousand dollars in extra sales. The only cost is one sentence. That's what a sales culture is worth."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sales",
+   "label": "Step 2",
+   "voice": "anchor",
+   "text": "Now the deeper point. Add-on items like candy, water and batteries often carry good margins. If those items average a fifty percent margin, the thirty-four thousand in sales brings in about seventeen thousand dollars of gross margin, with almost no extra labor. In your Retailing course you'll learn why that matters so much: a dollar of extra gross margin from the same staff drops almost straight to profit. That's the kind of number district managers notice."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "sales",
+   "label": "Step 3",
+   "voice": "anchor",
+   "text": "And here's how you'd run it as a tweak. Baseline: last two weeks' attach rate on the chosen item. Change: one-line offer at every register, with a praise for every attempt. Measure: attach rate and average ticket for two weeks. Keep it if both rise and line length doesn't. This is the same tweak, measure, adjust loop you already use. Selling just gives you new tweaks to try."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Give one example of each direction from your real life. Up, persuading an interviewer that you're ready to run a store. Across, agreeing on weekend plans with Steph. Down, getting your son to finish homework before games. Inside, talking yourself into the workout when you're tired. Now ask which of the four you're best at and which you're weakest at. Write that down in your journal at the end."
+   "text": "Pause and work this in your head. If the attach rate goes from one in ten to one in eight on twenty-two hundred transactions a week, how many more items is that? One in ten is two-twenty. One in eight is two-seventy-five. That's fifty-five more items a week from one small habit, about twenty-eight hundred a year. Small percentage moves on big transaction counts make big numbers. That's the math of a store."
   },
   {
    "type": "gap",
-   "id": "g077",
+   "id": "g083",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
@@ -704,135 +748,103 @@
   },
   {
    "type": "bridge",
-   "id": "b078",
-   "chapter": "sales",
-   "label": "Why this changes how you lead",
-   "voice": "anchor",
-   "text": "Here's the teaching side, which is half of this course. If you tell a new cashier they're in sales, many will tense up. They picture a pushy car salesman. But if you show them that they already sell all day, getting their friends to pick a restaurant, talking their parents into something, getting a teacher to give them an extension, they relax. They realize they already have the skill. Your job is just to point it at the customer. That reframe takes the fear out of selling."
-  },
-  {
-   "type": "bridge",
-   "id": "b079",
-   "chapter": "sales",
-   "label": "A coaching line",
-   "voice": "anchor",
-   "text": "Here's a coaching line you can use with a new team member. Say it out loud with me. You already sell every day, when you convince your friends where to eat or talk your way into a later curfew. Here, it's the same skill. You notice what the customer needs and you help them get it. That's all selling is in this store. Short, calm and true. Use it on the first day of training and you'll get far less resistance later."
-  },
-  {
-   "type": "bridge",
-   "id": "b080",
-   "chapter": "sales",
-   "label": "The other side",
-   "voice": "anchor",
-   "text": "Pink also points out the flip side. If everyone is selling, everyone is also being sold to all day. You're bombarded by ads, influencers, trading course pitches and people who want your time. Understanding selling makes you harder to manipulate. When you see the move, the scarcity, the social proof, the urgency, you can decide calmly instead of reacting. That's a direct connection to your Aronson course. Both teach you to see the claim behind the pitch."
-  },
-  {
-   "type": "bridge",
-   "id": "b081",
-   "chapter": "sales",
-   "label": "Sales and integrity",
-   "voice": "anchor",
-   "text": "Since everyone sells, the question becomes how. Pink's view, and the view of this course, is that the best selling moves people toward something that's good for them. A cashier who suggests batteries for the toy a parent is buying is helping. A cashier who pushes a warranty that doesn't make sense is not. As a man of faith, you already have a framework for this. Treat customers the way you'd want to be treated. Honest selling isn't just right. Over time, it's what builds a store's regulars."
-  },
-  {
-   "type": "bridge",
-   "id": "b082",
-   "chapter": "sales",
-   "label": "Worked example",
-   "voice": "anchor",
-   "text": "Let's put numbers on one of these forces in the store. Say each of your twenty-five team members has about twelve customer conversations an hour on the floor or at the register. That's elasticity at work. Every one of those conversations is a small chance to move someone, to suggest, reassure or solve. Over a forty hour store week with average staffing, that adds up to thousands of chances. Even a tiny improvement in how each conversation goes adds up fast. The example after this lesson does the math."
-  },
-  {
-   "type": "bridge",
-   "id": "b083",
-   "chapter": "sales",
-   "label": "Selling up in detail",
-   "voice": "anchor",
-   "text": "Let's go a little deeper on each direction, starting with up. When you sell up, the other person is busy and has to answer to someone too. A district manager has ten or more stores asking for things. So the winning pitch is short, starts with the problem in numbers, shows what it costs, and makes it easy to say yes. Bring one page, not ten. And always offer a way to measure the result, so your boss can defend the decision to their own boss. You're not just asking. You're giving them a safe yes."
-  },
-  {
-   "type": "bridge",
    "id": "b084",
    "chapter": "sales",
-   "label": "Selling across in detail",
+   "label": "Hospitality",
    "voice": "anchor",
-   "text": "Selling across is different, because the other person doesn't have to do anything you say. Think of the pharmacy manager, who doesn't report to you, but whose cooperation you need every day. Selling across works on fairness and trade. You help them on a busy flu-shot Saturday by lending a cashier, and they help you when you need a tech to cover the drive-thru line. People remember who helped them. Over months, the manager who gives first gets the most cooperation back."
+   "text": "Danny Meyer, a famous restaurant owner, draws a line between service and hospitality. Service is the technical delivery of the product: the right item, the right price, the correct change. Hospitality is how that delivery makes the person feel. Was the cashier glad to see them? Did they feel helped or processed? Meyer believes hospitality is the real competitive advantage, because anyone can copy your products and prices, but very few copy how your people make customers feel. We'll come back to this all year."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sales",
-   "label": "Selling down in detail",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Selling down seems easiest, because you have authority. But authority alone gets the minimum. People do what they're told while you're watching. To get real effort, you still have to sell. That means being clear about exactly what you need, by when, and why it matters. It means noticing and praising the effort. And it means listening when someone tells you the plan won't work. The best managers get people to want to do the work, not just agree to it."
+   "text": "Quick check. A customer gets the right prescription, on time, correctly billed. Service or hospitality? Service. Now the tech says, 'I saw your little girl's name on this, I hope she feels better soon.' Service or hospitality? Hospitality. Both matter. Only one gets talked about at the dinner table that night."
   },
   {
-   "type": "bridge",
-   "id": "b086",
+   "type": "gap",
+   "id": "g086",
    "chapter": "sales",
-   "label": "Selling inside in detail",
-   "voice": "anchor",
-   "text": "And selling inside. Notice the exact words you use with yourself when something is hard. If the words are, I always mess this up, your behavior follows. If they're, I'm learning this and I'm getting better, behavior follows that too. Elite athletes and top salespeople both talk to themselves on purpose. Pick one inner line for this season of waiting to hear back from employers and studying. Something like, I'm preparing to be ready on day one. Say it in the morning. It's a sale you make to the most important customer you'll ever have."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sales",
-   "label": "The ratio",
+   "label": "Why people buy",
    "voice": "anchor",
-   "text": "One more idea before we finish. If most of your day is moving people, how much of that should be talking? Less than you think. Good sellers ask questions and listen far more than they pitch. A rough guide used by many sales trainers is that the customer should be talking more than the seller. In a store, that means a team member asks, what are you looking for today, or, is this for you or someone else, before suggesting anything. Questions are how you find out what someone actually needs."
+   "text": "Paco Underhill studies shoppers with cameras and clipboards. His work shows that small physical details change sales: whether a shopper has a free hand, whether an aisle is too narrow so people get bumped from behind, how far into a store people walk before they slow down. We'll spend real time on his findings, because each one is a tweak you can test in your own store."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sales",
-   "label": "Common mistakes",
+   "label": "Selling with integrity",
    "voice": "anchor",
-   "text": "Three common mistakes. First, thinking selling only happens at the register, so team members ignore the other ninety percent of their conversations. Second, thinking selling means talking a lot, when most good selling is asking and listening. Third, treating selling up as begging, when it's really presenting a clear case with data. You'll see all three in the scenario and the quiz, so keep them in mind."
+   "text": "One rule for this whole course, and it matters in a pharmacy more than almost anywhere. Never sell something that doesn't help the person. Never give medical advice from the front end; that belongs to the pharmacist. Never pressure someone who's sick, grieving or broke. Good selling is helping people get what actually serves them. That's the only kind that builds a store that people trust for years."
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sales",
-   "label": "Key terms",
+   "label": "Selling yourself",
    "voice": "anchor",
-   "text": "Today's key terms. Entrepreneurship, more people own their own work and must sell it. Elasticity, jobs stretch across tasks, pulling selling into technical roles. Ed-Med, education and health care, fast-growing fields built on moving people. Selling up, across and down, the three directions of persuasion at work. Selling to yourself, the inner pitch that shapes all the others. Non-sales selling, moving people with no price tag involved."
+   "text": "Part four, selling yourself, isn't vanity. It's how good ideas get approved and good people get promoted. In your interviews you sold your story with endings and proof. That's the same structure we'll use when you pitch a plan to your district manager: lead with the result, show the numbers, handle the doubt, ask for the decision. You've already practiced it. Now you'll make it a skill you can teach."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sales",
-   "label": "Your practice line",
+   "label": "Selling up",
    "voice": "anchor",
-   "text": "Your practice line for today. Imagine a new cashier who says, I'm not a salesperson. Your answer: You already are. You sell your friends on where to eat. Here, you just notice what the customer needs and help them get it. Say it three times out loud. Change the words so they sound like you. The goal is that by next week it comes out naturally."
+   "text": "Let's try non-sales selling upward. Say you want one extra labor hour on Saturday afternoons. The weak pitch is, 'We're really busy on Saturdays, can I get another hour?' The strong pitch sounds like this: 'Saturday from two to five, our line averages six people and our customer score drops four points. If I move one hour from Tuesday morning, where we average one customer every four minutes, to Saturday afternoon, total hours stay flat. I'll measure line length and customer score for two weeks and report back.' That pitch leads with the problem in numbers, costs nothing, and offers to prove it. That's selling an idea, and it's a skill you'll build all year."
   },
   {
    "type": "bridge",
    "id": "b091",
    "chapter": "sales",
-   "label": "Takeaway",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Here's today's takeaway. Entrepreneurship, elasticity and Ed-Med pushed selling into nearly every job, including the pharmacy. Your day is full of moves, up, across, down and inside. The leaders who win are the ones who see those moves clearly and do them honestly and well. And the managers who win teach their team that they already sell, and help them do it better."
+   "text": "Three mistakes to avoid from today on. One: the script that sounds like a script. Customers can hear a memorized line a mile away; we'll make every offer sound natural. Two: selling to everyone the same way. A rushed nurse on lunch and a retired couple browsing need different approaches. Three: treating a no as failure. A no is information. It tells you about the customer, the offer or the timing, and every one makes the next offer better."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sales",
-   "label": "Coming up",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Tomorrow, we go deeper into chapter three, the shift from buyer beware to seller beware, and what it means when the customer in your aisle knows as much as your staff. It's one of the most important ideas in modern retail selling."
+   "text": "Today's key words. Moving others: persuading someone to give time, effort or agreement, not just money. Non-sales selling: selling that has no price tag. Information asymmetry: when one side knows more than the other. Seller beware: the modern reality that dishonest sellers get exposed. Self-concept: how you see yourself as a seller. Hospitality: how the service makes the person feel. Say each one out loud."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Your practice line for today. Say this out loud three times as if you were at a register: 'Do you need batteries for that?' Now say it while holding a toy or a remote. Now say: 'We've got water and snacks right here if you need anything for the road.' Notice how natural it gets by the third time. That's how the fear of rejection shrinks: reps."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Here's the takeaway in one line. Selling is moving people, with or without a price tag, and in a world where buyers know as much as sellers, the people who win are honest, helpful and practiced. As a manager, you'll sell mostly through the team you teach."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "sales",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: \"I'm just not a salesperson\". On day two of training, a new hire, CSR4, tells you, \"I took this job because I'm not a sales person. I just want to ring people up.\" Using today's lesson, what do you say to CSR4 to reframe selling without pressuring them?"
+   "text": "Today's scenario: The cashier who won't offer. One of your cashiers, CSR2, never offers add-ons. When you ask why, CSR2 says, \"I hate bugging people. They just say no anyway.\" Using today's ideas, how would you coach CSR2? What would you say and what would you praise?"
   },
   {
    "type": "gap",
-   "id": "g094",
+   "id": "g096",
    "chapter": "sales",
    "sec": 45,
    "label": "scenario",
@@ -840,15 +852,15 @@
   },
   {
    "type": "bridge",
-   "id": "b095",
+   "id": "b097",
    "chapter": "sales",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Agree with the feeling, then reframe: \"Totally fair. Nobody here wants you to be pushy. But you already sell. You get your friends to pick a place to eat, right? Here it's the same thing: you notice what someone needs and help them get it. If someone buys a toy, asking 'Need batteries for that?' is just helping.\" Give one easy line, practice it together once, and praise the first time they try it. You remove the fear by showing them a skill they already have."
+   "text": "Here's a strong answer. Name the fear without judging it, then reframe the no: \"A no isn't about you. It just means they don't need it today. One in ten says yes, so nine no's are just the cost of one yes.\" Give one natural line that fits what they're ringing (\"Need batteries for that?\"), role-play it twice, then praise every attempt this week, not just the sales. The habit comes first, and the sales follow the habit."
   },
   {
    "type": "bridge",
-   "id": "b096",
+   "id": "b098",
    "chapter": "sales",
    "label": "Car quiz",
    "voice": "anchor",
@@ -856,297 +868,289 @@
   },
   {
    "type": "quiz",
-   "id": "q097",
-   "chapter": "sales",
-   "label": "Sales Q1",
-   "q": "In Pink's survey, roughly how much of the workday do people spend on non-sales selling?",
-   "o": [
-    "About 5%",
-    "About 40%, roughly 24 minutes an hour",
-    "About 90%",
-    "None"
-   ],
-   "a": 1,
-   "why": "Moving others is a large part of nearly every job.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 1. In Pink's survey, roughly how much of the workday do people spend on non-sales selling? A: About 5 percent. B: About 40 percent, roughly 24 minutes an hour. C: About 90 percent. D: None.",
-    "audio_right": "That's right. Moving others is a large part of nearly every job.",
-    "audio_wrong": "The answer is B, About 40 percent, roughly 24 minutes an hour. Moving others is a large part of nearly every job."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q098",
-   "chapter": "sales",
-   "label": "Sales Q2",
-   "q": "Which force describes more people running their own small businesses?",
-   "o": [
-    "Elasticity",
-    "Entrepreneurship",
-    "Ed-Med",
-    "Attunement"
-   ],
-   "a": 1,
-   "why": "Founders have to sell everything themselves.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 2. Which force describes more people running their own small businesses? A: Elasticity. B: Entrepreneurship. C: Ed-Med. D: Attunement.",
-    "audio_right": "That's right. Founders have to sell everything themselves.",
-    "audio_wrong": "The answer is B, Entrepreneurship. Founders have to sell everything themselves."
-   }
-  },
-  {
-   "type": "quiz",
    "id": "q099",
    "chapter": "sales",
-   "label": "Sales Q3",
-   "q": "A software company with no sales team, where engineers help close deals, is an example of:",
+   "label": "Sales Q1",
+   "q": "Daniel Pink's idea of \"moving others\" includes:",
    "o": [
-    "Ed-Med",
-    "Elasticity",
-    "Buyer beware",
-    "Self-concept"
+    "Only sales for money",
+    "Persuading people to give time, effort or agreement, as well as money",
+    "Only manipulation",
+    "Only advertising"
    ],
    "a": 1,
-   "why": "Jobs stretch so selling leaks into technical roles.",
+   "why": "Non-sales selling has no price tag but is still selling.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. A software company with no sales team, where engineers help close deals, is an example of: A: Ed-Med. B: Elasticity. C: Buyer beware. D: Self-concept.",
-    "audio_right": "That's right. Jobs stretch so selling leaks into technical roles.",
-    "audio_wrong": "The answer is B, Elasticity. Jobs stretch so selling leaks into technical roles."
+    "audio_q": "Question 1. Daniel Pink's idea of \"moving others\" includes: A: Only sales for money. B: Persuading people to give time, effort or agreement, as well as money. C: Only manipulation. D: Only advertising.",
+    "audio_right": "That's right. Non-sales selling has no price tag but is still selling.",
+    "audio_wrong": "The answer is B, Persuading people to give time, effort or agreement, as well as money. Non-sales selling has no price tag but is still selling."
    }
   },
   {
    "type": "quiz",
    "id": "q100",
    "chapter": "sales",
-   "label": "Sales Q4",
-   "q": "Ed-Med refers to:",
+   "label": "Sales Q2",
+   "q": "Information asymmetry means:",
    "o": [
-    "Editing and media",
-    "Education and medicine, fast-growing fields built on moving people",
-    "Educational marketing",
-    "Emergency medicine"
+    "Both sides know the same",
+    "One side knows much more than the other",
+    "Prices are hidden",
+    "Customers lie"
    ],
    "a": 1,
-   "why": "Teachers and health workers persuade people to change behavior.",
+   "why": "Historically the seller knew more, which bred \"buyer beware.\"",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Ed-Med refers to: A: Editing and media. B: Education and medicine, fast-growing fields built on moving people. C: Educational marketing. D: Emergency medicine.",
-    "audio_right": "That's right. Teachers and health workers persuade people to change behavior.",
-    "audio_wrong": "The answer is B, Education and medicine, fast-growing fields built on moving people. Teachers and health workers persuade people to change behavior."
+    "audio_q": "Question 2. Information asymmetry means: A: Both sides know the same. B: One side knows much more than the other. C: Prices are hidden. D: Customers lie.",
+    "audio_right": "That's right. Historically the seller knew more, which bred \"buyer beware.\"",
+    "audio_wrong": "The answer is B, One side knows much more than the other. Historically the seller knew more, which bred \"buyer beware.\""
    }
   },
   {
    "type": "quiz",
    "id": "q101",
    "chapter": "sales",
-   "label": "Sales Q5",
-   "q": "Why does a pharmacist need selling skills?",
+   "label": "Sales Q3",
+   "q": "Why has selling moved toward \"seller beware\"?",
    "o": [
-    "To earn commission",
-    "Because patients' health depends on behavior, and knowledge alone doesn't change behavior",
-    "They don't",
-    "To sell front-store items"
+    "Laws changed",
+    "Buyers can now look up prices, reviews and facts, so dishonest sellers get exposed",
+    "Stores pay more commission",
+    "Customers buy less"
    ],
    "a": 1,
-   "why": "Persuading patients to stay on medication is Ed-Med.",
+   "why": "The information gap has closed or flipped.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Why does a pharmacist need selling skills? A: To earn commission. B: Because patients' health depends on behavior, and knowledge alone doesn't change behavior. C: They don't. D: To sell front-store items.",
-    "audio_right": "That's right. Persuading patients to stay on medication is Ed-Med.",
-    "audio_wrong": "The answer is B, Because patients' health depends on behavior, and knowledge alone doesn't change behavior. Persuading patients to stay on medication is Ed-Med."
+    "audio_q": "Question 3. Why has selling moved toward \"seller beware\"? A: Laws changed. B: Buyers can now look up prices, reviews and facts, so dishonest sellers get exposed. C: Stores pay more commission. D: Customers buy less.",
+    "audio_right": "That's right. The information gap has closed or flipped.",
+    "audio_wrong": "The answer is B, Buyers can now look up prices, reviews and facts, so dishonest sellers get exposed. The information gap has closed or flipped."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q102",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Pink's new ABCs are:",
+   "o": [
+    "Always Be Closing",
+    "Attunement, Buoyancy, Clarity",
+    "Ask, Build, Close",
+    "Approach, Benefit, Close"
+   ],
+   "a": 1,
+   "why": "Understanding, resilience and insight instead of pushing.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Pink's new ABCs are: A: Always Be Closing. B: Attunement, Buoyancy, Clarity. C: Ask, Build, Close. D: Approach, Benefit, Close.",
+    "audio_right": "That's right. Understanding, resilience and insight instead of pushing.",
+    "audio_wrong": "The answer is B, Attunement, Buoyancy, Clarity. Understanding, resilience and insight instead of pushing."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q103",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "Brian Tracy says top salespeople are mostly:",
+   "o": [
+    "Born with talent",
+    "Made: selling is a learnable set of skills",
+    "Lucky",
+    "Extroverts"
+   ],
+   "a": 1,
+   "why": "Small skill differences, practiced, separate the top group.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Brian Tracy says top salespeople are mostly: A: Born with talent. B: Made: selling is a learnable set of skills. C: Lucky. D: Extroverts.",
+    "audio_right": "That's right. Small skill differences, practiced, separate the top group.",
+    "audio_wrong": "The answer is B, Made: selling is a learnable set of skills. Small skill differences, practiced, separate the top group."
    }
   },
   {
    "type": "bridge",
-   "id": "b102",
+   "id": "b104",
    "chapter": "sales",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: from your audit, which direction (up, across, down or inside) is your weakest, and what's one move you'll practice?",
-   "done_id": "sales-d2"
-  },
-  {
-   "type": "bridge",
-   "id": "b103",
-   "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis",
-   "voice": "anchor",
-   "text": "Next, Evidence-Based Technical Analysis, Day 2: Claims that can be proven wrong."
-  },
-  {
-   "type": "bridge",
-   "id": "b104",
-   "chapter": "aron",
-   "label": "Today's reading",
-   "voice": "anchor",
-   "text": "Today's reading: Introduction, middle third (from where the first part stopped through the discussion of falsifiable claims). Read it in your own book, before or after this lesson. Every time Aronson says a claim is meaningless or untestable, write \"why?\" in the margin and answer it in five words or less."
+   "text": "Take it into today. One-line takeaway: where did you move someone today without a price tag, and how did it go?",
+   "done_id": "sales-d1"
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis · Day 2",
+   "label": "Evidence-Based Technical Analysis",
    "voice": "anchor",
-   "text": "Welcome to day two of Evidence-Based Technical Analysis. Yesterday you met Aronson's main complaint: most of technical analysis was never properly tested, and much of it can't be tested at all because it isn't stated as an exact rule. Today we go one step deeper into his introduction, to the single idea that separates science from storytelling. It's called falsifiability. By the end of this lesson you'll be able to look at any trading claim, from a YouTuber, a course seller or your own notebook, and say in ten seconds whether it's a real claim or a story that can never lose."
+   "text": "Next, Evidence-Based Technical Analysis, Day 1: Why this book, and why now."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "aron",
-   "label": "Quick look back",
+   "label": "Today's reading",
    "voice": "anchor",
-   "text": "Warm up first. What's the difference between objective and subjective technical analysis? Objective rules are exact enough that a computer could follow them. Subjective methods need a human's judgment, so two people can read the same chart differently. Next, what's the sugar pill a strategy has to beat in your Crucible? Random timing twins, what luck alone produces on the same data. Good. Today's idea explains why the objective side is the only side that can earn your trust."
+   "text": "Today's reading: Introduction, first third (to the first major heading break). Read it in your own book, before or after this lesson. Underline one sentence that changes how you'd judge a strategy."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "aron",
-   "label": "Question to hold",
+   "label": "Evidence-Based Technical Analysis · Day 1",
    "voice": "anchor",
-   "text": "Hold this question through the lesson. Imagine a trading guru whose method has never been wrong. Every time a trade fails, he explains that the market was in a different phase, or the pattern wasn't confirmed yet, or a news event overrode it. He's never been proven wrong once. Is that a sign his method is great? Or is it a warning sign? Most people's gut says great. By the end of today you'll know why it's the opposite."
+   "text": "Welcome to Evidence-Based Technical Analysis, day one of one hundred eighty. This course goes through David Aronson's book from cover to cover, and when it's done, the next hundred eighty days go through Kevin Davey's Building Winning Algorithmic Trading Systems. Aronson teaches you how to tell whether a trading idea really works. Davey teaches you how to build, test and trade one. Together they're the textbooks behind everything your Crucible does. Today's goal: understand Aronson's core argument and why it matters for every result the Crucible gives you."
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "aron",
-   "label": "The philosopher",
+   "label": "How each day works",
    "voice": "anchor",
-   "text": "Aronson leans on a philosopher named Karl Popper, who worked on a simple but powerful question in the twentieth century: what makes something science? Popper's answer was surprising. It isn't that science proves things true. It's that scientific claims stick their neck out. A scientific claim says something specific enough that the world could show it to be false. If no possible result could ever count against a claim, Popper said, it isn't science, no matter how smart it sounds."
+   "text": "Every day runs the same way. A few minutes of spaced review, where earlier questions come back on a schedule. Your reading for the day, a few pages. A lesson like this one, about twenty minutes. Then a worked example with small round numbers, a scenario and a quiz. Many days end with a short lab that applies the idea to your real Crucible results. And if you miss a day, the course waits for you."
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "aron",
-   "label": "Falsifiable",
+   "label": "Question to hold",
    "voice": "anchor",
-   "text": "That property has a name: falsifiable. A falsifiable claim is one where you can describe, in advance, a result that would prove it wrong. All swans are white is falsifiable, because one black swan would sink it. Price tends to rise after this exact signal is falsifiable, because you can measure what price does after the signal and it might not rise. Falsifiable doesn't mean false. It means the claim is brave enough to be tested."
+   "text": "Hold one question through this lesson. Suppose a strategy made money in a backtest over five years. How would you know whether it found a real edge, or just got lucky? Most traders never ask that question. Aronson's whole book is the answer to it. By the end of today you'll know the shape of that answer."
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "aron",
-   "label": "Unfalsifiable",
+   "label": "The problem",
    "voice": "anchor",
-   "text": "An unfalsifiable claim is the opposite. It's protected from every possible outcome. The market will go up unless something makes it go down. This wave count is right, and if price does something else, the count was actually a different wave. Support will hold, unless it was a false break. These sound like analysis, but notice: no matter what price does next, the person saying them can claim they were right. A claim that can't lose can't tell you anything either."
+   "text": "Aronson starts with a blunt observation. Technical analysis is a large collection of claims. Support holds. The trend is your friend. A head and shoulders predicts a drop. A moving-average crossover catches big moves. These claims get passed down in books, courses and forums. But very few of them were ever tested the way a scientist would test a claim. They were believed because they sounded right, because someone famous said them, or because the examples on the chart looked convincing."
   },
   {
    "type": "bridge",
    "id": "b111",
    "chapter": "aron",
-   "label": "Answer to the question",
+   "label": "Medicine as the model",
    "voice": "anchor",
-   "text": "So back to our guru who's never been wrong. Now you can see it. He's never been wrong because his method never commits to anything specific. After every failure, he reinterprets. That's not a great method. That's an unfalsifiable one. Aronson's point is sharp: if a method can explain every outcome after the fact, it has zero predictive value, because it never told you anything before the fact. A real edge sometimes loses, and it shows you clearly when it did."
+   "text": "His model is medicine. Before a new drug gets approved, it has to beat a placebo, a sugar pill, in a careful test. Doctors don't accept 'my patients felt better' as proof, because people often get better anyway, and people expect to feel better when they take something. A trading idea should face the same bar: does it beat a fair benchmark, by more than luck can explain, in a test designed before you look at the results? That's what evidence-based means."
   },
   {
    "type": "bridge",
    "id": "b112",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Two kinds of TA",
    "voice": "anchor",
-   "text": "Pause and sort these three. One. The fifty-period moving average acts as support. Two. When the fifty-period average crosses above the two hundred, the next twenty days return more than the average twenty days. Three. Smart money is accumulating here. The first is vague: how close counts as support, and what's acting? The second is falsifiable: you can measure it and it could fail. The third is unfalsifiable as stated, because there's no measurement that could ever show it's not true."
+   "text": "Aronson splits technical analysis into two kinds. Subjective technical analysis depends on the analyst's judgment. Two traders can look at the same chart and see different patterns, or draw different trendlines. Because it isn't a clear rule, it can't be tested. Objective technical analysis is written as exact rules a computer could follow: if this, then buy; if that, then sell. Only objective rules can be tested, so only objective rules can earn real evidence. His first chapter is about exactly this split."
   },
   {
-   "type": "gap",
-   "id": "g113",
+   "type": "bridge",
+   "id": "b113",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Why subjective can't be tested",
+   "voice": "anchor",
+   "text": "Think about why. If I say, 'buy at strong support,' what counts as strong? Which support? How close is close enough? If the trade fails, someone can always say, 'that wasn't really strong support.' A claim that can be rescued every time it fails can never be proven wrong, and a claim that can never be proven wrong can never be proven right either. Scientists call that unfalsifiable. Turning a fuzzy idea into an exact rule is the first step to finding out if it works."
   },
   {
    "type": "bridge",
    "id": "b114",
    "chapter": "aron",
-   "label": "Information content",
+   "label": "Your rule readings",
    "voice": "anchor",
-   "text": "Aronson borrows another idea from Popper. The more a claim forbids, the more it tells you. If I say the market will go up, down or sideways tomorrow, I'm always right and I've told you nothing. If I say the market will close above today's high tomorrow, I'm often wrong, but if I'm right more than chance allows, that's valuable information. Bold claims carry information. Safe claims carry none. A trader should want bold, testable claims and then test them hard."
+   "text": "You already do this step. Every time the Crucible tests a new strategy, you review the rule readings first: the places where a vague rule had to be made exact, with the high-impact choices explained. That review is Aronson's chapter one in action. You're turning subjective ideas into objective rules before any results are seen, so the results can't bend the rules."
   },
   {
    "type": "bridge",
    "id": "b115",
    "chapter": "aron",
-   "label": "Why traders avoid falsifiable claims",
+   "label": "Your levels, as a claim",
    "voice": "anchor",
-   "text": "Here's the human side. Why do so many trading methods stay vague? Because being clearly wrong hurts, especially when money and ego are attached. Vagueness protects the seller of a method, because nobody can prove it doesn't work. It also protects us from ourselves. If my rule is fuzzy, I never have to admit my edge is gone. Aronson's book asks you to give up that comfort. It's painful at first, but it's the only way to learn what's real."
+   "text": "Let's apply this to your own trading history. For years you've believed your old levels hit. As a belief, that can't be tested. As a claim, it has to say something that could turn out false: price reacts at these levels more often than it reacts at random lines drawn the same way. Now it can be tested. Count reactions at your levels. Count reactions at random lines with the same spacing. Compare. If your levels win by more than luck allows, that's evidence. If they tie, the hits were real but the edge wasn't. Your level edge map in the Crucible does exactly this. A belief becomes useful the day it becomes a test."
   },
   {
    "type": "bridge",
    "id": "b116",
    "chapter": "aron",
-   "label": "Your journal and the Crucible",
-   "voice": "anchor",
-   "text": "You've already made this choice in your own work, maybe without the name for it. Your Crucible runs exact rules with fixed entries, stops and targets, and every result is shown versus your current strategy. Every reading you've logged is a falsifiable claim: this rule makes more than the random twins after costs. And many of your readings have come back failing. That's not a bad sign. It's the system working. A method that can fail and sometimes does is a method that can also really succeed."
-  },
-  {
-   "type": "bridge",
-   "id": "b117",
-   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why is it good news that many of your Crucible tests fail? Because it proves the tests can fail. If every test passed, you'd have to suspect the test, not celebrate the strategies. A testing process that sometimes says no is one you can trust when it says yes. Say that to yourself the next time a promising idea dies in the backtest."
+   "text": "Quick check. 'Buy when the fifty-day average crosses above the two-hundred-day average.' Subjective or objective? Objective. A computer can follow it. 'Buy when the chart looks bullish.' Subjective. 'Sell when price closes below the low of the last ten bars.' Objective. 'Sell when momentum is fading.' Subjective, unless you define exactly how momentum is measured and what fading means."
   },
   {
    "type": "gap",
-   "id": "g118",
+   "id": "g117",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "aron",
+   "label": "The scientific method",
+   "voice": "anchor",
+   "text": "Aronson leans on the scientific method. First, state a claim that could turn out false. Second, decide how you'll test it, before looking at the answer. Third, run the test on data. Fourth, compare the result to what chance alone would produce. Fifth, accept or reject the claim, and stay willing to change your mind with new evidence. It sounds simple. In trading it's rare, because results are noisy and people very badly want their ideas to work."
   },
   {
    "type": "bridge",
    "id": "b119",
    "chapter": "aron",
-   "label": "Turning a belief into a claim",
+   "label": "Why our minds fool us",
    "voice": "anchor",
-   "text": "Here's a practical tool. To turn any trading belief into a falsifiable claim, answer four questions. One, exactly what triggers the trade? Two, exactly what is the trade, direction, entry, exit and size? Three, what result would count as success, measured how, over what period, after what costs? Four, what result would count as failure? If you can't answer the fourth question, you don't have a claim yet. You have a hope."
+   "text": "Chapter two of his book covers why people believe TA claims that aren't true. Our brains are pattern-finders. We see faces in clouds and trends in random coin flips. We remember the trades that worked and forget the ones that didn't. We give too much weight to a vivid example. We see what we expect to see. None of this makes anyone stupid. It's just how human minds work, and it's why we need a method that doesn't rely on our impressions."
   },
   {
    "type": "bridge",
    "id": "b120",
    "chapter": "aron",
-   "label": "Worked example",
+   "label": "Coin flip demo",
    "voice": "anchor",
-   "text": "Let's use it on an idea you might hear on trading Twitter. The first fifteen minutes tell you the direction of the day. Is it falsifiable? Not yet. Let's sharpen it. Trigger: price closes above the high of the first fifteen minute bar. Trade: buy at that close, exit at the cash close. Success: average trade beats random entries at the same time of day, after three dollars per side in costs, on at least three hundred trades. Failure: it doesn't beat random entries. Now it's a real claim that could fail."
+   "text": "Here's a famous demonstration. Flip a coin a few hundred times. Heads, add one point; tails, subtract one. Plot the running total. The line will show what look like trends, double tops, support and resistance, breakouts. Show it to a chartist and they'll often find patterns to trade. But it's pure chance. If random data can produce those shapes, then seeing a shape on a real chart is not enough to prove it predicts anything."
   },
   {
    "type": "bridge",
    "id": "b121",
    "chapter": "aron",
-   "label": "What changed",
+   "label": "Confirmation bias",
    "voice": "anchor",
-   "text": "Notice what happened. We didn't change the idea. We pinned it down. Most popular trading ideas can be sharpened like this. Some people resist, because sharpening forces you to pick one version and the one you pick might fail. But it's the only path from opinion to evidence. And when you test several versions, remember yesterday's lesson on data mining: testing many versions raises the bar for any one of them, because the best of many is partly the luckiest."
+   "text": "One mental trap deserves special attention: confirmation bias. Once we believe something, we notice evidence that supports it and slide past evidence that doesn't. A trader who believes in a pattern remembers the five times it worked beautifully and forgets the eleven times it chopped them up. Their journal might even skip the losers. That's why the Crucible logs every trade a rule would have taken, not just the memorable ones. The computer doesn't have a favorite."
   },
   {
    "type": "bridge",
    "id": "b122",
    "chapter": "aron",
-   "label": "Ad hoc rescue",
+   "label": "Statistics",
    "voice": "anchor",
-   "text": "Popper named one specific bad move, and Aronson warns about it too. It's called the ad hoc rescue. A claim gets tested and fails. Instead of accepting the failure, the person adds a new exception, made up after the fact, just to save the claim. It works, except in high volatility. It works, but not on Fridays. It works, if you only count the clean setups. Each rescue makes the claim smaller and safer, until it can't fail anymore. That's how a falsifiable idea gets turned back into a story."
+   "text": "So how do we separate edge from luck? With statistics, which chapters four and five teach from the ground up. The key idea is the sampling distribution. If a rule had no edge at all, its results would still bounce around zero by luck. Statistics tells us how big that bounce normally is. If a rule's result is far bigger than the normal bounce, luck becomes an unlikely explanation. If it's inside the normal bounce, we can't tell it apart from a coin flip."
   },
   {
    "type": "bridge",
    "id": "b123",
    "chapter": "aron",
-   "label": "Spotting a rescue",
+   "label": "Sample size",
    "voice": "anchor",
-   "text": "How do you tell a real refinement from an ad hoc rescue? Timing and evidence. A real refinement comes from a reason you can state before seeing the new result, and it gets tested on fresh data it hasn't seen. A rescue comes from looking at the losing trades and carving them out. That's why your holdout data from twenty twenty-five onward stays sealed. If you looked at it and then adjusted, every adjustment would be a possible rescue. The seal protects you from yourself."
+   "text": "This is why sample size matters so much. With twenty trades, luck can easily make a worthless rule look great. With two thousand trades, luck has a much harder time hiding. That's why your Crucible refuses to call anything a winner on fewer than about two hundred trades. It isn't being picky. It's protecting you from a result that luck could easily produce."
   },
   {
    "type": "bridge",
    "id": "b124",
    "chapter": "aron",
+   "label": "What significant means",
+   "voice": "anchor",
+   "text": "You'll hear the word significant a lot. In statistics it doesn't mean important. It means the result would be unusual if luck were the only thing going on. Researchers often use a cutoff: if a no-edge strategy would produce a result this good less than five percent of the time, we call it significant. Five percent sounds small, but remember, if you test a hundred useless rules, about five will pass that bar just by luck. Which brings us to the biggest idea in the book."
+  },
+  {
+   "type": "bridge",
+   "id": "b125",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. A breakout rule fails. You look at the losers, notice many happened on Mondays, and add a no-Mondays rule. The new version passes. Refinement or rescue? It's a rescue, unless you had a reason before looking, and unless you test it on data you haven't seen. The Monday filter might be real, but right now it's just a carve-out of the losers. The honest next step is to test it out of sample, and to count it as one more trial in your search."
+   "text": "Pause. Strategy A made plus fifteen percent on thirty trades. Strategy B made plus four percent on fifteen hundred trades. Which one gives stronger evidence of an edge? Usually B. Thirty trades leaves huge room for luck. Fifteen hundred trades leaves very little. Bigger and more exciting isn't the same as more believable."
   },
   {
    "type": "gap",
-   "id": "g125",
+   "id": "g126",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
@@ -1154,143 +1158,167 @@
   },
   {
    "type": "bridge",
-   "id": "b126",
-   "chapter": "aron",
-   "label": "Science as a process",
-   "voice": "anchor",
-   "text": "Popper described science as conjecture and refutation. You make a bold guess. You try hard to knock it down. Whatever survives a real attempt to kill it earns some trust, never final, but some. That's exactly the shape of good strategy research. You propose a rule. You test it against luck, after costs, out of sample. Most die. The few that survive go to paper trading, where they can still die. Trust is earned in stages, and it can always be lost."
-  },
-  {
-   "type": "bridge",
    "id": "b127",
    "chapter": "aron",
-   "label": "Not certainty",
+   "label": "Data-mining bias",
    "voice": "anchor",
-   "text": "One important point so you don't overcorrect. Aronson is not saying a tested rule is guaranteed to work. Science doesn't give certainty. It gives degrees of confidence. A rule that beat luck by a wide margin over thousands of trades is more trustworthy than one that squeaked by on two hundred. But markets change, and any edge can fade. The goal isn't proof. It's making your decisions on the best evidence available, and knowing how strong that evidence actually is."
+   "text": "Now the heart of the book: data-mining bias. When you test many rules on the same data and pick the best one, the winner's backtest is almost always too good. Here's why. Each rule's result is part real edge and part luck. When you pick the top performer out of hundreds, you're picking the one that got the most lucky, as well as possibly the best. So its future results will usually fall back toward normal. The more rules you test, the bigger this bias gets."
   },
   {
    "type": "bridge",
    "id": "b128",
    "chapter": "aron",
-   "label": "Faith and evidence",
+   "label": "Analogy",
    "voice": "anchor",
-   "text": "Let's be clear about something, because you're a man of faith and this matters. Aronson's standard is for claims about the world that can be measured, like whether a trading rule makes money. It isn't a statement about faith, meaning or values, which are a different kind of question. Many deeply religious people have been great scientists. Using evidence to judge a trading rule and trusting God with your life aren't in conflict. They're two different jobs, and you can do both with integrity."
+   "text": "Picture a hundred people each flipping a coin ten times. Somebody will probably get eight or nine heads. If you crowned that person the best coin flipper and bet on them tomorrow, you'd lose, because their streak was luck. Picking the best backtest out of many is the same thing. The best result in a big search is partly the luckiest result. Aronson's job in chapter six is to show you how to correct for that."
   },
   {
    "type": "bridge",
    "id": "b129",
    "chapter": "aron",
-   "label": "Where people get fooled",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Why does all this matter so much? Because stories feel like evidence. A chart with an arrow on it, a guru's confident voice, a screenshot of a winning trade, a pattern that looks obvious in hindsight. These hit the part of the brain that loves a good story. Falsifiability is a filter that slows you down. Before you feel convinced, you ask: what would prove this wrong, and has anyone checked? That one question protects your account more than any indicator."
+   "text": "Pause and explain it in your own words. Why does the best backtest from a big search usually do worse in the future? Because its result was part edge and part luck, and choosing the very best means choosing the one with the most luck added. The luck doesn't repeat, so the future result falls back. If you can say that clearly, you understand the single most important idea in quantitative trading."
   },
   {
-   "type": "bridge",
-   "id": "b130",
+   "type": "gap",
+   "id": "g130",
    "chapter": "aron",
-   "label": "A filter for course sellers",
-   "voice": "anchor",
-   "text": "Here's a quick filter for anyone selling a trading method. One, can you state the rule exactly enough that I could code it? Two, what result would show it doesn't work? Three, has it been tested against random entries on data it wasn't built on? If the answer to the first is no, it's subjective. If the answer to the second is nothing could, it's unfalsifiable. If the answer to the third is no, it's untested. Any one of those is a reason to keep your money."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b131",
    "chapter": "aron",
-   "label": "Your rule readings",
+   "label": "Your Crucible already corrects",
    "voice": "anchor",
-   "text": "Look at your recent Crucible readings, like the sector rotation and gold-silver tests queued this week. Each one is a conjecture with a clear failure condition: it loses to buy and hold, or it loses to your current strategy, or it fails against random timing after costs. You decided those conditions before you saw the results. That is falsifiability in practice. When you review results, check that the failure condition was set first. If it was, trust the verdict either way."
+   "text": "Your Crucible already uses these ideas. Every combination tried goes in the trial registry, so the luck adjustment knows how many rules were searched. Random-timing twins show what luck alone would produce on the same data. The deflated score counts every combination you tried. The holdout years from twenty twenty-five on stay sealed so there's a test the search never touched. Each of those is a tool from this book. In this course you'll learn exactly why each one is there, and how to read it yourself."
   },
   {
    "type": "bridge",
    "id": "b132",
    "chapter": "aron",
-   "label": "Testable vs tested",
+   "label": "Benchmarks",
    "voice": "anchor",
-   "text": "Let's separate two words that people blur together. Testable means a claim could be checked. Tested means someone actually checked it, properly. A rule can be perfectly testable and still never have been tested. Most objective rules on the internet are in this middle zone. Someone wrote an exact rule, but nobody ran it against random entries, after costs, on data it wasn't built on. Falsifiability gets a claim through the door. A real test is what decides whether it gets to stay."
+   "text": "Aronson also insists on the right benchmark. If the market went up eighty percent during your test, a strategy that's long most of the time will look great just by riding the market. That's not edge, that's drift. A fair test compares a rule to what you'd expect from the same exposure with no skill. In futures day trading the drift is small, but in stocks it's large. When the Crucible compares swing strategies to buy-and-hold, that's the benchmark idea at work."
   },
   {
    "type": "bridge",
    "id": "b133",
    "chapter": "aron",
-   "label": "What a real test needs",
+   "label": "Costs are part of the test",
    "voice": "anchor",
-   "text": "So what does a real test need? Five pieces. An exact rule, fixed before testing. Clean data, with enough history to cover different market conditions. A benchmark, like random timing or buy and hold, that tells you what luck or a simple alternative would have produced. Realistic costs, commissions and slippage. And a judgment rule, decided in advance, that says how much better than the benchmark counts as a pass. Your Crucible has all five. Most backtests you see online have two or three."
+   "text": "A rule also has to beat its costs. Every trade pays fees and slippage, the gap between the price you wanted and the price you got. A rule that averages three dollars a trade before costs and pays four dollars in costs is a losing rule, no matter how good the chart looks. That's why your Crucible reports touch fills and one-tick-through fills side by side, and charges real micro fees on every trade. A fair test asks what you'd actually have kept, not what the chart promised."
   },
   {
    "type": "bridge",
    "id": "b134",
    "chapter": "aron",
-   "label": "A story from medicine",
+   "label": "Out-of-sample",
    "voice": "anchor",
-   "text": "Here's a story that shows why this matters. For more than two thousand years, doctors treated many illnesses by draining blood from patients. Smart, educated people believed it worked, because some patients got better afterward. Nobody ran a fair comparison. When doctors finally compared patients who were bled with similar patients who weren't, bloodletting turned out to do more harm than good. Confident experts, long tradition, and convincing stories, all wrong. Aronson wants technical analysis to have its comparison moment."
+   "text": "Another protection is out-of-sample testing. You design and choose a strategy on one stretch of data, then judge it on a different stretch it never saw. If it was mostly luck, it tends to fall apart on the new data. If it has real edge, it tends to hold up, maybe a little weaker. Your Crucible uses design years and confirm years, and keeps twenty twenty-five onward sealed as a final holdout. That sealed data is precious. Every time anyone peeks at it, it becomes a little less trustworthy, which is why it's locked."
   },
   {
    "type": "bridge",
    "id": "b135",
    "chapter": "aron",
-   "label": "Why traders like stories",
+   "label": "Worked example",
    "voice": "anchor",
-   "text": "The human brain is built to find patterns, even in randomness. That served our ancestors well. Mistaking a shadow for a predator was cheap, but missing a real predator was deadly. So we see faces in clouds and trends in coin flips. On a price chart, this means our eyes find head and shoulders, flags and channels everywhere, including in random data. Back in 1959, a researcher named Harry Roberts showed that charts built from random numbers look just like real stock charts, classic patterns and all. Falsifiable claims and fair tests are how we correct for a brain that sees too much."
+   "text": "Let's work an example with round numbers. Strategy X made two hundred trades with an average of plus eight dollars a trade. Its trades swing a lot: the typical trade is plus or minus one hundred dollars from the average. Statistics gives us the standard error of the average: one hundred divided by the square root of two hundred. The square root of two hundred is about fourteen, so the standard error is about seven dollars."
   },
   {
    "type": "bridge",
    "id": "b136",
    "chapter": "aron",
-   "label": "Charts of noise",
+   "label": "Step 2",
    "voice": "anchor",
-   "text": "Here's an experiment to try sometime this week, and it's eye-opening. Flip a coin two hundred times, moving a line up for heads and down for tails, or have a computer do it. Then look at the chart like a trader. You'll see trends, support, resistance, double bottoms and breakouts. None of them mean anything, because the coin has no memory. If those patterns appear in pure noise, then seeing them in real charts proves nothing by itself. The only question that matters is whether they predict better than noise."
+   "text": "Our average was eight dollars, and luck alone would normally move the average by about seven dollars either way. Eight is only a little more than one standard error above zero. That means a strategy with no edge at all could produce plus eight dollars fairly often, roughly one time in seven. So this result is encouraging, but it's far from proof. We'd want more trades, or a bigger average, before believing it."
   },
   {
    "type": "bridge",
    "id": "b137",
    "chapter": "aron",
-   "label": "Common mistakes",
+   "label": "Step 3",
    "voice": "anchor",
-   "text": "Three common mistakes. First, thinking a method that's never wrong is strong, when it's really untestable. Second, rescuing a failed rule with exceptions found by staring at the losers. Third, confusing falsifiable with false. A falsifiable rule might be perfectly good. It's just brave enough to be checked. Keep these three in mind for the quiz."
+   "text": "Now suppose Strategy X was the best of fifty strategies we tried. With fifty tries, getting one result a little over one standard error above zero by luck is close to guaranteed. After correcting for the search, X looks like noise. That's data-mining bias in one example, and it's why your results always show how many combinations were tried."
   },
   {
    "type": "bridge",
    "id": "b138",
    "chapter": "aron",
-   "label": "Key terms",
+   "label": "The case study",
    "voice": "anchor",
-   "text": "Today's key terms. Falsifiable, a claim where you can say in advance what result would prove it wrong. Unfalsifiable, a claim protected from every outcome. Information content, the more a claim forbids, the more it tells you. Ad hoc rescue, adding an after-the-fact exception to save a failed claim. Conjecture and refutation, propose boldly, then try hard to knock it down. Hindsight, seeing a pattern after the fact that you couldn't have used before it."
+   "text": "The last part of Aronson's book is his own case study. He tested thousands of objective rules, about six thousand four hundred of them, on the S and P five hundred, and then applied a fair correction for the size of that search. The result was humbling: after the correction, none of the rules showed edge strong enough to trust. That isn't proof TA never works. It's proof that a big search plus a fair correction is a very high bar, and that most rules don't clear it."
   },
   {
    "type": "bridge",
    "id": "b139",
    "chapter": "aron",
-   "label": "Your practice line",
+   "label": "Why prices might not be random",
    "voice": "anchor",
-   "text": "Here's your practice line. Next time you hear a trading claim, say to yourself: what would prove this wrong? Say it three times now. What would prove this wrong? It's simple, it's fast, and it cuts through most of the noise in the trading world."
+   "text": "Is there any reason to think technical rules could work at all? Aronson spends chapter seven on that. If markets were perfectly efficient, prices would move randomly and no rule could win after costs. But markets are made of people, with fear, greed, slow reactions to news and herd behavior, and of big players who must trade for reasons that aren't about price. Those forces can create small, temporary patterns. The point isn't that edges are impossible. It's that real ones are small, rare, and need careful proof."
   },
   {
    "type": "bridge",
    "id": "b140",
    "chapter": "aron",
-   "label": "Takeaway",
+   "label": "What that means for you",
    "voice": "anchor",
-   "text": "Today's takeaway. A claim is only useful if it could be proven wrong. Methods that explain every outcome tell you nothing in advance. Turn beliefs into claims with exact triggers, trades, and success and failure conditions, set before you look. And don't rescue a failed rule with exceptions you found in the losers. If it can't lose, it can't teach you anything."
+   "text": "That might sound discouraging, but it's good news for you. Most traders lose money on rules that never had an edge, and they never find out why. You'll know how to tell the difference. When the Crucible says a strategy survived, beat its luck twins and held up on years it never saw, you'll understand exactly how hard that is, and you can trust it. When something fails, you'll lose a week of hope instead of a year of money."
   },
   {
    "type": "bridge",
    "id": "b141",
    "chapter": "aron",
-   "label": "Coming up",
+   "label": "The real cost of fooling yourself",
    "voice": "anchor",
-   "text": "Tomorrow we finish the introduction and map the road through the whole book: where it goes from philosophy to statistics to the big data-mining study at the end, and how each part connects to the Crucible you're already running."
+   "text": "Think about what this saves you. A trader who believes a lucky backtest spends months trading it, loses money, then blames themselves or the market, and starts over with a new lucky backtest. That loop can eat years. You've lived some of that, following methods that were never proven. The skills in this book break the loop. You stop paying the market tuition for ideas that never had an edge, and you put your money only behind ideas that have earned it."
   },
   {
    "type": "bridge",
    "id": "b142",
    "chapter": "aron",
+   "label": "Course map",
+   "voice": "anchor",
+   "text": "Here's the road. The introduction and chapter one: objective rules. Chapter two: why our minds fool us. Chapter three: the scientific method. Chapters four and five: statistics and hypothesis tests, from scratch, with small numbers. Chapter six: data-mining bias, the longest stretch, because it matters most. Chapter seven: theories of why prices might not be random. Chapters eight and nine: the case study and its results. Then a final review. Labs along the way use your own Crucible numbers."
+  },
+  {
+   "type": "bridge",
+   "id": "b143",
+   "chapter": "aron",
+   "label": "After Aronson",
+   "voice": "anchor",
+   "text": "When these hundred eighty days are done, the course switches to Kevin Davey. Davey is a trader who won real-money trading competitions using systematic strategies, and his book is the practical side: how to come up with ideas, test them, check for curve-fitting, run walk-forward and Monte Carlo tests, and decide when a system is ready to trade with real money. Aronson gives you the judge's eye. Davey gives you the builder's hands. You'll need both to take a strategy live in your funded accounts."
+  },
+  {
+   "type": "bridge",
+   "id": "b144",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Today's key words. Subjective TA: depends on judgment, can't be tested. Objective TA: exact rules a computer can follow. Falsifiable: a claim that could turn out false. Sampling distribution: how much results bounce around by luck alone. Data-mining bias: the winner of a big search looks better than it really is. Benchmark: the fair comparison, like random-timing twins. Say each one out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b145",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Here's the takeaway in one line. Technical analysis is a pile of claims, and only exact rules tested fairly against luck can earn trust. The more rules you search, the higher the bar must be. That's the job your Crucible does, and this course teaches you to judge it yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b146",
+   "chapter": "aron",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The Discord signal. A paid Discord group says its \"momentum signal\" has never had a losing month. When members point out a bad week, the admin explains the signal \"wasn't fully confirmed\" on those trades, so they don't count. Using today's lesson, what's wrong with the claim, and what would you need to see before trusting it?"
+   "text": "Today's scenario: The confident YouTuber. A trader with 400,000 subscribers says his trendline setup \"works 80 percent of the time\" and shows ten great charts. What would you need to know before you believe the 80 percent?"
   },
   {
    "type": "gap",
-   "id": "g143",
+   "id": "g147",
    "chapter": "aron",
    "sec": 45,
    "label": "scenario",
@@ -1298,15 +1326,15 @@
   },
   {
    "type": "bridge",
-   "id": "b144",
+   "id": "b148",
    "chapter": "aron",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. The \"not confirmed\" excuse is an ad hoc rescue: losing trades get removed after the fact, so the record can never show a loss. That makes the claim unfalsifiable. Before trusting it you'd need the exact rule, including what \"confirmed\" means, decided before each trade, every signal ever sent with timestamps, results after costs, and a comparison to random entries. A record that can't contain losses isn't a track record."
+   "text": "Here's a strong answer. How many charts he did not show; whether the rule is exact enough that anyone would draw the same line; how many trades the 80 percent rests on; what a win means (target before stop? after costs?); and what random entries would score on the same charts. Ten winners picked after the fact only prove he can pick winners after the fact."
   },
   {
    "type": "bridge",
-   "id": "b145",
+   "id": "b149",
    "chapter": "aron",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1314,125 +1342,125 @@
   },
   {
    "type": "quiz",
-   "id": "q146",
-   "chapter": "aron",
-   "label": "Evidence-Based Q1",
-   "q": "A falsifiable claim is one that:",
-   "o": [
-    "Is false",
-    "Could in principle be shown false by some result you can describe in advance",
-    "Has been proven true",
-    "Uses statistics"
-   ],
-   "a": 1,
-   "why": "Falsifiable means testable, not wrong.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 1. A falsifiable claim is one that: A: Is false. B: Could in principle be shown false by some result you can describe in advance. C: Has been proven true. D: Uses statistics.",
-    "audio_right": "That's right. Falsifiable means testable, not wrong.",
-    "audio_wrong": "The answer is B, Could in principle be shown false by some result you can describe in advance. Falsifiable means testable, not wrong."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q147",
-   "chapter": "aron",
-   "label": "Evidence-Based Q2",
-   "q": "Which claim is falsifiable?",
-   "o": [
-    "The market will do what the market does",
-    "Smart money is accumulating",
-    "After the 50-day crosses above the 200-day, the next 20-day return beats the average 20-day return",
-    "This wave count is correct unless it's a different wave"
-   ],
-   "a": 2,
-   "why": "It names a measurable result that could fail.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 2. Which claim is falsifiable? A: The market will do what the market does. B: Smart money is accumulating. C: After the 50-day crosses above the 200-day, the next 20-day return beats the average 20-day return. D: This wave count is correct unless it's a different wave.",
-    "audio_right": "That's right. It names a measurable result that could fail.",
-    "audio_wrong": "The answer is C, After the 50-day crosses above the 200-day, the next 20-day return beats the average 20-day return. It names a measurable result that could fail."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q148",
-   "chapter": "aron",
-   "label": "Evidence-Based Q3",
-   "q": "Why is a method that's never been wrong a warning sign?",
-   "o": [
-    "It's too expensive",
-    "It probably explains every outcome after the fact, so it predicts nothing",
-    "Winning is bad",
-    "It uses too few indicators"
-   ],
-   "a": 1,
-   "why": "Can't lose means can't tell you anything in advance.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 3. Why is a method that's never been wrong a warning sign? A: It's too expensive. B: It probably explains every outcome after the fact, so it predicts nothing. C: Winning is bad. D: It uses too few indicators.",
-    "audio_right": "That's right. Can't lose means can't tell you anything in advance.",
-    "audio_wrong": "The answer is B, It probably explains every outcome after the fact, so it predicts nothing. Can't lose means can't tell you anything in advance."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q149",
-   "chapter": "aron",
-   "label": "Evidence-Based Q4",
-   "q": "The philosopher Aronson relies on for falsifiability is:",
-   "o": [
-    "Plato",
-    "Karl Popper",
-    "Adam Smith",
-    "René Descartes"
-   ],
-   "a": 1,
-   "why": "Popper: science is claims that stick their neck out.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. The philosopher Aronson relies on for falsifiability is: A: Plato. B: Karl Popper. C: Adam Smith. D: René Descartes.",
-    "audio_right": "That's right. Popper: science is claims that stick their neck out.",
-    "audio_wrong": "The answer is B, Karl Popper. Popper: science is claims that stick their neck out."
-   }
-  },
-  {
-   "type": "quiz",
    "id": "q150",
    "chapter": "aron",
-   "label": "Evidence-Based Q5",
-   "q": "An ad hoc rescue is:",
+   "label": "Evidence-Based Q1",
+   "q": "Aronson's main complaint about traditional TA is that:",
    "o": [
-    "A new test on fresh data",
-    "Adding an after-the-fact exception to save a claim that failed",
-    "A stop loss",
-    "A data cleaning step"
+    "It only works on stocks",
+    "Most of its claims were never properly tested",
+    "It uses too many indicators",
+    "It ignores fundamentals"
    ],
    "a": 1,
-   "why": "It shrinks the claim until it can't fail.",
+   "why": "He holds TA to the standard of evidence, like medicine.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. An ad hoc rescue is: A: A new test on fresh data. B: Adding an after-the-fact exception to save a claim that failed. C: A stop loss. D: A data cleaning step.",
-    "audio_right": "That's right. It shrinks the claim until it can't fail.",
-    "audio_wrong": "The answer is B, Adding an after-the-fact exception to save a claim that failed. It shrinks the claim until it can't fail."
+    "audio_q": "Question 1. Aronson's main complaint about traditional TA is that: A: It only works on stocks. B: Most of its claims were never properly tested. C: It uses too many indicators. D: It ignores fundamentals.",
+    "audio_right": "That's right. He holds TA to the standard of evidence, like medicine.",
+    "audio_wrong": "The answer is B, Most of its claims were never properly tested. He holds TA to the standard of evidence, like medicine."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q151",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Which rule is objective?",
+   "o": [
+    "Buy when the chart looks bullish",
+    "Sell when momentum fades",
+    "Buy when the 50-day average crosses above the 200-day average",
+    "Buy at strong support"
+   ],
+   "a": 2,
+   "why": "A computer can follow it exactly.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which rule is objective? A: Buy when the chart looks bullish. B: Sell when momentum fades. C: Buy when the 50-day average crosses above the 200-day average. D: Buy at strong support.",
+    "audio_right": "That's right. A computer can follow it exactly.",
+    "audio_wrong": "The answer is C, Buy when the 50-day average crosses above the 200-day average. A computer can follow it exactly."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q152",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Why can't subjective TA be tested?",
+   "o": [
+    "It's too old",
+    "There's no exact rule, so any failure can be explained away",
+    "Computers are too slow",
+    "It's always right"
+   ],
+   "a": 1,
+   "why": "A claim that can't be proven wrong can't be proven right.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why can't subjective TA be tested? A: It's too old. B: There's no exact rule, so any failure can be explained away. C: Computers are too slow. D: It's always right.",
+    "audio_right": "That's right. A claim that can't be proven wrong can't be proven right.",
+    "audio_wrong": "The answer is B, There's no exact rule, so any failure can be explained away. A claim that can't be proven wrong can't be proven right."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q153",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Which gives stronger evidence of an edge?",
+   "o": [
+    "+15% on 30 trades",
+    "+4% on 1,500 trades",
+    "They're equal",
+    "Neither can be judged"
+   ],
+   "a": 1,
+   "why": "Small samples leave huge room for luck.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Which gives stronger evidence of an edge? A: plus 15 percent on 30 trades. B: plus 4 percent on 1,500 trades. C: They're equal. D: Neither can be judged.",
+    "audio_right": "That's right. Small samples leave huge room for luck.",
+    "audio_wrong": "The answer is B, plus 4 percent on 1,500 trades. Small samples leave huge room for luck."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q154",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Data-mining bias means:",
+   "o": [
+    "Data is often wrong",
+    "The best of many tested rules looks better than it really is, because it's partly the luckiest",
+    "Computers are biased",
+    "Backtests always lose"
+   ],
+   "a": 1,
+   "why": "Picking the winner of a big search picks the most luck too.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Data-mining bias means: A: Data is often wrong. B: The best of many tested rules looks better than it really is, because it's partly the luckiest. C: Computers are biased. D: Backtests always lose.",
+    "audio_right": "That's right. Picking the winner of a big search picks the most luck too.",
+    "audio_wrong": "The answer is B, The best of many tested rules looks better than it really is, because it's partly the luckiest. Picking the winner of a big search picks the most luck too."
    }
   },
   {
    "type": "bridge",
-   "id": "b151",
+   "id": "b155",
    "chapter": "aron",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: write one of your own trading beliefs as a falsifiable claim, including what result would prove it wrong.",
-   "done_id": "aron-d2"
+   "text": "Take it into today. One-line takeaway: which trading belief of yours would hurt the most to find out was luck?",
+   "done_id": "aron-d1"
   },
   {
    "type": "bridge",
-   "id": "b152",
+   "id": "b156",
    "chapter": "aron",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 2 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 3."
+   "text": "That's Day 1 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 2."
   }
  ],
  "links": [
@@ -1452,37 +1480,38 @@
   3,
   4,
   5,
-  6,
+  45,
+  46,
   47,
   48,
   49,
   50,
-  51,
   52,
+  53,
   54,
   55,
   56,
   57,
   58,
-  59,
-  95,
-  96,
   97,
   98,
   99,
   100,
+  101,
   102,
-  103,
   104,
   105,
   106,
   107,
-  144,
-  145,
-  146,
-  147,
+  108,
+  109,
+  110,
   148,
-  149
+  149,
+  150,
+  151,
+  152,
+  153
  ],
  "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
 }

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-18",
- "title": "Mon Jan 18 · 182/365 Day 13",
+ "title": "Mon Jan 18 · 182/365 Day 12",
  "chapters": [
   {
    "id": "recap",
@@ -8,15 +8,15 @@
   },
   {
    "id": "rm",
-   "title": "Retailing Management · Day 13"
+   "title": "Retailing Management · Day 12"
   },
   {
    "id": "sales",
-   "title": "Sales and Teaching Sales · Day 13"
+   "title": "Sales and Teaching Sales · Day 12"
   },
   {
    "id": "aron",
-   "title": "Evidence-Based Technical Analysis · Day 13"
+   "title": "Evidence-Based Technical Analysis · Day 12"
   }
  ],
  "items": [
@@ -26,7 +26,7 @@
    "chapter": "recap",
    "label": "Yesterday",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 12: General merchandise retailers: department, discount, specialty and category specialists. Takeaway. General merchandise formats win different trips with different mixes of breadth, depth, service and price; formats stuck in the middle struggle. Sales and Teaching Sales, Day 12: The inner game, part 3: self-talk and mental rehearsal. Takeaway. Self-talk and mental rehearsal are trainable habits that turn the inner game into better shifts, for you and your team. Evidence-Based Technical Analysis, Day 12: Confirmation bias: why we only see the evidence we like. Takeaway. Confirmation bias filters search, interpretation and memory toward what we believe; writing a kill criterion first and counting every case is the defense."
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 11: Practice day: format comparison lab and your competitor map. Takeaway. Compete by trip: score rivals on the four characteristics, then defend your strong trips, attack the near ones and concede the rest. Sales and Teaching Sales, Day 11: Information parity and the new ABCs. Takeaway. When buyers can check everything, the seller's edge moves from information to attunement, buoyancy and clarity. Evidence-Based Technical Analysis, Day 11: Lab day: coin-flip charts vs real charts. Takeaway. Coin-flip charts are full of convincing patterns, and blind tests show the eye can't tell random from real; that's why rules must be tested against random benchmarks."
   },
   {
    "type": "bridge",
@@ -34,7 +34,7 @@
    "chapter": "rm",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Monday, January eighteenth, Day 13 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 13: Drugstores, extreme value and off-price retailers."
+   "text": "Good morning. This is the Academy Channel for Monday, January eighteenth, Day 12 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 12: General merchandise retailers: department, discount, specialty and category specialists."
   },
   {
    "type": "bridge",
@@ -42,15 +42,15 @@
    "chapter": "rm",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "Today's reading: Chapter 2, Drugstores, Extreme-Value Retailers and Off-Price Retailers (about 6–8 pages; stop before Services Retailing). Read it in your own book, before or after this lesson. In the drugstore section, underline every pressure the book names on drugstores."
+   "text": "Today's reading: Chapter 2, General Merchandise Retailers, department stores, full-line discount stores, specialty stores, category specialists and home improvement centers (stop before Drugstores). Read it in your own book, before or after this lesson. Make five boxes, one per format."
   },
   {
    "type": "bridge",
    "id": "b004",
    "chapter": "rm",
-   "label": "Retailing Management · Day 13",
+   "label": "Retailing Management · Day 12",
    "voice": "anchor",
-   "text": "Welcome back. Today is the format you'll manage: the drugstore. You'll also cover two value formats, extreme value retailers like dollar stores and off-price retailers like T.J. Maxx, because both shape what customers expect to pay. This is a store-manager priority day, so we'll go a bit deeper than the book on the business side."
+   "text": "Welcome back. Yesterday you built a competitor map. Today, new reading: the general merchandise retailers, the stores that sell things other than food as their main business. You'll cover five formats: department stores, full-line discount stores, specialty stores, category specialists and home improvement centers. Tomorrow you get the format that matters most for your career: drugstores."
   },
   {
    "type": "bridge",
@@ -58,7 +58,7 @@
    "chapter": "rm",
    "label": "Quick look back",
    "voice": "anchor",
-   "text": "Warm up. Department stores: broad, in departments, squeezed. Full-line discounters: broad, low prices, one-stop. Specialty stores: narrow and deep with expertise. Category specialists: narrow, very deep, low priced. And the middle trap: a format that clearly wins no trip."
+   "text": "Warm up. Compete by trip, not by store. The grid scores rivals on the four characteristics. The map sorts trips into defend, attack and concede. And the map ends with three actions the store manager controls."
   },
   {
    "type": "bridge",
@@ -66,363 +66,371 @@
    "chapter": "rm",
    "label": "Question to hold",
    "voice": "anchor",
-   "text": "Hold this question. In many drugstores, the pharmacy accounts for the majority of sales. So why do drugstore companies care so much about the front of the store, the aisles, the registers, the coolers? Keep it in mind."
+   "text": "Hold this question. Over recent decades, many department stores have closed locations or shrunk, while category specialists, the big stores that go deep in one category, grew into giants. Why? By the end, you'll be able to explain it with the four characteristics."
   },
   {
    "type": "bridge",
    "id": "b007",
    "chapter": "rm",
-   "label": "What a drugstore is",
+   "label": "Department stores",
    "voice": "anchor",
-   "text": "Drugstores are specialty retailers that focus on pharmaceuticals and health and personal-care products, plus a convenience assortment: drinks, snacks, household basics, cards and seasonal items. In the US the big national chains are the large drugstore chains, alongside regional chains, grocery and supercenter pharmacies, and independents. The format's promise: close by, quick, with a pharmacist you can talk to."
+   "text": "Department stores carry a broad variety of merchandise, especially apparel, cosmetics and home goods, organized into departments, each run almost like its own store. They traditionally offer more service than discounters, with salespeople in some departments, and higher prices with frequent sales. Examples include Macy's, Kohl's and Nordstrom, each aimed at a different customer."
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "rm",
-   "label": "The pharmacy anchor",
+   "label": "Department store challenges",
    "voice": "anchor",
-   "text": "For the big chains, prescriptions are typically the largest share of store sales; for a big drugstore chain's US stores, pharmacy has been roughly three quarters of sales in recent years. Prescriptions bring regular, repeat visits: a refill every month is twelve trips a year. That's why the pharmacy is the anchor of the format."
+   "text": "Department stores are squeezed. Specialty stores beat them on focus and fashion. Discounters and off-price stores beat them on price. Online sellers beat them on selection and convenience. And many sit in enclosed malls whose traffic has fallen. A format squeezed from every side has to give a clear reason to visit, or shoppers stop coming."
   },
   {
    "type": "bridge",
    "id": "b009",
    "chapter": "rm",
-   "label": "The pharmacy pressure",
-   "voice": "anchor",
-   "text": "But pharmacy is also the pressure. Much of a prescription's price is set by insurers and pharmacy benefit managers, the middlemen who manage drug benefits for health plans, so reimbursements to the pharmacy have been squeezed. Mail-order and online pharmacies compete for maintenance prescriptions. And supermarkets, supercenters and clubs run pharmacies too. The result: a lot of sales, under constant margin pressure."
-  },
-  {
-   "type": "bridge",
-   "id": "b010",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why is the pharmacy the anchor? It's the biggest share of sales and brings repeat visits. Why is it also the pressure? Reimbursements are squeezed by insurers and pharmacy benefit managers, and many competitors fill prescriptions too."
+   "text": "Pause. What defines a department store? Broad variety, especially apparel and home, organized into departments, with more service and higher list prices than discounters. Name two forces squeezing them. Specialty stores on focus, discounters and off-price on price, online on convenience, and falling mall traffic."
   },
   {
    "type": "gap",
-   "id": "g011",
+   "id": "g010",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Full-line discount stores",
+   "voice": "anchor",
+   "text": "Full-line discount stores, like Walmart and Target, offer a broad variety of merchandise at low prices with limited service. Many have grown into supercenters by adding full grocery, as you saw on Day 10. Their advantage is one-stop shopping and low prices, driven by huge buying power and efficient supply chains. For a drugstore, they're a major rival on personal-care restocks and, through their pharmacies, on prescriptions."
   },
   {
    "type": "bridge",
    "id": "b012",
    "chapter": "rm",
-   "label": "The front of the store",
+   "label": "Specialty stores",
    "voice": "anchor",
-   "text": "Now the front of the store. Front-store products, like cosmetics, vitamins, snacks and the store brand, generally carry higher margins than prescriptions. And many of those sales come from people already in the building, often for a prescription. A good front store turns pharmacy visits into profitable baskets. That's the business logic behind the layout."
+   "text": "Specialty stores concentrate on a limited number of complementary categories, with deep assortment and knowledgeable service. Think of a beauty retailer like Ulta Beauty, a shoe chain, or a bath-and-body store. They win by focus: the best selection and expertise in their niche, a strong brand and a store experience built around one kind of customer."
   },
   {
    "type": "bridge",
    "id": "b013",
    "chapter": "rm",
-   "label": "Answer to the question",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Back to our question. If the pharmacy brings most of the sales, why does the front matter so much? Because the front usually carries better margins, and it turns the pharmacy's repeat visits into profitable baskets. A store with a strong pharmacy and a weak front leaves money on the table every day. That's a store manager's daily lever."
+   "text": "Pause. How does a full-line discount store compete? Broad variety, low prices, limited service, one-stop trips. How does a specialty store compete? Narrow variety, deep assortment, expertise and a strong niche brand. Which one threatens a drugstore's cosmetics aisle most? Beauty specialists, and discounters on everyday basics."
   },
   {
-   "type": "bridge",
-   "id": "b014",
+   "type": "gap",
+   "id": "g014",
    "chapter": "rm",
-   "label": "Pressures on the format",
-   "voice": "anchor",
-   "text": "Other pressures on drugstores: supercenters and dollar stores on front-store basics, online sellers on personal care, theft and shrink in some markets, and too many stores in some areas. The industry has been closing locations; Rite Aid went through bankruptcy and closed its stores in 2025, and the big chains have cut store counts. Stores that survive are the ones that run well."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b015",
    "chapter": "rm",
-   "label": "Where drugstores are going",
+   "label": "Category specialists",
    "voice": "anchor",
-   "text": "Drugstores have been adding health services: vaccines, testing, and in some chains clinics staffed by nurse practitioners. The idea: use the pharmacist's trust and the store's convenience to become a neighborhood health destination. For a store manager, that means the pharmacy and front must work as one team, as you practiced in the Sales course."
+   "text": "Category specialists are big stores with a narrow variety and very deep assortment in one category, at low prices. The textbook calls them category killers, because they can dominate a category and push smaller stores out. Examples: Best Buy in electronics, PetSmart in pet supplies, Staples in office supplies. They combine the depth of a specialty store with the prices of a discounter."
   },
   {
    "type": "bridge",
    "id": "b016",
    "chapter": "rm",
+   "label": "Home improvement centers",
+   "voice": "anchor",
+   "text": "Home improvement centers, like Home Depot and Lowe's, are category specialists for building materials, tools and home projects, serving both do-it-yourself shoppers and contractors. You'll remember Home Depot from Case 7 on Day 7, and you know the format from working there as an order picker. Notice how much of their model depends on deep in-stocks and fast replenishment."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why do front-store sales matter? Higher margins, from people already in the store. Name two pressures besides pharmacy reimbursement. Supercenters and dollar stores on basics, online personal care, shrink, and too many stores. Where are drugstores heading? Health services: vaccines, testing, clinics."
+   "text": "Pause. What makes a category specialist? Narrow variety, very deep assortment, low prices, often large stores. Why are they called category killers? They can dominate a category and push smaller stores out. Name two. Best Buy, PetSmart, Staples, Home Depot or Lowe's."
   },
   {
    "type": "gap",
-   "id": "g017",
+   "id": "g018",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b018",
-   "chapter": "rm",
-   "label": "Extreme value retailers",
-   "voice": "anchor",
-   "text": "Extreme value retailers are small discount stores with a limited assortment at very low prices, often in neighborhoods and small towns. Think Dollar General and Dollar Tree, which also owned Family Dollar. They win the small fill-in trip close to home and often price items in small packs to hit low price points. For a drugstore, they compete on household basics, snacks and some personal care."
   },
   {
    "type": "bridge",
    "id": "b019",
    "chapter": "rm",
-   "label": "Off-price retailers",
+   "label": "Answer to the question",
    "voice": "anchor",
-   "text": "Off-price retailers, like T.J. Maxx, Marshalls, Ross and Burlington, sell brand-name merchandise at prices well below department stores. Their secret is opportunistic buying: purchasing excess inventory, closeouts and canceled orders from manufacturers and other retailers at deep discounts. The assortment changes constantly, so shopping feels like a treasure hunt, which brings people back often."
+   "text": "Back to our question. Why did many department stores struggle while category specialists grew? Use the four characteristics. Department stores are broad but not as deep as a specialist, more expensive than a discounter, and their service edge has thinned. Category specialists offer the deepest assortment at low prices in one category, exactly what a shopper wants for that trip. Being in the middle on every characteristic is a weak position."
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "rm",
+   "label": "The middle trap",
+   "voice": "anchor",
+   "text": "This is a general lesson: a format stuck in the middle, not the cheapest, not the deepest, not the most convenient, has no trip it clearly wins. Strategy people call it being stuck in the middle. Keep it in mind for drugstores tomorrow: a drugstore must clearly win convenience and the pharmacy relationship, or it drifts into the middle trap."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What is an extreme value retailer? A small store with a limited assortment at very low prices, close to home. What makes off-price work? Opportunistic buying of excess and closeout merchandise, and a treasure-hunt experience."
+   "text": "Pause. What is the middle trap? A format that isn't the best on price, depth or convenience, so no trip clearly belongs to it. What must a drugstore clearly win to avoid it? Convenience and the pharmacy relationship."
   },
   {
    "type": "gap",
-   "id": "g021",
+   "id": "g022",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b022",
-   "chapter": "rm",
-   "label": "What value formats teach",
-   "voice": "anchor",
-   "text": "Both value formats shape what customers expect to pay. A shopper who buys detergent at a dollar store sees your price and decides you're expensive, even if your store brand is close. So drugstores lean on store brands, rewards programs and digital coupons to show value on the items customers compare most."
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "rm",
-   "label": "A store manager's playbook",
+   "label": "Margin and turnover",
    "voice": "anchor",
-   "text": "Here's the playbook for a drugstore manager. One: make the pharmacy experience smooth: accurate waits, fast pickup, a front that helps. Two: keep the front's top sellers and drinks in stock at peak times. Three: turn pharmacy visits into baskets with smart placement and one helpful line at the register. Four: show value with store brands and rewards. Five: control shrink with presence and process."
+   "text": "Formats also differ in how they make money. Some earn high margins on each item but sell slowly, like many department and specialty stores. Others earn thin margins but turn inventory very fast, like discounters and category specialists. You'll study this properly in Chapter 7, the strategic profit model. For now, remember: high margin with low turnover, or low margin with high turnover, can both work."
   },
   {
    "type": "bridge",
    "id": "b024",
    "chapter": "rm",
+   "label": "Where they hit a drugstore",
+   "voice": "anchor",
+   "text": "Where do these formats hit a drugstore? Discounters and supercenters: restocks and prescriptions. Beauty specialists: cosmetics and fragrance. Category specialists: rarely, except pet supplies, electronics accessories and some seasonal items. Department stores: mostly fragrance and gifts. Update yesterday's competitor map with any of these near your store."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name the five levers. A smooth pharmacy experience, in-stocks at peak, turning pharmacy visits into baskets, showing value with store brands and rewards, and controlling shrink."
+   "text": "Pause. Which general merchandise format takes the most drugstore trips? Discounters and supercenters, on restocks and prescriptions. Which threatens cosmetics most? Beauty specialists."
   },
   {
    "type": "gap",
-   "id": "g025",
+   "id": "g026",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b026",
-   "chapter": "rm",
-   "label": "Interview angle",
-   "voice": "anchor",
-   "text": "Interview angle. A strong line for a drugstore interview: 'The pharmacy brings people in and keeps them coming back; the front is where the margin is. My job is to make the pharmacy experience smooth and turn those visits into baskets, while keeping in-stocks and shrink under control.' That shows you understand how the store makes money."
   },
   {
    "type": "bridge",
    "id": "b027",
    "chapter": "rm",
-   "label": "How a prescription is paid",
+   "label": "Interview angle",
    "voice": "anchor",
-   "text": "Let's make the pharmacy pressure concrete. When a patient with insurance fills a prescription, three parties are usually involved: the patient, who pays a copay; the health plan, which pays most of the cost; and the pharmacy benefit manager, which negotiates prices and sets how much the pharmacy is reimbursed. The pharmacy often learns what it'll be paid only at the counter. That's why pharmacy margins can feel out of a store's control."
+   "text": "Interview angle. If asked what you know about retail formats, you can say: 'Department stores are broad but squeezed; discounters win on price and one-stop; specialists win on depth in one category. A drugstore wins on convenience and the pharmacy, so my job as a store manager is speed, in-stocks and pharmacy service.' It shows you think like the business."
   },
   {
    "type": "bridge",
    "id": "b028",
    "chapter": "rm",
-   "label": "Generics and brands",
+   "label": "Department store strategies",
    "voice": "anchor",
-   "text": "Most prescriptions filled in the US are generics, which cost far less than brand-name drugs. Generics can carry healthier margins for pharmacies than many brand drugs, depending on reimbursement. Brand drugs bring big dollar sales but often thin margins. A store manager doesn't set any of this, but knowing it explains why company decisions about pharmacy hours, staffing and services look the way they do."
+   "text": "Department stores aren't all the same, and some have fought back. Some lean into off-price outlets of their own. Some add services and experiences, like beauty counters with consultations. Some partner with other brands, such as returns counters or shops inside the store. The ones doing better usually pick a clear customer and a clear reason to visit, escaping the middle trap."
   },
   {
    "type": "bridge",
    "id": "b029",
    "chapter": "rm",
+   "label": "Store-in-store",
+   "voice": "anchor",
+   "text": "One trend to watch: the store-in-store, where one retailer runs a section inside another. Beauty departments inside department stores, or a pharmacy or clinic inside a grocery store. For the host, it adds a reason to visit; for the guest, it reaches new customers without new buildings. It's another way formats blur together."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name the three parties in an insured prescription. The patient, the health plan, and the pharmacy benefit manager. Who sets the pharmacy's reimbursement? Largely the pharmacy benefit manager, under the health plan. What share of US prescriptions are generics? Most of them."
+   "text": "Pause. How have some department stores fought back? Off-price outlets, services and experiences, partnerships, and a clearer target customer. What's a store-in-store? One retailer running a section inside another's store."
   },
   {
    "type": "gap",
-   "id": "g030",
+   "id": "g031",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b031",
-   "chapter": "rm",
-   "label": "Pharmacy staffing",
-   "voice": "anchor",
-   "text": "Pharmacy staffing is a real bottleneck. Pharmacists and technicians handle filling, insurance problems, vaccines, counseling and phone calls. When they're stretched, waits grow and patients leave. A store manager can't fill prescriptions, but can help: front staff handling pickup payments, routing calls, keeping the pharmacy area organized, and protecting pharmacy time from avoidable interruptions."
   },
   {
    "type": "bridge",
    "id": "b032",
    "chapter": "rm",
-   "label": "Front-store categories",
+   "label": "Discount store economics",
    "voice": "anchor",
-   "text": "Which front-store categories matter most? Health care products like cough and cold, pain relief and first aid. Vitamins and supplements. Beauty and personal care. Consumables like drinks, snacks and household basics, which bring frequent trips. Seasonal and photo. And the store brand across all of them. Each has a different role: some drive traffic, some drive margin. Category management, in Chapter 12, will make this precise."
+   "text": "How can discounters charge less and still profit? Huge buying volume gets lower costs from suppliers. Efficient distribution centers move goods cheaply. Self-service lowers labor costs. And high traffic means fast inventory turns, so each dollar of inventory earns many times a year. Remove any one of those and the low-price model gets hard."
   },
   {
    "type": "bridge",
    "id": "b033",
    "chapter": "rm",
+   "label": "Private labels at scale",
+   "voice": "anchor",
+   "text": "Discounters and category specialists also use store brands heavily. A strong private label gives a retailer a lower-cost product customers can't buy anywhere else, often with a better margin than the national brand. You'll study store brands in Chapter 13. For now, note that drugstores use the same weapon on health and personal-care basics."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. How can a store manager help a stretched pharmacy? Front staff take pickup payments, route calls, keep the area organized and protect pharmacy time. Name three front-store categories. Health care, vitamins, beauty and personal care, consumables, seasonal and photo."
+   "text": "Pause. Name three reasons discounters can charge less. Buying volume, efficient distribution, self-service labor costs, and fast turns. Why are store brands powerful? Lower cost, exclusive to the retailer, and often better margins."
   },
   {
    "type": "gap",
-   "id": "g034",
+   "id": "g035",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b035",
-   "chapter": "rm",
-   "label": "Traffic drivers vs margin drivers",
-   "voice": "anchor",
-   "text": "Products do two jobs. Traffic drivers bring people in: milk, water, a low-priced generic, a weekly ad item. Margin drivers earn the profit once people are inside: cosmetics, vitamins, store brands, impulse items. A good drugstore uses traffic drivers to start trips and margin drivers to fill baskets. Pricing traffic drivers too high, or ignoring margin drivers, breaks the model."
   },
   {
    "type": "bridge",
    "id": "b036",
    "chapter": "rm",
-   "label": "Shrink in drugstores",
+   "label": "Specialty store experience",
    "voice": "anchor",
-   "text": "Shrink, inventory lost to theft, damage and errors, is a serious cost in drugstores, especially on high-value small items like cosmetics, razors and some medicines. It can force locked cases, which slow customers down and hurt sales. Managers fight shrink with presence on the floor, greeting customers, smart placement, and accurate receiving and counts. Chapter 16 covers it in depth."
+   "text": "Specialty stores often win on experience. A beauty specialist lets you try products, offers services and has staff who know the category. The visit itself is part of the value. That's hard for online sellers and broad discounters to copy. It's also expensive to run, which is why specialty stores need loyal customers and solid margins."
   },
   {
    "type": "bridge",
    "id": "b037",
    "chapter": "rm",
+   "label": "Category specialist risks",
+   "voice": "anchor",
+   "text": "Category specialists have their own risks. When a whole category moves online, a big store full of that category struggles. Some electronics, book, office-supply and toy specialists have shrunk or disappeared for this reason. The survivors added services, pickup, expert help and installation, things a website can't do as easily."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What's a traffic driver? A product that brings people in, like water or a weekly ad item. A margin driver? A product that earns profit once they're in, like cosmetics or store brands. How do managers fight shrink? Floor presence, greeting, smart placement, accurate receiving and counts."
+   "text": "Pause. How do specialty stores often win? Experience: trying products, services, knowledgeable staff. What's the main risk for category specialists? Their category moving online. How did survivors respond? Services, pickup and expert help."
   },
   {
    "type": "gap",
-   "id": "g038",
+   "id": "g039",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b039",
-   "chapter": "rm",
-   "label": "Dollar stores up close",
-   "voice": "anchor",
-   "text": "Extreme value stores have grown fast, especially in rural and small-town areas, by being close and cheap. A trick they use: smaller pack sizes to hit low price points, so the shelf price looks lower even when the price per unit isn't. Teaching customers to compare price per unit, and showing a store brand's unit price, is a fair way to show value."
   },
   {
    "type": "bridge",
    "id": "b040",
    "chapter": "rm",
-   "label": "Off-price up close",
+   "label": "Home Depot through your eyes",
    "voice": "anchor",
-   "text": "Off-price retailers keep people coming with constant change: new merchandise arrives often and doesn't come back once it's gone. That creates urgency and a reason to visit weekly. A drugstore can borrow a little of that idea with seasonal and limited items near the front, giving regular customers something new to notice."
+   "text": "You worked at Home Depot as an order picker in 2023, so you've seen a category specialist from the inside. Think about what you saw: online orders picked in the store, contractors as a key customer group, and how much depended on accurate inventory. That's the modern category specialist: a store, a warehouse and a pickup point at once. Bring that example to interviews."
   },
   {
    "type": "bridge",
    "id": "b041",
    "chapter": "rm",
+   "label": "Formats in your district",
+   "voice": "anchor",
+   "text": "Look at the area around Villa Rica and Carrollton. Which of today's formats are there? A supercenter, home improvement centers, dollar stores, maybe a department store at a nearby mall. Add them to your competitor map with today's lens. Knowing the local format mix shows an interviewer you understand the store's real market."
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What pricing trick do extreme value stores use? Smaller pack sizes to hit low price points. How can a drugstore show fair value? Price per unit and store-brand comparisons. What keeps off-price shoppers coming back? Constant new merchandise and urgency."
+   "text": "Pause. What did Home Depot show you about category specialists? A store that's also a warehouse and pickup point, serving contractors and depending on accurate inventory. Why map local formats? It shows you understand the store's real market."
   },
   {
    "type": "gap",
-   "id": "g042",
+   "id": "g043",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b043",
-   "chapter": "rm",
-   "label": "Your first week in a drugstore",
-   "voice": "anchor",
-   "text": "Picture your first week managing a drugstore. Look at the pharmacy wait and staffing by hour. Look at front-store in-stocks on the top sellers at peak. Watch whether pharmacy customers shop the front. Check shrink reports and where the locked cases are. And learn the people. Those five things tell you how the store makes, and loses, money."
   },
   {
    "type": "bridge",
    "id": "b044",
    "chapter": "rm",
-   "label": "Clinics and health services",
+   "label": "Practice drill",
    "voice": "anchor",
-   "text": "Some drugstores have expanded into clinics and health services, with nurse practitioners treating minor illnesses, testing, and vaccines. Results have been mixed: some chains have scaled clinics back where they weren't profitable. The direction is still clear: drugstores want to be part of everyday health care, because health visits bring trust and repeat trips. Know what services your store offers and how the front can support them."
+   "text": "Practice drill before the quiz. For each store, say the format and the trip it wins: Best Buy, Kohl's, Target, Ulta Beauty, Lowe's, PetSmart. Then say which one is most likely to take a trip from a drugstore near you, and which trip. Saying it out loud builds the fast recall you'll need in interviews."
   },
   {
    "type": "bridge",
    "id": "b045",
    "chapter": "rm",
-   "label": "Hours and access",
+   "label": "Malls and department stores",
    "voice": "anchor",
-   "text": "Convenience is the drugstore's core promise, and hours are part of it. Some locations stay open late or around the clock, with drive-through pharmacies. Others have cut hours because of staffing and costs. When hours change, customers notice fast. A manager can protect the promise within whatever hours the store has: fast checkout, accurate pickup times and in-stocks at the busy hours."
+   "text": "Many department stores were anchors of enclosed malls: big stores at the ends that drew traffic for the smaller shops in between. As mall traffic fell, anchors lost visitors, and when an anchor closed, the whole mall suffered. Location strategy is a whole chapter later, Chapter 8. For now, notice that a format's fortunes are tied to where its stores sit, not only to what's inside them."
   },
   {
    "type": "bridge",
    "id": "b046",
    "chapter": "rm",
+   "label": "Discounters and the pharmacy",
+   "voice": "anchor",
+   "text": "Full-line discounters matter to a drugstore manager for one more reason: many run pharmacies with low-priced generic programs. For a price-sensitive customer on several maintenance medicines, that's a real pull. A drugstore answers with convenience, faster service, drive-throughs, longer pharmacist time and services like vaccines, plus the front-store trip a supercenter parking lot can't match for speed."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What have some drugstores added beyond the pharmacy counter? Clinics, testing and vaccines. Why do health services matter? They bring trust and repeat trips. How does a manager protect the convenience promise? Fast checkout, accurate pickup times and in-stocks at busy hours."
+   "text": "Pause. Why did falling mall traffic hurt department stores? Many were mall anchors, so fewer visitors meant fewer shoppers. How do discounters threaten drugstore pharmacies? Low-priced generic programs. How does a drugstore answer? Convenience, speed, drive-throughs, pharmacist time and services."
   },
   {
    "type": "gap",
-   "id": "g047",
+   "id": "g048",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b048",
-   "chapter": "rm",
-   "label": "Comparing value formats",
-   "voice": "anchor",
-   "text": "Don't confuse the two value formats. Extreme value retailers sell mostly basics and consumables at very low prices in small stores close to home. Off-price retailers sell mostly apparel and home goods, often brand names, at deep discounts through opportunistic buying, with a changing assortment. One wins the quick basics trip; the other wins the treasure-hunt trip."
   },
   {
    "type": "bridge",
    "id": "b049",
    "chapter": "rm",
-   "label": "The front-store P&L",
+   "label": "Specialty beauty and the drugstore",
    "voice": "anchor",
-   "text": "In Chapter 7 you'll do the P&L deep dive. A preview: a store P&L shows sales, cost of goods, gross margin, labor, other expenses and store profit. Front-store margin is where a manager has the most influence on that P&L. Shrink, labor scheduling and in-stocks show up there too. Everything in today's lesson ends up as a line you'll learn to read."
+   "text": "Beauty specialists deserve a closer look, because beauty is an important front-store category. They offer brands a drugstore doesn't carry, services, testers and loyalty points across many brands. Drugstores tend to win on mass brands, quick replenishment and convenience. Know which part of beauty your customers buy from you, and protect it with in-stocks and a tidy, easy-to-shop aisle."
   },
   {
    "type": "bridge",
    "id": "b050",
    "chapter": "rm",
+   "label": "The four characteristics, side by side",
+   "voice": "anchor",
+   "text": "Let's line the formats up on the four characteristics. Department store: broad, moderate depth, more service, higher list prices. Full-line discount: broad, moderate depth, self-service, low prices. Specialty: narrow, deep, high service, moderate to high prices. Category specialist: narrow, very deep, some service, low prices. Home improvement: a category specialist for the home, with project advice. Say it twice and it will stick."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What does an extreme value retailer mainly sell? Basics and consumables at very low prices. An off-price retailer? Brand-name apparel and home goods at deep discounts. Where does a store manager have the most P&L influence? Front-store margin, shrink, labor and in-stocks."
+   "text": "Pause. Which format is narrow, very deep and low priced? Category specialist. Which is broad with self-service and low prices? Full-line discount. Which is narrow and deep with high service? Specialty."
   },
   {
    "type": "gap",
-   "id": "g051",
+   "id": "g052",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
@@ -430,95 +438,95 @@
   },
   {
    "type": "bridge",
-   "id": "b052",
-   "chapter": "rm",
-   "label": "Practice drill",
-   "voice": "anchor",
-   "text": "Practice drill before the quiz. Explain, out loud in thirty seconds, how a drugstore makes money: the pharmacy brings repeat visits under margin pressure, the front carries higher margins, and the manager connects the two with service, in-stocks and value, while controlling shrink. Time yourself. If it takes longer than thirty seconds, cut words until it doesn't."
-  },
-  {
-   "type": "bridge",
    "id": "b053",
    "chapter": "rm",
-   "label": "The neighborhood role",
+   "label": "Why formats matter to a store manager",
    "voice": "anchor",
-   "text": "Drugstores built dense networks of locations so customers are rarely far from one. That density is part of the convenience promise, but it also means some areas have more stores than they need, which is one reason chains have closed locations. For a manager, it means the store down the road may be your own company's. Your store's job is to be the one customers choose, through speed, in-stocks and service."
+   "text": "Why should a store manager care about other formats at all? Because headquarters makes decisions in response to them: price matches on key items, new services, store hours, remodels. When you understand the competitive reason behind a decision, you can explain it to your team and execute it better. 'We're matching prices on these twenty items because the supercenter down the road advertises them' makes sense to people."
   },
   {
    "type": "bridge",
    "id": "b054",
    "chapter": "rm",
-   "label": "Common mistakes",
+   "label": "Formats keep changing",
    "voice": "anchor",
-   "text": "Common mistakes. Treating the pharmacy as a separate business. Chasing dollar-store prices on everything instead of showing value on key items. And ignoring the front at peak hours, when the most pharmacy customers are walking past the shelves."
+   "text": "The textbook's categories are useful, but real stores keep moving between them. Discounters added groceries and became supercenters. Category specialists added services and pickup. Department stores opened off-price outlets. Drugstores added groceries, clinics and same-day delivery. When you study a format, ask what it's becoming, not only what it is. The retailers that last are the ones that change before their customers leave."
   },
   {
    "type": "bridge",
    "id": "b055",
    "chapter": "rm",
-   "label": "Worked example one",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Let's talk through worked example one before you do it yourself: Why the front matters, in round numbers. Step 1: Model store: $8 million in sales a year; pharmacy 75 percent equals $6.0M, front 25 percent equals $2.0M. Step 2: Assume gross margin: pharmacy 20 percent, which gives $1.2M; front 35 percent, which gives $0.7M. Step 3: Front is 25 percent of sales but about 37 percent of gross margin ($0.7M divided by $1.9M)."
+   "text": "Common mistakes. Calling every big store a department store. Confusing specialty stores, which are narrow and deep with service, with category specialists, which are narrow, very deep and low priced. And forgetting that formats keep changing, as discounters add grocery and specialists add services."
   },
   {
    "type": "bridge",
    "id": "b056",
    "chapter": "rm",
-   "label": "Worked example one, continued",
+   "label": "Worked example one",
    "voice": "anchor",
-   "text": "Continuing. Step 4: If the front grows 5 percent ($100K) at 35 percent: +$35K margin. Pharmacy would need about $175K more sales at 20 percent to match. Step 5: Front gains go further per dollar. The point to keep: The front's higher margin makes it the store manager's best daily lever. (Illustrative margins, not company data.)."
+   "text": "Let's talk through worked example one before you do it yourself: Placing five stores on the four characteristics. Step 1: Macy's (department): apparel/home · broad, moderate depth · some sales help · higher list prices with frequent sales. Step 2: Target (full-line discount): everything incl. grocery · broad · self-service and pickup · low to moderate prices. Step 3: Ulta Beauty (specialty): beauty · narrow, very deep · beauty services · moderate to high."
   },
   {
    "type": "bridge",
    "id": "b057",
    "chapter": "rm",
-   "label": "Worked example two",
+   "label": "Worked example one, continued",
    "voice": "anchor",
-   "text": "Let's talk through worked example two before you do it yourself: Turning pharmacy visits into baskets. Step 1: Pharmacy pickups a day: 250. Step 2: Share who also buy something in the front: 30 percent, which gives 75 baskets. Step 3: Raise that to 34 percent with placement and one register line, which gives 85 baskets (plus 10 a day)."
+   "text": "Continuing. Step 4: PetSmart (category specialist): pet · narrow, very deep · grooming services · competitive prices. Step 5: Home Depot (home improvement): building and home · narrow-ish, very deep · project advice · competitive prices. The point to keep: Each format's mix of the four characteristics tells you which trip it was built to win."
   },
   {
    "type": "bridge",
    "id": "b058",
    "chapter": "rm",
-   "label": "Worked example two, continued",
+   "label": "Worked example two",
    "voice": "anchor",
-   "text": "Continuing. Step 4: Average front add-on: $9, which gives +$90 a day about +$2,700 a month. Step 5: At a 35 percent margin: about $950 a month more gross margin from the same visits. The point to keep: Small gains in pharmacy-to-front conversion compound. (Model numbers.)."
+   "text": "Let's talk through worked example two before you do it yourself: Two ways to earn the same profit. Step 1: Store A (specialty-style): margin 40 percent of sales, inventory turns 2 times a year. Step 2: Store B (discount-style): margin 20 percent, turns 4 times a year. Step 3: Gross margin earned per $1 of average inventory over a year about margin times turns (a simple version of gmroi you'll meet later)."
   },
   {
    "type": "bridge",
    "id": "b059",
    "chapter": "rm",
-   "label": "Key terms",
+   "label": "Worked example two, continued",
    "voice": "anchor",
-   "text": "Words to know. Drugstore: a specialty store focused on pharmacy, health and personal care, plus convenience items. Pharmacy benefit manager: a middleman that manages drug benefits and reimbursement for health plans. Front store: everything outside the pharmacy. Extreme value retailer: small, limited assortment, very low prices. Off-price retailer: brand names below department-store prices through opportunistic buying."
+   "text": "Continuing. Step 4: A: 0.40 times 2 equals 0.80. B: 0.20 times 4 equals 0.80. Step 5: Same return on inventory, two opposite models. The point to keep: High margin with slow turns and thin margin with fast turns can both work; the middle with neither is the trap."
   },
   {
    "type": "bridge",
    "id": "b060",
    "chapter": "rm",
-   "label": "Takeaway",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Takeaway. The pharmacy brings the visits and the pressure; the front brings the margin; a drugstore manager wins by connecting the two and showing value."
+   "text": "Words to know. Department store: broad variety in departments, more service, higher list prices. Full-line discount store: broad variety, low prices, limited service. Specialty store: narrow, deep, expert. Category specialist or category killer: narrow, very deep, low priced. Home improvement center: a category specialist for home and building. Stuck in the middle: winning no trip clearly."
   },
   {
    "type": "bridge",
    "id": "b061",
    "chapter": "rm",
-   "label": "Coming up",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Tomorrow is the week two review and Case 5, Tractor Supply, on page 545. You'll run the five-question case method on a retailer that found its own trip and owns it."
+   "text": "Takeaway. General merchandise formats win different trips with different mixes of breadth, depth, service and price; formats stuck in the middle struggle."
   },
   {
    "type": "bridge",
    "id": "b062",
    "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is drugstores, the format you'll manage, plus extreme value and off-price retailers. You'll learn how a drugstore makes money, why the pharmacy is both its anchor and its biggest pressure, and what that means for a store manager."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "rm",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: Busy pharmacy, empty front. Your store fills a lot of prescriptions, and the pharmacy line is often long, but front-store sales are below the district average. Pharmacy customers walk straight from the door to the counter and back out. Using today's lesson, explain why this matters and give three actions you'd take as store manager."
+   "text": "Today's scenario: The cosmetics aisle is losing. Your drugstore's cosmetics sales are falling. A beauty specialist opened a mile away, and the supercenter nearby has expanded its beauty section. Using today's formats, explain what each rival offers and what a drugstore manager can realistically do."
   },
   {
    "type": "gap",
-   "id": "g063",
+   "id": "g064",
    "chapter": "rm",
    "sec": 45,
    "label": "scenario",
@@ -526,15 +534,15 @@
   },
   {
    "type": "bridge",
-   "id": "b064",
+   "id": "b065",
    "chapter": "rm",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. The pharmacy is bringing the visits, but the front, where margin is higher, isn't converting them. Actions: (1) put high-need items (cough and cold, vitamins, drinks, seasonal) on the path to and from the pharmacy and near the pickup line; (2) train one helpful register or pickup line, such as a store-brand saving or a rewards offer, and point the right customers to pharmacist services; (3) shorten the pharmacy wait with accurate posted times and front help at peak, so people have time to shop. Track pharmacy-to-front basket conversion weekly."
+   "text": "Here's a strong answer. The beauty specialist wins on depth, expertise and experience; the supercenter wins on price and one-stop convenience. A drugstore can't out-deep the specialist or out-price the supercenter, so don't try to win everything. Defend the quick and replenishment cosmetics trip: keep best-sellers in stock, keep testers and the aisle clean and organized, make the aisle easy to shop fast, and use promotions and rewards on repeat items. Concede the deep, prestige exploring trip. Check whether sales fall in top sellers or the long tail before reacting."
   },
   {
    "type": "bridge",
-   "id": "b065",
+   "id": "b066",
    "chapter": "rm",
    "label": "Car quiz",
    "voice": "anchor",
@@ -542,481 +550,457 @@
   },
   {
    "type": "quiz",
-   "id": "q066",
-   "chapter": "rm",
-   "label": "Retailing Q1",
-   "q": "A drugstore is mainly a specialty retailer focused on:",
-   "o": [
-    "Apparel",
-    "Pharmacy, health and personal care, plus convenience items",
-    "Home improvement",
-    "Bulk groceries"
-   ],
-   "a": 1,
-   "why": "Pharmacy, health, personal care, convenience.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 1. A drugstore is mainly a specialty retailer focused on: A: Apparel. B: Pharmacy, health and personal care, plus convenience items. C: Home improvement. D: Bulk groceries.",
-    "audio_right": "That's right. Pharmacy, health, personal care, convenience.",
-    "audio_wrong": "The answer is B, Pharmacy, health and personal care, plus convenience items. Pharmacy, health, personal care, convenience."
-   }
-  },
-  {
-   "type": "quiz",
    "id": "q067",
    "chapter": "rm",
-   "label": "Retailing Q2",
-   "q": "For big US drugstore chains, the largest share of store sales usually comes from:",
+   "label": "Retailing Q1",
+   "q": "A department store is best described as:",
    "o": [
-    "Cosmetics",
-    "Snacks",
-    "Prescriptions",
-    "Photo"
+    "Narrow and deep with low prices",
+    "Broad variety, organized into departments, more service, higher list prices",
+    "A membership warehouse",
+    "A small convenience store"
    ],
-   "a": 2,
-   "why": "The pharmacy is the anchor.",
+   "a": 1,
+   "why": "Broad, departments, service.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. For big US drugstore chains, the largest share of store sales usually comes from: A: Cosmetics. B: Snacks. C: Prescriptions. D: Photo.",
-    "audio_right": "That's right. The pharmacy is the anchor.",
-    "audio_wrong": "The answer is C, Prescriptions. The pharmacy is the anchor."
+    "audio_q": "Question 1. A department store is best described as: A: Narrow and deep with low prices. B: Broad variety, organized into departments, more service, higher list prices. C: A membership warehouse. D: A small convenience store.",
+    "audio_right": "That's right. Broad, departments, service.",
+    "audio_wrong": "The answer is B, Broad variety, organized into departments, more service, higher list prices. Broad, departments, service."
    }
   },
   {
    "type": "quiz",
    "id": "q068",
    "chapter": "rm",
-   "label": "Retailing Q3",
-   "q": "A pharmacy benefit manager is:",
+   "label": "Retailing Q2",
+   "q": "Full-line discount stores compete mainly on:",
    "o": [
-    "A store pharmacist",
-    "A middleman that manages drug benefits and reimbursements for health plans",
-    "A drug manufacturer",
-    "A store manager"
+    "Expert service",
+    "Broad variety at low prices with limited service",
+    "Narrow focus",
+    "Luxury brands"
    ],
    "a": 1,
-   "why": "PBMs manage benefits and reimbursement.",
+   "why": "One-stop, low prices.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. A pharmacy benefit manager is: A: A store pharmacist. B: A middleman that manages drug benefits and reimbursements for health plans. C: A drug manufacturer. D: A store manager.",
-    "audio_right": "That's right. PBMs manage benefits and reimbursement.",
-    "audio_wrong": "The answer is B, A middleman that manages drug benefits and reimbursements for health plans. PBMs manage benefits and reimbursement."
+    "audio_q": "Question 2. Full-line discount stores compete mainly on: A: Expert service. B: Broad variety at low prices with limited service. C: Narrow focus. D: Luxury brands.",
+    "audio_right": "That's right. One-stop, low prices.",
+    "audio_wrong": "The answer is B, Broad variety at low prices with limited service. One-stop, low prices."
    }
   },
   {
    "type": "quiz",
    "id": "q069",
    "chapter": "rm",
-   "label": "Retailing Q4",
-   "q": "Why does the front store matter so much?",
+   "label": "Retailing Q3",
+   "q": "A specialty store offers:",
    "o": [
-    "It's open longer",
-    "It generally carries higher margins and turns pharmacy visits into baskets",
-    "It needs fewer staff",
-    "It has no competition"
+    "Broad, shallow assortment",
+    "Narrow variety, deep assortment and expertise",
+    "Bulk sizes",
+    "Only online sales"
    ],
    "a": 1,
-   "why": "Higher margin, existing visitors.",
+   "why": "Narrow and deep, with service.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Why does the front store matter so much? A: It's open longer. B: It generally carries higher margins and turns pharmacy visits into baskets. C: It needs fewer staff. D: It has no competition.",
-    "audio_right": "That's right. Higher margin, existing visitors.",
-    "audio_wrong": "The answer is B, It generally carries higher margins and turns pharmacy visits into baskets. Higher margin, existing visitors."
+    "audio_q": "Question 3. A specialty store offers: A: Broad, shallow assortment. B: Narrow variety, deep assortment and expertise. C: Bulk sizes. D: Only online sales.",
+    "audio_right": "That's right. Narrow and deep, with service.",
+    "audio_wrong": "The answer is B, Narrow variety, deep assortment and expertise. Narrow and deep, with service."
    }
   },
   {
    "type": "quiz",
    "id": "q070",
    "chapter": "rm",
-   "label": "Retailing Q5",
-   "q": "Dollar General is an example of:",
+   "label": "Retailing Q4",
+   "q": "A category killer is:",
    "o": [
-    "An off-price retailer",
-    "An extreme value retailer",
-    "A category specialist",
-    "A department store"
+    "A department store",
+    "A category specialist: narrow, very deep, low prices",
+    "A convenience store",
+    "A drugstore"
    ],
    "a": 1,
-   "why": "Small, limited, very low prices.",
+   "why": "Category specialists dominate a category.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Dollar General is an example of: A: An off-price retailer. B: An extreme value retailer. C: A category specialist. D: A department store.",
-    "audio_right": "That's right. Small, limited, very low prices.",
-    "audio_wrong": "The answer is B, An extreme value retailer. Small, limited, very low prices."
+    "audio_q": "Question 4. A category killer is: A: A department store. B: A category specialist: narrow, very deep, low prices. C: A convenience store. D: A drugstore.",
+    "audio_right": "That's right. Category specialists dominate a category.",
+    "audio_wrong": "The answer is B, A category specialist: narrow, very deep, low prices. Category specialists dominate a category."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q071",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Which is a home improvement center?",
+   "o": [
+    "Ulta Beauty",
+    "Lowe's",
+    "Macy's",
+    "Dollar General"
+   ],
+   "a": 1,
+   "why": "Lowe's and Home Depot.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Which is a home improvement center? A: Ulta Beauty. B: Lowe's. C: Macy's. D: Dollar General.",
+    "audio_right": "That's right. Lowe's and Home Depot.",
+    "audio_wrong": "The answer is B, Lowe's. Lowe's and Home Depot."
    }
   },
   {
    "type": "bridge",
-   "id": "b071",
+   "id": "b072",
    "chapter": "rm",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: which of the five levers do you think most drugstores neglect, and how would you check it in your first week?",
-   "done_id": "rm-d13"
-  },
-  {
-   "type": "bridge",
-   "id": "b072",
-   "chapter": "sales",
-   "label": "Sales and Teaching Sales",
-   "voice": "anchor",
-   "text": "Next, Sales and Teaching Sales, Day 13: Watching shoppers: the science of the floor."
+   "text": "Take it into today. One-line takeaway: what trip does a drugstore clearly win that none of today's formats can take away, and what would make a store lose it?",
+   "done_id": "rm-d12"
   },
   {
    "type": "bridge",
    "id": "b073",
    "chapter": "sales",
-   "label": "Today's reading",
+   "label": "Sales and Teaching Sales",
    "voice": "anchor",
-   "text": "Today's reading: Why We Buy, Ch 1 A Science Is Born, pages 15–27. Read it in your own book, before or after this lesson. Finish chapter one."
+   "text": "Next, Sales and Teaching Sales, Day 12: The inner game, part 3: self-talk and mental rehearsal."
   },
   {
    "type": "bridge",
    "id": "b074",
    "chapter": "sales",
-   "label": "Sales + Teaching Sales · Day 13",
+   "label": "Today's reading",
    "voice": "anchor",
-   "text": "Welcome back. On Day 6 you read the first part of Underhill's first chapter and practiced the floor conversation: greet, discover, suggest, thank. Today you finish the chapter, thirteen pages. Underhill explains how his research works: people watching people shop, and writing down what actually happens instead of what managers assume happens. You'll leave with a floor-watching exercise you can do this week."
+   "text": "Today's reading: The Psychology of Selling, Ch 1 The Inner Game of Selling, pages 27–38. Read it in your own book, before or after this lesson. Finish chapter one."
   },
   {
    "type": "bridge",
    "id": "b075",
    "chapter": "sales",
-   "label": "Quick look back",
+   "label": "Sales + Teaching Sales · Day 12",
    "voice": "anchor",
-   "text": "Warm up. The floor conversation? Greet, discover, suggest, thank. Pink's new ABCs? Attunement, buoyancy, clarity. Tracy's tools from yesterday? Self-talk and mental rehearsal. Underhill adds the outside view: what shoppers really do."
+   "text": "Welcome back. On Days 4 and 5 you read the first two-thirds of Tracy's first chapter: self-concept and the fear of rejection. Today you finish it, twelve pages. Tracy turns from what's going on inside a seller to what a seller can do about it: what you say to yourself, and how you rehearse in your head before you act."
   },
   {
    "type": "bridge",
    "id": "b076",
    "chapter": "sales",
-   "label": "Question to hold",
+   "label": "Quick look back",
    "voice": "anchor",
-   "text": "Hold this question. A manager is in the store fifty hours a week. You'd think nobody knows the floor better. Yet Underhill's research keeps finding that managers are surprised by what shoppers actually do. Why? Keep it in mind."
+   "text": "Warm up. Tracy's self-concept has three parts: the self-ideal, who you want to be; the self-image, how you see yourself now; and self-esteem, how much you like yourself. And the two fears that hold sellers back most? Fear of failure and fear of rejection. Yesterday's ABCs? Attunement, buoyancy, clarity."
   },
   {
    "type": "bridge",
    "id": "b077",
    "chapter": "sales",
-   "label": "Envirosell",
+   "label": "Question to hold",
    "voice": "anchor",
-   "text": "Underhill founded a research firm, Envirosell, built on a simple method: observe real shoppers in real stores. His researchers, whom he calls trackers, follow shoppers at a discreet distance and record what they do: where they go, what they touch, how long they stay, whether they talk to an employee, whether they buy. Cameras add more. It's anthropology applied to a store aisle."
+   "text": "Hold this question. Two associates went through the same training. They know the same products. One consistently does far better with customers. Tracy's answer is mostly inside their heads. Keep the question in mind."
   },
   {
    "type": "bridge",
    "id": "b078",
    "chapter": "sales",
-   "label": "Why observation beats opinion",
+   "label": "The 80/20 of selling",
    "voice": "anchor",
-   "text": "Why watch instead of ask? Because what people say about shopping and what they do are often different. A shopper may say she came for one item and leave with five. A manager may believe a display is popular because it looks good, while trackers see that most people walk right past it. Observation shows behavior. Opinion shows beliefs. You need behavior."
+   "text": "Tracy often cites the 80/20 rule in sales: a small top group of salespeople produces most of the results. He argues the difference is rarely talent or product knowledge. It's mostly the inner game: how the top sellers think about themselves, their customers and rejection. That's good news, because thinking can be trained."
   },
   {
    "type": "bridge",
    "id": "b079",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Self-talk",
    "voice": "anchor",
-   "text": "Pause. What do Underhill's trackers do? Follow real shoppers discreetly and record where they go, what they touch, how long they stay, whether they talk to staff and whether they buy. Why watch instead of ask? What people say and what they do often differ."
+   "text": "Self-talk is the running commentary in your head. Tracy's point is that it's not neutral. If you walk toward a customer thinking 'they'll probably say no,' your voice, face and words follow. If you think 'I can help this person,' they follow that instead. Tracy recommends deliberately choosing positive, present-tense statements and repeating them until they become habit."
   },
   {
-   "type": "gap",
-   "id": "g080",
+   "type": "bridge",
+   "id": "b080",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "'I like myself'",
+   "voice": "anchor",
+   "text": "Tracy's best-known self-talk line is simple: 'I like myself.' Say it, he suggests, over and over, especially before you face rejection. The idea is that self-esteem works like armor: a seller who likes himself takes a no as an answer about the offer, not a verdict on his worth. Underline the phrases he gives in today's pages; you'll pick one for your card."
   },
   {
    "type": "bridge",
    "id": "b081",
    "chapter": "sales",
-   "label": "The measures",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "You met conversion, interception and waiting time on Day 6. Here is how they fit together. Underhill cares about a handful of measures. Conversion: of the people who come in, what share buys something. Time in store: longer visits tend to mean bigger baskets. Contact with staff: how many shoppers speak with an employee, sometimes called interception. And the path: where shoppers actually walk and what they never see. You'll meet these throughout the book."
+   "text": "Pause. What does Tracy mean by self-talk? The running commentary in your head, which shapes how you act. What's his best-known line? 'I like myself.' Why does it help? It protects self-esteem, so a no is about the offer, not about you."
   },
   {
-   "type": "bridge",
-   "id": "b082",
+   "type": "gap",
+   "id": "g082",
    "chapter": "sales",
-   "label": "Conversion",
-   "voice": "anchor",
-   "text": "Conversion is the one to master. Many stores track sales and transactions but not how many people walked in. Without that, a bad day could mean fewer shoppers or fewer buyers, and you can't tell which. If two hundred people came in and one hundred forty bought, conversion is seventy percent. Drugstores usually convert highly because people come with a purpose, which makes every lost sale more visible."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Mental rehearsal",
    "voice": "anchor",
-   "text": "Pause. Define conversion. The share of people who come in and buy. Name two other measures Underhill uses. Time in store, contact with staff, and the path shoppers take. Why can't you read a bad sales day without conversion? You can't tell fewer shoppers from fewer buyers."
+   "text": "Mental rehearsal, or visualization, is the second tool. Before a call or a hard conversation, you picture it going well: what you'll say, how the other person reacts, how you stay calm. Athletes do this before competition. Tracy applies it to selling. The point isn't magic. It's that a rehearsed scene feels familiar, so fear drops and you remember your words."
   },
   {
-   "type": "gap",
-   "id": "g084",
+   "type": "bridge",
+   "id": "b084",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Rehearsal for a manager",
+   "voice": "anchor",
+   "text": "For a store manager, mental rehearsal fits perfectly before hard moments: a performance talk with an associate, a call with the district manager after a bad inventory, an upset customer you know is coming back. Take sixty seconds. See the opening line. See them push back. See yourself answer calmly. Then walk in."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sales",
-   "label": "Answer to the question",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Back to our question. Why do managers misjudge their own floor? Because they're busy doing, not watching; they see the store through their own habits; and they notice what goes wrong loudly, not the quiet walk-outs. Underhill's whole method is the cure: stop, watch, count. A manager who watches for thirty minutes learns things fifty working hours never show."
+   "text": "Pause. What is mental rehearsal? Picturing the conversation going well before it happens, including pushback and your calm answer. Why does it work? The scene feels familiar, so fear drops and your words come back."
   },
   {
-   "type": "bridge",
-   "id": "b086",
+   "type": "gap",
+   "id": "g086",
    "chapter": "sales",
-   "label": "Your floor watch",
-   "voice": "anchor",
-   "text": "Here's your exercise, adapted from Underhill's method. Pick a busy half hour. Stand somewhere unobtrusive. Count three things: people who enter, people who leave with a bag, and people who speak with an associate. Then write down three surprises: anything shoppers did that you didn't expect. That's it. It costs thirty minutes and almost always changes something."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sales",
-   "label": "Reading your watch",
+   "label": "Answer to the question",
    "voice": "anchor",
-   "text": "Read it like this. Entries and bags give a rough conversion for that half hour. Contacts show how often staff engage. The surprises show where your assumptions are wrong. Example: if many people linger at the cosmetics wall but no associate ever approaches, that's a missed floor conversation. If people walk past an endcap without slowing down, the endcap isn't working, however good it looks."
+   "text": "Back to our question. Same training, same products, why does one associate sell far more? In Tracy's view, it's the inner game: the stronger seller talks to herself better, rehearses, and takes no as information rather than injury. So she approaches more customers, stays warmer, and asks more often. Over a month that becomes a big gap."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Connecting to Pink",
    "voice": "anchor",
-   "text": "Pause. What three things do you count in the floor watch? Entries, people leaving with a bag, and staff contacts. What else do you write down? Three surprises. What does lingering with no staff contact suggest? A missed floor conversation."
+   "text": "Notice how this connects to yesterday. Pink's B, buoyancy, staying afloat in an ocean of rejection, is Tracy's inner game seen from another angle. Pink will give you research-based tools for it in his chapter five. Tracy gives you daily habits. Use both."
   },
   {
-   "type": "gap",
-   "id": "g089",
+   "type": "bridge",
+   "id": "b089",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "A 60-second pre-shift routine",
+   "voice": "anchor",
+   "text": "Here's a sixty-second routine for yourself before every shift. Ten seconds: one line of self-talk, like 'I like myself and I help people.' Thirty seconds: rehearse the hardest moment you expect today. Twenty seconds: name one person you'll help in a way they'll remember. Do it in the car or the break room. It's small, and it compounds."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sales",
-   "label": "Connecting the books",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Notice how the books connect. Pink's attunement says see it from the other person's side. Underhill gives you a method for literally doing that: watch what shoppers do. Tracy's inner game gets associates to approach. Underhill shows you where approaching matters. This course braids the three, with Meyer's hospitality added later."
+   "text": "Pause. Name the three parts of the sixty-second routine. One line of self-talk, rehearse the hardest expected moment, and name one person you'll help. Where do you do it? Before the shift, in the car or the break room."
   },
   {
-   "type": "bridge",
-   "id": "b091",
+   "type": "gap",
+   "id": "g091",
    "chapter": "sales",
-   "label": "Teaching it",
-   "voice": "anchor",
-   "text": "Teaching half. Once a month, give one associate a fifteen-minute watch during a slow stretch, with the same three counts and one surprise. Then share it in a huddle. Associates who've watched shoppers start serving them differently, because they've seen the floor the way Underhill does."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sales",
-   "label": "Respect and privacy",
+   "label": "Teaching it",
    "voice": "anchor",
-   "text": "A note on respect. The point is patterns, not individuals. Don't follow anyone closely, don't record personal details, and never use a watch to judge a particular customer. Watch the floor, count behaviors, and keep the notes general. Stores already have strict rules about cameras and privacy; follow them."
+   "text": "Teaching half. A team version at the start of a shift takes ninety seconds. Ask: 'What's the hardest kind of customer you'll probably see today?' Pick one. Have two people act it out in fifteen seconds, the associate staying calm and kind. Then everyone says the team line together, something simple like 'We help people here.' It sounds corny. It works, because rehearsed calm shows up on the floor."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sales",
-   "label": "Why anthropology",
+   "label": "Coaching low self-talk",
    "voice": "anchor",
-   "text": "Underhill's background matters. He came to retail through urban studies and the observation of how people use public spaces, the tradition of watching how people actually move through plazas and streets. He applied the same eye to stores. That's why his findings often feel obvious once you hear them, and yet stores miss them for years: nobody was standing there watching."
+   "text": "You'll hear associates say things like 'I'm bad with angry people' or 'I'm not a salesperson.' Don't argue. Ask a better question: 'When's a time you calmed someone down?' Then: 'What did you do?' You're helping her find evidence for a better self-image. Then she can practice it."
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sales",
-   "label": "What trackers notice",
+   "label": "Caution",
    "voice": "anchor",
-   "text": "Trackers notice small things with big effects. Whether shoppers can reach an item without bending. Whether people with their hands full can pick anything up. Whether a sign can be read in the time it takes to walk past. Whether a narrow aisle makes people uncomfortable. You'll read chapters on each, but the habit starts now: notice small physical details that block or help a purchase."
+   "text": "A caution. Self-talk and rehearsal help you act well, but they don't replace knowing your products, your policies and your numbers. Tracy pairs the inner game with preparation throughout the book. Confidence without knowledge becomes bluffing, and customers in a seller-beware world catch bluffs."
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "The self-concept, revisited",
    "voice": "anchor",
-   "text": "Pause. Where did Underhill's way of seeing come from? Studying how people actually use public spaces. Name two small behaviors trackers notice. Reaching items, full hands, readable signs, crowded aisles."
+   "text": "Let's connect today to the self-concept from Day 4. The self-ideal is the person you want to become. The self-image is how you see yourself now, and Tracy says you perform in a way consistent with it. Self-esteem is how much you like yourself, and it acts like the engine. Self-talk and rehearsal are the tools that move the self-image toward the ideal, one repetition at a time."
   },
   {
-   "type": "gap",
-   "id": "g096",
+   "type": "bridge",
+   "id": "b096",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Performance follows image",
+   "voice": "anchor",
+   "text": "Tracy's point about self-image is practical. If an associate sees herself as 'not good with people,' she'll avoid customers, and the avoidance confirms the image. If she starts to see herself as 'someone who helps people find what they need,' she approaches more, gets more thanks, and the new image strengthens. The image and the behavior feed each other, in either direction."
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sales",
-   "label": "Measures for a drugstore",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "For a drugstore, which measures matter most? Conversion, because most people come with a purpose and walkouts are costly. Waiting time at the pharmacy and registers, because long waits drive people to rivals. And contact at key spots: the pharmacy line, cosmetics and cough and cold, where help changes what people buy. Those three tell you most of what's working."
+   "text": "Pause. What are the three parts of Tracy's self-concept? Self-ideal, self-image, self-esteem. How do image and behavior relate? They feed each other: behavior follows image, and results reinforce it. What moves the image? Repeated self-talk and rehearsal, plus small wins."
   },
   {
-   "type": "bridge",
-   "id": "b098",
+   "type": "gap",
+   "id": "g098",
    "chapter": "sales",
-   "label": "Perceived wait",
-   "voice": "anchor",
-   "text": "On waiting time, Underhill's broader point is that perceived wait matters as much as actual wait. Idle waiting feels longer than occupied waiting. A pharmacy line with nothing to look at feels longer than one with useful signs or products nearby. An associate who acknowledges a waiting customer, 'I'll be right with you,' makes the same wait feel shorter. You'll read his time chapter later in the course."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b099",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Small wins",
    "voice": "anchor",
-   "text": "Pause. Name the three measures that matter most in a drugstore. Conversion, waiting time, and contact at key spots. Why does perceived wait matter? Idle waiting feels longer; acknowledgment and something useful to look at make it feel shorter."
+   "text": "Self-talk works best with evidence. That's why small wins matter. If you want an associate to see herself as a helper, give her easy, early successes: a customer who's clearly lost, a simple question she can answer. Each thank-you is evidence. After a few weeks, the new self-image has proof behind it, and it holds up on hard days."
   },
   {
-   "type": "gap",
-   "id": "g100",
+   "type": "bridge",
+   "id": "b100",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Rehearsal in sports and service",
+   "voice": "anchor",
+   "text": "Mental rehearsal is widely used in sports, music and the military for a reason: practicing in your head builds familiarity without the cost of real mistakes. A free-throw shooter pictures the routine. A pilot runs the emergency checklist in his head. A manager can rehearse the hard conversation. It doesn't replace real practice, but it adds repetitions you'd never get otherwise."
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sales",
-   "label": "A floor watch at the pharmacy",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Try a floor watch at the pharmacy line. Stand where you can see the line without hovering. Count how many people join, how long the longest wait is, how many leave the line before being served, and whether anyone shops while waiting. One walk-away from a prescription line is a big loss, because that patient may move their prescriptions elsewhere."
+   "text": "Pause. Why do small wins matter for self-image? They're evidence that makes the new image believable. Why is mental rehearsal used in sports and aviation? It builds familiarity without the cost of real mistakes. Does it replace real practice? No, it adds to it."
   },
   {
-   "type": "bridge",
-   "id": "b102",
+   "type": "gap",
+   "id": "g102",
    "chapter": "sales",
-   "label": "Turning the watch into action",
-   "voice": "anchor",
-   "text": "After the pharmacy watch, pick one change. If people leave the line, look at staffing at that hour or a sign with real wait times. If nobody shops while waiting, put high-need items within reach of the line. Change one thing, then watch again a week later. That's how a manager becomes a researcher of his own store."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b103",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Rehearsing for interviews",
    "voice": "anchor",
-   "text": "Pause. What do you count at the pharmacy line? People joining, the longest wait, people leaving before being served, and anyone shopping while waiting. Why is one walk-away so costly? The patient may move their prescriptions to a rival."
+   "text": "Use rehearsal for your next interview. Picture walking in, the handshake, the first question. Hear yourself answer 'Tell me about yourself' with your sixty-second story. Picture a hard question, like why you left law enforcement, and your calm, honest answer. Picture the close. Do it the night before and the morning of. You'll walk in feeling like you've been there before."
   },
   {
-   "type": "gap",
-   "id": "g104",
+   "type": "bridge",
+   "id": "b104",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Self-talk under pressure",
+   "voice": "anchor",
+   "text": "Pink's buoyancy chapter, coming soon, adds a twist worth knowing now: research suggests asking yourself a question, like 'Can I do this?', and then answering it with reasons, can prepare you better than a flat statement. You can combine both: Tracy's 'I like myself' for steadiness, then 'Can I help this customer? Yes, because I know these products and I care.'"
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "sales",
-   "label": "Data you already have",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "You may have more data than you think. Register systems count transactions by hour. Some stores have door counters for traffic. Pharmacy systems log waits. Combine those with a floor watch and you can estimate conversion by hour and see when you're losing people. Ask your district manager what reports exist before you build your own."
+   "text": "Pause. How would you rehearse for an interview? Picture the opening, the hard question and your calm answer, and the close, the night before and the morning of. What's the question-style self-talk? Ask 'Can I do this?' and answer with reasons."
   },
   {
-   "type": "bridge",
-   "id": "b106",
+   "type": "gap",
+   "id": "g106",
    "chapter": "sales",
-   "label": "Interview angle",
-   "voice": "anchor",
-   "text": "Interview angle. A strong line: 'I don't guess about the floor. I'd watch the busiest hours, count entries, buyers and staff contacts, check pharmacy waits, and fix one thing at a time. Conversion on the traffic we already have is the cheapest growth there is.' District managers love a store manager who measures."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Trading and the inner game",
    "voice": "anchor",
-   "text": "Pause. Name two data sources a store may already have. Register transactions by hour, door counters, pharmacy wait logs. What's the core of the interview line? Watch, count, fix one thing at a time, because conversion on existing traffic is the cheapest growth."
+   "text": "The inner game applies directly to trading. Self-talk after a loss decides whether the next trade follows the rules or chases the loss. Rehearsing the open, what you'll do if price runs to your level, what you'll do if it gaps past it, makes the rules automatic. Many traders find the inner game is the difference between a plan on paper and a plan followed."
   },
   {
-   "type": "gap",
-   "id": "g108",
+   "type": "bridge",
+   "id": "b108",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Leading by example",
+   "voice": "anchor",
+   "text": "A manager's inner game is contagious. Walk in rattled, and the team gets tense. Walk in steady, and the team settles. Your sixty-second routine isn't only for you. It sets the mood of the whole shift. That's one more reason to do it every day, especially on the days you least feel like it."
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "sales",
-   "label": "Practice drill",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Practice drill before the quiz. Write a plan for your first floor watch: which store (it could be the Domino's lobby or a drugstore you visit), which half hour, where you'll stand, the three counts, and one surprise you expect. You'll do the watch this week and bring the results to the training-plan lab tomorrow."
+   "text": "Pause. How does the inner game show up in trading? Self-talk after a loss and rehearsing the open decide whether rules get followed. Why is a manager's inner game contagious? The team takes its mood from the manager."
   },
   {
-   "type": "bridge",
-   "id": "b110",
+   "type": "gap",
+   "id": "g110",
    "chapter": "sales",
-   "label": "Why stores go blind",
-   "voice": "anchor",
-   "text": "Why do managers miss what trackers see? Familiarity. After a few weeks in a store, your eye stops seeing the stack of boxes blocking an aisle, the sign that's too high, the basket rack nobody can find. Customers see it every time. One trick: walk in through the front door like a first-time customer at least once a week, slowly, and ask what you'd notice if you'd never been there."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b111",
    "chapter": "sales",
-   "label": "The decompression zone",
+   "label": "Interview angle",
    "voice": "anchor",
-   "text": "Underhill's third chapter, coming later in the reading map, is about the space just inside the entrance, where shoppers are still adjusting and don't notice much. He calls it the decompression zone. Signs and offers placed right at the door often go unseen. You touched this on Day 6. For now, during your floor watch, notice where people actually start looking, not where you'd expect."
+   "text": "Interview angle. If asked 'How do you handle rejection or a bad day?', answer with your system: 'I have a short routine before every shift: one line of self-talk, I rehearse the hardest moment I expect, and I pick one person to help. After a no, I treat it as information, not a verdict.' That's specific, and specific beats 'I just stay positive.'"
   },
   {
    "type": "bridge",
    "id": "b112",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Self-talk you already use",
    "voice": "anchor",
-   "text": "Pause. Why do managers miss what trackers see? Familiarity makes problems invisible. What's the weekly fix? Walk in slowly as a first-time customer. What's the decompression zone? The space just inside the door where shoppers notice little."
+   "text": "Before you can change self-talk, notice it. For one day, catch the sentences you say to yourself before hard moments. 'Here we go again.' 'This customer's going to be a problem.' 'I'm terrible at this.' Write three of them down. Most people are surprised how harsh and automatic their inner voice is. You can't replace a sentence you've never heard yourself say."
   },
   {
-   "type": "gap",
-   "id": "g113",
+   "type": "bridge",
+   "id": "b113",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Replacing a sentence",
+   "voice": "anchor",
+   "text": "Then swap each one. 'Here we go again' becomes 'I've handled this before.' 'This customer's going to be a problem' becomes 'Let's find out what she needs.' 'I'm terrible at this' becomes 'I'm getting better at this.' The new sentence has to be believable, or your mind rejects it. 'I'm getting better' works when 'I'm the best' wouldn't."
   },
   {
    "type": "bridge",
    "id": "b114",
    "chapter": "sales",
-   "label": "Hands and baskets",
-   "voice": "anchor",
-   "text": "Another small thing trackers notice: shoppers with full hands buy less, because they can't pick anything else up. A customer carrying a toddler and two items isn't going to grab a third. Offering a basket, or placing baskets deeper in the store, can lift what people buy. It's a two-second gesture with a measurable effect, and it fits the greet step of the floor conversation."
-  },
-  {
-   "type": "bridge",
-   "id": "b115",
-   "chapter": "sales",
-   "label": "Writing up a watch",
-   "voice": "anchor",
-   "text": "After each watch, write a one-paragraph report: when and where, the three counts, the three surprises, and the one change you'll make. Keep them in a folder. After a few months, you'll have a record of your floor no one else has, and you'll be able to show your district manager how changes affected conversion and contact."
-  },
-  {
-   "type": "bridge",
-   "id": "b116",
-   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why do full hands matter? Shoppers who can't carry more buy less. What's the fix? Offer a basket. What goes in a watch report? When and where, the three counts, three surprises, and one change."
+   "text": "Pause. What's the first step in changing self-talk? Noticing the sentences you already use. What makes a replacement work? It has to be believable. Give one swap. 'I'm terrible at this' becomes 'I'm getting better at this.'"
   },
   {
    "type": "gap",
-   "id": "g117",
+   "id": "g115",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
@@ -1024,111 +1008,143 @@
   },
   {
    "type": "bridge",
-   "id": "b118",
+   "id": "b116",
    "chapter": "sales",
-   "label": "The Domino's version",
+   "label": "Rehearsal, step by step",
    "voice": "anchor",
-   "text": "You can practice the floor watch at Domino's during a carryout rush. Count customers entering, how long they wait, whether staff greet them, and whether anyone adds an item at the counter. Note surprises. It's a real retail floor, small but busy, and the habit transfers directly to a drugstore."
+   "text": "Rehearsal works best with detail. See the place: the register, the office, the counter. Hear the first words. Picture the other person's face and their pushback. Feel your breath slow before you answer. Hear your answer, calm and clear. Picture the ending going well. Thirty to sixty seconds, eyes closed if you can. Vague rehearsal does little; specific rehearsal builds familiarity."
   },
   {
    "type": "bridge",
-   "id": "b119",
+   "id": "b117",
    "chapter": "sales",
-   "label": "Watching with the team's eyes",
+   "label": "Rehearsing a no",
    "voice": "anchor",
-   "text": "When associates do floor watches, they notice different things than managers do. A cashier sees which questions customers ask at checkout. A stocker sees which shelves get messy fastest, a sign of what people touch most. Ask each person what surprised them. Combining views gives a fuller picture than any single watcher, and it builds a team that thinks about the customer's experience."
+   "text": "Rehearse the no, not only the yes. Picture the customer saying 'No, and stop asking me that.' Picture yourself smiling and saying 'Of course, have a good day,' then turning warmly to the next person. Rehearsing the worst version takes the sting out of it. When it happens for real, it feels like something you've already handled."
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What makes rehearsal effective? Specific detail: place, words, faces, pushback, your calm answer and a good ending. Why rehearse the no? So the worst version feels already handled when it happens."
+  },
+  {
+   "type": "gap",
+   "id": "g119",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b120",
    "chapter": "sales",
-   "label": "From watching to selling",
+   "label": "Tracy's encouragement",
    "voice": "anchor",
-   "text": "The floor watch feeds the ABCs directly. Attunement: you see what shoppers actually struggle with. Clarity: you find where choices overwhelm people, like the allergy wall. Buoyancy: you see that most shoppers are friendly and most no's are about time, not you. Watching shoppers makes every other skill in this course more accurate."
+   "text": "Tracy's whole first chapter carries one message: you can become much better at selling than you are now, because the main limits are inside, and inside can be trained. That's a hopeful message for a manager. Your team isn't fixed. With small daily habits and honest coaching, most people can grow a lot."
   },
   {
    "type": "bridge",
    "id": "b121",
    "chapter": "sales",
-   "label": "Common mistakes",
+   "label": "Reading ahead",
    "voice": "anchor",
-   "text": "Common mistakes. Watching once and drawing big conclusions from a single half hour. Watching only when the store is quiet. And counting but never acting. Watch a few times at different hours, look for patterns, and change one thing at a time."
+   "text": "When you get to Tracy's next chapters later in the reading map, you'll see the inner game connect to outer skills: setting clear goals, why people buy, and the steps of a sale. The inner game comes first in his book for a reason. Skills only get used by people who believe they can use them."
   },
   {
    "type": "bridge",
    "id": "b122",
    "chapter": "sales",
-   "label": "Worked example one",
+   "label": "When self-talk isn't enough",
    "voice": "anchor",
-   "text": "Let's talk through worked example one before you do it yourself: Reading a 30-minute floor watch. Step 1: Entries counted: 64. People leaving with a bag: 46. Staff contacts: 11. Step 2: Conversion for the half hour: 46 divided by 64 about 72 percent. Step 3: Contact rate: 11 divided by 64 about 17 percent of shoppers spoke with staff."
+   "text": "Self-talk helps with fear and doubt, but some problems are real: an associate who doesn't know the products, a broken process, a schedule that leaves one person at the register during a rush. Don't use pep talks to cover real problems. Fix the training, the process or the schedule, then use the inner-game tools for what's left. Good managers can tell the difference between a confidence problem and a system problem."
   },
   {
    "type": "bridge",
    "id": "b123",
    "chapter": "sales",
-   "label": "Worked example one, continued",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Continuing. Step 4: Surprise noted: 9 people lingered at the cosmetics wall; none was approached; 3 left without buying. Step 5: Action: one associate checks the cosmetics wall every 10 minutes at this hour, with one discovery question. The point to keep: Counts show the size of the gap; the surprise shows where to act."
+   "text": "Common mistakes. Treating self-talk as wishful thinking and skipping the rehearsal. Rehearsing only the easy version, not the pushback. And mocking the team routine, which kills it. Keep it short, keep it real, and do it yourself first."
   },
   {
    "type": "bridge",
    "id": "b124",
    "chapter": "sales",
-   "label": "Worked example two",
+   "label": "Worked example one",
    "voice": "anchor",
-   "text": "Let's talk through worked example two before you do it yourself: What two points of conversion are worth. Step 1: Daily shoppers: 900. Average sale per buyer: $18. Step 2: At 70 percent conversion: 630 buyers times $18 equals $11,340 a day. Step 3: At 72 percent: 648 buyers times $18 equals $11,664 a day."
+   "text": "Let's talk through worked example one before you do it yourself: How small differences in asking compound. Step 1: Associate A approaches 20 customers a shift; associate B approaches 30 (more comfortable with no). Step 2: Both help 40 percent of the customers they approach find something extra worth $6. Step 3: A: 20 times 0.40 times $6 equals $48 a shift. B: 30 times 0.40 times $6 equals $72 a shift."
   },
   {
    "type": "bridge",
    "id": "b125",
    "chapter": "sales",
-   "label": "Worked example two, continued",
+   "label": "Worked example one, continued",
    "voice": "anchor",
-   "text": "Continuing. Step 4: Difference: $324 a day times 30 days about $9,720 a month, with no extra traffic. Step 5: Conversion gains come from the floor: contact, clarity, short lines. The point to keep: Small conversion gains on existing traffic are worth real money. (Model numbers.)."
+   "text": "Continuing. Step 4: Over 20 shifts a month: A $960, B $1,440. Step 5: Same skill at the moment of help; B's edge is simply asking more often. The point to keep: The inner game shows up first as how often someone is willing to ask. (Model numbers.)."
   },
   {
    "type": "bridge",
    "id": "b126",
    "chapter": "sales",
-   "label": "Key terms",
+   "label": "Worked example two",
    "voice": "anchor",
-   "text": "Words to know. Tracker: a researcher who follows and records shopper behavior. Conversion: the share of shoppers who buy. Time in store: how long a visit lasts. Interception: a shopper having contact with an employee. Floor watch: your 30-minute version of Underhill's method."
+   "text": "Let's talk through worked example two before you do it yourself: Scripting a 60-second rehearsal. Step 1: Hard moment: telling a returning customer the item can't be returned without a receipt. Step 2: Opening line: 'I want to help, and here's what I can do.'. Step 3: Pushback you expect: 'That's ridiculous, I shop here every week.'."
   },
   {
    "type": "bridge",
    "id": "b127",
    "chapter": "sales",
-   "label": "Your practice line",
+   "label": "Worked example two, continued",
    "voice": "anchor",
-   "text": "Practice line: 'I don't guess about my floor. I watch it. Entries, buyers and contacts tell me what's really happening, and the surprises tell me what to fix.'"
+   "text": "Continuing. Step 4: Calm answer: 'I hear you. I can offer store credit at the lowest recent price, or look up the purchase on your rewards card.'. Step 5: See yourself saying it slowly, with a steady voice. Total time: about 60 seconds. The point to keep: Rehearse the pushback, not just the opening."
   },
   {
    "type": "bridge",
    "id": "b128",
    "chapter": "sales",
-   "label": "Takeaway",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Takeaway. Watching shoppers beats assuming; a 30-minute floor watch with three counts shows what fifty hours of busyness hides."
+   "text": "Words to know. Self-talk: the commentary in your head that shapes how you act. Affirmation: a chosen positive statement repeated on purpose. Mental rehearsal: picturing a situation going well before it happens. The 80/20 rule: a small group of sellers produces most results."
   },
   {
    "type": "bridge",
    "id": "b129",
    "chapter": "sales",
-   "label": "Coming up",
+   "label": "Your practice line",
    "voice": "anchor",
-   "text": "Tomorrow is the week two review and lab. You'll build your first team training plan: a four-week plan that teaches your team the floor conversation, the ABCs and the inner game, using everything from these two weeks."
+   "text": "Practice line: 'The difference between a good seller and a great one is mostly inside. I choose what I say to myself, I rehearse the hard moments, and a no is about the offer, not about me.'"
   },
   {
    "type": "bridge",
    "id": "b130",
    "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Self-talk and mental rehearsal are trainable habits that turn the inner game into better shifts, for you and your team."
+  },
+  {
+   "type": "bridge",
+   "id": "b131",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow you finish Underhill's first chapter: how his researchers watch shoppers, and the store measures he cares about most. You'll start a simple floor-watching exercise of your own."
+  },
+  {
+   "type": "bridge",
+   "id": "b132",
+   "chapter": "sales",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The beautiful endcap. Your seasonal endcap looks great and the district manager praised it on a visit. But sales of the items on it are flat. Your assistant says, 'People love it, I see them looking all the time.' How would you use Underhill's method to find out what's really happening, and what would you look for?"
+   "text": "Today's scenario: 'I'm just not a salesperson'. Maria, a careful and kind associate, tells you she won't mention promotions or services because 'I'm just not a salesperson, I'm not pushy like that.' Using today's lesson, how would you coach her? Give the steps and one line she could practice."
   },
   {
    "type": "gap",
-   "id": "g131",
+   "id": "g133",
    "chapter": "sales",
    "sec": 45,
    "label": "scenario",
@@ -1136,15 +1152,15 @@
   },
   {
    "type": "bridge",
-   "id": "b132",
+   "id": "b134",
    "chapter": "sales",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Don't trust the impression; watch. Do two or three 15–30 minute watches at different hours and count how many shoppers pass the endcap, how many slow down or stop, how many touch or pick up an item, and how many take one. Note surprises, like people stopping only to look at the sign or not being able to reach items. If many pass and few stop, the location or sign isn't working; if many touch but few take, look at price, clarity of the offer or a missing basket. Change one thing, then watch again."
+   "text": "Here's a strong answer. Don't argue with her self-image; build evidence for a better one. Ask, 'When's a time you helped a customer find exactly what they needed?' and 'What did you do?' Point out that this was selling: helping someone decide. Give her a self-talk line ('I help people find what they need') and one helpful, non-pushy floor line to rehearse ('If you're getting two, the store brand saves about $3'). Practice it with her once, then check in after her shift on how it went."
   },
   {
    "type": "bridge",
-   "id": "b133",
+   "id": "b135",
    "chapter": "sales",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1152,489 +1168,481 @@
   },
   {
    "type": "quiz",
-   "id": "q134",
-   "chapter": "sales",
-   "label": "Sales Q1",
-   "q": "Underhill's research method is mainly:",
-   "o": [
-    "Customer surveys",
-    "Observing real shoppers in real stores",
-    "Sales reports",
-    "Focus groups only"
-   ],
-   "a": 1,
-   "why": "Watch what people do.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 1. Underhill's research method is mainly: A: Customer surveys. B: Observing real shoppers in real stores. C: Sales reports. D: Focus groups only.",
-    "audio_right": "That's right. Watch what people do.",
-    "audio_wrong": "The answer is B, Observing real shoppers in real stores. Watch what people do."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q135",
-   "chapter": "sales",
-   "label": "Sales Q2",
-   "q": "Underhill's company is called:",
-   "o": [
-    "Envirosell",
-    "ShopTrack",
-    "RetailWatch",
-    "StoreLab"
-   ],
-   "a": 0,
-   "why": "Envirosell.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 2. Underhill's company is called: A: Envirosell. B: ShopTrack. C: RetailWatch. D: StoreLab.",
-    "audio_right": "That's right. Envirosell.",
-    "audio_wrong": "The answer is A, Envirosell. Envirosell."
-   }
-  },
-  {
-   "type": "quiz",
    "id": "q136",
    "chapter": "sales",
-   "label": "Sales Q3",
-   "q": "Why does observation beat asking shoppers?",
+   "label": "Sales Q1",
+   "q": "Tracy's 80/20 observation in sales is that:",
    "o": [
-    "It's cheaper",
-    "What people say and what they do often differ",
-    "Shoppers lie on purpose",
-    "It's faster"
+    "80% of customers buy",
+    "A small top group of sellers produces most of the results",
+    "Prices should be 80% of list",
+    "Training takes 20% of time"
    ],
    "a": 1,
-   "why": "Behavior vs beliefs.",
+   "why": "A minority of sellers produces most results.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. Why does observation beat asking shoppers? A: It's cheaper. B: What people say and what they do often differ. C: Shoppers lie on purpose. D: It's faster.",
-    "audio_right": "That's right. Behavior vs beliefs.",
-    "audio_wrong": "The answer is B, What people say and what they do often differ. Behavior vs beliefs."
+    "audio_q": "Question 1. Tracy's 80/20 observation in sales is that: A: 80 percent of customers buy. B: A small top group of sellers produces most of the results. C: Prices should be 80 percent of list. D: Training takes 20 percent of time.",
+    "audio_right": "That's right. A minority of sellers produces most results.",
+    "audio_wrong": "The answer is B, A small top group of sellers produces most of the results. A minority of sellers produces most results."
    }
   },
   {
    "type": "quiz",
    "id": "q137",
    "chapter": "sales",
-   "label": "Sales Q4",
-   "q": "Conversion is:",
+   "label": "Sales Q2",
+   "q": "Self-talk is:",
    "o": [
-    "The share of shoppers who buy",
-    "The number of items per basket",
-    "Sales per labor hour",
-    "Returns divided by sales"
+    "Talking to customers",
+    "The running commentary in your head that shapes how you act",
+    "A sales script",
+    "Reading out loud"
    ],
-   "a": 0,
-   "why": "Buyers ÷ entries.",
+   "a": 1,
+   "why": "Your inner commentary.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Conversion is: A: The share of shoppers who buy. B: The number of items per basket. C: Sales per labor hour. D: Returns divided by sales.",
-    "audio_right": "That's right. Buyers divided by entries.",
-    "audio_wrong": "The answer is A, The share of shoppers who buy. Buyers divided by entries."
+    "audio_q": "Question 2. Self-talk is: A: Talking to customers. B: The running commentary in your head that shapes how you act. C: A sales script. D: Reading out loud.",
+    "audio_right": "That's right. Your inner commentary.",
+    "audio_wrong": "The answer is B, The running commentary in your head that shapes how you act. Your inner commentary."
    }
   },
   {
    "type": "quiz",
    "id": "q138",
    "chapter": "sales",
-   "label": "Sales Q5",
-   "q": "If 200 people enter and 140 buy, conversion is:",
+   "label": "Sales Q3",
+   "q": "Tracy's best-known self-talk line is:",
    "o": [
-    "60%",
-    "70%",
-    "140%",
-    "14%"
+    "'Always be closing'",
+    "'I like myself'",
+    "'Never give up'",
+    "'The customer is king'"
    ],
    "a": 1,
-   "why": "140 ÷ 200 = 70%.",
+   "why": "'I like myself.'",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. If 200 people enter and 140 buy, conversion is: A: 60 percent. B: 70 percent. C: 140 percent. D: 14 percent.",
-    "audio_right": "That's right. 140 divided by 200 = 70 percent.",
-    "audio_wrong": "The answer is B, 70 percent. 140 divided by 200 = 70 percent."
+    "audio_q": "Question 3. Tracy's best-known self-talk line is: A: 'Always be closing'. B: 'I like myself'. C: 'Never give up'. D: 'The customer is king'.",
+    "audio_right": "That's right. 'I like myself.'",
+    "audio_wrong": "The answer is B, 'I like myself'. 'I like myself.'"
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q139",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Why does Tracy link self-esteem to handling rejection?",
+   "o": [
+    "High self-esteem raises prices",
+    "A seller who likes himself takes a no as about the offer, not his worth",
+    "It avoids customers",
+    "It ends training"
+   ],
+   "a": 1,
+   "why": "Self-esteem is armor against rejection.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Why does Tracy link self-esteem to handling rejection? A: High self-esteem raises prices. B: A seller who likes himself takes a no as about the offer, not his worth. C: It avoids customers. D: It ends training.",
+    "audio_right": "That's right. Self-esteem is armor against rejection.",
+    "audio_wrong": "The answer is B, A seller who likes himself takes a no as about the offer, not his worth. Self-esteem is armor against rejection."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q140",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "Mental rehearsal works mainly because:",
+   "o": [
+    "It predicts the future",
+    "A rehearsed scene feels familiar, so fear drops and your words come back",
+    "It replaces product knowledge",
+    "It's required"
+   ],
+   "a": 1,
+   "why": "Familiarity lowers fear.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Mental rehearsal works mainly because: A: It predicts the future. B: A rehearsed scene feels familiar, so fear drops and your words come back. C: It replaces product knowledge. D: It's required.",
+    "audio_right": "That's right. Familiarity lowers fear.",
+    "audio_wrong": "The answer is B, A rehearsed scene feels familiar, so fear drops and your words come back. Familiarity lowers fear."
    }
   },
   {
    "type": "bridge",
-   "id": "b139",
+   "id": "b141",
    "chapter": "sales",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: what do you think your store's conversion is at its busiest hour, and what's one thing you expect a floor watch would surprise you with?",
-   "done_id": "sales-d13"
-  },
-  {
-   "type": "bridge",
-   "id": "b140",
-   "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis",
-   "voice": "anchor",
-   "text": "Next, Evidence-Based Technical Analysis, Day 13: Hindsight bias and the trouble with stories."
-  },
-  {
-   "type": "bridge",
-   "id": "b141",
-   "chapter": "aron",
-   "label": "Today's reading",
-   "voice": "anchor",
-   "text": "Today's reading: Chapter 2, the sections on hindsight bias and on secondhand information and stories (about 8 pages; start where Day 12 stopped). Read it in your own book, before or after this lesson. Before reading, write down one market move you're sure you 'saw coming.' After reading, write what you actually wrote or did before it happened."
+   "text": "Take it into today. One-line takeaway: write the self-talk line you'll put on your wallet card, and the hardest moment you'll rehearse before your next shift.",
+   "done_id": "sales-d12"
   },
   {
    "type": "bridge",
    "id": "b142",
    "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis · Day 13",
+   "label": "Evidence-Based Technical Analysis",
    "voice": "anchor",
-   "text": "Welcome back. Yesterday was confirmation bias and belief persistence. Today, about eight pages, two more ways the mind fools a chart reader: hindsight bias, the feeling that we knew it all along, and the power of stories and secondhand claims, which persuade far more than they should."
+   "text": "Next, Evidence-Based Technical Analysis, Day 12: Confirmation bias: why we only see the evidence we like."
   },
   {
    "type": "bridge",
    "id": "b143",
    "chapter": "aron",
-   "label": "Quick look back",
+   "label": "Today's reading",
    "voice": "anchor",
-   "text": "Warm up. Confirmation bias works through search, interpretation and memory. Belief persistence: beliefs survive after their evidence is gone. The defense: write a kill criterion first, then count every case from the log."
+   "text": "Today's reading: Chapter 2, the section on confirmation bias and belief persistence (about 8 pages; start where Day 10 stopped). Read it in your own book, before or after this lesson. Pick one trading belief you hold strongly."
   },
   {
    "type": "bridge",
    "id": "b144",
    "chapter": "aron",
-   "label": "Question to hold",
+   "label": "Evidence-Based Technical Analysis · Day 12",
    "voice": "anchor",
-   "text": "Hold this question. Look at any chart after a big move, and the move looks obvious: the breakout, the reversal, the trend. So why was it so hard to trade in real time? Keep it in mind."
+   "text": "Welcome back. Yesterday you made coin-flip charts and saw your own eye find patterns in chance. Today, new reading, about eight pages: confirmation bias, the habit of noticing and remembering evidence that agrees with what we already believe, and why beliefs keep living even after the evidence turns."
   },
   {
    "type": "bridge",
    "id": "b145",
    "chapter": "aron",
-   "label": "Hindsight bias",
+   "label": "Quick look back",
    "voice": "anchor",
-   "text": "Hindsight bias is the tendency, once we know an outcome, to believe we could have predicted it. After the fact, the path that happened feels like the only path that could have happened. Researchers have found that people who learn an outcome rate it as much more predictable than people who don't know it."
+   "text": "Warm up. What did the lab show? Coin-flip charts are full of convincing patterns. What did the blind test show? Accuracy near the guess rate, confidence far above it. What does that mean? The eye can't tell, so rules must be tested against random."
   },
   {
    "type": "bridge",
    "id": "b146",
    "chapter": "aron",
-   "label": "Hindsight on charts",
+   "label": "Question to hold",
    "voice": "anchor",
-   "text": "Charts are a hindsight machine. When you look back, you see the whole move, start to finish. In real time you stood at the right edge, with the future blank and several outcomes possible. A pattern that 'obviously' led to a breakout was, at the time, one of several possibilities, and many similar-looking setups went the other way. Those failures don't stand out on the chart."
+   "text": "Hold this question. Two traders with opposite views review the same week. One thinks a setup works; the other thinks it doesn't. After looking at the same trades, both feel more sure than before. How can the same evidence make both more confident? Keep it in mind."
   },
   {
    "type": "bridge",
    "id": "b147",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Confirmation bias",
    "voice": "anchor",
-   "text": "Pause. What is hindsight bias? Believing, after an outcome, that we could have predicted it. What's the right edge problem? In real time the future is blank and several outcomes are possible; looking back, only the one that happened is visible."
+   "text": "Confirmation bias is the tendency to look for, notice, interpret and remember information in a way that supports what we already believe. It isn't lying. It happens automatically. Aronson treats it as one of the main reasons subjective technical analysis feels valid: once you believe a pattern works, every success jumps out, and the failures fade."
   },
   {
-   "type": "gap",
-   "id": "g148",
+   "type": "bridge",
+   "id": "b148",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Three ways it works",
+   "voice": "anchor",
+   "text": "It works in three ways. Search: we look for examples that fit, like scrolling back on a chart until we find the textbook flag that worked. Interpretation: ambiguous evidence gets read our way; a failed breakout becomes 'not a real breakout.' Memory: we remember hits and forget misses. Each step is small. Together they build a fortress around a belief."
   },
   {
    "type": "bridge",
    "id": "b149",
    "chapter": "aron",
-   "label": "Answer to the question",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Back to our question. Why does every chart look obvious afterward? Because you're seeing it with the outcome, and hindsight bias rewrites how predictable it was. The many look-alike setups that failed don't stand out. So studying old charts by eye mostly trains confidence, not accuracy, unless you test the rule on every case, including the failures."
+   "text": "Pause. What is confirmation bias? Seeking, interpreting and remembering evidence that fits what we already believe. Name the three ways it works. Search, interpretation and memory. Give a trading example of interpretation. Calling a failed breakout 'not a real one.'"
   },
   {
-   "type": "bridge",
-   "id": "b150",
+   "type": "gap",
+   "id": "g150",
    "chapter": "aron",
-   "label": "What hindsight does to learning",
-   "voice": "anchor",
-   "text": "Hindsight bias damages learning in a specific way. If you believe you 'saw it coming,' you don't examine what you actually knew and did at the time. You learn the wrong lesson: trust my read. The fix is to write things down before the outcome, so your past self can't be rewritten."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b151",
    "chapter": "aron",
-   "label": "The prediction journal",
+   "label": "A classic experiment",
    "voice": "anchor",
-   "text": "Here's the habit. A prediction journal. Before the session, write your read in one line with a probability: 'ES more likely to test the prior day high than the low, sixty percent.' After, mark it right or wrong. After fifty entries, you have a real record of your read, not a remembered one. It also checks the calibration you learned on Day 10."
+   "text": "Psychologists have a classic demonstration. People are given a simple rule to check, and most look only for cases that would confirm it, rather than the cases that could prove it wrong. Only the disconfirming cases actually test the rule. Traders do the same: they look for charts where the setup worked, not charts where it appeared and failed."
   },
   {
    "type": "bridge",
    "id": "b152",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Answer to the question",
    "voice": "anchor",
-   "text": "Pause. What's the prediction journal? A one-line read with a probability, written before the outcome, then scored. Why does it work? Hindsight can't rewrite what you wrote down, and after enough entries you have a real track record."
+   "text": "Back to our question. How can the same week make two opposite traders more confident? Each one searches the week for trades that fit, interprets the unclear trades his way, and remembers the hits. Research on biased reading of mixed evidence finds exactly this: people on both sides come away more convinced. The evidence didn't change. The filter did."
   },
   {
-   "type": "gap",
-   "id": "g153",
+   "type": "bridge",
+   "id": "b153",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Belief persistence",
+   "voice": "anchor",
+   "text": "Aronson's next point is belief persistence, sometimes called belief perseverance: once a belief forms, it can survive even after the evidence that created it has been knocked down. A trader learns a pattern from one great trade. Later he learns that trade was a fluke. The belief stays anyway. Beliefs are sticky; evidence is easy to forget."
   },
   {
    "type": "bridge",
    "id": "b154",
    "chapter": "aron",
-   "label": "Stories",
+   "label": "Why it's sticky",
    "voice": "anchor",
-   "text": "Now stories. Aronson points out that much of what traders believe comes secondhand: a book, a course, a forum, a guru's example chart. Those examples are chosen because they're vivid and they worked. A single dramatic story persuades more than a table of numbers, even when the numbers are the better evidence. Our minds are built for stories."
+   "text": "Why are beliefs so sticky? Because we build explanations around them, stories about why the pattern works: big players defend that level, or traders watch that average. The story survives even when the original evidence is gone. The more you've explained a belief, the harder it is to drop."
   },
   {
    "type": "bridge",
    "id": "b155",
    "chapter": "aron",
-   "label": "Secondhand information",
-   "voice": "anchor",
-   "text": "Secondhand information passes through filters you can't see. The teacher picks the best examples. The trader who posts results is more likely to post winners. People who lost with a method rarely write books about it. By the time a claim reaches you, it's been filtered toward success. That's a cousin of survivorship bias, which you'll meet properly in later chapters."
-  },
-  {
-   "type": "bridge",
-   "id": "b156",
-   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why do stories persuade more than data? Our minds are built for vivid narratives. Why is secondhand information filtered toward success? Teachers pick the best examples, winners post more, and losers rarely write books."
+   "text": "Pause. What is belief persistence? A belief surviving after the evidence that formed it is discredited. Why is it sticky? We build explanatory stories around beliefs, and the stories outlive the evidence."
   },
   {
    "type": "gap",
-   "id": "g157",
+   "id": "g156",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b157",
+   "chapter": "aron",
+   "label": "Subjective TA as a perfect home",
+   "voice": "anchor",
+   "text": "Here's why this matters most for subjective technical analysis. When a method isn't pinned down exactly, every chart can be read to fit. Was that a double top or not? Did the level hold or 'mostly' hold? Vague rules give confirmation bias unlimited room. Objective rules shut the door: the rule either fired or it didn't, and the trade either won or it didn't."
   },
   {
    "type": "bridge",
    "id": "b158",
    "chapter": "aron",
-   "label": "Your own history",
+   "label": "The defense",
    "voice": "anchor",
-   "text": "You know this from experience: about three years following a guru early on. The examples were clean, the stories were vivid, and the method felt proven. Today's chapter explains why that felt so convincing without being tested. It's not a judgment on you. It's how human minds take in secondhand claims. The cure is the habit you're building now."
+   "text": "The best defense is a habit: before you look at results, write down what result would prove your belief wrong. 'If this setup wins less than forty percent of the time over a hundred trades with my stop and target, I'll stop trading it.' Then count every case, wins and losses. You've turned a belief into a test."
   },
   {
    "type": "bridge",
    "id": "b159",
    "chapter": "aron",
-   "label": "The story test",
-   "voice": "anchor",
-   "text": "Use a three-question story test on any trading claim you hear. One: is the rule exact enough that two people would take the same trades? Two: how many cases is the claim based on, and were the failures counted? Three: has it been compared with random or a simple benchmark? If the answers are no, unknown and no, it's a story, not evidence."
-  },
-  {
-   "type": "bridge",
-   "id": "b160",
-   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Say the three questions. Is the rule exact? How many cases, with failures counted? Compared with a benchmark? What is a claim that fails all three? A story, not evidence."
+   "text": "Pause. What's the habit that fights confirmation bias? Write what would prove you wrong before you look, then count every case. Why do objective rules help? The rule either fired or it didn't, so there's no room to reinterpret."
   },
   {
    "type": "gap",
-   "id": "g161",
+   "id": "g160",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b161",
+   "chapter": "aron",
+   "label": "Using your trade log",
+   "voice": "anchor",
+   "text": "Your trade log is the tool. Never judge a setup from memory; memory is where confirmation bias does its best work. Judge it from the log, with every trade counted, including the ones you skipped or scratched. If the log doesn't record skipped setups, add a column. Skipped trades are where the missing evidence hides."
   },
   {
    "type": "bridge",
    "id": "b162",
    "chapter": "aron",
-   "label": "Leadership connection",
+   "label": "Faith connection",
    "voice": "anchor",
-   "text": "In a store, hindsight and stories show up after every bad day. 'I knew we'd be short-staffed.' Did you write it down? And company stories, like the manager who turned a store around with one trick, get repeated without the counts. Use the same tools: write predictions before, ask for the numbers behind the story."
+   "text": "A faith connection. Proverbs says the first to state his case seems right, until another comes and examines him. Confirmation bias is being the first to state your own case and never letting anyone examine it. Inviting the examination, from data or another person, is humility in practice."
   },
   {
    "type": "bridge",
    "id": "b163",
    "chapter": "aron",
-   "label": "Creeping determinism",
+   "label": "Leadership connection",
    "voice": "anchor",
-   "text": "Researchers sometimes call hindsight bias creeping determinism: once we know the outcome, it starts to feel not just predictable but inevitable. 'Of course the market sold off, look at that top.' But before the outcome, the same top looked like a pause in an uptrend to half the people watching. The feeling of inevitability is created by knowing the end."
+   "text": "In a store, confirmation bias shows up in how managers judge people. Decide an associate is lazy, and you'll notice every slow moment and miss the hard work. The defense is the same: write what you'd expect to see if you were wrong, and watch for it on purpose."
   },
   {
    "type": "bridge",
    "id": "b164",
    "chapter": "aron",
-   "label": "Outcome bias",
+   "label": "Biased assimilation",
    "voice": "anchor",
-   "text": "A close cousin is outcome bias: judging a decision by how it turned out instead of how good it was when you made it. A trade that broke your rules but won feels like a good trade. A trade that followed every rule but lost feels like a mistake. Over time, outcome bias trains you to break rules, because lucky rule-breaking gets rewarded."
+   "text": "There's a well-known line of research on what happens when people with opposite views read the same mixed evidence. Each side rates the studies that support it as stronger and finds flaws in the ones that don't. Both come away more convinced. Psychologists call it biased assimilation. It's confirmation bias working on interpretation, and it explains why traders argue past each other about the same backtest."
   },
   {
    "type": "bridge",
    "id": "b165",
    "chapter": "aron",
+   "label": "Confirmation in screenshots",
+   "voice": "anchor",
+   "text": "Modern traders have a special confirmation-bias tool: the screenshot gallery. We save the beautiful winners, post them, and look at them again. Losers rarely get saved. After a year, the gallery is a museum of evidence for the method. It's not dishonest; it's human. The fix is to save every trade's screenshot automatically, or none."
+  },
+  {
+   "type": "bridge",
+   "id": "b166",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What is creeping determinism? The feeling, after an outcome, that it was inevitable. What is outcome bias? Judging a decision by its result rather than its quality. Why is it dangerous in trading? Lucky rule-breaking gets rewarded, so you learn to break rules."
+   "text": "Pause. What is biased assimilation? People rating evidence that supports their view as stronger, so mixed evidence makes both sides surer. Why is a screenshot gallery risky? It keeps winners and drops losers, building a museum of confirming evidence. The fix? Save every trade, or none."
   },
   {
    "type": "gap",
-   "id": "g166",
+   "id": "g167",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b167",
-   "chapter": "aron",
-   "label": "Grading process, not outcome",
-   "voice": "anchor",
-   "text": "The fix for outcome bias is grading the process. For each trade, ask: did I follow my rules on entry, stop, size and exit? Grade that A to F, separate from profit or loss. A losing A-trade is fine. A winning F-trade is a warning. Over months, your process grades predict your results better than any single outcome."
   },
   {
    "type": "bridge",
    "id": "b168",
    "chapter": "aron",
-   "label": "Backtests and hindsight",
+   "label": "Positive test strategy",
    "voice": "anchor",
-   "text": "Hindsight has a cousin in backtesting: look-ahead bias, using information in a test that wasn't available at the time. Using the day's high to decide a trade at ten in the morning is one example. It's hindsight written into code. That's why your research checks every rule for look-ahead; you saw it in the seven-step checklist on Day 7."
+   "text": "Psychologists also describe a positive test strategy: testing an idea mainly where you expect it to succeed. A trader who believes a level matters looks at days when price reacted there. The right test also looks at days price ignored the level, and at random levels for comparison. Without those, any level can look important."
   },
   {
    "type": "bridge",
    "id": "b169",
    "chapter": "aron",
+   "label": "Belief and money",
+   "voice": "anchor",
+   "text": "Trading beliefs are especially sticky because money and identity are involved. If you've paid for a course, traded a method for years and told people it works, dropping it feels like admitting a loss. Economists call that the sunk-cost effect. Recognizing it helps: the money and years are spent either way; the only question is what works from here."
+  },
+  {
+   "type": "bridge",
+   "id": "b170",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. How do you grade process? Did I follow my rules on entry, stop, size and exit, graded separately from profit. What's look-ahead bias? Using information in a test that wasn't available at the time. How is it related to hindsight? It's hindsight written into code."
+   "text": "Pause. What's a positive test strategy? Testing mainly where you expect success. What does a fair test add? Cases where the idea should fail, and random comparisons. What's the sunk-cost effect? Holding on because of past investment rather than future value."
   },
   {
    "type": "gap",
-   "id": "g170",
+   "id": "g171",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b171",
-   "chapter": "aron",
-   "label": "Survivorship in trading media",
-   "voice": "anchor",
-   "text": "Secondhand information is also shaped by who survives to be heard. Traders who blew up don't run popular channels. Methods that failed don't get books. So the trading information around you comes mostly from survivors, which makes every method seem to work better than it does across everyone who tried it. Aronson treats survivorship carefully later in the book."
   },
   {
    "type": "bridge",
    "id": "b172",
    "chapter": "aron",
-   "label": "Narrative fallacy",
+   "label": "Steelmanning",
    "voice": "anchor",
-   "text": "Market commentary adds another layer: stories built after the fact. 'Stocks fell on rate fears.' Maybe. But commentators explain every move, up or down, with a story chosen afterward. Those stories feel like knowledge but rarely predict anything. Treat after-the-fact market explanations as entertainment unless someone shows the same story predicted moves beforehand."
+   "text": "A practical defense: steelmanning. Before trusting a belief, write the strongest argument against it, as if you were a smart skeptic. 'This setup only worked in 2021's trend; in ranges it loses.' If you can't make a strong case against your idea, you probably haven't looked hard enough. Then test the skeptic's claim with data."
   },
   {
    "type": "bridge",
    "id": "b173",
    "chapter": "aron",
+   "label": "A partner who disagrees",
+   "voice": "anchor",
+   "text": "Another defense is a partner who disagrees on purpose. In your research, that's part of my role: reading your rules, asking where they'd fail, and running the comparisons. In a store, it might be an assistant manager you trust to say, 'I don't think that's working.' People who disagree with you respectfully are worth a lot."
+  },
+  {
+   "type": "bridge",
+   "id": "b174",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why does trading media make methods look better than they are? It comes mostly from survivors. What's wrong with after-the-fact market explanations? They're chosen after the move and rarely predict anything. How should you treat them? As entertainment unless they predicted beforehand."
+   "text": "Pause. What is steelmanning? Writing the strongest argument against your own belief, then testing it. Why is a partner who disagrees valuable? Outside eyes catch what confirmation bias hides."
   },
   {
    "type": "gap",
-   "id": "g174",
+   "id": "g175",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b175",
-   "chapter": "aron",
-   "label": "The pre-mortem",
-   "voice": "anchor",
-   "text": "One more tool against hindsight: the pre-mortem. Before a trade plan or a big decision, imagine it's a month later and it failed. Write down why. This flips hindsight around: you use your mind's story-building to find weaknesses before the outcome, while you can still act on them."
   },
   {
    "type": "bridge",
    "id": "b176",
    "chapter": "aron",
-   "label": "Using it at work",
+   "label": "Kill criteria in your research",
    "voice": "anchor",
-   "text": "Pre-mortems work for a store manager too. Before a big reset or a holiday weekend, ask the team: 'It's Monday, and this weekend went badly. What happened?' People will name real risks: not enough staff on Saturday, the ad items not on the floor, the pharmacy line backing up. Fix two of them before Friday."
+   "text": "Your Crucible already uses kill criteria: strategies are judged against written thresholds and compared with your current strategy before anyone looks at the shape of the equity curve. That's confirmation-bias protection built into the process. When you review results, check that the thresholds were written before the run. If they weren't, treat the result as a first look."
   },
   {
    "type": "bridge",
    "id": "b177",
    "chapter": "aron",
+   "label": "Confirmation in the job hunt",
+   "voice": "anchor",
+   "text": "Confirmation bias shows up in a job search too. After one good interview, it's easy to read every sign as a yes and stop applying. After a rejection, every sign looks like a no. The defense is the same: keep counting, applications sent and interviews landed, and keep the plan going until there's a written offer."
+  },
+  {
+   "type": "bridge",
+   "id": "b178",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What's a pre-mortem? Imagining a plan already failed and writing why, before it starts. How does it use hindsight? It turns story-building into a tool for finding weaknesses early. How would you use it in a store? Ask the team before a big weekend what went wrong, then fix two risks."
+   "text": "Pause. How does your research guard against confirmation bias? Written thresholds and comparisons decided before results are seen. How does the bias show up in a job hunt? Reading every sign as a yes or a no. The defense? Keep counting and keep the plan going until there's a written offer."
   },
   {
    "type": "gap",
-   "id": "g178",
+   "id": "g179",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b179",
-   "chapter": "aron",
-   "label": "A hindsight experiment you can run",
-   "voice": "anchor",
-   "text": "Try a small experiment on yourself. Tonight, write down the probability you'd give to three things tomorrow: the market closes up, a certain stock moves more than one percent, and your favorite team wins its next game. Tomorrow evening, before looking at your notes, write down what you think you predicted. Then compare. Many people remember being more right than they were. That gap is hindsight bias measured on you."
   },
   {
    "type": "bridge",
    "id": "b180",
    "chapter": "aron",
-   "label": "Why the journal must be timed",
+   "label": "Why the mind does this",
    "voice": "anchor",
-   "text": "A prediction journal only works if entries are truly written before the outcome. Writing after the open, or editing later, lets hindsight back in. Time-stamp each entry, or use a dated app or a sent text to yourself. It feels strict, but the whole value is that your past self can't be edited by your present self."
+   "text": "Why does the mind work this way? Mostly efficiency. Checking every belief against all the evidence would be exhausting, so the brain keeps beliefs that seem to work and filters new information through them. In daily life, that's usually fine. In markets, where noise is high and feedback is misleading, the same shortcut becomes expensive. Confirmation bias isn't stupidity. It's a useful habit in the wrong place."
   },
   {
    "type": "bridge",
    "id": "b181",
    "chapter": "aron",
+   "label": "Noisy feedback",
+   "voice": "anchor",
+   "text": "Markets are especially good at feeding confirmation bias because their feedback is noisy. A bad method can win for weeks. A good method can lose for weeks. Whatever you believe, the market will soon give you a few examples that seem to agree. That's why short stretches of results, good or bad, should move your beliefs very little."
+  },
+  {
+   "type": "bridge",
+   "id": "b182",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What does the self-experiment measure? The gap between what you predicted and what you remember predicting. How do you keep the journal honest? Time-stamp entries before the outcome and never edit them."
+   "text": "Pause. Why does the mind filter evidence through beliefs? Efficiency: checking everything all the time would be exhausting. Why are markets especially tricky? Noisy feedback: bad methods can win and good methods can lose for weeks. What should short stretches of results do to your beliefs? Move them very little."
   },
   {
    "type": "gap",
-   "id": "g182",
+   "id": "g183",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b183",
-   "chapter": "aron",
-   "label": "Stories that are useful",
-   "voice": "anchor",
-   "text": "Stories aren't useless. They're good for teaching, for remembering an idea, and for forming a hypothesis worth testing. The problem is only when a story is treated as proof. A useful rule: stories start investigations; counts finish them. When you hear a great trading story, write down the hypothesis it suggests, then put it in your research queue."
   },
   {
    "type": "bridge",
    "id": "b184",
    "chapter": "aron",
-   "label": "A story becomes a test",
+   "label": "A disconfirmation checklist",
    "voice": "anchor",
-   "text": "For example, a trader tells you he catches big moves by buying the first pullback after a gap up. Turn it into a test: define the gap size, what counts as the first pullback, the entry, stop and exit, then count every case over years of data and compare with random entries on gap-up days. Whatever the result, you'll know more than the story could tell you."
+   "text": "Here's a short disconfirmation checklist to use before believing a trading idea. One: what would I expect to see if this were false? Two: have I looked for that? Three: did I count every case, including skipped ones? Four: is the rule exact enough that I can't reinterpret results? Five: how does it compare with random? Five questions, two minutes, every time."
   },
   {
    "type": "bridge",
    "id": "b185",
    "chapter": "aron",
+   "label": "Applying it to a level",
+   "voice": "anchor",
+   "text": "Apply it to a belief like 'round numbers act as support.' If false, price would bounce at round numbers about as often as at nearby non-round prices. Have you looked at non-round prices? Usually not. Count every time price came within a point of a round number, and every time it came near a non-round price, then compare bounce rates. Only that comparison says whether round numbers are special."
+  },
+  {
+   "type": "bridge",
+   "id": "b186",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What are stories good for? Teaching, remembering and forming hypotheses. What's the rule? Stories start investigations; counts finish them. What does it take to turn a gap-pullback story into a test? Define each part exactly, count every case and compare with random."
+   "text": "Pause. Name three of the five checklist questions. What would I see if false? Have I looked? Did I count every case? Is the rule exact? How does it compare with random? In the round-number example, what's the key comparison? Bounce rates at round versus nearby non-round prices."
   },
   {
    "type": "gap",
-   "id": "g186",
+   "id": "g187",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
@@ -1642,119 +1650,119 @@
   },
   {
    "type": "bridge",
-   "id": "b187",
-   "chapter": "aron",
-   "label": "Hindsight in reviewing others",
-   "voice": "anchor",
-   "text": "Hindsight also makes us unfair to others. After a bad outcome, we judge the person who decided as if they should have known. A manager who scheduled lightly on a day that turned out busy looks careless afterward, even if the forecast was reasonable. Judge decisions by what was knowable at the time. It's fairer, and it teaches the right lessons."
-  },
-  {
-   "type": "bridge",
    "id": "b188",
    "chapter": "aron",
-   "label": "Practice drill",
+   "label": "Confirmation in managing people",
    "voice": "anchor",
-   "text": "Practice drill before the quiz. Write three prediction-journal entries now, each one line with a probability: one about the market, one about your week, and one about something at work. Put today's date and time on them. Check them in a week. This is the habit that protects you from hindsight for the rest of your trading life."
+   "text": "One more look at work. When a manager decides an associate is a star, mistakes get excused and successes get noticed. When the manager decides someone is weak, the reverse. Reviews based on impressions are full of confirmation bias. Reviews based on the same simple counts for everyone, like attendance, accuracy and customer comments, are fairer and more accurate."
   },
   {
    "type": "bridge",
    "id": "b189",
    "chapter": "aron",
-   "label": "Hindsight and regret",
+   "label": "Practice drill",
    "voice": "anchor",
-   "text": "Hindsight also makes losses feel worse than they should. After a losing trade, the exit that would have saved you looks obvious, so you blame yourself for missing it. That regret pushes traders to change rules after every loss. If the trade followed the rules and the rules are tested, the loss is part of the plan's normal variation. Grade the process, accept the variance, and save rule changes for tested evidence."
+   "text": "Practice drill before the quiz. Name one place in your own process where you collect only confirming evidence: a screenshot folder, a list of great trades, a memory of when a level held. Decide on one change this week to collect the disconfirming side too. Say it out loud: 'This week I'll also record...'"
   },
   {
    "type": "bridge",
    "id": "b190",
    "chapter": "aron",
-   "label": "Charts in books and courses",
+   "label": "Confirmation and indicators",
    "voice": "anchor",
-   "text": "Notice that almost every chart in a trading book or course is chosen after the fact, to show a pattern working. That's not dishonest; it's how teaching examples are picked. But it means you've seen hundreds of hindsight-selected charts and few unselected ones. A good habit: whenever you study an example chart, pull up five random dates for the same pattern and see how many look as clean."
+   "text": "Confirmation bias has a technical form too: tweaking an indicator's settings until the chart agrees with what you already think. If the fourteen-period version doesn't show the divergence you expected, try twelve, then nine, until it does. Each tweak feels reasonable, but together they guarantee you'll find support for any view. Aronson will call the research version of this data-mining bias in chapter six. The defense is the same: decide the settings before looking, and count every case."
   },
   {
    "type": "bridge",
    "id": "b191",
    "chapter": "aron",
-   "label": "Common mistakes",
+   "label": "Updating gently",
    "voice": "anchor",
-   "text": "Common mistakes. Studying old charts by eye and calling it practice. Trusting an example chart because it's beautiful. And keeping a journal after the session instead of before. The value is in writing first."
+   "text": "The opposite mistake is swinging wildly with every new result. The goal is to update in proportion to the evidence: a few trades barely move your belief; a large, clean test moves it a lot. Think of your belief as a dial, not a switch. Confirmation bias freezes the dial. Overreacting spins it. Evidence-based trading turns it a little at a time, as the counts come in."
   },
   {
    "type": "bridge",
    "id": "b192",
    "chapter": "aron",
-   "label": "Worked example one",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Let's talk through worked example one before you do it yourself: Scoring a prediction journal. Step 1: 40 entries, each a one-line read with a probability. Step 2: Reads marked 60 percent: 25 entries, 14 right (56 percent). Step 3: Reads marked 80 percent: 15 entries, 8 right (53 percent)."
+   "text": "Common mistakes. Thinking you're immune because you know about the bias; knowing doesn't switch it off. Testing a belief only on charts you already remember. And dropping losses from the review because they were 'not real setups.' Write the test first, count everything."
   },
   {
    "type": "bridge",
    "id": "b193",
    "chapter": "aron",
-   "label": "Worked example one, continued",
+   "label": "Worked example one",
    "voice": "anchor",
-   "text": "Continuing. Step 4: Overall right: 22 of 40 equals 55 percent. Step 5: The 80 percent reads did no better than the 60 percent reads: confidence isn't adding information yet. The point to keep: Written-before records show your real read; memory would have said you 'saw most of it coming.' (Example numbers.)."
+   "text": "Let's talk through worked example one before you do it yourself: Memory vs the log. Step 1: From memory: 'My pullback setup works great, maybe 70 percent winners.'. Step 2: Log, last 40 setups including skipped and scratched: 17 wins, 19 losses, 4 scratches. Step 3: Win rate: 17 divided by 40 equals 42.5 percent."
   },
   {
    "type": "bridge",
    "id": "b194",
    "chapter": "aron",
-   "label": "Worked example two",
+   "label": "Worked example one, continued",
    "voice": "anchor",
-   "text": "Let's talk through worked example two before you do it yourself: The filter behind a success story. Step 1: Suppose 1,000 traders try a method; by luck alone, about 50 have a great first year. Step 2: Of those 50, 10 post their results; 1 writes a course. Step 3: Of the 950 others, almost none post anything."
+   "text": "Continuing. Step 4: Memory overstated the win rate by about 27 points. Step 5: Next step: judge the setup by expectancy from the log, not by memory. The point to keep: Memory is where confirmation bias works best; the log is the cure. (Example numbers.)."
   },
   {
    "type": "bridge",
    "id": "b195",
    "chapter": "aron",
-   "label": "Worked example two, continued",
+   "label": "Worked example two",
    "voice": "anchor",
-   "text": "Continuing. Step 4: What you see: 1 course and 10 great posts. Step 5: What happened: results consistent with luck across 1,000 people. The point to keep: Secondhand success is filtered; you rarely see the failures. (Illustrative numbers.)."
+   "text": "Let's talk through worked example two before you do it yourself: Writing a kill criterion. Step 1: Belief: 'Fading the first test of the prior day high works.'. Step 2: Kill criterion, written before looking: 'If expectancy is below $0 per trade after costs over the next 60 qualifying cases, I stop.'. Step 3: Collect all 60 cases by the written rule, wins and losses."
   },
   {
    "type": "bridge",
    "id": "b196",
    "chapter": "aron",
-   "label": "Key terms",
+   "label": "Worked example two, continued",
    "voice": "anchor",
-   "text": "Words to know. Hindsight bias: believing after the fact that an outcome was predictable. Right edge: the real-time edge of the chart, where the future is unknown. Prediction journal: reads written with a probability before the outcome. Secondhand information: claims that reach you through others, often filtered toward success."
+   "text": "Continuing. Step 4: Result: expectancy minus $4 per trade after costs. Step 5: Decision: stop trading it (or redesign and retest), because the test said so. The point to keep: A kill criterion written in advance turns a belief into a test you can't argue with afterward."
   },
   {
    "type": "bridge",
    "id": "b197",
    "chapter": "aron",
-   "label": "Your practice line",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Practice line: 'The past always looks obvious. So I write my read before, I score it after, and I treat stories as stories until they've been counted and tested.'"
+   "text": "Words to know. Confirmation bias: seeking, interpreting and remembering evidence that fits what you believe. Disconfirming evidence: a result that could prove a belief wrong. Belief persistence: a belief surviving after its evidence is gone. Kill criterion: the result you decide in advance would make you drop an idea."
   },
   {
    "type": "bridge",
    "id": "b198",
    "chapter": "aron",
-   "label": "Takeaway",
+   "label": "Your practice line",
    "voice": "anchor",
-   "text": "Takeaway. Hindsight makes charts look predictable and stories make claims feel proven; writing predictions first and testing every claim protect you from both."
+   "text": "Practice line: 'My mind collects evidence for what I already believe. So before I look, I write what would prove me wrong, and then I count every case.'"
   },
   {
    "type": "bridge",
    "id": "b199",
    "chapter": "aron",
-   "label": "Coming up",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Tomorrow is the week two review and lab: you'll put the whole of this part of chapter two together and audit one of your own trading beliefs with everything from this week."
+   "text": "Takeaway. Confirmation bias filters search, interpretation and memory toward what we believe; writing a kill criterion first and counting every case is the defense."
   },
   {
    "type": "bridge",
    "id": "b200",
    "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow, the last biases of this part of the chapter: hindsight bias, the feeling that we knew it all along, and the problem of learning from stories and secondhand claims."
+  },
+  {
+   "type": "bridge",
+   "id": "b201",
+   "chapter": "aron",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The course ad. An ad for a trading course shows five beautiful charts where the 'Power Reversal' pattern caught big moves, plus a testimonial from a student who made $40,000 in three months. Use today's lesson and the three-question story test to evaluate the ad."
+   "text": "Today's scenario: The weekly review. A trader reviews his week. He has screenshots of four great trades from his favorite setup. When asked about losers, he says, 'Those weren't real setups, the market was choppy.' Name the biases at work and give him a review process that fixes them."
   },
   {
    "type": "gap",
-   "id": "g201",
+   "id": "g202",
    "chapter": "aron",
    "sec": 45,
    "label": "scenario",
@@ -1762,15 +1770,15 @@
   },
   {
    "type": "bridge",
-   "id": "b202",
+   "id": "b203",
    "chapter": "aron",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. The charts are chosen after the fact (hindsight and selection: look-alike setups that failed aren't shown), and the testimonial is secondhand information filtered toward success. Story test: (1) Is 'Power Reversal' defined exactly enough that two people would take the same trades? Unknown. (2) How many cases, with failures counted? Five winners shown, no total. (3) Compared with random or a benchmark? No. It's a story, not evidence. To take it seriously, you'd need the exact rule and a full count of every case, tested against random."
+   "text": "Here's a strong answer. Confirmation bias in search (screenshots of winners only), interpretation (losers relabeled as 'not real setups') and memory. Fix: write the setup as an objective rule, so it either fired or didn't; review from the full trade log, including skipped and scratched setups, not screenshots; compute win rate and expectancy after costs; and write a kill criterion in advance (e.g., negative expectancy over 60 cases). Choppy-market losses count unless a written filter excluded them before the fact."
   },
   {
    "type": "bridge",
-   "id": "b203",
+   "id": "b204",
    "chapter": "aron",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1778,125 +1786,125 @@
   },
   {
    "type": "quiz",
-   "id": "q204",
-   "chapter": "aron",
-   "label": "Evidence-Based Q1",
-   "q": "Hindsight bias is:",
-   "o": [
-    "Looking at old charts",
-    "Believing, after an outcome, that we could have predicted it",
-    "Using a long lookback",
-    "Planning ahead"
-   ],
-   "a": 1,
-   "why": "'I knew it all along.'",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 1. Hindsight bias is: A: Looking at old charts. B: Believing, after an outcome, that we could have predicted it. C: Using a long lookback. D: Planning ahead.",
-    "audio_right": "That's right. 'I knew it all along.'",
-    "audio_wrong": "The answer is B, Believing, after an outcome, that we could have predicted it. 'I knew it all along.'"
-   }
-  },
-  {
-   "type": "quiz",
    "id": "q205",
    "chapter": "aron",
-   "label": "Evidence-Based Q2",
-   "q": "The 'right edge' of a chart is where:",
+   "label": "Evidence-Based Q1",
+   "q": "Confirmation bias is:",
    "o": [
-    "The future is unknown in real time",
-    "The highest price is",
-    "Indicators are drawn",
-    "Volume is shown"
+    "Confirming orders with the broker",
+    "Seeking, interpreting and remembering evidence that fits what we already believe",
+    "Double-checking math",
+    "Waiting for confirmation candles"
    ],
-   "a": 0,
-   "why": "Real-time uncertainty.",
+   "a": 1,
+   "why": "A filter on evidence.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. The 'right edge' of a chart is where: A: The future is unknown in real time. B: The highest price is. C: Indicators are drawn. D: Volume is shown.",
-    "audio_right": "That's right. Real-time uncertainty.",
-    "audio_wrong": "The answer is A, The future is unknown in real time. Real-time uncertainty."
+    "audio_q": "Question 1. Confirmation bias is: A: Confirming orders with the broker. B: Seeking, interpreting and remembering evidence that fits what we already believe. C: Double-checking math. D: Waiting for confirmation candles.",
+    "audio_right": "That's right. A filter on evidence.",
+    "audio_wrong": "The answer is B, Seeking, interpreting and remembering evidence that fits what we already believe. A filter on evidence."
    }
   },
   {
    "type": "quiz",
    "id": "q206",
    "chapter": "aron",
-   "label": "Evidence-Based Q3",
-   "q": "Why does studying old charts by eye mostly train confidence?",
+   "label": "Evidence-Based Q2",
+   "q": "The three ways confirmation bias works are:",
    "o": [
-    "Old charts are fake",
-    "You see outcomes, and failed look-alike setups don't stand out",
-    "Charts are too small",
-    "It's too slow"
+    "Buy, hold, sell",
+    "Search, interpretation, memory",
+    "Price, time, volume",
+    "Entry, stop, target"
    ],
    "a": 1,
-   "why": "Hindsight hides failures.",
+   "why": "Search, interpret, remember.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. Why does studying old charts by eye mostly train confidence? A: Old charts are fake. B: You see outcomes, and failed look-alike setups don't stand out. C: Charts are too small. D: It's too slow.",
-    "audio_right": "That's right. Hindsight hides failures.",
-    "audio_wrong": "The answer is B, You see outcomes, and failed look-alike setups don't stand out. Hindsight hides failures."
+    "audio_q": "Question 2. The three ways confirmation bias works are: A: Buy, hold, sell. B: Search, interpretation, memory. C: Price, time, volume. D: Entry, stop, target.",
+    "audio_right": "That's right. Search, interpret, remember.",
+    "audio_wrong": "The answer is B, Search, interpretation, memory. Search, interpret, remember."
    }
   },
   {
    "type": "quiz",
    "id": "q207",
    "chapter": "aron",
-   "label": "Evidence-Based Q4",
-   "q": "A prediction journal works because:",
+   "label": "Evidence-Based Q3",
+   "q": "Calling a losing trade 'not a real setup' after the fact is an example of:",
    "o": [
-    "It's long",
-    "Reads are written before the outcome, so hindsight can't rewrite them",
-    "It uses indicators",
-    "It's online"
+    "Biased interpretation",
+    "Objective testing",
+    "Risk management",
+    "Diversification"
    ],
-   "a": 1,
-   "why": "Write first, score after.",
+   "a": 0,
+   "why": "Ambiguous evidence read our way.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. A prediction journal works because: A: It's long. B: Reads are written before the outcome, so hindsight can't rewrite them. C: It uses indicators. D: It's online.",
-    "audio_right": "That's right. Write first, score after.",
-    "audio_wrong": "The answer is B, Reads are written before the outcome, so hindsight can't rewrite them. Write first, score after."
+    "audio_q": "Question 3. Calling a losing trade 'not a real setup' after the fact is an example of: A: Biased interpretation. B: Objective testing. C: Risk management. D: Diversification.",
+    "audio_right": "That's right. Ambiguous evidence read our way.",
+    "audio_wrong": "The answer is A, Biased interpretation. Ambiguous evidence read our way."
    }
   },
   {
    "type": "quiz",
    "id": "q208",
    "chapter": "aron",
-   "label": "Evidence-Based Q5",
-   "q": "Why do stories persuade more than data?",
+   "label": "Evidence-Based Q4",
+   "q": "Which cases actually test a rule?",
    "o": [
-    "They're longer",
-    "Minds are built for vivid narratives",
-    "They're always true",
-    "They have charts"
+    "Only cases that confirm it",
+    "Cases that could prove it wrong",
+    "Cases you remember",
+    "Your best trades"
    ],
    "a": 1,
-   "why": "Vivid beats valid.",
+   "why": "Disconfirming cases test it.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Why do stories persuade more than data? A: They're longer. B: Minds are built for vivid narratives. C: They're always true. D: They have charts.",
-    "audio_right": "That's right. Vivid beats valid.",
-    "audio_wrong": "The answer is B, Minds are built for vivid narratives. Vivid beats valid."
+    "audio_q": "Question 4. Which cases actually test a rule? A: Only cases that confirm it. B: Cases that could prove it wrong. C: Cases you remember. D: Your best trades.",
+    "audio_right": "That's right. Disconfirming cases test it.",
+    "audio_wrong": "The answer is B, Cases that could prove it wrong. Disconfirming cases test it."
    }
   },
   {
-   "type": "bridge",
-   "id": "b209",
+   "type": "quiz",
+   "id": "q209",
    "chapter": "aron",
-   "label": "Take it into today",
-   "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: write tomorrow's first prediction-journal entry now: one market read with a probability.",
-   "done_id": "aron-d13"
+   "label": "Evidence-Based Q5",
+   "q": "Belief persistence means:",
+   "o": [
+    "Never changing your stop",
+    "A belief surviving after the evidence for it is discredited",
+    "Holding trades too long",
+    "Trading every day"
+   ],
+   "a": 1,
+   "why": "Beliefs outlive evidence.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Belief persistence means: A: Never changing your stop. B: A belief surviving after the evidence for it is discredited. C: Holding trades too long. D: Trading every day.",
+    "audio_right": "That's right. Beliefs outlive evidence.",
+    "audio_wrong": "The answer is B, A belief surviving after the evidence for it is discredited. Beliefs outlive evidence."
+   }
   },
   {
    "type": "bridge",
    "id": "b210",
    "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write one trading belief you hold and the result that would prove it wrong.",
+   "done_id": "aron-d12"
+  },
+  {
+   "type": "bridge",
+   "id": "b211",
+   "chapter": "aron",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 13 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 14."
+   "text": "That's Day 12 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 13."
   }
  ],
  "links": [
@@ -1919,14 +1927,13 @@
   6,
   7,
   8,
-  9,
-  64,
+  10,
   65,
   66,
   67,
   68,
   69,
-  71,
+  70,
   72,
   73,
   74,
@@ -1934,28 +1941,29 @@
   76,
   77,
   78,
+  79,
   80,
-  132,
-  133,
   134,
   135,
   136,
   137,
+  138,
   139,
-  140,
   141,
   142,
   143,
   144,
   145,
   146,
+  147,
   148,
-  202,
+  150,
   203,
   204,
   205,
   206,
-  207
+  207,
+  208
  ],
  "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
 }

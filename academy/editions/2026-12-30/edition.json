@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "title": "Wed Dec 30 · Manager Academy Day 8",
+ "title": "Wed Dec 30 · Manager Academy Day 7",
  "chapters": [
   {
    "id": "recap",
@@ -9,27 +9,27 @@
   },
   {
    "id": "ip",
-   "title": "Interview Prep · Day 8",
+   "title": "Interview Prep · Day 7",
    "at": "07:00"
   },
   {
    "id": "sr",
-   "title": "Store-Ready · Day 8",
+   "title": "Store-Ready · Day 7",
    "at": "09:00"
   },
   {
    "id": "f90",
-   "title": "The First 90 Days · Day 8",
+   "title": "The First 90 Days · Day 7",
    "at": "13:00"
   },
   {
    "id": "omm",
-   "title": "One Minute Manager · Day 8",
+   "title": "One Minute Manager · Day 7",
    "at": "13:30"
   },
   {
    "id": "lead",
-   "title": "Leadership drive · Day 8"
+   "title": "Leadership drive · Day 7"
   }
  ],
  "items": [
@@ -39,7 +39,7 @@
    "chapter": "recap",
    "label": "Yesterday's Store-Ready",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 7: Loss prevention and shrink. Yesterday you learned to Name the main sources of shrink and the signals for each; Build a store shrink plan without putting anyone at risk; Use cash and register controls to catch internal problems early. Recap. Shrink comes from external theft, internal theft, paperwork and vendors. Safety and company policy come first: never chase or detain, observe, report and document. Deter with presence, greetings, layout and back door control. Let the data surface internal problems and act through the proper process, treating patterns as leads, not proof. Fix paperwork for the easy wins. Use your thirty day shrink plan in any store, and bring the team with you. Now do the worked examples and the quiz. Tomorrow, Day eight: the pharmacy partnership."
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 6: Inventory: truck, out-of-stocks, counts, planograms, turns. Yesterday you learned to Run a clean truck day from receiving to shelf; Find and fix the causes of out-of-stocks; Explain planograms, cycle counts and why accurate on-hands matter. Recap. Run the truck with the right staffing, careful check-in, rotation, and done before the rush. For every out-of-stock, find the real cause using the empty peg routine. Fix on-hands and cycle count risky sections. Execute planograms and report the bad fits. Keep backstock lean and labeled, and rotate dated products. And remember turns and gmroi reward a lean back room. Now do the worked examples and the quiz. Tomorrow, Day seven: loss prevention and shrink, an area where your background gives you a real head start."
   },
   {
    "type": "bridge",
@@ -47,7 +47,7 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Wednesday, December thirtieth, Day 8 of Manager Academy. Interview prep first: daily mock, set 4. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
+   "text": "Good morning. This is the Academy Channel for Wednesday, December thirtieth, Day 7 of Manager Academy. Interview prep first: daily mock, set 3. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
   },
   {
    "type": "bridge",
@@ -73,9 +73,9 @@
    "type": "bridge",
    "id": "b005",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Domino's"
+   "text": "Chain for Walk our store and tell me what you'd do"
   },
   {
    "type": "gap",
@@ -91,15 +91,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Delivery driver, Feb 2021 – present (evenings)"
+   "text": "5 stops , then safety first , then TOP 3 and root causes , then owners and dates , then 'what would you focus on?'"
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "ip",
-   "label": "Card · Situational",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Your leadership approach (resume line)"
+   "text": "The sales equation"
   },
   {
    "type": "gap",
@@ -115,15 +115,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Stabilize first, then improve one area at a time , small, measured gains in shrink, loss prevention, labor and sales that add up over time."
+   "text": "Sales = traffic times conversion times average ticket · ticket = items per basket times price per item"
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Hard question",
    "voice": "anchor",
-   "text": "Chain for Turning around a store (leadership star)"
+   "text": "Biggest weakness"
   },
   {
    "type": "gap",
@@ -139,17 +139,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "fires first , then ONE category AT A time (~1 percent: shrink , then LP / dollar protection , then labor , then sales) , then track weekly , then small gains compound , then 9-store district, top of the region"
+   "text": "I can be quick to jump in and fix things myself, so now I coach first: show them, let them do it, give feedback. I jump in for safety or a waiting customer."
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "ip",
-   "label": "Card · Ending",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Ending, this store (numbers, this company, shrink, sales)",
-   "hash": "9e26f0a9bc",
-   "audio": "audio/b014.mp3"
+   "text": "RadioShack store manager (Feb 2005 – Sep 2008)"
   },
   {
    "type": "gap",
@@ -165,19 +163,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "04d7043379",
-   "audio": "audio/b016.mp3"
+   "text": "High-traffic store · 100-plus customers on peak days · ran a Sprint store-within-a-store · trained 4 to run the Sprint side"
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "ip",
-   "label": "Card · Ending",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Ending, THE customer (customers, service)",
-   "hash": "bb1005a9db",
-   "audio": "audio/b017.mp3"
+   "text": "Across your career: developed and hired"
   },
   {
    "type": "gap",
@@ -193,19 +187,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "If a customer is let down, I own it and I fix it.",
-   "hash": "e6262d835e",
-   "audio": "audio/b019.mp3"
+   "text": "Developed 20-plus associates into management roles · hired and trained 150-plus employees"
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "ip",
-   "label": "Card · Ending",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Ending, THE standard (team, accountability, theft, ID)",
-   "hash": "7e9064b783",
-   "audio": "audio/b020.mp3"
+   "text": "Probe: 'How did 20-plus people become managers?'"
   },
   {
    "type": "gap",
@@ -221,19 +211,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Same standard for everyone, and that's how I'd lead here.",
-   "hash": "254b93cfcf",
-   "audio": "audio/b022.mp3"
+   "text": "Over my whole career, as people moved up and new hires came in. That's why I've hired and trained 150-plus."
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "ip",
-   "label": "Card · Ending",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Ending, THE FIX (call-outs, truck, problems)",
-   "hash": "2c42336995",
-   "audio": "audio/b023.mp3"
+   "text": "Hilltop Bargains"
   },
   {
    "type": "gap",
@@ -249,19 +235,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "…and fix the cause so it doesn't happen again.",
-   "hash": "3858cd2a18",
-   "audio": "audio/b025.mp3"
+   "text": "COO, May 2017 – Mar 2018 · wrote the operating procedures"
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "ip",
-   "label": "Card · Ending",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Ending, THE goal (about you, why this company, why hire)",
-   "hash": "f87d9e5f00",
-   "audio": "audio/b026.mp3"
+   "text": "Refiner's Gold: what it is and 'Is it profitable?'"
   },
   {
    "type": "gap",
@@ -277,9 +259,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I'm ready to earn a store of my own here.",
-   "hash": "136cb5f69a",
-   "audio": "audio/b028.mp3"
+   "text": "Independent research and analytics business (Mar 2020 – present) · tracked every expense, monthly P&L records, data analysis, built dashboards and systems · \"It's a self-funded research venture. I built the systems and the data side, and now I want to put that discipline back into leading a store.\""
   },
   {
    "type": "bridge",
@@ -295,20 +275,18 @@
    "type": "bridge",
    "id": "b030",
    "chapter": "ip",
-   "label": "Q1 · About you (STAR)",
+   "label": "Q1 · Scenario",
    "voice": "interviewer",
-   "text": "Tell me about a mistake you made and what you learned.",
-   "speaker": "Interviewer",
-   "hash": "3545c47971",
-   "audio": "audio/b030.mp3"
+   "text": "Walk our store and tell me what you'd do.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g031",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you (STAR)",
-   "text": "Answer out loud. Land on: The Fix."
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -316,28 +294,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: a real, small, work mistake (not health, not personal). Two: owned it quickly. Three: fixed it. Four: what you changed so it wouldn't repeat; about 60-90 seconds. Land it with: …and fix the cause so it doesn't happen again.",
-   "hash": "e7c467efa8",
-   "audio": "audio/b032.mp3"
+   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b033",
    "chapter": "ip",
-   "label": "Q2 · Scenario",
+   "label": "Q2 · About you",
    "voice": "interviewer",
-   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "3df1173e43",
-   "audio": "audio/b033.mp3"
+   "text": "Why should we hire you?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g034",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Customer."
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -345,9 +319,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (check the price, honor per policy). Five: thank her, check on the cashier, fix the sign. Land it with: If a customer is let down, I own it and I fix it.",
-   "hash": "12133e5b05",
-   "audio": "audio/b035.mp3"
+   "text": "The keys: One: I've done this job: store and district. Two: numbers: 9 stores, 35-plus associates, top of the region; 150-plus hired and trained, 20-plus into management; plus 27 percent. Three: I build teams that stay. Four: 7 years post-certified deputy: judgment, loss-prevention eye. Five: goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -355,10 +327,8 @@
    "chapter": "ip",
    "label": "Q3 · Numbers",
    "voice": "interviewer",
-   "text": "Your store is 3 percent under its sales plan and payroll is 1.5 points over budget. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "ff8b236235",
-   "audio": "audio/b036.mp3"
+   "text": "Walk me through a store P&L.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
@@ -374,9 +344,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "1ada4d1eea",
-   "audio": "audio/b038.mp3"
+   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
@@ -384,10 +352,8 @@
    "chapter": "ip",
    "label": "Q4 · Scenario",
    "voice": "interviewer",
-   "text": "You suspect a cashier is stealing. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "39404a12fa",
-   "audio": "audio/b039.mp3"
+   "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
@@ -395,7 +361,7 @@
    "chapter": "ip",
    "sec": 35,
    "label": "Scenario",
-   "text": "Answer out loud. Land on: The Standard."
+   "text": "Answer out loud. Land on: The Fix."
   },
   {
    "type": "bridge",
@@ -403,28 +369,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: don't confront or accuse. Two: pull void and refund reports. Three: write dates and facts. Four: keep it confidential. Five: take it to loss prevention / HR / the DM per policy. Land it with: Same standard for everyone, and that's how I'd lead here.",
-   "hash": "58ff74ec57",
-   "audio": "audio/b041.mp3"
+   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again."
   },
   {
    "type": "bridge",
    "id": "b042",
    "chapter": "ip",
-   "label": "Q5 · Team (STAR)",
+   "label": "Q5 · Numbers",
    "voice": "interviewer",
-   "text": "Tell me about a time you held someone accountable.",
-   "speaker": "Interviewer",
-   "hash": "79cc6f7900",
-   "audio": "audio/b042.mp3"
+   "text": "What numbers would you watch as a store manager, and why?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g043",
    "chapter": "ip",
    "sec": 35,
-   "label": "Team (STAR)",
-   "text": "Answer out loud. Land on: The Standard."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -432,27 +394,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: associate not offering add-ons; A1 talk privately, clear expectation and why; A2 train: role-play; A3 document and follow up weekly; R: add-ons up 86 percent; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here.",
-   "hash": "2591d31a0b",
-   "audio": "audio/b044.mp3"
+   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b045",
    "chapter": "ip",
-   "label": "Q6 · Management (STAR)",
+   "label": "Q6 · Numbers",
    "voice": "interviewer",
-   "text": "Tell me about how you'd take over a store with problems and turn it around. What's your approach?",
-   "speaker": "Interviewer",
-   "hash": "8e4a874067",
-   "audio": "audio/b045.mp3"
+   "text": "Shrink doubled in one department this quarter. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g046",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management (STAR)",
+   "label": "Numbers",
    "text": "Answer out loud. Land on: This Store."
   },
   {
@@ -461,27 +419,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: a store with problems (shrink up, schedule off, team frustrated); T: stabilize first, then improve; A1 fires first: safety, coverage, what customers feel today; A2 ONE category AT A time: a measured ~1 percent gain in shrink, then loss prevention / dollar protection, then labor and sales; A3 track weekly so each gain holds and they compound; R: why (data work taught small changes add up; used to take big swings) and RadioShack district: 9 stores, 35-plus associates, top of the region. No made-up shrink percentages. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "6f5432c4ce",
-   "audio": "audio/b047.mp3"
+   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b048",
    "chapter": "ip",
-   "label": "Q7 · Hard question",
+   "label": "Q7 · About you",
    "voice": "interviewer",
-   "text": "You're delivering for Domino's now. Why are you looking to leave?",
-   "speaker": "Interviewer",
-   "hash": "9add7c8f62",
-   "audio": "audio/b048.mp3"
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g049",
    "chapter": "ip",
    "sec": 35,
-   "label": "Hard question",
+   "label": "About you",
    "text": "Answer out loud. Land on: The Goal."
   },
   {
@@ -490,28 +444,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short, no complaints, about 30 seconds: 1 delivering evenings since 2021, still there. Two: steady work while I built my research business. Three: ready to lead a store full time again; ends on the goal. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "f0a6bb301f",
-   "audio": "audio/b050.mp3"
+   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b051",
    "chapter": "ip",
-   "label": "Q8 · Scenario",
+   "label": "Q8 · Hard question",
    "voice": "interviewer",
-   "text": "Your district manager is visiting tomorrow and the store isn't where it should be. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "d3b7fa5e6f",
-   "audio": "audio/b051.mp3"
+   "text": "Tell me about Refiner's Gold. Is it profitable?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g052",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Fix."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -519,9 +469,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: safety first. Two: fix what customers see most: entrance, holes, end caps, signs. Three: honest about what you found. Four: the routine you're putting in place. Five: no staging, routines. Land it with: …and fix the cause so it doesn't happen again.",
-   "hash": "9d4190395b",
-   "audio": "audio/b053.mp3"
+   "text": "The keys: short, about 30 seconds: 1 independent research and analytics business since 2020. Two: tracked every business expense, monthly P&L records, data analysis, built dashboards and systems. Three: honest: a self-funded research venture. Four: now put that discipline back into leading a store. Never say 'managed budgets'.. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -585,20 +533,18 @@
    "type": "bridge",
    "id": "b060",
    "chapter": "ip",
-   "label": "Q11 · Scenario",
+   "label": "Q11 · Numbers",
    "voice": "interviewer",
-   "text": "A cashier refused to sell alcohol to someone without ID, and the customer is angry. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "7b28e568c7",
-   "audio": "audio/b060.mp3"
+   "text": "Transactions are flat but average ticket dropped 6 percent. What's going on, and what do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g061",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Standard."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -606,28 +552,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: it's the law and company policy. Four: offer to ring up everything else. Five: praise the cashier afterward. Land it with: Same standard for everyone, and that's how I'd lead here.",
-   "hash": "8b5992c3b7",
-   "audio": "audio/b062.mp3"
+   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b063",
    "chapter": "ip",
-   "label": "Q12 · Company",
+   "label": "Q12 · Management",
    "voice": "interviewer",
-   "text": "How are we different from our competitors?",
-   "speaker": "Interviewer",
-   "hash": "3a45b92c11",
-   "audio": "audio/b063.mp3"
+   "text": "How would you work with department leads or partners you don't directly run?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g064",
    "chapter": "ip",
    "sec": 35,
-   "label": "Company",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Management",
+   "text": "Answer out loud. Land on: The Customer."
   },
   {
    "type": "bridge",
@@ -635,28 +577,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "e48f4a19f5",
-   "audio": "audio/b065.mp3"
+   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it."
   },
   {
    "type": "bridge",
    "id": "b066",
    "chapter": "ip",
-   "label": "Q13 · About you",
+   "label": "Q13 · Company",
    "voice": "interviewer",
-   "text": "Tell me about yourself.",
-   "speaker": "Interviewer",
-   "hash": "59743a0d01",
-   "audio": "audio/b066.mp3"
+   "text": "How are we different from our competitors?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g067",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -664,28 +602,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "f0c14a33fb",
-   "audio": "audio/b068.mp3"
+   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b069",
    "chapter": "ip",
-   "label": "Q14 · Scenario",
+   "label": "Q14 · About you (STAR)",
    "voice": "interviewer",
-   "text": "Walk our store and tell me what you'd do.",
-   "speaker": "Interviewer",
-   "hash": "ab2d6b3e0c",
-   "audio": "audio/b069.mp3"
+   "text": "Tell me about a time you had to do the right thing when it wasn't easy.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g070",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "About you (STAR)",
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -693,9 +627,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "7d35482fed",
-   "audio": "audio/b071.mp3"
+   "text": "The keys: One: a real situation (law enforcement or retail), no confidential details. Two: the pressure to do otherwise. Three: what you did. Four: the result; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
@@ -762,7 +694,7 @@
    "label": "Close",
    "voice": "anchor",
    "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
-   "done_id": "ip-08",
+   "done_id": "ip-07",
    "hash": "f86238b5f1",
    "audio": "audio/b078.mp3"
   },
@@ -772,15 +704,15 @@
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Store-Ready, Day 8: The pharmacy partnership. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+   "text": "Store-Ready, Day 7: Loss prevention and shrink. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
   },
   {
    "type": "bridge",
    "id": "b080",
    "chapter": "sr",
-   "label": "Day 8: the pharmacy partnership",
+   "label": "Day 7: loss prevention and shrink",
    "voice": "anchor",
-   "text": "Welcome to Day eight: the pharmacy partnership. Many of the stores you're applying to, like Walmart, Kroger and Sam's, run a pharmacy inside. In those stores, one relationship that most decides whether the store succeeds is the one between the store manager and the pharmacy manager. Today we'll cover why the pharmacy drives the store's traffic and profit, exactly where your lane begins and ends, how to build a strong partnership from week one, how the front end can support the pharmacy at peak times, why patient privacy matters so much, and several real scenarios. Let's start with the numbers."
+   "text": "Welcome to Day seven: loss prevention and shrink. This is an area where your background gives you a real head start. You understand investigation, documentation and patterns. Today we'll aim those skills at a retail store. We'll cover where shrink comes from, your lane as a store manager, especially around safety, how to deter theft on the floor, how to use data to catch internal problems early, why paperwork is the easiest money to recover, and a thirty day shrink plan you can take into any store. Let's start with the math."
   },
   {
    "type": "bridge",
@@ -788,251 +720,243 @@
    "chapter": "sr",
    "label": "Warm-up",
    "voice": "anchor",
-   "text": "Warm-up. If pharmacy is sixty five percent of a three million dollar store, that's one point nine five million. Four hundred prescriptions a day, thirty percent of those patients buy something up front at twelve dollars: one hundred twenty shoppers times twelve, one thousand four hundred forty dollars a day of front-end sales that walked in because of the pharmacy. And cutting wait time from twenty five to fifteen minutes is a ten minute improvement on twenty five, forty percent better. Keep that fourteen forty a day in mind. Over a year, it's more than half a million dollars."
+   "text": "Warm-up. Shrink of fifty four hundred on two hundred seventy thousand of sales is two percent. At a twenty eight percent margin, the sales needed to replace fifty four hundred dollars is fifty four hundred divided by point two eight, about nineteen thousand three hundred dollars. And cutting shrink from two point four to one point nine percent on two point two million a year saves half a percent, which is eleven thousand dollars straight to the bottom line. Keep that last number in mind. Eleven thousand dollars of profit from a half point improvement is why district managers care so much about shrink."
   },
   {
    "type": "bridge",
    "id": "b082",
    "chapter": "sr",
-   "label": "Why the pharmacy matters",
+   "label": "Where shrink comes from",
    "voice": "anchor",
-   "text": "At most big drugstore chains, the pharmacy is a large share of total sales, often well over half. And it brings people back every month for refills, which is the most loyal traffic in retail. Those patients also shop the front end while they wait. So the pharmacy isn't a department inside your store. In many ways it's the reason the store exists. And a bad pharmacy experience can cost you a whole family's business: the prescriptions, the front-end shopping, the photo orders, everything. Protecting the pharmacy experience is protecting the store."
+   "text": "Shrink comes from four places. External theft, from casual shoplifting to organized retail crime groups that target specific high-value items. Internal theft: cash, merchandise, and sweethearting, where an employee gives friends free or discounted items. Paper shrink, which is errors, not theft: receiving mistakes, sloppy counts, price errors and damages nobody recorded. And vendor errors, deliveries that don't match the invoice. A good shrink plan covers all four, because many stores blame shoplifters for losses that are really paperwork. Your job is to find out which sources are driving your store's number."
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sr",
-   "label": "The pharmacy business, simply",
+   "label": "Shrink on the P&L",
    "voice": "anchor",
-   "text": "Here's the pharmacy business in simple terms. Most prescriptions are paid mostly by insurance. Insurance companies and pharmacy benefit managers, often called PBMs, set what they'll pay the pharmacy, and those payments have been squeezed for years. So the margin on many prescriptions is thin. That's one reason retail chains have been closing stores and looking for efficiency. It also explains why front-end shopping matters so much. The pharmacy brings the trip, and the front end earns on it. When you understand this, you see why a long pharmacy line isn't just a pharmacy problem. It's a whole-store problem."
+   "text": "Where does shrink show up financially? On the P and L, it shows up as higher cost of goods, which lowers gross margin. When the inventory count finds less than the books expected, that missing inventory is written off, and margin drops. That's why a bad count can make a whole quarter look worse at once. It also means shrink is measured over count periods, not week to week. Your weekly signals come from cycle counts, exception reports and what you see on the floor. The full picture comes when the count arrives. Good managers don't wait for the count. They manage the signals all period long."
   },
   {
    "type": "bridge",
    "id": "b084",
    "chapter": "sr",
-   "label": "Who's who in the pharmacy",
+   "label": "Your lane: safety first",
    "voice": "anchor",
-   "text": "Let's get the roles straight. The pharmacy manager is a licensed pharmacist who leads the pharmacy team. There may be other staff pharmacists, and pharmacy technicians who help fill prescriptions, handle insurance, and serve patients under the pharmacist's supervision. Technicians need their own training and, in most states, registration or certification. Every clinical and legal decision, like what gets filled, patient counseling and controlled substances, belongs to the pharmacist. Exact reporting lines differ by company, so learn how your company structures it in your district. But the principle is constant: the pharmacist's license and judgment are in charge of the pharmacy."
+   "text": "Before tactics, your lane. In retail, a store manager follows the company's loss prevention policy exactly. In general that means you do not chase, block, or physically stop a shoplifter. You observe, report, and document, and you involve loss prevention or police per policy. Your law enforcement instincts will pull hard here, so decide right now that in a store manager's uniform, the policy is the playbook and safety comes first. No product is worth someone getting hurt, including you, your team and customers. The best everyday deterrent is simple: greet people, be present, and make the store feel watched in a friendly way."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sr",
-   "label": "Your lane",
+   "label": "Robbery: comply and stay safe",
    "voice": "anchor",
-   "text": "Know your lane. The pharmacist owns all clinical and legal decisions: what gets filled, counseling, controlled substances, and pharmacy compliance. You never cross into anything that requires a license. Your job is support: helping with customer flow, covering the register and front when the line backs up, fixing facilities issues, and making sure the store side doesn't create problems for them. If you have a concern about the pharmacy, raise it with the pharmacy manager first, and then through the proper channel, never by overriding them. Respecting this lane is the foundation of trust."
+   "text": "A harder topic, but every store manager needs to know it. If a robbery happens, follow the company's robbery training exactly. In general, retail guidance is to comply, stay calm, don't resist, don't make sudden movements, and don't chase afterward. Observe details only if it's safe to do so. When it's safe, call police and follow the company's procedure for notifying loss prevention and your district manager. Then take care of your team, because a robbery is traumatic, and make sure they know about any support resources the company offers. Tight cash control, like timely safe drops, also reduces how much is at risk."
   },
   {
    "type": "bridge",
    "id": "b086",
    "chapter": "sr",
-   "label": "What the pharmacy needs from you",
+   "label": "Your background: strengths and adjustments",
    "voice": "anchor",
-   "text": "What does the pharmacy usually need from the store manager? Front-end help at peak times, where policy allows: ringing pickups, managing the line, answering general questions. Facilities that work: phones, lights, the drive-thru window, the computers' power, the temperature. A clean, stocked waiting area with the over the counter items patients need. And no surprises from the store side, like a reset that blocks the pharmacy aisle at five PM, or a schedule change that leaves them without front support. Ask the pharmacy manager for their list. It's usually short, specific and very fixable."
+   "text": "Let's be honest about your background, because it's a real asset here, with a couple of adjustments. Your strengths: you observe carefully, you document facts, you spot patterns, and you stay calm under pressure. Those make you excellent at shrink work. The adjustments: as a store manager, you have no enforcement role. You don't stop, search or detain anyone. And your first job on the floor is customer service, not watching for crime. Most customers are honest, and the store should feel welcoming. When interviewers hear that you understand both sides, your skills and your limits, it makes your background a strength instead of a concern."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sr",
-   "label": "Building the partnership",
+   "label": "Why the policy is strict",
    "voice": "anchor",
-   "text": "Build the partnership early. Meet the pharmacy manager in your first week, before any problem comes up. Ask two questions: what slows you down, and what do you need from the front of the store? Agree on how you'll help at peak times, like the after-work rush. Share wins and problems openly, and never let them be surprised by something you knew. Store managers and pharmacy managers who trust each other run the best stores in a district. The ones who compete or ignore each other run stores where both sides struggle."
+   "text": "Why are retailers so strict about not stopping shoplifters? Because confrontations can escalate quickly. People get injured, sometimes seriously. Some offenders carry weapons. Bystanders can get hurt. And there's real legal risk for the employee and the company if someone is wrongly accused or injured. Product is replaceable. People aren't. Many retail employees have lost their jobs for chasing a shoplifter, even successfully. As a manager, you also set the example. If you chase someone, your team learns that's acceptable, and one of them may get hurt trying it. Model the policy, and train it."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sr",
-   "label": "Your first meeting: a simple script",
+   "label": "Deterrence on the floor",
    "voice": "anchor",
-   "text": "Here's a simple script for your first meeting with the pharmacy manager. Start by thanking them and asking about their team: who's on it, how long they've been there, what they're proud of. Then ask: what slows you down most? Listen fully, and write it down. Ask: what do you need from the front of the store? Then agree on one concrete thing, like a peak-time help plan for the evening rush, and set a ten minute weekly check-in. Finish by telling them how to reach you, and that you want no surprises in either direction. That meeting takes twenty minutes and can shape the whole relationship."
+   "text": "Deterrence on the floor. Greet every customer. People planning to steal hate being noticed. Walk the high-theft aisles often. Keep high-risk items where they're visible from registers, or in locked cases per company policy, and remember locking things up can also cost sales, so it's a balance the company usually sets. A clean, faced store signals that someone is paying attention. And control the back door and stockroom: who has keys, when the door opens, and that it's never propped. Deterrence isn't about suspicion. It's about attention, and attention is also good customer service."
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sr",
-   "label": "A weekly 10-minute check-in",
+   "label": "Merchandising and theft",
    "voice": "anchor",
-   "text": "A simple habit that keeps the partnership strong: a ten minute weekly check-in with the pharmacy manager. Same time each week, at a quiet hour. Talk about what went well and what didn't. Look ahead: holidays, flu shot season, vaccine clinics, staffing changes on either side. And end with one thing each of you will do before next week. It sounds small, but it prevents most of the friction that builds up between store and pharmacy, and it gives you both a regular place to solve problems before they grow."
+   "text": "Where products are placed affects theft. High-risk items near the registers or in clear view are harder to steal. Locked cases protect product but slow down sales, because customers have to ask for help, and some won't. That's why companies usually set these protection decisions centrally, based on data across many stores. Your job is to follow them, and to report what isn't working. For example: since we locked the razors, theft stopped but sales dropped sixty percent, because customers wait too long for help. Can we add a call button or move the case closer to the register? That's a useful, data-based suggestion."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sr",
-   "label": "Peak-time support",
+   "label": "Organized retail crime",
    "voice": "anchor",
-   "text": "Peak-time support is where you earn the pharmacy's trust. Know the peaks: weekday evenings after work, Mondays after the weekend, and flu and vaccine season. Where policy allows, have trained front-end team members help with the pickup line. Keep the waiting area clean and stocked with the things patients need: cold and flu items, vitamins, water. And greet patients who are waiting. A five minute wait feels shorter when someone acknowledges you. Build these peaks into your schedule, the same way you built the evening register rush on Day five."
+   "text": "Organized retail crime deserves a separate word. These are groups who steal products to resell them, often targeting the same high-value items: certain beauty products, razor blades, over the counter medicines, allergy products. They can be fast and bold, sometimes several people at once. The policy is the same, and even more important here: do not confront. Observe from a safe distance, note descriptions, vehicles if seen safely, times and items, and report to loss prevention and police per company procedure. Then work with your loss prevention partners on protecting those items. Your detailed, factual reports can help them connect incidents across stores."
   },
   {
    "type": "bridge",
    "id": "b091",
    "chapter": "sr",
-   "label": "Worked example: what pharmacy traffic is worth",
+   "label": "Writing a good incident report",
    "voice": "anchor",
-   "text": "Let's run the calculator from today's worked example. Four hundred prescriptions a day. Thirty percent of patients also buy up front, with a twelve dollar average basket. That's fourteen hundred forty dollars a day, and over three hundred sixty days, about five hundred eighteen thousand dollars a year. Now, each extra one percent of patients who shop up front adds four more shoppers a day, times twelve, times three sixty, about seventeen thousand dollars a year. How do you raise that attachment? A short wait, a clean and full waiting area, the right products nearby, and friendly front-end staff. All execution, all in your control."
+   "text": "Since you'll observe and report, write good reports. This is where your background shines. Date, time, and where in the store. A factual description: clothing, approximate height, any distinctive features, and the direction they left. Items taken and estimated value. What you did and who you notified, with times. And facts only, no opinions or assumptions. Follow the company's form and process exactly. A clear report helps loss prevention, helps police, and protects you, because it shows you followed policy. Write it the same day, while details are fresh."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sr",
-   "label": "The waiting area as a store",
+   "label": "Catching internal problems",
    "voice": "anchor",
-   "text": "Think about the pharmacy waiting area as its own little store. Patients often wait five to fifteen minutes. What do they need? Cold and flu relief, pain relievers, allergy products, vitamins, water, tissues, maybe a snack. Make sure those are stocked, faced and easy to see from the waiting spot, following the planogram. Keep the area clean and bright. In flu season, seasonal health items should be front and center. A well-run waiting area makes the wait feel shorter, helps patients, and raises front-end sales. It's one of the easiest wins in the whole store."
+   "text": "Internal theft is often bigger than people expect, and it shows up in the data first. Read exception reports every week: voids, refunds, no-sale drawer opens, and discounts, broken out by employee. One person far above everyone else is a pattern to look into, not proof of anything. Keep cash controls tight: regular counts, timely safe drops, and two-person verification where policy requires it. When a pattern appears, follow the company's process with loss prevention or HR. Never accuse anyone on the floor, and never investigate on your own beyond what policy allows."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sr",
-   "label": "Phones and drive-thru",
+   "label": "Worked example: spot the pattern",
    "voice": "anchor",
-   "text": "Two pressure points often hurt pharmacies: phones and the drive-thru. Pharmacy phones can ring constantly, pulling staff away from filling prescriptions. Where policy allows, the front end can help with general calls, like store hours or product questions, and route pharmacy calls properly. The drive-thru is another line of customers, and a slow one frustrates patients just like a long counter line. If any equipment breaks, like a phone system, drive-thru speaker or window, treat it as urgent and report it right away. Fixing facilities fast is one of the clearest ways to show the pharmacy you're on their side."
+   "text": "Let's look at a sample exception report. Refunds per one hundred transactions: Ana zero point four, Ben zero point five, Carla two point nine, Dev zero point six. Store average zero point eight. Carla is about three point six times the store average. That's a pattern worth looking into. But it is not proof. She may work the shift when most returns happen, like weekend mornings, or she may be the one everyone sends returns to because she's good at them. The next step is to look at refund details: were there receipts, what times, any repeated customers or cards? Then follow the company's loss prevention and HR process. No accusations on the floor, and no gossip."
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sr",
-   "label": "Restricted OTC items",
+   "label": "Common internal red flags",
    "voice": "anchor",
-   "text": "Some over the counter products have legal limits on how much someone can buy, and some must be kept behind the counter or tracked when sold. A common example is certain cold and allergy medicines with pseudoephedrine. The rules come from federal and state law and company policy, and the pharmacy team usually handles these sales. As store manager, make sure front-end staff know which items they can't ring or must send to the pharmacy, and what to say politely when a customer asks. Get the details from your pharmacy manager and company training, because these rules are specific and important."
+   "text": "Some common internal red flags to know. High voids or no-sale drawer openings compared to others. Refunds without receipts, or refunds right after closing. Frequent discounts or price overrides, especially to the same people. Repeated cash shortages tied to one person's drawer. And behavior patterns: someone who always wants to work alone, avoids the camera view, or gets unusually nervous about audits. None of these prove anything alone. They tell you where to look, carefully, through the proper process. Most employees are honest, and your process should protect them too, by making sure any concern is handled fairly and confidentially."
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sr",
-   "label": "Train the front on pharmacy basics",
+   "label": "Sweethearting",
    "voice": "anchor",
-   "text": "Your front-end team needs some pharmacy basics, taught with the pharmacy manager's input. Where and how pickups can be rung at the front, if policy allows. What never to say out loud, like medication names or anything about a patient's health. How to direct pharmacy questions to the pharmacy team, instead of guessing. And how to help manage the line politely during rushes. A short huddle on these, maybe ten minutes, with the pharmacy manager there to answer questions, prevents a lot of mistakes and shows both teams you're working together."
+   "text": "Sweethearting deserves a minute because it's common and hard to see. It's when an employee gives friends or family free or discounted items: not scanning some items, ringing a cheaper item, or applying discounts they shouldn't. It often doesn't show up clearly on reports, because no void or refund happens. It's usually caught through observation, camera review by loss prevention, and audits. The best prevention is culture: clear goals, clear policies explained on day one, consistent enforcement, and a team that understands shrink comes out of the money that could pay for their hours and raises."
   },
   {
    "type": "bridge",
    "id": "b096",
    "chapter": "sr",
-   "label": "Privacy: the law and the trust",
+   "label": "Paper shrink: the easy money",
    "voice": "anchor",
-   "text": "One more thing that protects you and the company: patient privacy. Health information is protected by federal law, known as HIPAA. Never discuss someone's prescriptions where others can hear. Train front-end team members on what not to say, like reading a medication name out loud at a register, or chatting about a customer's prescriptions. Be careful with paperwork and screens. And when you're not sure, ask the pharmacist. A privacy mistake can be serious for the patient and for the company. Customers trust a pharmacy with very personal information, and that trust is part of what brings them back."
+   "text": "Paper shrink is the easiest money to recover because it's under your control. Check trucks in carefully. Record every damage and expired item through the proper process, instead of tossing them. Keep price tags and the system matching. And make counts accurate, especially cycle counts. Stores that tighten paperwork often see their shrink improve with no change in theft at all. If you inherit a store with high shrink, start your investigation here. It's the least dramatic part of loss prevention, and often the most profitable."
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sr",
-   "label": "Vaccines and health services",
+   "label": "Cash control",
    "voice": "anchor",
-   "text": "Drugstores also offer health services like flu shots and other vaccines, handled by the pharmacy team under their rules. These create seasonal surges: in the fall, flu shot demand can add a lot of work. The front end can support with flow, signage, directing patients, and stocking related items. Plan these surges together in your weekly check-in. If the pharmacy expects a big vaccine weekend, schedule extra front-end support and make sure the waiting area is ready. Patients who have a smooth experience getting a vaccine tend to come back for everything else."
+   "text": "Cash control. Count drawers in and out every shift. Do safe drops on schedule so drawers never hold too much cash, which is both a theft risk and a safety risk if there's a robbery. Investigate every over and short. Small ones repeated are a pattern. Follow any two-person verification rules for counts and deposits. And keep the safe procedures exactly as the company requires. Cash control is an area where consistency matters more than cleverness. The same steps, every shift, by everyone, documented."
   },
   {
    "type": "bridge",
    "id": "b098",
    "chapter": "sr",
-   "label": "Pharmacy hours and closures",
+   "label": "Scenario: one drawer keeps coming up short",
    "voice": "anchor",
-   "text": "Pharmacy hours often differ from store hours. Some pharmacies close for a lunch break, close earlier than the store, or have reduced hours when staffing is short. When the pharmacy is closed and the store is open, front-end staff will get questions, and sometimes upset patients. Make sure the hours are clearly posted, that every front-end team member knows them, and that they know what to tell patients. If the pharmacy has to close unexpectedly, coordinate with the pharmacy manager on signage and messaging, and follow company procedures. A confused, uninformed front team makes a closure feel much worse for patients."
+   "text": "Scenario. One cashier's drawer has come up short four of the last ten shifts, three to fifteen dollars each time. Everyone else balances. What do you do? First, don't jump to theft. It could be counting errors, making change wrong, or a process issue like someone else using her drawer. Check whether she's ever shared the drawer, and whether she's been trained on counting back change. Re-train and watch the process. If shortages continue after training, document the pattern and involve loss prevention or HR per policy. Handle it privately and fairly. Many shortages turn out to be training problems, and treating them that way first protects honest employees."
   },
   {
    "type": "bridge",
    "id": "b099",
    "chapter": "sr",
-   "label": "Scenario: 12 people in line at 5:30",
+   "label": "Scenario: the vendor delivery",
    "voice": "anchor",
-   "text": "Scenario. The pickup line has twelve people at five thirty PM and patients are getting angry. The pharmacist is buried. What do you do? Stay in your lane, and help. Send a trained front-end team member to help with pickup per policy, or open another register for front purchases, so non-pharmacy customers aren't in that line. Greet the line, acknowledge the wait, and keep it calm. Don't promise times you can't control. Afterward, sit down with the pharmacy manager in your weekly check-in to plan staffing for that peak, so it doesn't happen every day."
+   "text": "Another scenario. The snack vendor's invoice says thirty cases were delivered, but you can only find twenty six, and this has happened twice before. What do you do? Document it right away: invoice, count, date and time, and who checked it in. Follow the company process for vendor discrepancies and credits. Then tighten the routine: someone counts every vendor delivery at the back door before the driver leaves, and signs off. If the pattern continues, involve loss prevention. This is paper shrink and possibly vendor fraud, and it's easy to stop once someone pays attention. It's also a great example of a quick, quiet win in a shrink plan."
   },
   {
    "type": "bridge",
    "id": "b100",
    "chapter": "sr",
-   "label": "Scenario: front sends pharmacy items to pharmacy",
+   "label": "Using cameras and LP partners",
    "voice": "anchor",
-   "text": "Another scenario. The pharmacy team complains that front cashiers keep sending customers with simple front-end items to the pharmacy register, making the pharmacy line longer. What do you do? Thank them for raising it. Check what's happening: maybe the front register is understaffed at that hour, or cashiers aren't sure what can be rung up front. Fix the process together: clear rules on what goes where, per company policy, and enough front coverage at those hours. Then praise the cashiers who follow it. This is a classic small friction that, left alone, poisons the relationship. Fixed quickly, it builds trust."
+   "text": "Know your store's camera coverage and where the blind spots are, and if something should be changed, raise it through the right process. Treat your loss prevention partners as allies. They see patterns across many stores, and they have tools and authority you don't. Share your data and observations, and ask for help early when you see a problem. Don't try to run your own investigation beyond policy. A good relationship with loss prevention makes your shrink plan much stronger, and it's one of the alliances your First 90 Days class talks about."
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sr",
-   "label": "Scenario: a patient complains to you",
+   "label": "A 30-day shrink plan",
    "voice": "anchor",
-   "text": "Scenario. A patient comes to you, the store manager, angry about a prescription issue: their insurance rejected it, or it isn't ready. What do you do? Use last from your customer lesson, which is coming up on Day eleven: listen, apologize for the frustration, then bring in the pharmacy team, because only they can solve prescription problems. Never guess about medications, insurance or timing, and never promise anything on the pharmacy's behalf. Your role is to calm the situation, show the patient someone cares, and connect them to the right person. Then let the pharmacy manager know, privately, what happened."
+   "text": "Here's a thirty day shrink plan you could bring into any store. Week one: read the last inventory count by category to see where the losses are. Week two: start the deterrence habits and a weekly exception report routine. Week three: audit receiving and damages paperwork. Week four: cycle count the top-risk categories and compare to the baseline. Then repeat the cycle each month. And keep the team in it. When associates understand that shrink is money that could have gone to hours and raises, they start protecting it."
   },
   {
    "type": "bridge",
    "id": "b102",
    "chapter": "sr",
-   "label": "When you disagree with the pharmacy",
+   "label": "Week 1 in detail: read the count",
    "voice": "anchor",
-   "text": "You'll sometimes disagree with the pharmacy manager. Maybe about hours, staffing, how the waiting area is set up, or how the team treats front-end staff. Raise it privately, with facts, not complaints: on Tuesdays the pickup line averaged fifteen people at five thirty, and front sales dropped. Look for shared goals, like shorter waits, that both of you want. If you truly can't resolve something important, escalate through the proper channels, per company structure, calmly and factually. Never undermine the pharmacy manager in front of their team or customers. Partners can disagree and still respect each other."
+   "text": "Let's go deeper on week one. Take the last count result and list the five categories with the biggest dollar losses. Compare each to the district average if you can get it. Note any categories with unusual gains, which usually point to counting or receiving errors. Then write three hypotheses. For example: cosmetics loss is external theft, because it's near the exit with no visibility. Snack loss is vendor receiving errors. Razor loss is organized theft. Each hypothesis tells you what to check next. This is exactly the kind of investigative thinking you're good at."
   },
   {
    "type": "bridge",
    "id": "b103",
    "chapter": "sr",
-   "label": "When the pharmacist changes",
+   "label": "Week 2 in detail: deterrence and data",
    "voice": "anchor",
-   "text": "Pharmacy managers transfer and float too. If a new pharmacy manager arrives in your store, treat it like their own first ninety days, and help them succeed. Meet them early and ask the same two questions: what slows you down, and what do you need from the front? Share what's working with the current setup and why. Introduce them to your shift leads. And be patient while they learn the store. Helping a new pharmacist get started well is one of the best investments you can make, because the partnership will shape your store for a long time."
+   "text": "Week two in detail. Set a greeting standard for the whole team, and praise it when you see it. Build walks of the high-theft aisles into your shift leads' routine, especially at peak times. Start reading exception reports every Monday, the same way each time, and keep notes. And re-train back door rules: who can open it, when, and that it's never propped. None of this requires a budget. It requires consistency. Thieves notice stores where people pay attention, and they tend to go somewhere easier."
   },
   {
    "type": "bridge",
    "id": "b104",
    "chapter": "sr",
-   "label": "Measuring the partnership",
+   "label": "Weeks 3–4 in detail",
    "voice": "anchor",
-   "text": "How do you know the partnership is working? Watch a few signals. Pickup wait at the evening peak. Customer survey comments that mention the pharmacy, positive or negative. Front-end sales from pharmacy patients, if your reports show it. And how often the same issues come up in your weekly check-ins. If the same complaint shows up three weeks in a row, the fix isn't working. When these signals improve, tell the pharmacy team and thank them specifically. When they slip, bring it to your check-in with facts and a proposed fix, not blame."
+   "text": "Weeks three and four. Audit two weeks of receiving paperwork: were shortages and damages recorded? Do vendor deliveries match invoices? Walk the back room and compare visible damages to what's been recorded. Then cycle count your top three loss categories and compare to the system. You'll learn whether the losses are steady, which suggests ongoing theft, or tied to specific events, like a bad delivery. At the end of the month, write a short report for your district manager: what you found, what you changed, and early results. That's a strong first-month story."
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "sr",
-   "label": "Shared goals",
+   "label": "Involving the team",
    "voice": "anchor",
-   "text": "The strongest partnerships are built on shared goals. Examples: pickup wait under a certain time at the evening peak. Customer scores rising. More patients shopping up front. A clean, safe, compliant store that passes every audit. These are goals both of you benefit from. Agree on one or two in your first month, track them together in your weekly check-in, and celebrate when you hit them. You'll practice this exact idea in your One Minute Manager class on night eleven, with the pharmacy manager as a partner you don't supervise."
+   "text": "Shrink is a team effort. Explain it in plain terms at a huddle: last count, we lost about the equivalent of twenty thousand dollars of sales. That's money that could have paid for more hours and raises. Then show them what they can do: greet people, keep sections faced, record damages, follow receiving steps, and speak up about concerns. Praise good catches, like a stocker who noticed a short delivery. And make sure everyone knows the company's process for reporting concerns, including any anonymous options. A team that cares about shrink is your strongest protection."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "sr",
-   "label": "While you're floating",
+   "label": "Interview tie-in",
    "voice": "anchor",
-   "text": "While you're floating, watch the store and pharmacy relationship in every store. In some, they'll work like a team. In others, there'll be tension. Note what the great pairs do differently. If it's appropriate, ask pharmacists: what does a great store manager do for you? You'll get honest, practical answers. And you'll start building pharmacy allies across the district, which helps later when you need advice or when a pharmacist transfers into your store."
+   "text": "If your interview asks how you'd reduce shrink, here's the shape of a strong answer. I'd start with the last count to see which categories drive the loss, and figure out which sources fit: external theft, internal, paperwork or vendor. Then I'd work all four: deterrence on the floor through greeting and presence, a weekly exception report review, tighter receiving and damage recording, and cycle counts on the top-risk categories. I'd bring the team in by explaining what shrink costs. And I'd always follow the company's safety and loss prevention policy. My background helps with observation and documentation, but in a store, safety comes first. That answer uses your experience without overplaying it."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "sr",
-   "label": "Emergencies and the pharmacy",
+   "label": "Scenario: you see it happen",
    "voice": "anchor",
-   "text": "Emergencies affect the pharmacy differently than the front end. A power outage can threaten temperature-sensitive medications. A computer system outage can stop prescriptions from being filled. Severe weather can close the store. In each case, follow the company's emergency procedures, and coordinate closely with the pharmacist, who has their own rules for medications and patient care. Your role is supporting: facilities, communication with the district, managing the front, and helping patients get clear information. Talk through your store's emergency plan with the pharmacy manager in an early check-in, before you ever need it."
+   "text": "Scenario. You see a man filling a bag with razor blades and heading for the door. Your instinct says stop him. What do you do? Follow policy: do not chase, block or touch him. Stay safe. Greet him if appropriate, because sometimes that alone changes the outcome. Observe and note his description, direction, the items and the time. Report per company procedure, to loss prevention and police as policy says. Then afterward, check camera footage with loss prevention, record the loss properly, and consider whether those items need different placement or protection. And tell your team what you did, so they see the policy in action."
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "sr",
-   "label": "Interview tie-in",
+   "label": "Your weekly shrink routine",
    "voice": "anchor",
-   "text": "If your interview asks how you'd work with the pharmacy, here's a strong answer shape. I'd respect the pharmacist's lane completely: clinical and legal decisions are theirs. In my first week, I'd meet the pharmacy manager and ask what slows them down and what they need from the front. I'd plan front-end support for peak times, keep the waiting area clean and stocked, and protect patient privacy. And I'd set up a short weekly check-in so we solve problems together. That answer shows you understand that the pharmacy is the heart of the store."
+   "text": "Let's turn this into a weekly routine. Monday: read the exception reports and note any patterns. Daily: walk the high-theft aisles as part of your store walk, and check that the back door rules are being followed. Weekly: run at least one cycle count on a top-risk category and record the result. Monthly: review the trend with your loss prevention partner, and update your shrink plan. It's maybe an hour a week in total. Over a year, it can be worth tens of thousands of dollars of profit, and a much safer store."
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "sr",
-   "label": "Your partnership checklist",
+   "label": "Recap",
    "voice": "anchor",
-   "text": "Let's turn today into a first-month checklist. Week one: meet the pharmacy manager, ask the two questions, and write down their answers. Week two: build their peak-time needs into your schedule, and train the front team on pharmacy basics with the pharmacy manager's help. Week three: fix the waiting area, make sure it's stocked and clean, and get any broken facilities reported and repaired. Week four: agree on one shared goal, like pickup wait at the evening peak, and make sure the weekly check-in is a habit. By day thirty, the pharmacy team should feel that the new store manager made their lives easier. That feeling is worth more than almost any other early win."
+   "text": "Recap. Shrink comes from external theft, internal theft, paperwork and vendors. Safety and company policy come first: never chase or detain, observe, report and document. Deter with presence, greetings, layout and back door control. Let the data surface internal problems and act through the proper process, treating patterns as leads, not proof. Fix paperwork for the easy wins. Use your thirty day shrink plan in any store, and bring the team with you. Now do the worked examples and the quiz. Tomorrow, Day eight: the pharmacy partnership."
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "sr",
-   "label": "Recap",
-   "voice": "anchor",
-   "text": "Recap. The pharmacy drives traffic and loyalty, and patients who shop up front are a big part of profit. The pharmacist owns clinical and legal decisions, and you support. Meet the pharmacy manager in week one, ask what they need, and set a weekly check-in. Help at the peaks, keep the waiting area clean and stocked, and fix facilities fast. Protect patient privacy every time. And build shared goals. Now do the worked examples and the quiz. Tomorrow, Day nine: people, part one. Hiring, onboarding, scheduling and turnover."
-  },
-  {
-   "type": "bridge",
-   "id": "b111",
-   "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario. The pickup line has 12 people at 5:30 PM and patients are getting angry. The pharmacist is buried. What do you do?"
+   "text": "Today's scenario. You see a man filling a bag with razor blades and heading for the door. Your instinct says stop him. What do you do?"
   },
   {
    "type": "gap",
-   "id": "g112",
+   "id": "g111",
    "chapter": "sr",
    "sec": 45,
    "label": "scenario",
@@ -1040,23 +964,23 @@
   },
   {
    "type": "bridge",
-   "id": "b113",
+   "id": "b112",
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Stay in your lane and help. Send a trained front-end team member to help with pickup per policy, or open another register for front purchases. Greet the line, acknowledge the wait, and keep it calm. Afterwards, sit down with the pharmacy manager to plan staffing for that peak."
+   "text": "Here's a strong answer. Follow policy: do not chase, block or touch him. Stay safe, greet him if appropriate, observe and note description, direction, items, time. Report per company procedure (LP/police as policy says). Then check camera footage, record the loss properly, and consider whether those items need different placement or protection."
   },
   {
    "type": "bridge",
-   "id": "b114",
+   "id": "b113",
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Explain the store manager's role with the pharmacy, like you're teaching a 10-year-old."
+   "text": "Explain where shrink comes from and what a manager should (and shouldn't) do about it, like you're teaching a 10-year-old."
   },
   {
    "type": "gap",
-   "id": "g115",
+   "id": "g114",
    "chapter": "sr",
    "sec": 40,
    "label": "say it back",
@@ -1064,202 +988,200 @@
   },
   {
    "type": "bridge",
-   "id": "b116",
+   "id": "b115",
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "The pharmacy is the heart of the store because people come back every month. The pharmacist makes the medicine decisions, not me. My job is to help them: send help when the line is long, keep the waiting area nice, keep patients' information private, and be a good partner."
+   "text": "Stuff goes missing because people steal from outside, sometimes workers take things, people make paperwork mistakes, or deliveries are short. I keep the store friendly and watched, check reports for strange patterns, fix the paperwork, and if someone steals I stay safe, don't chase them, and report it the right way."
   },
   {
    "type": "bridge",
-   "id": "b117",
+   "id": "b116",
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
-   "hash": "34f8f0fe86",
-   "audio": "audio/b117.mp3"
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "Unrecorded damages and receiving errors are…",
+   "o": [
+    "External theft",
+    "Paper shrink",
+    "Vendor fraud",
+    "Sweethearting"
+   ],
+   "a": 1,
+   "why": "Errors, not theft.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Unrecorded damages and receiving errors are… A: External theft. B: Paper shrink. C: Vendor fraud. D: Sweethearting.",
+    "audio_right": "That's right. Errors, not theft.",
+    "audio_wrong": "The answer is B, Paper shrink. Errors, not theft."
+   }
   },
   {
    "type": "quiz",
    "id": "q118",
    "chapter": "sr",
-   "label": "Store-Ready Q1",
-   "q": "Who makes clinical decisions in the pharmacy?",
+   "label": "Store-Ready Q2",
+   "q": "A store manager seeing a shoplifter should…",
    "o": [
-    "Store manager",
-    "Pharmacist",
-    "District manager",
-    "Shift lead"
+    "Chase",
+    "Block the door",
+    "Observe, report and document per policy",
+    "Detain"
    ],
-   "a": 1,
-   "why": "Licensed decisions stay with the pharmacist.",
+   "a": 2,
+   "why": "Safety and policy first.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Who makes clinical decisions in the pharmacy? A: Store manager. B: Pharmacist. C: District manager. D: Shift lead.",
-    "audio_right": "That's right. Licensed decisions stay with the pharmacist.",
-    "audio_wrong": "The answer is B, Pharmacist. Licensed decisions stay with the pharmacist."
+    "audio_q": "Question 2. A store manager seeing a shoplifter should… A: Chase. B: Block the door. C: Observe, report and document per policy. D: Detain.",
+    "audio_right": "That's right. Safety and policy first.",
+    "audio_wrong": "The answer is C, Observe, report and document per policy. Safety and policy first."
    }
   },
   {
    "type": "quiz",
    "id": "q119",
    "chapter": "sr",
-   "label": "Store-Ready Q2",
-   "q": "Why is pharmacy traffic so valuable?",
+   "label": "Store-Ready Q3",
+   "q": "One cashier's refunds are 4× the average. This is…",
    "o": [
-    "It's quiet",
-    "Patients return monthly and shop the front",
-    "It's cheap",
-    "It's seasonal"
+    "Proof of theft",
+    "A pattern to look into",
+    "Normal",
+    "Grounds to fire"
    ],
    "a": 1,
-   "why": "Loyal, repeat traffic.",
+   "why": "Patterns prompt investigation, not accusation.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. Why is pharmacy traffic so valuable? A: It's quiet. B: Patients return monthly and shop the front. C: It's cheap. D: It's seasonal.",
-    "audio_right": "That's right. Loyal, repeat traffic.",
-    "audio_wrong": "The answer is B, Patients return monthly and shop the front. Loyal, repeat traffic."
+    "audio_q": "Question 3. One cashier's refunds are 4 times the average. This is… A: Proof of theft. B: A pattern to look into. C: Normal. D: Grounds to fire.",
+    "audio_right": "That's right. Patterns prompt investigation, not accusation.",
+    "audio_wrong": "The answer is B, A pattern to look into. Patterns prompt investigation, not accusation."
    }
   },
   {
    "type": "quiz",
    "id": "q120",
    "chapter": "sr",
-   "label": "Store-Ready Q3",
-   "q": "First week priority with the RxM?",
+   "label": "Store-Ready Q4",
+   "q": "Sweethearting means…",
    "o": [
-    "Audit them",
-    "Meet and ask what they need",
-    "Avoid them",
-    "Change their schedule"
+    "Great service",
+    "Giving friends free or discounted items",
+    "Upselling",
+    "Customer loyalty"
    ],
    "a": 1,
-   "why": "Build the partnership before problems.",
+   "why": "A form of internal theft.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. First week priority with the RxM? A: Audit them. B: Meet and ask what they need. C: Avoid them. D: Change their schedule.",
-    "audio_right": "That's right. Build the partnership before problems.",
-    "audio_wrong": "The answer is B, Meet and ask what they need. Build the partnership before problems."
+    "audio_q": "Question 4. Sweethearting means… A: Great service. B: Giving friends free or discounted items. C: Upselling. D: Customer loyalty.",
+    "audio_right": "That's right. A form of internal theft.",
+    "audio_wrong": "The answer is B, Giving friends free or discounted items. A form of internal theft."
    }
   },
   {
    "type": "quiz",
    "id": "q121",
    "chapter": "sr",
-   "label": "Store-Ready Q4",
-   "q": "HIPAA protects…",
-   "o": [
-    "Prices",
-    "Patient health information",
-    "Store layouts",
-    "Payroll"
-   ],
-   "a": 1,
-   "why": "Federal privacy law.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. HIPAA protects… A: Prices. B: Patient health information. C: Store layouts. D: Payroll.",
-    "audio_right": "That's right. Federal privacy law.",
-    "audio_wrong": "The answer is B, Patient health information. Federal privacy law."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q122",
-   "chapter": "sr",
    "label": "Store-Ready Q5",
-   "q": "400 scripts, 25% buy up front, $10 basket: daily front sales?",
+   "q": "Shrink 2.5% → 2.0% on $1.8M sales saves…",
    "o": [
-    "$100",
-    "$1,000",
-    "$4,000",
-    "$250"
+    "$900",
+    "$9,000",
+    "$90,000",
+    "$4,500"
    ],
    "a": 1,
-   "why": "400 × 0.25 × 10.",
+   "why": "1,800,000 × 0.005.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. 400 scripts, 25 percent buy up front, $10 basket: daily front sales? A: $100. B: $1,000. C: $4,000. D: $250.",
-    "audio_right": "That's right. 400 times 0.25 times 10.",
-    "audio_wrong": "The answer is B, $1,000. 400 times 0.25 times 10."
+    "audio_q": "Question 5. Shrink 2.5 percent , then 2.0 percent on $1.8M sales saves… A: $900. B: $9,000. C: $90,000. D: $4,500.",
+    "audio_right": "That's right. 1,800,000 times 0.005.",
+    "audio_wrong": "The answer is B, $9,000. 1,800,000 times 0.005."
    },
-   "done_id": "sr-08"
+   "done_id": "sr-07"
   },
   {
    "type": "bridge",
-   "id": "b123",
+   "id": "b122",
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The First 90 Days, Day 8: Ch5: Making the plan with your boss. Today's reading: Chapter 5, second half: from the five conversations through the 90-day plan and the end of the chapter. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
+   "text": "The First 90 Days, Day 7: Ch5: Conversations with your boss. Today's reading: Chapter 5, Negotiate Success: first half, up to the section on the five conversations. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
   },
   {
    "type": "ext",
-   "id": "x124",
+   "id": "x123",
    "chapter": "f90",
    "label": "Listen in Audible",
-   "text": "The First 90 Days in Audible: Chapter 5, second half: from the five conversations through the 90-day plan and the end of the chapter.",
+   "text": "The First 90 Days in Audible: Chapter 5, Negotiate Success: first half, up to the section on the five conversations.",
    "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
    "button": "Open in Audible",
    "sec": 900,
-   "done_id": "f90-08"
+   "done_id": "f90-07"
   },
   {
    "type": "bridge",
-   "id": "b125",
+   "id": "b124",
    "chapter": "omm",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The One Minute Manager, Day 8: Practice: the hard re-direct. Today's reading: Re-read the One Minute Re-Directs section (about 5 minutes). Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
+   "text": "The One Minute Manager, Day 7: Practice: catch them doing something right. Today's reading: Re-read the One Minute Praisings section (about 5 minutes). Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
   },
   {
    "type": "ext",
-   "id": "x126",
+   "id": "x125",
    "chapter": "omm",
    "label": "Listen in Audible",
-   "text": "The One Minute Manager in Audible: Re-read the One Minute Re-Directs section (about 5 minutes).",
+   "text": "The One Minute Manager in Audible: Re-read the One Minute Praisings section (about 5 minutes).",
    "url": "https://www.audible.com/webplayer?asin=B00UX8MICW",
    "button": "Open in Audible",
    "sec": 900,
-   "done_id": "omm-08"
+   "done_id": "omm-07"
+  },
+  {
+   "type": "bridge",
+   "id": "b126",
+   "chapter": "omm",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 7 of the Academy Channel. Tomorrow is Day 8."
   },
   {
    "type": "bridge",
    "id": "b127",
-   "chapter": "omm",
-   "label": "Close",
-   "voice": "anchor",
-   "text": "That's Day 8 of the Academy Channel. Tomorrow is Day 9."
-  },
-  {
-   "type": "bridge",
-   "id": "b128",
    "chapter": "lead",
    "label": "Leadership drive",
    "voice": "anchor",
-   "text": "Leadership drive for Day 8. Simon Sinek and Jocko Willink: humble leaders lead better teams. Today is inventory and the hard re-direct. Humility and ownership make re-directs land without breaking people."
+   "text": "Leadership drive for Day 7. Jocko Willink and Dave Berke on hard conversations. Today is coaching and accountability. Jocko and Dave Berke on having the hard conversation well."
   },
   {
    "type": "clip",
-   "id": "c129",
+   "id": "c128",
    "chapter": "lead",
-   "video": "YeJ4b6eTmq8",
+   "video": "dr1C94ziJz4",
    "start": 0,
-   "end": 2663,
-   "headline": "Simon Sinek and Jocko Willink: humble leaders lead better teams",
-   "channel": "Simon Sinek",
-   "title": "Simon Sinek and Jocko Willink: humble leaders lead better teams",
-   "source": "Simon Sinek",
-   "url": "https://www.youtube.com/watch?v=YeJ4b6eTmq8"
+   "end": 1292,
+   "headline": "Jocko Willink and Dave Berke on hard conversations",
+   "channel": "Echelon Front",
+   "title": "Jocko Willink and Dave Berke on hard conversations",
+   "source": "Echelon Front",
+   "url": "https://www.youtube.com/watch?v=dr1C94ziJz4"
   },
   {
    "type": "bridge",
-   "id": "b130",
+   "id": "b129",
    "chapter": "lead",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. When you re-direct someone, what will you say about the person, not just the mistake?"
+   "text": "Take it into today. Rehearse out loud the first sentence of a hard conversation with an underperformer."
   }
  ],
  "links": [
@@ -1308,12 +1230,12 @@
   100,
   101,
   102,
+  115,
   116,
   117,
   118,
   119,
-  120,
-  121
+  120
  ],
  "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
 }

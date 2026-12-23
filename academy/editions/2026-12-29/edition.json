@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "title": "Tue Dec 29 · Manager Academy Day 7",
+ "title": "Tue Dec 29 · Manager Academy Day 6",
  "chapters": [
   {
    "id": "recap",
@@ -9,27 +9,27 @@
   },
   {
    "id": "ip",
-   "title": "Interview Prep · Day 7",
+   "title": "Interview Prep · Day 6",
    "at": "07:00"
   },
   {
    "id": "sr",
-   "title": "Store-Ready · Day 7",
+   "title": "Store-Ready · Day 6",
    "at": "09:00"
   },
   {
    "id": "f90",
-   "title": "The First 90 Days · Day 7",
+   "title": "The First 90 Days · Day 6",
    "at": "13:00"
   },
   {
    "id": "omm",
-   "title": "One Minute Manager · Day 7",
+   "title": "One Minute Manager · Day 6",
    "at": "13:30"
   },
   {
    "id": "lead",
-   "title": "Leadership drive · Day 7"
+   "title": "Leadership drive · Day 6"
   }
  ],
  "items": [
@@ -39,9 +39,7 @@
    "chapter": "recap",
    "label": "Yesterday's Store-Ready",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 6: Inventory: truck, out-of-stocks, counts, planograms, turns. Yesterday you learned to Run a clean truck day from receiving to shelf; Find and fix the causes of out-of-stocks; Explain planograms, cycle counts and why accurate on-hands matter. Recap. Run the truck with the right staffing, careful check-in, rotation, and done before the rush. For every out-of-stock, find the real cause using the empty peg routine. Fix on-hands and cycle count risky sections. Execute planograms and report the bad fits. Keep backstock lean and labeled, and rotate dated products. And remember turns and gmroi reward a lean back room. Now do the worked examples and the quiz. Tomorrow, Day seven: loss prevention and shrink, an area where your background gives you a real head start.",
-   "hash": "252875e1bc",
-   "audio": "audio/b001.mp3"
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 5: Labor: payroll budget, labor percent and the schedule. Yesterday you learned to Turn a sales forecast into an hours budget; Schedule hours to traffic, not to habit; Control overtime and call-out risk. Recap. Forecast leads to payroll dollars, which leads to hours, and average wage changes how many hours your budget buys. Build the schedule in five steps: budget, must-cover, tasks, availability, then overtime and fairness checks. Schedule to traffic, not habit. Check weekly hours before adding shifts, because overtime costs time and a half. Have a written call-out plan. Protect the coverage that keeps the pharmacy moving. And explain any variance before you're asked. Now do the worked examples and the quiz. Tomorrow, Day six: inventory. The truck, out-of-stocks, counts, planograms and turns."
   },
   {
    "type": "bridge",
@@ -49,7 +47,7 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Tuesday, December twenty-ninth, Day 7 of Manager Academy. Interview prep first: daily mock, set 3. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
+   "text": "Good morning. This is the Academy Channel for Tuesday, December twenty-ninth, Day 6 of Manager Academy. Interview prep first: daily mock, set 2. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
   },
   {
    "type": "bridge",
@@ -77,9 +75,7 @@
    "chapter": "ip",
    "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Chain for Walk our store and tell me what you'd do",
-   "hash": "22fb6bac43",
-   "audio": "audio/b005.mp3"
+   "text": "Chain for How would you manage / improve a store?"
   },
   {
    "type": "gap",
@@ -95,19 +91,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "5 stops , then safety first , then TOP 3 and root causes , then owners and dates , then 'what would you focus on?'",
-   "hash": "a202c12f8d",
-   "audio": "audio/b007.mp3"
+   "text": "respect THE system , then ONE OR TWO tweaks , then measure , then adjust · focus zone · on-fire zone , then goal"
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "The sales equation",
-   "hash": "d9f75ff2f3",
-   "audio": "audio/b008.mp3"
+   "text": "Your management approach (say it in ~40 seconds)"
   },
   {
    "type": "gap",
@@ -123,19 +115,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Sales = traffic times conversion times average ticket · ticket = items per basket times price per item",
-   "hash": "9970ea6aa3",
-   "audio": "audio/b010.mp3"
+   "text": "This company already has a system that works, so I'm not coming in to overhaul it. I'm coming in to run it well and tune it for this market. I make one or two small changes at a time, measure them, and adjust. If one area is slipping, it becomes a focus zone. If something's on fire, like a safety issue, the checkout line backing up or a big shrink loss, it's all hands, fix it now, then fix the cause. Markets change, customers change; you learn to ride the waves without rocking the boat."
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "ip",
-   "label": "Card · Hard question",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Biggest weakness",
-   "hash": "5333e2aa53",
-   "audio": "audio/b011.mp3"
+   "text": "The star shape for any 'tell me about a time'"
   },
   {
    "type": "gap",
@@ -151,19 +139,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I can be quick to jump in and fix things myself, so now I coach first: show them, let them do it, give feedback. I jump in for safety or a waiting customer.",
-   "hash": "2ff9b9d2b7",
-   "audio": "audio/b013.mp3"
+   "text": "situation (1 line) , then task (1 line) , then action (3 steps, 'I') , then result (a number) , then ending"
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "RadioShack store manager (Feb 2005 – Sep 2008)",
-   "hash": "e8419c52e7",
-   "audio": "audio/b014.mp3"
+   "text": "Chain for Employee not performing"
   },
   {
    "type": "gap",
@@ -179,19 +163,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "High-traffic store · 100-plus customers on peak days · ran a Sprint store-within-a-store · trained 4 to run the Sprint side",
-   "hash": "0b3ffe28c6",
-   "audio": "audio/b016.mp3"
+   "text": "clear expectation? , then CAN'T (train) or WON'T (document, policy, HR) , then follow UP , then standard"
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Across your career: developed and hired",
-   "hash": "e80c4d758e",
-   "audio": "audio/b017.mp3"
+   "text": "Chain for Developing a leader"
   },
   {
    "type": "gap",
@@ -207,19 +187,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Developed 20-plus associates into management roles · hired and trained 150-plus employees",
-   "hash": "adae8cce88",
-   "audio": "audio/b019.mp3"
+   "text": "spot , then stretch tasks , then teach MY JOB , then 20-plus into management over my career , then bench"
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Probe: 'How did 20-plus people become managers?'",
-   "hash": "98f8fee94a",
-   "audio": "audio/b020.mp3"
+   "text": "Chain for Your first 30–90 days"
   },
   {
    "type": "gap",
@@ -235,19 +211,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Over my whole career, as people moved up and new hires came in. That's why I've hired and trained 150-plus.",
-   "hash": "77b5754a05",
-   "audio": "audio/b022.mp3"
+   "text": "secure , then listen (1:1s) , then work THE routines , then 13 weeks OF numbers , then ONE page TO THE DM , then quick wins , then top priority"
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Hilltop Bargains",
-   "hash": "1d8bfe222d",
-   "audio": "audio/b023.mp3"
+   "text": "Chain for What numbers would you watch?"
   },
   {
    "type": "gap",
@@ -263,19 +235,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "COO, May 2017 – Mar 2018 · wrote the operating procedures",
-   "hash": "f9810fdb49",
-   "audio": "audio/b025.mp3"
+   "text": "sales VS plan and comp , then labor percent , then shrink , then conversion and ticket , then IN-stock and customer SAT"
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Refiner's Gold: what it is and 'Is it profitable?'",
-   "hash": "a88ec68467",
-   "audio": "audio/b026.mp3"
+   "text": "Chain for Walk me through a P&L"
   },
   {
    "type": "gap",
@@ -291,9 +259,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Independent research and analytics business (Mar 2020 – present) · tracked every expense, monthly P&L records, data analysis, built dashboards and systems · \"It's a self-funded research venture. I built the systems and the data side, and now I want to put that discipline back into leading a store.\"",
-   "hash": "4cfca94cb0",
-   "audio": "audio/b028.mp3"
+   "text": "sales , then minus cost OF goods = gross margin , then minus payroll , then minus expenses and shrink , then store profit , then what I control"
   },
   {
    "type": "bridge",
@@ -309,20 +275,18 @@
    "type": "bridge",
    "id": "b030",
    "chapter": "ip",
-   "label": "Q1 · Scenario",
+   "label": "Q1 · About you",
    "voice": "interviewer",
-   "text": "Walk our store and tell me what you'd do.",
-   "speaker": "Interviewer",
-   "hash": "ab2d6b3e0c",
-   "audio": "audio/b030.mp3"
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g031",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -330,27 +294,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "7d35482fed",
-   "audio": "audio/b032.mp3"
+   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b033",
    "chapter": "ip",
-   "label": "Q2 · About you",
+   "label": "Q2 · Management",
    "voice": "interviewer",
-   "text": "Why should we hire you?",
-   "speaker": "Interviewer",
-   "hash": "e8659da502",
-   "audio": "audio/b033.mp3"
+   "text": "How would you run or improve this store?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g034",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
+   "label": "Management",
    "text": "Answer out loud. Land on: The Goal."
   },
   {
@@ -359,28 +319,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: I've done this job: store and district. Two: numbers: 9 stores, 35-plus associates, top of the region; 150-plus hired and trained, 20-plus into management; plus 27 percent. Three: I build teams that stay. Four: 7 years post-certified deputy: judgment, loss-prevention eye. Five: goal. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "a656941ed9",
-   "audio": "audio/b035.mp3"
+   "text": "The keys: One: respect THE system: not here to overhaul it. Two: ONE OR TWO tweaks at a time. Three: measure. Four: adjust; focus zone and on-fire zone. Five: ride the waves / goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b036",
    "chapter": "ip",
-   "label": "Q3 · Numbers",
+   "label": "Q3 · Team (STAR)",
    "voice": "interviewer",
-   "text": "Walk me through a store P&L.",
-   "speaker": "Interviewer",
-   "hash": "1986f1bf4a",
-   "audio": "audio/b036.mp3"
+   "text": "Tell me about a time you built a team that stayed.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g037",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -388,28 +344,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "2b84db17ed",
-   "audio": "audio/b038.mp3"
+   "text": "The keys: star: S/T: Way Out Games, people kept leaving; A1 listen: asked leavers and stayers why; A2 FIX: steadier schedules, training before the first solo shift, recognition; A3 measure: tracked monthly; R: retention about 25 percent to 80 percent; tie back to this store. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
    "id": "b039",
    "chapter": "ip",
-   "label": "Q4 · Scenario",
+   "label": "Q4 · Hard question",
    "voice": "interviewer",
-   "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "bfb9d3b75f",
-   "audio": "audio/b039.mp3"
+   "text": "Your last management job was a while ago. Why should we trust you can step back in?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g040",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Fix."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -417,28 +369,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again.",
-   "hash": "77300f154b",
-   "audio": "audio/b041.mp3"
+   "text": "The keys: short: 1 true. Two: since then I ran my own businesses: margins, payroll, customers. Three: people, standards and numbers haven't changed; about 30 seconds. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b042",
    "chapter": "ip",
-   "label": "Q5 · Numbers",
+   "label": "Q5 · Team (STAR)",
    "voice": "interviewer",
-   "text": "What numbers would you watch as a store manager, and why?",
-   "speaker": "Interviewer",
-   "hash": "abfe8a61a5",
-   "audio": "audio/b042.mp3"
+   "text": "Tell me about a time you developed someone into a leader.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g043",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -446,28 +394,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "23a09f3738",
-   "audio": "audio/b044.mp3"
+   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b045",
    "chapter": "ip",
-   "label": "Q6 · Numbers",
+   "label": "Q6 · Hard question",
    "voice": "interviewer",
-   "text": "Shrink doubled in one department this quarter. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "e476b01313",
-   "audio": "audio/b045.mp3"
+   "text": "You're delivering for Domino's now. Why are you looking to leave?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g046",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -475,27 +419,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "20c41de615",
-   "audio": "audio/b047.mp3"
+   "text": "The keys: short, no complaints, about 30 seconds: 1 delivering evenings since 2021, still there. Two: steady work while I built my research business. Three: ready to lead a store full time again; ends on the goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b048",
    "chapter": "ip",
-   "label": "Q7 · About you",
+   "label": "Q7 · Hard question",
    "voice": "interviewer",
-   "text": "Tell me about yourself.",
-   "speaker": "Interviewer",
-   "hash": "59743a0d01",
-   "audio": "audio/b048.mp3"
+   "text": "Can you work nights, weekends and holidays?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g049",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
+   "label": "Hard question",
    "text": "Answer out loud. Land on: The Goal."
   },
   {
@@ -504,28 +444,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "f0c14a33fb",
-   "audio": "audio/b050.mp3"
+   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b051",
    "chapter": "ip",
-   "label": "Q8 · Hard question",
+   "label": "Q8 · Scenario",
    "voice": "interviewer",
-   "text": "Tell me about Refiner's Gold. Is it profitable?",
-   "speaker": "Interviewer",
-   "hash": "b050a4fd5c",
-   "audio": "audio/b051.mp3"
+   "text": "A cashier refused to sell alcohol to someone without ID, and the customer is angry. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g052",
    "chapter": "ip",
    "sec": 35,
-   "label": "Hard question",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -533,28 +469,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short, about 30 seconds: 1 independent research and analytics business since 2020. Two: tracked every business expense, monthly P&L records, data analysis, built dashboards and systems. Three: honest: a self-funded research venture. Four: now put that discipline back into leading a store. Never say 'managed budgets'.. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "cb26d92ec0",
-   "audio": "audio/b053.mp3"
+   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: it's the law and company policy. Four: offer to ring up everything else. Five: praise the cashier afterward. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
    "id": "b054",
    "chapter": "ip",
-   "label": "Q9 · Team (STAR)",
+   "label": "Q9 · Hard question",
    "voice": "interviewer",
-   "text": "Tell me about a time you built a team that stayed.",
-   "speaker": "Interviewer",
-   "hash": "d91ba484a9",
-   "audio": "audio/b054.mp3"
+   "text": "Would you travel or transfer to another store?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g055",
    "chapter": "ip",
    "sec": 35,
-   "label": "Team (STAR)",
-   "text": "Answer out loud. Land on: The Standard."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -562,27 +494,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S/T: Way Out Games, people kept leaving; A1 listen: asked leavers and stayers why; A2 FIX: steadier schedules, training before the first solo shift, recognition; A3 measure: tracked monthly; R: retention about 25 percent to 80 percent; tie back to this store. Land it with: Same standard for everyone, and that's how I'd lead here.",
-   "hash": "4fcd968725",
-   "audio": "audio/b056.mp3"
+   "text": "The keys: short: 1 yes, within a reasonable drive of Villa Rica: Carrollton, Douglasville, Newnan, Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b057",
    "chapter": "ip",
-   "label": "Q10 · Team (STAR)",
+   "label": "Q10 · About you",
    "voice": "interviewer",
-   "text": "Tell me about a time you developed someone into a leader.",
-   "speaker": "Interviewer",
-   "hash": "7aac9c9b51",
-   "audio": "audio/b057.mp3"
+   "text": "You said you developed 20-plus associates into management. How did that happen?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g058",
    "chapter": "ip",
    "sec": 35,
-   "label": "Team (STAR)",
+   "label": "About you",
    "text": "Answer out loud. Land on: The Goal."
   },
   {
@@ -591,28 +519,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "c54fdaa176",
-   "audio": "audio/b059.mp3"
+   "text": "The keys: short and honest, about 30-45 seconds: 1 over my whole career, not one store. Two: people moved up and new hires came in. Three: that's why I've hired and trained 150-plus. Four: how: spot them, stretch tasks, teach pieces of my job. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b060",
    "chapter": "ip",
-   "label": "Q11 · Numbers",
+   "label": "Q11 · About you",
    "voice": "interviewer",
-   "text": "Transactions are flat but average ticket dropped 6 percent. What's going on, and what do you do?",
-   "speaker": "Interviewer",
-   "hash": "49a5cfe3c3",
-   "audio": "audio/b060.mp3"
+   "text": "Why do you want to work here?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g061",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -620,27 +544,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "cf1d3e4aca",
-   "audio": "audio/b062.mp3"
+   "text": "The keys: One: sign-post: three reasons. Two: THE company: one real thing you researched (growth, values, how they treat people). Three: level: the right role, a path to running a store. Four: home: close to home, I shop here / know this community. Five: ends on the goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b063",
    "chapter": "ip",
-   "label": "Q12 · Management",
+   "label": "Q12 · Scenario",
    "voice": "interviewer",
-   "text": "How would you work with department leads or partners you don't directly run?",
-   "speaker": "Interviewer",
-   "hash": "3781946c01",
-   "audio": "audio/b063.mp3"
+   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g064",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management",
+   "label": "Scenario",
    "text": "Answer out loud. Land on: The Customer."
   },
   {
@@ -649,28 +569,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it.",
-   "hash": "faee205dc6",
-   "audio": "audio/b065.mp3"
+   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (check the price, honor per policy). Five: thank her, check on the cashier, fix the sign. Land it with: If a customer is let down, I own it and I fix it."
   },
   {
    "type": "bridge",
    "id": "b066",
    "chapter": "ip",
-   "label": "Q13 · Company",
+   "label": "Q13 · Scenario",
    "voice": "interviewer",
-   "text": "How are we different from our competitors?",
-   "speaker": "Interviewer",
-   "hash": "3a45b92c11",
-   "audio": "audio/b066.mp3"
+   "text": "Your district manager is visiting tomorrow and the store isn't where it should be. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g067",
    "chapter": "ip",
    "sec": 35,
-   "label": "Company",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Fix."
   },
   {
    "type": "bridge",
@@ -678,28 +594,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "e48f4a19f5",
-   "audio": "audio/b068.mp3"
+   "text": "The keys: One: safety first. Two: fix what customers see most: entrance, holes, end caps, signs. Three: honest about what you found. Four: the routine you're putting in place. Five: no staging, routines. Land it with: …and fix the cause so it doesn't happen again."
   },
   {
    "type": "bridge",
    "id": "b069",
    "chapter": "ip",
-   "label": "Q14 · About you (STAR)",
+   "label": "Q14 · Numbers",
    "voice": "interviewer",
-   "text": "Tell me about a time you had to do the right thing when it wasn't easy.",
-   "speaker": "Interviewer",
-   "hash": "42e2447a39",
-   "audio": "audio/b069.mp3"
+   "text": "Walk me through a store P&L.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g070",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you (STAR)",
-   "text": "Answer out loud. Land on: The Standard."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -707,9 +619,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: a real situation (law enforcement or retail), no confidential details. Two: the pressure to do otherwise. Three: what you did. Four: the result; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here.",
-   "hash": "bbddf15d57",
-   "audio": "audio/b071.mp3"
+   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
@@ -776,7 +686,7 @@
    "label": "Close",
    "voice": "anchor",
    "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
-   "done_id": "ip-07",
+   "done_id": "ip-06",
    "hash": "f86238b5f1",
    "audio": "audio/b078.mp3"
   },
@@ -786,19 +696,15 @@
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Store-Ready, Day 7: Loss prevention and shrink. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy.",
-   "hash": "28287978b1",
-   "audio": "audio/b079.mp3"
+   "text": "Store-Ready, Day 6: Inventory: truck, out-of-stocks, counts, planograms, turns. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
   },
   {
    "type": "bridge",
    "id": "b080",
    "chapter": "sr",
-   "label": "Day 7: loss prevention and shrink",
+   "label": "Day 6: inventory",
    "voice": "anchor",
-   "text": "Welcome to Day seven: loss prevention and shrink. This is an area where your background gives you a real head start. You understand investigation, documentation and patterns. Today we'll aim those skills at a retail store. We'll cover where shrink comes from, your lane as a store manager, especially around safety, how to deter theft on the floor, how to use data to catch internal problems early, why paperwork is the easiest money to recover, and a thirty day shrink plan you can take into any store. Let's start with the math.",
-   "hash": "2abdcb9c35",
-   "audio": "audio/b080.mp3"
+   "text": "Welcome to Day six: inventory. In a retail store, inventory is where sales, shrink and labor all meet. A sloppy truck causes out-of-stocks for a week. Wrong on-hand counts stop the system from reordering. Too much backstock ties up cash and hides product. And empty shelves cost you the sale and sometimes the customer. Today we'll cover running a clean truck day, finding the real cause of out-of-stocks, keeping on-hands accurate with cycle counts, executing planograms, and two numbers that measure how well inventory is working: turns and gmroi. Let's get into it."
   },
   {
    "type": "bridge",
@@ -806,279 +712,223 @@
    "chapter": "sr",
    "label": "Warm-up",
    "voice": "anchor",
-   "text": "Warm-up. Shrink of fifty four hundred on two hundred seventy thousand of sales is two percent. At a twenty eight percent margin, the sales needed to replace fifty four hundred dollars is fifty four hundred divided by point two eight, about nineteen thousand three hundred dollars. And cutting shrink from two point four to one point nine percent on two point two million a year saves half a percent, which is eleven thousand dollars straight to the bottom line. Keep that last number in mind. Eleven thousand dollars of profit from a half point improvement is why district managers care so much about shrink.",
-   "hash": "782329ff3d",
-   "audio": "audio/b081.mp3"
+   "text": "Warm-up. Cost of goods sold one point two million a year, average inventory at cost two hundred thousand. Turns? One point two million divided by two hundred thousand is six turns a year. Gross margin four hundred fifty thousand. gmroi? Four hundred fifty thousand divided by two hundred thousand is two point two five, meaning every dollar of inventory earns two dollars twenty five of margin a year. And you checked six hundred items and found forty two empty. In-stock is five hundred fifty eight over six hundred, ninety three percent. We'll come back to all three later in the session."
   },
   {
    "type": "bridge",
    "id": "b082",
    "chapter": "sr",
-   "label": "Where shrink comes from",
+   "label": "Why inventory matters so much",
    "voice": "anchor",
-   "text": "Shrink comes from four places. External theft, from casual shoplifting to organized retail crime groups that target specific high-value items. Internal theft: cash, merchandise, and sweethearting, where an employee gives friends free or discounted items. Paper shrink, which is errors, not theft: receiving mistakes, sloppy counts, price errors and damages nobody recorded. And vendor errors, deliveries that don't match the invoice. A good shrink plan covers all four, because many stores blame shoplifters for losses that are really paperwork. Your job is to find out which sources are driving your store's number.",
-   "hash": "c694c48fd2",
-   "audio": "audio/b082.mp3"
+   "text": "Why does inventory matter so much? Because it touches nearly every number on your scoreboard. An empty shelf loses the sale, and sometimes the whole basket, and if it happens twice, maybe the customer. A wrong count in the system means the automatic ordering doesn't reorder, so the shelf stays empty. Too much stock ties up cash, crowds the back room, and hides product that should be on the shelf. And working inventory takes labor, so a poorly run truck eats hours. A store manager who gets inventory right usually sees sales, shrink and labor all improve together."
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sr",
-   "label": "Shrink on the P&L",
+   "label": "Truck day, done right",
    "voice": "anchor",
-   "text": "Where does shrink show up financially? On the P and L, it shows up as higher cost of goods, which lowers gross margin. When the inventory count finds less than the books expected, that missing inventory is written off, and margin drops. That's why a bad count can make a whole quarter look worse at once. It also means shrink is measured over count periods, not week to week. Your weekly signals come from cycle counts, exception reports and what you see on the floor. The full picture comes when the count arrives. Good managers don't wait for the count. They manage the signals all period long.",
-   "hash": "2726b555d8",
-   "audio": "audio/b083.mp3"
+   "text": "Let's start with truck day, because a sloppy truck causes out-of-stocks for a week. Staff for it in your schedule, at slow hours. When it arrives, check it in carefully: count cases, note damages and shortages, following the company's receiving process. Work it by aisle, rotating older stock forward, which is huge in a retail store with expiration dates. Keep backstock labeled and as small as possible, because backstock is where items go to be forgotten. And aim to be done before the evening rush, so stockers aren't blocking aisles when customers are there."
   },
   {
    "type": "bridge",
    "id": "b084",
    "chapter": "sr",
-   "label": "Your lane: safety first",
+   "label": "Receiving: where paper shrink starts",
    "voice": "anchor",
-   "text": "Before tactics, your lane. In retail, a store manager follows the company's loss prevention policy exactly. In general that means you do not chase, block, or physically stop a shoplifter. You observe, report, and document, and you involve loss prevention or police per policy. Your law enforcement instincts will pull hard here, so decide right now that in a store manager's uniform, the policy is the playbook and safety comes first. No product is worth someone getting hurt, including you, your team and customers. The best everyday deterrent is simple: greet people, be present, and make the store feel watched in a friendly way.",
-   "hash": "6b7d657abf",
-   "audio": "audio/b084.mp3"
+   "text": "Receiving deserves extra attention, because it's where a lot of paper shrink starts. If the paperwork says forty cases and thirty eight arrived, and nobody notices, the system thinks you have two cases you'll never see. Months later, the inventory count calls it shrink, and nobody knows it was a delivery error. So count what arrived against the paperwork, note damages and shortages through the company process, and be especially careful with direct vendor deliveries, like snacks and drinks, where the vendor's driver stocks some items. Your audit and investigation background is a real strength here. Careful receiving is boring, and it saves real money."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sr",
-   "label": "Robbery: comply and stay safe",
+   "label": "Direct vendor deliveries",
    "voice": "anchor",
-   "text": "A harder topic, but every store manager needs to know it. If a robbery happens, follow the company's robbery training exactly. In general, retail guidance is to comply, stay calm, don't resist, don't make sudden movements, and don't chase afterward. Observe details only if it's safe to do so. When it's safe, call police and follow the company's procedure for notifying loss prevention and your district manager. Then take care of your team, because a robbery is traumatic, and make sure they know about any support resources the company offers. Tight cash control, like timely safe drops, also reduces how much is at risk.",
-   "hash": "f3444662a9",
-   "audio": "audio/b085.mp3"
+   "text": "Some products come not on the company truck but from vendors directly: often snacks, drinks, greeting cards and a few others, depending on the store. Sometimes the vendor's own staff stocks the shelves. These deliveries need extra care. Verify what was actually delivered against what you're charged, and make sure returns and credits are handled correctly, following company process. And keep control of the back door: who comes in, when, and who checks them in. Vendor deliveries are a classic place for honest mistakes and, occasionally, dishonest ones. A manager who checks them consistently closes that gap without making a big deal of it."
   },
   {
    "type": "bridge",
    "id": "b086",
    "chapter": "sr",
-   "label": "Your background: strengths and adjustments",
+   "label": "Working the truck efficiently",
    "voice": "anchor",
-   "text": "Let's be honest about your background, because it's a real asset here, with a couple of adjustments. Your strengths: you observe carefully, you document facts, you spot patterns, and you stay calm under pressure. Those make you excellent at shrink work. The adjustments: as a store manager, you have no enforcement role. You don't stop, search or detain anyone. And your first job on the floor is customer service, not watching for crime. Most customers are honest, and the store should feel welcoming. When interviewers hear that you understand both sides, your skills and your limits, it makes your background a strength instead of a concern.",
-   "hash": "f055347266",
-   "audio": "audio/b086.mp3"
+   "text": "A few habits make the truck go faster. Sort cases by aisle before you start, so each stocker works one zone instead of walking back and forth across the store. Bring a cart to each aisle. Fill the shelf first, and only put true overflow into backstock, labeled with the aisle. Flatten and remove boxes as you go, so aisles stay safe and clear for customers. And track how long the truck takes. If it's taking two days, you've found a labor or process problem, and you can measure improvement as you fix it. A clean, fast truck is a visible early win for a new manager."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sr",
-   "label": "Why the policy is strict",
+   "label": "Why shelves go empty",
    "voice": "anchor",
-   "text": "Why are retailers so strict about not stopping shoplifters? Because confrontations can escalate quickly. People get injured, sometimes seriously. Some offenders carry weapons. Bystanders can get hurt. And there's real legal risk for the employee and the company if someone is wrongly accused or injured. Product is replaceable. People aren't. Many retail employees have lost their jobs for chasing a shoplifter, even successfully. As a manager, you also set the example. If you chase someone, your team learns that's acceptable, and one of them may get hurt trying it. Model the policy, and train it.",
-   "hash": "e0233851c3",
-   "audio": "audio/b087.mp3"
+   "text": "Why do shelves go empty? Five common reasons. One: the on-hand is wrong. The system thinks you have six, you really have zero, so it never reorders. Two: the product is in the back room, not on the shelf. Three: the truck wasn't worked fast enough. Four: the planogram gives a fast seller too little space, so it sells out between deliveries. And five: theft, which empties the shelf and also makes the on-hand wrong. Fix out-of-stocks by finding which of these it is, not just by filling the hole once. Otherwise you'll be filling the same hole every week."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sr",
-   "label": "Deterrence on the floor",
+   "label": "The empty-peg routine",
    "voice": "anchor",
-   "text": "Deterrence on the floor. Greet every customer. People planning to steal hate being noticed. Walk the high-theft aisles often. Keep high-risk items where they're visible from registers, or in locked cases per company policy, and remember locking things up can also cost sales, so it's a balance the company usually sets. A clean, faced store signals that someone is paying attention. And control the back door and stockroom: who has keys, when the door opens, and that it's never propped. Deterrence isn't about suspicion. It's about attention, and attention is also good customer service.",
-   "hash": "5cee793d11",
-   "audio": "audio/b088.mp3"
+   "text": "Here's a simple routine for every empty peg. First, check the back room. If it's there, fill it, and ask why it didn't get out with the truck. If it's not in the back, check the system's on-hand. If the system says you have some but you don't, correct the on-hand following the company process, so the system reorders. If the item keeps going empty with wrong on-hands, it may be a theft target, so add it to your cycle counts and watch it. Teach this routine to everyone who stocks. It turns every empty shelf into a fix instead of a complaint."
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sr",
-   "label": "Merchandising and theft",
+   "label": "On-hands and auto-replenishment",
    "voice": "anchor",
-   "text": "Where products are placed affects theft. High-risk items near the registers or in clear view are harder to steal. Locked cases protect product but slow down sales, because customers have to ask for help, and some won't. That's why companies usually set these protection decisions centrally, based on data across many stores. Your job is to follow them, and to report what isn't working. For example: since we locked the razors, theft stopped but sales dropped sixty percent, because customers wait too long for help. Can we add a call button or move the case closer to the register? That's a useful, data-based suggestion.",
-   "hash": "be3b168bf6",
-   "audio": "audio/b089.mp3"
+   "text": "Most big retailers use automatic replenishment, and it trusts the on-hand number. So the habit that fixes the most out-of-stocks is correcting on-hands when you find an empty shelf, using the company's process. Regular cycle counts, small sections counted often, especially high-theft and high-volume areas, keep on-hands accurate. Accurate counts protect sales, because the right product gets ordered. And they protect your shrink number, because problems show up early instead of as a big surprise at the annual count."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sr",
-   "label": "Organized retail crime",
+   "label": "Cycle counts in practice",
    "voice": "anchor",
-   "text": "Organized retail crime deserves a separate word. These are groups who steal products to resell them, often targeting the same high-value items: certain beauty products, razor blades, over the counter medicines, allergy products. They can be fast and bold, sometimes several people at once. The policy is the same, and even more important here: do not confront. Observe from a safe distance, note descriptions, vehicles if seen safely, times and items, and report to loss prevention and police per company procedure. Then work with your loss prevention partners on protecting those items. Your detailed, factual reports can help them connect incidents across stores.",
-   "hash": "0207653ba3",
-   "audio": "audio/b090.mp3"
+   "text": "What does a cycle count look like in practice? Instead of counting the whole store once a year, you count small sections often. A few aisles or categories a week, using the company's tools. Prioritize the sections that matter most: high-theft items like razors and certain beauty products, high-volume items like cough and cold in winter, and high-value items. Count, compare to the system, correct, and if the gap is big, investigate why. Keep a simple list of items that keep drifting. Those are your theft or process problems, and they tell you exactly where to focus your shrink plan on Day seven."
   },
   {
    "type": "bridge",
    "id": "b091",
    "chapter": "sr",
-   "label": "Writing a good incident report",
+   "label": "Planograms",
    "voice": "anchor",
-   "text": "Since you'll observe and report, write good reports. This is where your background shines. Date, time, and where in the store. A factual description: clothing, approximate height, any distinctive features, and the direction they left. Items taken and estimated value. What you did and who you notified, with times. And facts only, no opinions or assumptions. Follow the company's form and process exactly. A clear report helps loss prevention, helps police, and protects you, because it shows you followed policy. Write it the same day, while details are fresh.",
-   "hash": "b2647b8b65",
-   "audio": "audio/b091.mp3"
+   "text": "Planograms are the shelf map. Corporate merchandising builds them, and your job is to set them correctly and keep them that way, with the right price tag under the right item. Price accuracy matters for customers and for compliance. If a planogram truly doesn't fit your store, like a fast seller running out every day, report it through the right channel instead of quietly rearranging. Your district manager will notice a store that executes planograms cleanly. And customers notice too: a store where things are always in the same place is easier to shop."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sr",
-   "label": "Catching internal problems",
+   "label": "Resets and new items",
    "voice": "anchor",
-   "text": "Internal theft is often bigger than people expect, and it shows up in the data first. Read exception reports every week: voids, refunds, no-sale drawer opens, and discounts, broken out by employee. One person far above everyone else is a pattern to look into, not proof of anything. Keep cash controls tight: regular counts, timely safe drops, and two-person verification where policy requires it. When a pattern appears, follow the company's process with loss prevention or HR. Never accuse anyone on the floor, and never investigate on your own beyond what policy allows.",
-   "hash": "1bc22cabd3",
-   "audio": "audio/b092.mp3"
+   "text": "Resets are scheduled planogram changes, like a new layout for the vitamin aisle or a seasonal change. They take real hours, so plan them in the schedule at slow times, and follow the company's timeline. When items are discontinued, follow the process for clearing them, so you don't end up with orphan products cluttering the back room. When the reset is done, check it against the planogram: every item in its spot, every tag correct. A reset done right drives sales for months. A reset done half-way creates out-of-stocks and price errors that confuse customers and cost money."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sr",
-   "label": "Worked example: spot the pattern",
+   "label": "Price accuracy",
    "voice": "anchor",
-   "text": "Let's look at a sample exception report. Refunds per one hundred transactions: Ana zero point four, Ben zero point five, Carla two point nine, Dev zero point six. Store average zero point eight. Carla is about three point six times the store average. That's a pattern worth looking into. But it is not proof. She may work the shift when most returns happen, like weekend mornings, or she may be the one everyone sends returns to because she's good at them. The next step is to look at refund details: were there receipts, what times, any repeated customers or cards? Then follow the company's loss prevention and HR process. No accusations on the floor, and no gossip.",
-   "hash": "a811ecfc21",
-   "audio": "audio/b093.mp3"
+   "text": "Price accuracy belongs with planograms. The price on the shelf tag must match what rings up at the register. When they don't match, customers lose trust, and in many states, charging more than the posted price can create legal issues. Price errors usually come from missed tag changes during a new ad, a reset done half-way, or tags placed under the wrong item. Build checks into your routine: when a new ad starts, check that the ad items ring correctly, and spot check tags after every reset. When you find an error, fix it right away and follow company policy for the customer. A store with accurate prices is a store customers trust."
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sr",
-   "label": "Common internal red flags",
+   "label": "Backstock: less is more",
    "voice": "anchor",
-   "text": "Some common internal red flags to know. High voids or no-sale drawer openings compared to others. Refunds without receipts, or refunds right after closing. Frequent discounts or price overrides, especially to the same people. Repeated cash shortages tied to one person's drawer. And behavior patterns: someone who always wants to work alone, avoids the camera view, or gets unusually nervous about audits. None of these prove anything alone. They tell you where to look, carefully, through the proper process. Most employees are honest, and your process should protect them too, by making sure any concern is handled fairly and confidentially.",
-   "hash": "1d4df4b060",
-   "audio": "audio/b094.mp3"
+   "text": "Backstock deserves its own warning. Product in the back room can't be bought. Every box should be labeled with its aisle, and when filling a shelf, check backstock first, before opening new cases. If your back room is overflowing, that's a signal. Either the system is ordering too much for the shelf space, the planogram space is too small, or the truck isn't being worked fully. A lean, organized back room is a sign of a well run store. It's also safer, with clear exits and no towering stacks, and it makes shrink easier to spot."
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sr",
-   "label": "Sweethearting",
+   "label": "Expiration dates",
    "voice": "anchor",
-   "text": "Sweethearting deserves a minute because it's common and hard to see. It's when an employee gives friends or family free or discounted items: not scanning some items, ringing a cheaper item, or applying discounts they shouldn't. It often doesn't show up clearly on reports, because no void or refund happens. It's usually caught through observation, camera review by loss prevention, and audits. The best prevention is culture: clear goals, clear policies explained on day one, consistent enforcement, and a team that understands shrink comes out of the money that could pay for their hours and raises.",
-   "hash": "075a6b0a27",
-   "audio": "audio/b095.mp3"
+   "text": "Retail stores carry a lot of dated products: over the counter medicines, vitamins, food, baby formula, some beauty products. Selling an expired product is a customer safety and trust problem, and pulling them late is a margin problem. So rotate every time you fill a shelf, oldest forward. Check dates regularly in the high-risk categories, following the company's schedule. And record outdates through the proper process instead of tossing them, so the loss is accounted for correctly and doesn't show up later as mystery shrink."
   },
   {
    "type": "bridge",
    "id": "b096",
    "chapter": "sr",
-   "label": "Paper shrink: the easy money",
+   "label": "Seasonal inventory",
    "voice": "anchor",
-   "text": "Paper shrink is the easiest money to recover because it's under your control. Check trucks in carefully. Record every damage and expired item through the proper process, instead of tossing them. Keep price tags and the system matching. And make counts accurate, especially cycle counts. Stores that tighten paperwork often see their shrink improve with no change in theft at all. If you inherit a store with high shrink, start your investigation here. It's the least dramatic part of loss prevention, and often the most profitable.",
-   "hash": "e2bbda29c6",
-   "audio": "audio/b096.mp3"
+   "text": "Seasonal inventory has its own rhythm. Holiday, Valentine's, Easter, summer, back to school, Halloween, and in a retail store, cold and flu season. The keys are setting it on time, keeping the top seasonal sellers in stock while demand is high, and following the markdown schedule as the season ends. Leftover seasonal hurts twice: it needs deep markdowns, and it clogs the back room right when the next season arrives. You're starting in December, so you'll see the end of the holiday season and the peak of cold and flu. Watch how each store handles the transition from Christmas to Valentine's. It's a great lesson in planning."
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sr",
-   "label": "Cash control",
+   "label": "Turns and GMROI",
    "voice": "anchor",
-   "text": "Cash control. Count drawers in and out every shift. Do safe drops on schedule so drawers never hold too much cash, which is both a theft risk and a safety risk if there's a robbery. Investigate every over and short. Small ones repeated are a pattern. Follow any two-person verification rules for counts and deposits. And keep the safe procedures exactly as the company requires. Cash control is an area where consistency matters more than cleverness. The same steps, every shift, by everyone, documented.",
-   "hash": "a646b8a2db",
-   "audio": "audio/b097.mp3"
+   "text": "Two inventory numbers. Turns equals cost of goods sold divided by average inventory at cost. Higher turns mean less cash sitting on shelves and fresher product. gmroi, gross margin return on inventory, equals gross margin dollars divided by average inventory at cost. It tells you how much margin each dollar of inventory earns. Extra backstock lowers both. So a lean, well-worked back room isn't just neat, it's better financial performance. You may not be measured on these directly as a store manager, but understanding them helps you talk with district and merchandising people in their language."
   },
   {
    "type": "bridge",
    "id": "b098",
    "chapter": "sr",
-   "label": "Scenario: one drawer keeps coming up short",
+   "label": "Worked example: turns and days of supply",
    "voice": "anchor",
-   "text": "Scenario. One cashier's drawer has come up short four of the last ten shifts, three to fifteen dollars each time. Everyone else balances. What do you do? First, don't jump to theft. It could be counting errors, making change wrong, or a process issue like someone else using her drawer. Check whether she's ever shared the drawer, and whether she's been trained on counting back change. Re-train and watch the process. If shortages continue after training, document the pattern and involve loss prevention or HR per policy. Handle it privately and fairly. Many shortages turn out to be training problems, and treating them that way first protects honest employees.",
-   "hash": "91f1ce75fc",
-   "audio": "audio/b098.mp3"
+   "text": "Let's run the numbers. Cost of goods one point two million, average inventory two hundred thousand. Six turns a year. Days of supply is three sixty five divided by six, about sixty one days. That means, on average, an item sits about two months before it sells. gmroi is four fifty divided by two hundred, two point two five. Now say you cut average inventory to one hundred seventy thousand, by cleaning up backstock and fixing over-ordered items, with the same sales. Turns become about seven point one, and gmroi about two point six five. Same sales, same margin, thirty thousand dollars less cash sitting in the building."
   },
   {
    "type": "bridge",
    "id": "b099",
    "chapter": "sr",
-   "label": "Scenario: the vendor delivery",
+   "label": "Worked example: what an out-of-stock costs",
    "voice": "anchor",
-   "text": "Another scenario. The snack vendor's invoice says thirty cases were delivered, but you can only find twenty six, and this has happened twice before. What do you do? Document it right away: invoice, count, date and time, and who checked it in. Follow the company process for vendor discrepancies and credits. Then tighten the routine: someone counts every vendor delivery at the back door before the driver leaves, and signs off. If the pattern continues, involve loss prevention. This is paper shrink and possibly vendor fraud, and it's easy to stop once someone pays attention. It's also a great example of a quick, quiet win in a shrink plan.",
-   "hash": "bd103ec6e5",
-   "audio": "audio/b099.mp3"
+   "text": "Now the cost of an empty shelf. A top seller sells twelve units a day at nine ninety nine. It's empty for four days. Lost item sales: twelve times nine ninety nine times four, about four hundred eighty dollars. But some shoppers who came for it leave without buying anything else. Say twenty percent of those forty eight shoppers walk out, and the average ticket is fourteen dollars. That's about nine and a half lost baskets, around one hundred thirty four dollars. So roughly six hundred fourteen dollars for one empty peg over four days, plus customers who decide to shop somewhere else next time. Multiply that across a store with dozens of empty pegs, and you see why in-stock is on the scoreboard."
   },
   {
    "type": "bridge",
    "id": "b100",
    "chapter": "sr",
-   "label": "Using cameras and LP partners",
+   "label": "Measuring in-stock",
    "voice": "anchor",
-   "text": "Know your store's camera coverage and where the blind spots are, and if something should be changed, raise it through the right process. Treat your loss prevention partners as allies. They see patterns across many stores, and they have tools and authority you don't. Share your data and observations, and ask for help early when you see a problem. Don't try to run your own investigation beyond policy. A good relationship with loss prevention makes your shrink plan much stronger, and it's one of the alliances your First 90 Days class talks about.",
-   "hash": "960cae1c02",
-   "audio": "audio/b100.mp3"
+   "text": "How do you measure in-stock? Many companies have their own tools, but the simple version is: pick a set list of key items, like the top sellers in each category, check them, and count the empty spots. In-stock percent is full spots divided by spots checked. If you check six hundred and forty two are empty, that's ninety three percent. Track it weekly, the same way each time, so the trend is real. A target in the mid nineties is common. The trend matters more than any single week, and seeing it rise after you fix the truck and the on-hands is very motivating for the team."
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sr",
-   "label": "A 30-day shrink plan",
+   "label": "Reading a count result",
    "voice": "anchor",
-   "text": "Here's a thirty day shrink plan you could bring into any store. Week one: read the last inventory count by category to see where the losses are. Week two: start the deterrence habits and a weekly exception report routine. Week three: audit receiving and damages paperwork. Week four: cycle count the top-risk categories and compare to the baseline. Then repeat the cycle each month. And keep the team in it. When associates understand that shrink is money that could have gone to hours and raises, they start protecting it.",
-   "hash": "e53711d79b",
-   "audio": "audio/b101.mp3"
+   "text": "When a full inventory count comes back, read it the same way you read a P and L. Look at total shrink dollars and percent, compared to the last count and the district average. Then break it down by category. Usually a few categories drive most of the loss: maybe cosmetics, razors, and certain over the counter medicines. Those categories become the focus of your cycle counts and your shrink plan. Also look for categories with unusual results, like a sudden gain, which often means a counting or receiving error. A count result isn't a grade to feel bad about. It's a map that shows you where to look."
   },
   {
    "type": "bridge",
    "id": "b102",
    "chapter": "sr",
-   "label": "Week 1 in detail: read the count",
+   "label": "Inventory plan for a new store",
    "voice": "anchor",
-   "text": "Let's go deeper on week one. Take the last count result and list the five categories with the biggest dollar losses. Compare each to the district average if you can get it. Note any categories with unusual gains, which usually point to counting or receiving errors. Then write three hypotheses. For example: cosmetics loss is external theft, because it's near the exit with no visibility. Snack loss is vendor receiving errors. Razor loss is organized theft. Each hypothesis tells you what to check next. This is exactly the kind of investigative thinking you're good at.",
-   "hash": "048729c199",
-   "audio": "audio/b102.mp3"
+   "text": "Here's a simple inventory plan for your first month in a new store. Week one: walk the whole store, list the worst empty sections, and look hard at the back room. Week two: fix the truck process, sort by aisle, staff it, finish before the rush, and teach everyone the empty peg routine. Week three: start cycle counts on the highest-risk sections and correct on-hands. Week four: measure in-stock on your key item list, compare to your starting point, and adjust. Full shelves are one of the most visible early wins a new manager can deliver. Customers notice, the team notices, and so does your district manager."
   },
   {
    "type": "bridge",
    "id": "b103",
    "chapter": "sr",
-   "label": "Week 2 in detail: deterrence and data",
+   "label": "Scenario: cough syrup empty for 3 days",
    "voice": "anchor",
-   "text": "Week two in detail. Set a greeting standard for the whole team, and praise it when you see it. Build walks of the high-theft aisles into your shift leads' routine, especially at peak times. Start reading exception reports every Monday, the same way each time, and keep notes. And re-train back door rules: who can open it, when, and that it's never propped. None of this requires a budget. It requires consistency. Thieves notice stores where people pay attention, and they tend to go somewhere easier.",
-   "hash": "50ea0c5a9e",
-   "audio": "audio/b103.mp3"
+   "text": "Scenario. The cough syrup section has been empty three days in flu season. The system says you have eighteen on hand. What happened, and what do you do? The on-hand is likely wrong, from theft or a miscount, so auto-replenishment isn't ordering. Check the back room first. If there's none, correct the on-hand using the company process so it reorders, and report the gap. Watch that section for theft and add it to cycle counts through the season. And add cough and cold to your daily walk. Then tell your team what happened, because now they know what to look for."
   },
   {
    "type": "bridge",
    "id": "b104",
    "chapter": "sr",
-   "label": "Weeks 3–4 in detail",
+   "label": "Scenario: overflowing back room",
    "voice": "anchor",
-   "text": "Weeks three and four. Audit two weeks of receiving paperwork: were shortages and damages recorded? Do vendor deliveries match invoices? Walk the back room and compare visible damages to what's been recorded. Then cycle count your top three loss categories and compare to the system. You'll learn whether the losses are steady, which suggests ongoing theft, or tied to specific events, like a bad delivery. At the end of the month, write a short report for your district manager: what you found, what you changed, and early results. That's a strong first-month story.",
-   "hash": "197fc229ae",
-   "audio": "audio/b104.mp3"
+   "text": "Another scenario. You walk into a store where the back room is packed, aisles in the back are blocked, and yet the sales floor has holes. The truck takes two days. Where do you start? Safety first: clear any blocked exits and unsafe stacks immediately. Then work the backstock: label it by aisle, and fill the shelves from it before opening new cases. Fix the truck process: sort by aisle, staff it properly, and finish before the rush. Then look at why there's so much: over-ordering, wrong on-hands, or planogram space. This is a classic turnaround area: fast, visible action that the team will see within a week."
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "sr",
-   "label": "Involving the team",
+   "label": "Your daily inventory habits",
    "voice": "anchor",
-   "text": "Shrink is a team effort. Explain it in plain terms at a huddle: last count, we lost about the equivalent of twenty thousand dollars of sales. That's money that could have paid for more hours and raises. Then show them what they can do: greet people, keep sections faced, record damages, follow receiving steps, and speak up about concerns. Praise good catches, like a stocker who noticed a short delivery. And make sure everyone knows the company's process for reporting concerns, including any anonymous options. A team that cares about shrink is your strongest protection.",
-   "hash": "b90b298abf",
-   "audio": "audio/b105.mp3"
+   "text": "Let's turn this into daily habits. Walk the key categories every day, especially seasonal ones like cough and cold right now. Use the empty peg routine every time. Track the truck: when it arrived, when it was finished, and any shortages or damages. Run your weekly cycle counts on the riskiest sections. And keep the back room lean and labeled. None of this is complicated. The stores that do it every day have full shelves, and the stores that don't are always chasing empties."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "sr",
-   "label": "Interview tie-in",
+   "label": "Coaching your stockers",
    "voice": "anchor",
-   "text": "If your interview asks how you'd reduce shrink, here's the shape of a strong answer. I'd start with the last count to see which categories drive the loss, and figure out which sources fit: external theft, internal, paperwork or vendor. Then I'd work all four: deterrence on the floor through greeting and presence, a weekly exception report review, tighter receiving and damage recording, and cycle counts on the top-risk categories. I'd bring the team in by explaining what shrink costs. And I'd always follow the company's safety and loss prevention policy. My background helps with observation and documentation, but in a store, safety comes first. That answer uses your experience without overplaying it.",
-   "hash": "43cdb030d8",
-   "audio": "audio/b106.mp3"
+   "text": "Connect this to your One Minute Manager habits. Give your stockers clear goals: truck worked within twenty four hours, oldest product forward, backstock labeled, and on-hands corrected on empty pegs. Show them the empty peg routine and explain why it matters. Praise specifically when a section is full and clean: the cough and cold aisle looks great, every peg full, that's going to save us a lot of sales this week. And re-direct quickly and privately if rotation gets skipped. Stockers who understand why their work matters do it better."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "sr",
-   "label": "Scenario: you see it happen",
+   "label": "Inventory and the pharmacy",
    "voice": "anchor",
-   "text": "Scenario. You see a man filling a bag with razor blades and heading for the door. Your instinct says stop him. What do you do? Follow policy: do not chase, block or touch him. Stay safe. Greet him if appropriate, because sometimes that alone changes the outcome. Observe and note his description, direction, the items and the time. Report per company procedure, to loss prevention and police as policy says. Then afterward, check camera footage with loss prevention, record the loss properly, and consider whether those items need different placement or protection. And tell your team what you did, so they see the policy in action.",
-   "hash": "0239a53b78",
-   "audio": "audio/b107.mp3"
+   "text": "A quick note on the pharmacy. Prescription inventory is managed by the pharmacy team, under the pharmacist, with its own rules, so stay in your lane there. But the front end sections near the pharmacy matter a lot: cough and cold, pain relief, allergy, vitamins, first aid. Patients waiting for prescriptions shop those aisles, and a pharmacist may recommend an over the counter product. If that product is out of stock, the patient leaves frustrated. Ask your pharmacy manager what they recommend most often, and make sure those items are always full. It's a small thing that strengthens the partnership and protects sales."
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "sr",
-   "label": "Your weekly shrink routine",
+   "label": "Interview tie-in",
    "voice": "anchor",
-   "text": "Let's turn this into a weekly routine. Monday: read the exception reports and note any patterns. Daily: walk the high-theft aisles as part of your store walk, and check that the back door rules are being followed. Weekly: run at least one cycle count on a top-risk category and record the result. Monthly: review the trend with your loss prevention partner, and update your shrink plan. It's maybe an hour a week in total. Over a year, it can be worth tens of thousands of dollars of profit, and a much safer store.",
-   "hash": "ed8f77a55b",
-   "audio": "audio/b108.mp3"
+   "text": "If your interview asks how you'd fix out-of-stocks, here's the shape. I'd find the real cause, because there are usually five: wrong on-hands, product stuck in the back room, a slow truck, too little planogram space, or theft. Then I'd fix the process, not just the shelf: an empty peg routine for the whole team, a faster truck, and cycle counts on high-risk sections. And I'd measure in-stock every week to prove it's improving. That answer shows you understand that out-of-stocks are a system problem, not just a stocking problem."
   },
   {
    "type": "bridge",
@@ -1086,9 +936,7 @@
    "chapter": "sr",
    "label": "Recap",
    "voice": "anchor",
-   "text": "Recap. Shrink comes from external theft, internal theft, paperwork and vendors. Safety and company policy come first: never chase or detain, observe, report and document. Deter with presence, greetings, layout and back door control. Let the data surface internal problems and act through the proper process, treating patterns as leads, not proof. Fix paperwork for the easy wins. Use your thirty day shrink plan in any store, and bring the team with you. Now do the worked examples and the quiz. Tomorrow, Day eight: the pharmacy partnership.",
-   "hash": "df629b5ab2",
-   "audio": "audio/b109.mp3"
+   "text": "Recap. Run the truck with the right staffing, careful check-in, rotation, and done before the rush. For every out-of-stock, find the real cause using the empty peg routine. Fix on-hands and cycle count risky sections. Execute planograms and report the bad fits. Keep backstock lean and labeled, and rotate dated products. And remember turns and gmroi reward a lean back room. Now do the worked examples and the quiz. Tomorrow, Day seven: loss prevention and shrink, an area where your background gives you a real head start."
   },
   {
    "type": "bridge",
@@ -1096,9 +944,7 @@
    "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario. You see a man filling a bag with razor blades and heading for the door. Your instinct says stop him. What do you do?",
-   "hash": "b8af269666",
-   "audio": "audio/b110.mp3"
+   "text": "Today's scenario. The cough syrup section has been empty three days in flu season. The system says you have 18 on hand. What happened, and what do you do?"
   },
   {
    "type": "gap",
@@ -1114,9 +960,7 @@
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Follow policy: do not chase, block or touch him. Stay safe, greet him if appropriate, observe and note description, direction, items, time. Report per company procedure (LP/police as policy says). Then check camera footage, record the loss properly, and consider whether those items need different placement or protection.",
-   "hash": "afdf2ff082",
-   "audio": "audio/b112.mp3"
+   "text": "Here's a strong answer. The on-hand is likely wrong (theft or a miscount), so auto-replenishment isn't ordering. Check the back room first. If there's none, correct the on-hand using the company process so it reorders, and report the gap. Watch that section for theft and add it to cycle counts."
   },
   {
    "type": "bridge",
@@ -1124,9 +968,7 @@
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Explain where shrink comes from and what a manager should (and shouldn't) do about it, like you're teaching a 10-year-old.",
-   "hash": "97fecc6bff",
-   "audio": "audio/b113.mp3"
+   "text": "Explain why shelves go empty and how you'd fix it, like you're teaching a 10-year-old."
   },
   {
    "type": "gap",
@@ -1142,9 +984,7 @@
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "Stuff goes missing because people steal from outside, sometimes workers take things, people make paperwork mistakes, or deliveries are short. I keep the store friendly and watched, check reports for strange patterns, fix the paperwork, and if someone steals I stay safe, don't chase them, and report it the right way.",
-   "hash": "d1902da0de",
-   "audio": "audio/b115.mp3"
+   "text": "Shelves go empty when the computer thinks we have something we don't, when it's stuck in the back, when the truck isn't unloaded fast, when there's not enough space, or when it gets stolen. I find out which one, fix the real cause, and fix the computer count so it orders more."
   },
   {
    "type": "bridge",
@@ -1161,146 +1001,106 @@
    "id": "q117",
    "chapter": "sr",
    "label": "Store-Ready Q1",
-   "q": "Unrecorded damages and receiving errors are…",
+   "q": "COGS $900,000, average inventory $150,000. Turns?",
    "o": [
-    "External theft",
-    "Paper shrink",
-    "Vendor fraud",
-    "Sweethearting"
+    "4",
+    "6",
+    "9",
+    "1.5"
    ],
    "a": 1,
-   "why": "Errors, not theft.",
+   "why": "900 ÷ 150.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Unrecorded damages and receiving errors are… A: External theft. B: Paper shrink. C: Vendor fraud. D: Sweethearting.",
-    "audio_right": "That's right. Errors, not theft.",
-    "audio_wrong": "The answer is B, Paper shrink. Errors, not theft."
-   },
-   "tts_hash": {
-    "audio_q": "0cedc10afc",
-    "audio_right": "a02fb64006",
-    "audio_wrong": "08241e6054"
-   },
-   "audio_q": "audio/q117_audio_q.mp3",
-   "audio_right": "audio/q117_audio_right.mp3",
-   "audio_wrong": "audio/q117_audio_wrong.mp3"
+    "audio_q": "Question 1. cogs $900,000, average inventory $150,000. Turns? A: 4. B: 6. C: 9. D: 1.5.",
+    "audio_right": "That's right. 900 divided by 150.",
+    "audio_wrong": "The answer is B, 6. 900 divided by 150."
+   }
   },
   {
    "type": "quiz",
    "id": "q118",
    "chapter": "sr",
    "label": "Store-Ready Q2",
-   "q": "A store manager seeing a shoplifter should…",
+   "q": "Most common hidden cause of chronic out-of-stocks with auto-replenishment?",
    "o": [
-    "Chase",
-    "Block the door",
-    "Observe, report and document per policy",
-    "Detain"
+    "Weather",
+    "Inaccurate on-hands",
+    "Rent",
+    "Ads"
    ],
-   "a": 2,
-   "why": "Safety and policy first.",
+   "a": 1,
+   "why": "The system trusts the on-hand.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. A store manager seeing a shoplifter should… A: Chase. B: Block the door. C: Observe, report and document per policy. D: Detain.",
-    "audio_right": "That's right. Safety and policy first.",
-    "audio_wrong": "The answer is C, Observe, report and document per policy. Safety and policy first."
-   },
-   "tts_hash": {
-    "audio_q": "ba26ae83d4",
-    "audio_right": "be27b1e9cc",
-    "audio_wrong": "c64ed1ffce"
-   },
-   "audio_q": "audio/q118_audio_q.mp3",
-   "audio_right": "audio/q118_audio_right.mp3",
-   "audio_wrong": "audio/q118_audio_wrong.mp3"
+    "audio_q": "Question 2. Most common hidden cause of chronic out-of-stocks with auto-replenishment? A: Weather. B: Inaccurate on-hands. C: Rent. D: Ads.",
+    "audio_right": "That's right. The system trusts the on-hand.",
+    "audio_wrong": "The answer is B, Inaccurate on-hands. The system trusts the on-hand."
+   }
   },
   {
    "type": "quiz",
    "id": "q119",
    "chapter": "sr",
    "label": "Store-Ready Q3",
-   "q": "One cashier's refunds are 4× the average. This is…",
+   "q": "GMROI is…",
    "o": [
-    "Proof of theft",
-    "A pattern to look into",
-    "Normal",
-    "Grounds to fire"
+    "Sales ÷ inventory",
+    "Gross margin $ ÷ average inventory at cost",
+    "Turns × 2",
+    "Inventory ÷ sales"
    ],
    "a": 1,
-   "why": "Patterns prompt investigation, not accusation.",
+   "why": "Margin per inventory dollar.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. One cashier's refunds are 4 times the average. This is… A: Proof of theft. B: A pattern to look into. C: Normal. D: Grounds to fire.",
-    "audio_right": "That's right. Patterns prompt investigation, not accusation.",
-    "audio_wrong": "The answer is B, A pattern to look into. Patterns prompt investigation, not accusation."
-   },
-   "tts_hash": {
-    "audio_q": "02119a6472",
-    "audio_right": "171e96ce61",
-    "audio_wrong": "4a122a8594"
-   },
-   "audio_q": "audio/q119_audio_q.mp3",
-   "audio_right": "audio/q119_audio_right.mp3",
-   "audio_wrong": "audio/q119_audio_wrong.mp3"
+    "audio_q": "Question 3. gmroi is… A: Sales divided by inventory. B: Gross margin $ divided by average inventory at cost. C: Turns times 2. D: Inventory divided by sales.",
+    "audio_right": "That's right. Margin per inventory dollar.",
+    "audio_wrong": "The answer is B, Gross margin $ divided by average inventory at cost. Margin per inventory dollar."
+   }
   },
   {
    "type": "quiz",
    "id": "q120",
    "chapter": "sr",
    "label": "Store-Ready Q4",
-   "q": "Sweethearting means…",
+   "q": "A planogram doesn't fit your store. You should…",
    "o": [
-    "Great service",
-    "Giving friends free or discounted items",
-    "Upselling",
-    "Customer loyalty"
+    "Rearrange quietly",
+    "Report it through the right channel",
+    "Ignore it",
+    "Remove the items"
    ],
    "a": 1,
-   "why": "A form of internal theft.",
+   "why": "Execute, then report the fit issue.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Sweethearting means… A: Great service. B: Giving friends free or discounted items. C: Upselling. D: Customer loyalty.",
-    "audio_right": "That's right. A form of internal theft.",
-    "audio_wrong": "The answer is B, Giving friends free or discounted items. A form of internal theft."
-   },
-   "tts_hash": {
-    "audio_q": "453baf435b",
-    "audio_right": "2b6f1f5203",
-    "audio_wrong": "7e567c0422"
-   },
-   "audio_q": "audio/q120_audio_q.mp3",
-   "audio_right": "audio/q120_audio_right.mp3",
-   "audio_wrong": "audio/q120_audio_wrong.mp3"
+    "audio_q": "Question 4. A planogram doesn't fit your store. You should… A: Rearrange quietly. B: Report it through the right channel. C: Ignore it. D: Remove the items.",
+    "audio_right": "That's right. Execute, then report the fit issue.",
+    "audio_wrong": "The answer is B, Report it through the right channel. Execute, then report the fit issue."
+   }
   },
   {
    "type": "quiz",
    "id": "q121",
    "chapter": "sr",
    "label": "Store-Ready Q5",
-   "q": "Shrink 2.5% → 2.0% on $1.8M sales saves…",
+   "q": "On truck day, rotate…",
    "o": [
-    "$900",
-    "$9,000",
-    "$90,000",
-    "$4,500"
+    "New stock to front",
+    "Older stock to front",
+    "Randomly",
+    "Only backstock"
    ],
    "a": 1,
-   "why": "1,800,000 × 0.005.",
+   "why": "First in, first out: expiration dates matter.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Shrink 2.5 percent , then 2.0 percent on $1.8M sales saves… A: $900. B: $9,000. C: $90,000. D: $4,500.",
-    "audio_right": "That's right. 1,800,000 times 0.005.",
-    "audio_wrong": "The answer is B, $9,000. 1,800,000 times 0.005."
+    "audio_q": "Question 5. On truck day, rotate… A: New stock to front. B: Older stock to front. C: Randomly. D: Only backstock.",
+    "audio_right": "That's right. First in, first out: expiration dates matter.",
+    "audio_wrong": "The answer is B, Older stock to front. First in, first out: expiration dates matter."
    },
-   "done_id": "sr-07",
-   "tts_hash": {
-    "audio_q": "0029f3bf06",
-    "audio_right": "836c7054f1",
-    "audio_wrong": "cf32555481"
-   },
-   "audio_q": "audio/q121_audio_q.mp3",
-   "audio_right": "audio/q121_audio_right.mp3",
-   "audio_wrong": "audio/q121_audio_wrong.mp3"
+   "done_id": "sr-06"
   },
   {
    "type": "bridge",
@@ -1308,20 +1108,18 @@
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The First 90 Days, Day 7: Ch5: Conversations with your boss. Today's reading: Chapter 5, Negotiate Success: first half, up to the section on the five conversations. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish.",
-   "hash": "3edf3c9edf",
-   "audio": "audio/b122.mp3"
+   "text": "The First 90 Days, Day 6: Ch4: Secure early wins. Today's reading: Chapter 4, Secure Early Wins: read the whole chapter. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
   },
   {
    "type": "ext",
    "id": "x123",
    "chapter": "f90",
    "label": "Listen in Audible",
-   "text": "The First 90 Days in Audible: Chapter 5, Negotiate Success: first half, up to the section on the five conversations.",
+   "text": "The First 90 Days in Audible: Chapter 4, Secure Early Wins: read the whole chapter.",
    "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
    "button": "Open in Audible",
    "sec": 900,
-   "done_id": "f90-07"
+   "done_id": "f90-06"
   },
   {
    "type": "bridge",
@@ -1329,20 +1127,18 @@
    "chapter": "omm",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The One Minute Manager, Day 7: Practice: catch them doing something right. Today's reading: Re-read the One Minute Praisings section (about 5 minutes). Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish.",
-   "hash": "d01f2c68e4",
-   "audio": "audio/b124.mp3"
+   "text": "The One Minute Manager, Day 6: Practice: write One Minute goals. Today's reading: Re-read the One Minute Goals section (about 5 minutes). Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
   },
   {
    "type": "ext",
    "id": "x125",
    "chapter": "omm",
    "label": "Listen in Audible",
-   "text": "The One Minute Manager in Audible: Re-read the One Minute Praisings section (about 5 minutes).",
+   "text": "The One Minute Manager in Audible: Re-read the One Minute Goals section (about 5 minutes).",
    "url": "https://www.audible.com/webplayer?asin=B00UX8MICW",
    "button": "Open in Audible",
    "sec": 900,
-   "done_id": "omm-07"
+   "done_id": "omm-06"
   },
   {
    "type": "bridge",
@@ -1350,9 +1146,7 @@
    "chapter": "omm",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 7 of the Academy Channel. Tomorrow is Day 8.",
-   "hash": "e9f847319c",
-   "audio": "audio/b126.mp3"
+   "text": "That's Day 6 of the Academy Channel. Tomorrow is Day 7."
   },
   {
    "type": "bridge",
@@ -1360,20 +1154,20 @@
    "chapter": "lead",
    "label": "Leadership drive",
    "voice": "anchor",
-   "text": "Leadership drive for Day 7. Jocko Willink and Dave Berke on hard conversations. Today is coaching and accountability. Jocko and Dave Berke on having the hard conversation well."
+   "text": "Leadership drive for Day 6. Michael Watkins on transition challenges. Today is taking over a store in your first week. Watkins walks through the traps that catch leaders in a new role."
   },
   {
    "type": "clip",
    "id": "c128",
    "chapter": "lead",
-   "video": "dr1C94ziJz4",
+   "video": "G2XcHax5MdY",
    "start": 0,
-   "end": 1292,
-   "headline": "Jocko Willink and Dave Berke on hard conversations",
-   "channel": "Echelon Front",
-   "title": "Jocko Willink and Dave Berke on hard conversations",
-   "source": "Echelon Front",
-   "url": "https://www.youtube.com/watch?v=dr1C94ziJz4"
+   "end": 2646,
+   "headline": "Michael Watkins on transition challenges",
+   "channel": "The First 90 Days",
+   "title": "Michael Watkins on transition challenges",
+   "source": "The First 90 Days",
+   "url": "https://www.youtube.com/watch?v=G2XcHax5MdY"
   },
   {
    "type": "bridge",
@@ -1381,7 +1175,7 @@
    "chapter": "lead",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. Rehearse out loud the first sentence of a hard conversation with an underperformer."
+   "text": "Take it into today. Name one trap from the talk you're most likely to fall into, and your guardrail."
   }
  ],
  "links": [
@@ -1429,7 +1223,6 @@
   99,
   100,
   101,
-  102,
   115,
   116,
   117,

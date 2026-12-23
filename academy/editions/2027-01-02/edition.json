@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "title": "Sat Jan 2 · Manager Academy Day 11",
+ "title": "Sat Jan 2 · Manager Academy Day 10",
  "chapters": [
   {
    "id": "recap",
@@ -9,27 +9,27 @@
   },
   {
    "id": "ip",
-   "title": "Interview Prep · Day 11",
+   "title": "Interview Prep · Day 10",
    "at": "07:00"
   },
   {
    "id": "sr",
-   "title": "Store-Ready · Day 11",
+   "title": "Store-Ready · Day 10",
    "at": "09:00"
   },
   {
    "id": "f90",
-   "title": "The First 90 Days · Day 11",
+   "title": "The First 90 Days · Day 10",
    "at": "13:00"
   },
   {
    "id": "omm",
-   "title": "One Minute Manager · Day 11",
+   "title": "One Minute Manager · Day 10",
    "at": "13:30"
   },
   {
    "id": "lead",
-   "title": "Leadership drive · Day 11"
+   "title": "Leadership drive · Day 10"
   }
  ],
  "items": [
@@ -39,7 +39,7 @@
    "chapter": "recap",
    "label": "Yesterday's Store-Ready",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 10: People II: coaching, accountability and hard conversations. Yesterday you learned to Use a simple coaching model daily; Hold people accountable fairly and consistently; Run a hard conversation without making it personal. Recap. Coach daily in small doses: observe, ask, show, follow up. Set clear expectations and hold everyone to the same standard. Use the script for hard conversations: facts, impact, listen, expectation, then document. Separate performance problems from conduct problems. Follow the company's discipline steps, and call HR early for anything serious. And teach your shift leads to do the same. Now do the worked examples and the quiz. Tomorrow, Day eleven: customer experience and the front end."
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 9: People I: hiring, onboarding, scheduling, turnover. Yesterday you learned to Calculate what turnover really costs a store; Hire for attitude and reliability with structured questions; Run a first-week onboarding that keeps new hires. Recap. Turnover costs real money and burns out your best people, and many of its causes are in a manager's control. Hire for reliability and attitude using the same structured questions for everyone, and be honest about the job. Win the first week with a welcome, a buddy, written goals and check-ins. Keep schedules stable and fair. Recognize people often, and use stay interviews. And build a bench of future leaders. Now do the worked examples and the quiz. Tomorrow, Day ten: people, part two. Coaching, accountability and hard conversations."
   },
   {
    "type": "bridge",
@@ -47,7 +47,7 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Saturday, January second, Day 11 of Manager Academy. Interview prep first: daily mock, set 7. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
+   "text": "Good morning. This is the Academy Channel for Saturday, January second, Day 10 of Manager Academy. Interview prep first: daily mock, set 6. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
   },
   {
    "type": "bridge",
@@ -73,11 +73,9 @@
    "type": "bridge",
    "id": "b005",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Battery add-on associate result",
-   "hash": "53fd949da9",
-   "audio": "audio/b005.mp3"
+   "text": "Chain for Partners you don't run (departments, store-in-store)"
   },
   {
    "type": "gap",
@@ -93,19 +91,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "His add-on sales rose 86 percent",
-   "hash": "e9500fffb2",
-   "audio": "audio/b007.mp3"
+   "text": "sprint , then partner , then shared goals , then huddle , then rush times"
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Sprint store-in-store: how many employees did you train?",
-   "hash": "e86f80c9c9",
-   "audio": "audio/b008.mp3"
+   "text": "Chain for Shrink doubled"
   },
   {
    "type": "gap",
@@ -121,19 +115,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "4 (plus myself) · Sprint partnered with RadioShack, not a merger",
-   "hash": "3aa0296549",
-   "audio": "audio/b010.mp3"
+   "text": "check , then protect , then greet , then partner (LP, never chase) , then measure"
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Law enforcement",
-   "hash": "60463040e7",
-   "audio": "audio/b011.mp3"
+   "text": "Chain for Numbers case (sales minus 3 percent, payroll plus 1.5)"
   },
   {
    "type": "gap",
@@ -149,19 +139,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "7 years, Cobb County Deputy Sheriff (Sep 2008 – May 2015) · post-certified · calm judgment, protected private information",
-   "hash": "aa1a39488b",
-   "audio": "audio/b013.mp3"
+   "text": "payroll first (move, don't cut) , then which BOX moved , then IN-stock and ADD-ON , then measure"
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Before every interview: the company in 4 facts",
-   "hash": "1c374415de",
-   "audio": "audio/b014.mp3"
+   "text": "Chain for Why should we hire you"
   },
   {
    "type": "gap",
@@ -177,19 +163,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Size (stores/states) · what they sell · one recent change · what a store manager owns there",
-   "hash": "4920af4c08",
-   "audio": "audio/b016.mp3"
+   "text": "done this JOB (9 stores, top of the region) , then 150-plus hired · 20-plus into management , then plus 27 percent , then deputy judgment , then goal"
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "ip",
-   "label": "Card · Opener",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Tell me about yourself: your first sentence",
-   "hash": "ce08f8c974",
-   "audio": "audio/b017.mp3"
+   "text": "Chain for They make an offer"
   },
   {
    "type": "gap",
@@ -205,19 +187,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I'm looking to get back into store leadership with a company I can grow with, close to home in Villa Rica.",
-   "hash": "86ace8a30d",
-   "audio": "audio/b019.mp3"
+   "text": "thank , then writing , then package , then \"room to come in closer to [target]?\" , then stop"
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "ip",
-   "label": "Card · Opener",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Why here: sign-post sentence",
-   "hash": "7693b64996",
-   "audio": "audio/b020.mp3"
+   "text": "Your district (Oct 2015 – May 2017)"
   },
   {
    "type": "gap",
@@ -233,19 +211,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Three reasons: [one thing I researched about you], this is the right level for me, and this store is close to home.",
-   "hash": "cc5be356ee",
-   "audio": "audio/b022.mp3"
+   "text": "9 stores · 35-plus associates · consistently ranked at the top of the region"
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "ip",
-   "label": "Card · Hard question",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Why leave law enforcement?",
-   "hash": "936299edae",
-   "audio": "audio/b023.mp3"
+   "text": "Way Out Games (Mar 2018 – Mar 2020)"
   },
   {
    "type": "gap",
@@ -261,19 +235,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "After seven years I moved into running businesses. The discipline and judgment came with me.",
-   "hash": "2088b087de",
-   "audio": "audio/b025.mp3"
+   "text": "plus 27 percent sales in one fiscal year · staff of about 10 · 3 escape rooms on 90-minute turnarounds (1-hour game and 30-min reset) · fully booked on weekends"
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "ip",
-   "label": "Card · Hard question",
+   "label": "Card · Number",
    "voice": "anchor",
-   "text": "Why leave Domino's / your current job?",
-   "hash": "4ebbb41070",
-   "audio": "audio/b026.mp3"
+   "text": "Way Out Games retention"
   },
   {
    "type": "gap",
@@ -289,9 +259,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I've delivered evenings since 2021 and I'm still there. Steady work while I built my research business. Now I'm ready to lead a store full time.",
-   "hash": "786ec0ee62",
-   "audio": "audio/b028.mp3"
+   "text": "About 25 percent , then 80 percent"
   },
   {
    "type": "bridge",
@@ -307,20 +275,18 @@
    "type": "bridge",
    "id": "b030",
    "chapter": "ip",
-   "label": "Q1 · About you",
+   "label": "Q1 · Management",
    "voice": "interviewer",
-   "text": "Tell me about yourself.",
-   "speaker": "Interviewer",
-   "hash": "59743a0d01",
-   "audio": "audio/b030.mp3"
+   "text": "How would you work with department leads or partners you don't directly run?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g031",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Management",
+   "text": "Answer out loud. Land on: The Customer."
   },
   {
    "type": "bridge",
@@ -328,28 +294,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "f0c14a33fb",
-   "audio": "audio/b032.mp3"
+   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it."
   },
   {
    "type": "bridge",
    "id": "b033",
    "chapter": "ip",
-   "label": "Q2 · About you",
+   "label": "Q2 · Hard question",
    "voice": "interviewer",
-   "text": "What's your biggest weakness?",
-   "speaker": "Interviewer",
-   "hash": "6970a08714",
-   "audio": "audio/b033.mp3"
+   "text": "You're delivering for Domino's now. Why are you looking to leave?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g034",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Fix."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -357,28 +319,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short, real, work-related (no health or personal details): 1 the weakness. Two: what you do about it. Three: proof it's improving; about 30-45 seconds. Land it with: …and fix the cause so it doesn't happen again.",
-   "hash": "c2d976aebb",
-   "audio": "audio/b035.mp3"
+   "text": "The keys: short, no complaints, about 30 seconds: 1 delivering evenings since 2021, still there. Two: steady work while I built my research business. Three: ready to lead a store full time again; ends on the goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b036",
    "chapter": "ip",
-   "label": "Q3 · Management",
+   "label": "Q3 · About you (STAR)",
    "voice": "interviewer",
-   "text": "How would you run or improve this store?",
-   "speaker": "Interviewer",
-   "hash": "630814ba90",
-   "audio": "audio/b036.mp3"
+   "text": "Tell me about a time you had to do the right thing when it wasn't easy.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g037",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "About you (STAR)",
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -386,27 +344,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: respect THE system: not here to overhaul it. Two: ONE OR TWO tweaks at a time. Three: measure. Four: adjust; focus zone and on-fire zone. Five: ride the waves / goal. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "b5bd26e45d",
-   "audio": "audio/b038.mp3"
+   "text": "The keys: One: a real situation (law enforcement or retail), no confidential details. Two: the pressure to do otherwise. Three: what you did. Four: the result; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
    "id": "b039",
    "chapter": "ip",
-   "label": "Q4 · Scenario",
+   "label": "Q4 · Numbers",
    "voice": "interviewer",
-   "text": "Walk our store and tell me what you'd do.",
-   "speaker": "Interviewer",
-   "hash": "ab2d6b3e0c",
-   "audio": "audio/b039.mp3"
+   "text": "Transactions are flat but average ticket dropped 6 percent. What's going on, and what do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g040",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
+   "label": "Numbers",
    "text": "Answer out loud. Land on: This Store."
   },
   {
@@ -415,28 +369,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "7d35482fed",
-   "audio": "audio/b041.mp3"
+   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b042",
    "chapter": "ip",
-   "label": "Q5 · Hard question",
+   "label": "Q5 · Scenario",
    "voice": "interviewer",
-   "text": "Would you travel or transfer to another store?",
-   "speaker": "Interviewer",
-   "hash": "993af74125",
-   "audio": "audio/b042.mp3"
+   "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g043",
    "chapter": "ip",
    "sec": 35,
-   "label": "Hard question",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Fix."
   },
   {
    "type": "bridge",
@@ -444,27 +394,23 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short: 1 yes, within a reasonable drive of Villa Rica: Carrollton, Douglasville, Newnan, Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "0c1ec98cb2",
-   "audio": "audio/b044.mp3"
+   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again."
   },
   {
    "type": "bridge",
    "id": "b045",
    "chapter": "ip",
-   "label": "Q6 · Management (STAR)",
+   "label": "Q6 · Numbers",
    "voice": "interviewer",
-   "text": "Tell me about how you'd take over a store with problems and turn it around. What's your approach?",
-   "speaker": "Interviewer",
-   "hash": "8e4a874067",
-   "audio": "audio/b045.mp3"
+   "text": "Your store is 3 percent under its sales plan and payroll is 1.5 points over budget. What do you do?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g046",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management (STAR)",
+   "label": "Numbers",
    "text": "Answer out loud. Land on: This Store."
   },
   {
@@ -473,28 +419,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: a store with problems (shrink up, schedule off, team frustrated); T: stabilize first, then improve; A1 fires first: safety, coverage, what customers feel today; A2 ONE category AT A time: a measured ~1 percent gain in shrink, then loss prevention / dollar protection, then labor and sales; A3 track weekly so each gain holds and they compound; R: why (data work taught small changes add up; used to take big swings) and RadioShack district: 9 stores, 35-plus associates, top of the region. No made-up shrink percentages. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "6f5432c4ce",
-   "audio": "audio/b047.mp3"
+   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b048",
    "chapter": "ip",
-   "label": "Q7 · Scenario",
+   "label": "Q7 · Company",
    "voice": "interviewer",
-   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "3df1173e43",
-   "audio": "audio/b048.mp3"
+   "text": "How are we different from our competitors?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g049",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Customer."
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -502,111 +444,20 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (check the price, honor per policy). Five: thank her, check on the cashier, fix the sign. Land it with: If a customer is let down, I own it and I fix it.",
-   "hash": "12133e5b05",
-   "audio": "audio/b050.mp3"
+   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b051",
    "chapter": "ip",
-   "label": "Q8 · Numbers",
+   "label": "Q8 · Hard question",
    "voice": "interviewer",
-   "text": "What numbers would you watch as a store manager, and why?",
-   "speaker": "Interviewer",
-   "hash": "abfe8a61a5",
-   "audio": "audio/b051.mp3"
+   "text": "Tell me about Refiner's Gold. Is it profitable?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g052",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
-  },
-  {
-   "type": "bridge",
-   "id": "b053",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "23a09f3738",
-   "audio": "audio/b053.mp3"
-  },
-  {
-   "type": "bridge",
-   "id": "b054",
-   "chapter": "ip",
-   "label": "Q9 · Management (STAR)",
-   "voice": "interviewer",
-   "text": "Tell me about a time you led a change your team didn't like.",
-   "speaker": "Interviewer",
-   "hash": "1b025cd729",
-   "audio": "audio/b054.mp3"
-  },
-  {
-   "type": "gap",
-   "id": "g055",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Management (STAR)",
-   "text": "Answer out loud. Land on: The Fix."
-  },
-  {
-   "type": "bridge",
-   "id": "b056",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: star: S: Hilltop Bargains, new operating procedures; A1 explain the why; A2 involve the team in the how; A3 one change at a time, measure; R: procedures stuck, store ran smoother; tie back. Land it with: …and fix the cause so it doesn't happen again.",
-   "hash": "9ff008531b",
-   "audio": "audio/b056.mp3"
-  },
-  {
-   "type": "bridge",
-   "id": "b057",
-   "chapter": "ip",
-   "label": "Q10 · Numbers",
-   "voice": "interviewer",
-   "text": "Shrink doubled in one department this quarter. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "e476b01313",
-   "audio": "audio/b057.mp3"
-  },
-  {
-   "type": "gap",
-   "id": "g058",
-   "chapter": "ip",
-   "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
-  },
-  {
-   "type": "bridge",
-   "id": "b059",
-   "chapter": "ip",
-   "label": "Keys",
-   "voice": "anchor",
-   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "20c41de615",
-   "audio": "audio/b059.mp3"
-  },
-  {
-   "type": "bridge",
-   "id": "b060",
-   "chapter": "ip",
-   "label": "Q11 · Hard question",
-   "voice": "interviewer",
-   "text": "Can you work nights, weekends and holidays?",
-   "speaker": "Interviewer",
-   "hash": "86248697b8",
-   "audio": "audio/b060.mp3"
-  },
-  {
-   "type": "gap",
-   "id": "g061",
    "chapter": "ip",
    "sec": 35,
    "label": "Hard question",
@@ -614,13 +465,86 @@
   },
   {
    "type": "bridge",
+   "id": "b053",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: short, about 30 seconds: 1 independent research and analytics business since 2020. Two: tracked every business expense, monthly P&L records, data analysis, built dashboards and systems. Three: honest: a self-funded research venture. Four: now put that discipline back into leading a store. Never say 'managed budgets'.. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "ip",
+   "label": "Q9 · About you",
+   "voice": "interviewer",
+   "text": "Tell me about yourself.",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g055",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "ip",
+   "label": "Q10 · Scenario",
+   "voice": "interviewer",
+   "text": "A cashier refused to sell alcohol to someone without ID, and the customer is angry. What do you do?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g058",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Standard."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "ip",
+   "label": "Keys",
+   "voice": "anchor",
+   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: it's the law and company policy. Four: offer to ring up everything else. Five: praise the cashier afterward. Land it with: Same standard for everyone, and that's how I'd lead here."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "ip",
+   "label": "Q11 · Company",
+   "voice": "interviewer",
+   "text": "Did you visit one of our stores? What did you notice?",
+   "speaker": "Interviewer"
+  },
+  {
+   "type": "gap",
+   "id": "g061",
+   "chapter": "ip",
+   "sec": 35,
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
+  },
+  {
+   "type": "bridge",
    "id": "b062",
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings. Land it with: I'm ready to earn a store of my own here.",
-   "hash": "7eb69484a7",
-   "audio": "audio/b062.mp3"
+   "text": "The keys: One: yes, I walked it (when, which store). Two: one real strength you saw. Three: one opportunity, said respectfully. Four: what you'd do about it, small. Five: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
@@ -655,20 +579,18 @@
    "type": "bridge",
    "id": "b066",
    "chapter": "ip",
-   "label": "Q13 · Numbers",
+   "label": "Q13 · Team (STAR)",
    "voice": "interviewer",
-   "text": "Your store is 3 percent under its sales plan and payroll is 1.5 points over budget. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "ff8b236235",
-   "audio": "audio/b066.mp3"
+   "text": "Tell me about a time you developed someone into a leader.",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g067",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -676,28 +598,24 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
-   "hash": "1ada4d1eea",
-   "audio": "audio/b068.mp3"
+   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b069",
    "chapter": "ip",
-   "label": "Q14 · Scenario",
+   "label": "Q14 · Management",
    "voice": "interviewer",
-   "text": "Your district manager is visiting tomorrow and the store isn't where it should be. What do you do?",
-   "speaker": "Interviewer",
-   "hash": "d3b7fa5e6f",
-   "audio": "audio/b069.mp3"
+   "text": "How would you run or improve this store?",
+   "speaker": "Interviewer"
   },
   {
    "type": "gap",
    "id": "g070",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Fix."
+   "label": "Management",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -705,9 +623,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: safety first. Two: fix what customers see most: entrance, holes, end caps, signs. Three: honest about what you found. Four: the routine you're putting in place. Five: no staging, routines. Land it with: …and fix the cause so it doesn't happen again.",
-   "hash": "9d4190395b",
-   "audio": "audio/b071.mp3"
+   "text": "The keys: One: respect THE system: not here to overhaul it. Two: ONE OR TWO tweaks at a time. Three: measure. Four: adjust; focus zone and on-fire zone. Five: ride the waves / goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -774,7 +690,7 @@
    "label": "Close",
    "voice": "anchor",
    "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
-   "done_id": "ip-11",
+   "done_id": "ip-10",
    "hash": "f86238b5f1",
    "audio": "audio/b078.mp3"
   },
@@ -784,15 +700,15 @@
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Store-Ready, Day 11: Customer experience and the front end. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+   "text": "Store-Ready, Day 10: People II: coaching, accountability and hard conversations. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
   },
   {
    "type": "bridge",
    "id": "b080",
    "chapter": "sr",
-   "label": "Day 11: customer experience",
+   "label": "Day 10: people, part two",
    "voice": "anchor",
-   "text": "Welcome to Day eleven: customer experience and the front end. In a retail store, customers can buy most of what you sell somewhere else, often online. They come to you for convenience and trust. Today we'll cover why service is a sales strategy, how to run the front end with a few strong habits, how to turn an upset customer into a loyal one with a simple model called last, and how to read and act on customer survey scores. Let's start with the math of losing customers."
+   "text": "Welcome to Day ten: people, part two. Yesterday was about building and keeping a team. Today is about performance: coaching people every day, holding them accountable fairly, having hard conversations without making them personal, documenting properly, and knowing when to involve HR. This is the part of management many people dread. By the end of today, you'll have simple scripts and habits that make it manageable, and fair to everyone. It also connects directly to your One Minute Manager class, so you'll see those three secrets show up again."
   },
   {
    "type": "bridge",
@@ -800,275 +716,267 @@
    "chapter": "sr",
    "label": "Warm-up",
    "voice": "anchor",
-   "text": "Warm-up. Eleven hundred customers a day, three percent have a bad experience: thirty three people a day. If a quarter of them stop coming, that's about eight customers lost every day. Each was visiting twice a month. Eight lost customers a day for a year is about three thousand customers, times twenty four visits, times fourteen dollars, around a million dollars of visits at risk. Real numbers are lower, because many come back and some were occasional shoppers. But the point stands: small service failures, repeated daily, add up to very large numbers."
+   "text": "Warm-up. Coaching three people a day for five minutes, five days a week, is seventy five minutes a week. That's it. A little over an hour a week. Now the cost of avoiding a hard conversation: if one person's behavior drives two good people to quit at fifteen hundred dollars each, that's three thousand dollars, plus the damage to the team, plus the extra hours others work covering the gaps. Coaching is cheap. Avoiding it is expensive. Keep that comparison in mind whenever a hard conversation feels easier to put off."
   },
   {
    "type": "bridge",
    "id": "b082",
    "chapter": "sr",
-   "label": "Service is a sales strategy",
+   "label": "Coach daily, in small doses",
    "voice": "anchor",
-   "text": "In a retail store, people can buy most things somewhere else, often online. They come to you for convenience and trust. Fast checkout and a friendly greeting are what bring them back. And customers tend to remember the last couple of minutes of a visit, which is usually the register. So the front end is where your reputation is made. Remember the sales equation from Day two: traffic is the first box. Service is how you protect and grow traffic. It's not a soft extra. It's a core sales strategy."
+   "text": "Coaching should be daily and small. Observe the work yourself, don't rely on rumors. Ask: what's getting in the way? Sometimes the answer is a broken scanner, not a lazy person. Show the standard, demonstrate it. And follow up, and when they improve, praise it. This is the One Minute Manager in action: goals, praise, and re-directs as a daily habit. Most of a manager's coaching happens in two-minute moments on the floor, not in formal meetings."
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sr",
-   "label": "What customers want from a retail store",
+   "label": "Observe, don't assume",
    "voice": "anchor",
-   "text": "What do retail customers actually want? Most want to find what they need fast, find it in stock, get through a short line, get friendly help when they need it, and shop in a clean, safe store. Notice how practical that list is. Very few customers expect anything fancy. They want the basics done well, every time. That's good news, because the basics are exactly what a store manager controls through the schedule, the truck, training and standards. Great service in a retail store is mostly great execution."
+   "text": "Let's go deeper on observing. When someone tells you a cashier is slow or rude, don't act on the story alone. See it yourself. Look at the whole situation: is the cashier slow because the scanner keeps failing, or because they're on a register with no bags? Check the tools and the process before you judge the person. And separate facts from stories. A fact is: the line had six people for ten minutes. A story is: she doesn't care. Coaching built on facts is fair and works. Coaching built on stories feels unfair and backfires."
   },
   {
    "type": "bridge",
    "id": "b084",
    "chapter": "sr",
-   "label": "Running the front end",
+   "label": "Ask before you tell",
    "voice": "anchor",
-   "text": "Running the front end comes down to a few habits. Greet every customer within a few seconds of walking in or reaching the register. Set a line standard, for example no more than three people waiting, and open a register when it's hit, with backup trained to jump in. Keep the entrance clean, bright and stocked, because it's the first impression. And keep seasonal and promotional displays set right, since they drive a lot of impulse sales. Four habits, done every shift, make the front end strong."
+   "text": "Asking before telling is a powerful habit. When performance slips, start with a question: what's getting in the way? What would make this easier? Then really listen. You'll be surprised how often the answer is something you can fix: a confusing process, missing supplies, a schedule that makes them rush to catch a bus, or a coworker conflict. Fix your part first. People respond much better to correction when they see their manager removing obstacles, not just pointing out mistakes."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sr",
-   "label": "The greeting",
+   "label": "Floor coaching: three examples",
    "voice": "anchor",
-   "text": "Let's talk about the greeting, because it's small and powerful. Eye contact and a simple hello within a few seconds. At the door if someone's near it, and always at the register. Everyone greets, not just cashiers: stockers in the aisles, shift leads, you. A greeting makes the store feel friendly, and it also deters theft, because people planning to steal don't like being noticed. Make it one of your One Minute goals for every role, and praise it constantly in your first weeks. It's one of the fastest culture changes you can make."
+   "text": "Here are three quick floor coaching moments. A cashier skips greetings when it's busy. Observe, then ask: I noticed greetings drop when the line gets long, what makes that hard? Then show a quick greeting that takes one second, and praise it next time. A stocker puts new stock in front of old. Show the rotation once, explain expiration dates, and check the next aisle together. A shift lead is stocking during the rush while the line grows. Ask: what's your priority when the line hits three? Then praise the next time they jump to the register. Each moment takes about two minutes and prevents a much bigger problem later."
   },
   {
    "type": "bridge",
    "id": "b086",
    "chapter": "sr",
-   "label": "The first impression: outside and entrance",
+   "label": "Coaching high performers",
    "voice": "anchor",
-   "text": "The customer experience starts before people walk in. The parking lot: is there trash, are carts scattered, is it well lit at night? The windows and doors: are they clean, are old signs taken down? The entrance: are the displays full, fresh and on time, or half empty and out of season? Is the entrance welcoming, or cluttered with boxes? Walk in from the parking lot once a day like a customer would. You'll notice things you never see from behind the counter. First impressions shape how people judge everything else in the visit."
+   "text": "Don't forget to coach your best people. High performers often get the least coaching, because managers are busy fixing problems. But they need it too, just different. Give them stretch goals and new skills: training a new hire, leading a reset, learning the cash office. Give them honest feedback on their leadership, not just their tasks. And be careful not to only use them to cover gaps and fix everyone else's mistakes. That's the fastest way to burn out and lose your best people. Ask them what they want to learn next, and help them get there."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sr",
-   "label": "The line standard",
+   "label": "Accountability that's fair",
    "voice": "anchor",
-   "text": "The line standard is the single most important front-end habit. Pick a trigger, like three people waiting. Decide who backs up the register on each shift, by name, so there's no confusion. When the trigger hits, backup leaves their task immediately, because the task can wait and the customer can't. And praise every quick backup, especially early on. You can measure this: watch the line at the evening rush for a week before and a week after. It's one of the most visible early wins a new store manager can deliver."
+   "text": "Accountability is fair only if the expectation was clear first. So make sure people know the standard. Hold everyone to the same standard, your favorite employee too. Consistency protects fairness and protects the company legally. Address problems early and in private. And when it reaches discipline, follow the company's progressive steps and involve HR as policy requires. Fair accountability isn't harsh. It's predictable. People know what's expected, and they know what happens if they don't meet it."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sr",
-   "label": "Worked example: line standard math",
+   "label": "Consistency protects everyone",
    "voice": "anchor",
-   "text": "Here's why the line standard matters so much. At five PM, there are six people in line and one register open. If each transaction takes about a minute and a half, the last person waits about nine minutes. That's long enough that some people walk out and some never come back. Open a second register, and the wait roughly halves, to about four and a half minutes. Open a third, and it's about three. Short lines protect traffic, ticket and customer scores all at once. That's why backup at the rush is worth almost any task it interrupts."
+   "text": "Consistency deserves its own minute. Favoritism destroys trust faster than almost anything a manager can do. If your best cashier gets away with being late but a newer one gets written up, everyone notices, and resentment spreads. Inconsistency also creates legal risk, because unequal treatment can look like discrimination even when it isn't intended. The rule is simple: same rule, same response, for everyone. And document similar situations in similar ways. Consistency is what lets you be firm and fair at the same time."
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sr",
-   "label": "The checkout experience",
+   "label": "Progressive discipline, simply",
    "voice": "anchor",
-   "text": "The checkout experience is the last memory of the visit, so make it good. Greet with eye contact. Scan accurately and efficiently. Make the loyalty or program offer per company policy, briefly and politely. Bag carefully, especially heavy or fragile items. And thank the customer, by name if it's on their card and appropriate. Small touches, like pointing out a deal they missed, or offering a receipt survey, add up. Train these steps with new cashiers and praise them when they do it well."
+   "text": "Most companies use some form of progressive discipline. The exact steps and names vary, so learn the company's process precisely. In general, it looks like this: everyday coaching and re-directs first. If a problem continues, a documented verbal warning. Then a written warning. Then a final warning. And if it still continues, termination, always following company policy and with HR involved. Serious issues, like violence, theft or harassment, can skip steps according to policy. The purpose of progressive discipline is to give people a fair chance to improve, with clear notice at each step."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sr",
-   "label": "Helping on the floor",
+   "label": "Attendance",
    "voice": "anchor",
-   "text": "On the sales floor, help means walking people to what they need, not just pointing. Teach everyone the store layout and the most requested items, like batteries, reading glasses, phone chargers and certain medicines. When someone doesn't know, they should call for help, not guess. And never accept that's not my job. Helping customers is everyone's job. Even a stocker in the middle of the truck should stop to help a customer find something. The truck can wait a minute. The customer's impression can't be undone."
+   "text": "Attendance is one of the most common issues you'll handle. Explain the call-out rules clearly from day one: how to call out, how much notice, and who to contact. Track attendance factually, with dates and times. When you see a pattern starting, like two late arrivals in a week, talk early, using the script. Many attendance problems have real causes, like transportation or childcare, and early conversations can solve them. And follow the company's attendance policy exactly, especially for anything involving leave or medical issues, where HR should guide you."
   },
   {
    "type": "bridge",
    "id": "b091",
    "chapter": "sr",
-   "label": "Beauty, photo and special services",
+   "label": "Improvement plans",
    "voice": "anchor",
-   "text": "Some areas of a retail store need trained, available help: beauty, where customers want advice, the photo counter, and other services depending on the store. These areas often have higher-margin products and services, so good help there drives both satisfaction and profit. Staff them during the times customers actually shop them, which your transaction reports can show. Make sure the people working there are trained, and praise them when customers compliment their help. A beauty associate who knows the products and makes customers feel welcome can become one of the store's biggest assets."
+   "text": "When performance problems continue, many companies use a formal improvement plan. It has specific goals, a timeline, the support you'll provide, like training and weekly check-ins, and clear consequences if the goals aren't met. Follow the company's process and HR guidance for these. The point is to give a real, fair chance to succeed, not to build a paper trail for a decision you've already made. Many people do turn around on a clear plan with real support. When they do, praise it generously. And when they don't, the decision is fair and well documented."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sr",
-   "label": "Accessibility and patience",
+   "label": "The hard conversation: a script",
    "voice": "anchor",
-   "text": "A retail serves everyone: older customers, parents juggling kids, people with disabilities, people who are sick. Train your team to notice when someone could use help: reaching a high shelf, carrying a heavy case of water, finding an item, or reading small print on a label. Be patient at the register with people who are slower, confused, or counting change. Many of your most loyal customers are older adults who come in every week for prescriptions. Treating every customer with patience and dignity is the right thing to do, and it builds the kind of loyalty that keeps a store strong for years."
+   "text": "Here's a simple script for hard conversations. Facts: on Tuesday you arrived forty minutes late without calling. Impact: the front was uncovered during the rush and the team had to scramble. Listen: what's going on? There may be something real happening. Expectation and next step: I need you here on time, and if something comes up, call me before the shift. Then document it: date, facts, what was said, what's expected. Calm, specific, about behavior, never about the person's character."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sr",
-   "label": "Clean and safe",
+   "label": "Before the conversation",
    "voice": "anchor",
-   "text": "Cleanliness is part of customer experience. Customers judge a health store by how clean it is. Keep the entrance, floors, counters and any public restrooms clean. Clean spills immediately, which is also a safety issue. Do recovery, which means straightening and facing products, during slow times and after peaks, not only at close. And keep the store bright and organized. A clean, faced store tells customers that someone cares, and it makes them more likely to trust the pharmacy too."
+   "text": "Prepare for hard conversations. Get the facts straight: dates, times, what happened, who saw it. Pick a private place and a time that isn't in the middle of the rush. Check the company policy, so you know where this fits in the discipline steps. Calm yourself first. If you're angry, wait. And plan your opening line, because the first sentence sets the tone. Something simple like: I want to talk about something that happened Tuesday, and I want to hear your side too. Five minutes of preparation prevents most hard conversations from going badly."
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sr",
-   "label": "Service recovery: LAST",
+   "label": "During the conversation",
    "voice": "anchor",
-   "text": "When something goes wrong, use a simple model: last. Listen, without interrupting, let them finish. Apologize sincerely: I'm sorry this happened. Solve it, within company policy, and if you can't do exactly what they want, offer what you can. And thank them for telling you. A customer whose problem is solved well often becomes more loyal than one who never had a problem, because they've seen how you handle things when it matters."
+   "text": "During the conversation, get to the point quickly. Long small talk before bad news makes people anxious. Stay calm. If they get emotional or raise their voice, lower yours and slow down. Listen fully to their side, without interrupting, and take it seriously. Sometimes you'll learn something that changes the situation. Agree on the next step clearly: what will change, by when, and when you'll check in. And end respectfully, ideally by reaffirming the person, just like a One Minute re-direct. People should leave knowing exactly what's expected and that you still believe they can do it."
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sr",
-   "label": "LAST in detail: listen and apologize",
+   "label": "When they get defensive",
    "voice": "anchor",
-   "text": "Let's go deeper. Listen: let them finish, even if they're angry, and don't defend or explain while they're talking. Then repeat back what you heard: so the coupon didn't work, and you waited ten minutes for help. That shows you understood. Apologize sincerely for the experience. You can apologize for how they feel and what happened, even if the store did nothing wrong. Stay calm, and if they raise their voice, lower yours. Most angry customers calm down a lot once they feel heard."
+   "text": "Sometimes people get defensive. They deny it, blame someone else, or get angry. Don't argue. Return calmly to the facts: I understand you see it differently. What I know is that you arrived at eleven forty, and we didn't get a call. Acknowledge feelings without changing the standard: I can see you're frustrated, and I want to understand what's going on. And if the conversation gets too heated, it's fine to pause and continue later, maybe with HR or another manager present. Your calm is the most important tool in the room."
   },
   {
    "type": "bridge",
    "id": "b096",
    "chapter": "sr",
-   "label": "LAST in detail: solve and thank",
+   "label": "Never by text",
    "voice": "anchor",
-   "text": "Solve: offer what company policy allows. If you can't do exactly what they want, offer an alternative: I can't apply that coupon because it expired, but I can show you this week's deal on the same product. Follow through on anything you promise, like a call back or a special order. And thank them: thank you for letting me know, it helps us get better. Then, if it revealed a store problem, like a confusing sign or a broken scanner, fix it. Every complaint is free information about your store."
+   "text": "One practical rule: never have a hard conversation by text or group chat. Text and email lose tone, and a correction that would sound calm in person can read as harsh or angry on a screen. It's also easy to forward, which creates embarrassment and drama. Have hard conversations in person, privately. Use text only for scheduling and simple facts. After an important conversation, it's often good to follow up in writing, following company practice, with a short summary of what was agreed. That record is factual, not emotional, and it helps everyone remember the same thing."
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sr",
-   "label": "When customers cross the line",
+   "label": "Documentation",
    "voice": "anchor",
-   "text": "Sometimes customers cross the line: yelling, cursing at staff, or threatening. Stay calm and don't escalate. Set a respectful boundary: I want to help you, and I need us to talk calmly. If it continues, get another manager, and follow company policy, which may include asking them to leave or calling for help. Your team's safety comes first. Afterward, check on the employee involved, because these moments are upsetting. Your team will remember that you protected them."
+   "text": "Documentation is what your loss prevention and investigation background makes you good at. Write it the same day, with the date. Facts, not opinions: arrived at eleven forty, not was being lazy. What was said and agreed. And use the company's forms and HR guidance. Good documentation protects the employee, you and the company, because it makes decisions fair and clear. If a situation ever escalates to termination or a legal complaint, the documentation will be what everyone relies on."
   },
   {
    "type": "bridge",
    "id": "b098",
    "chapter": "sr",
-   "label": "Phone and online orders",
+   "label": "Worked example: opinions into facts",
    "voice": "anchor",
-   "text": "Customer experience also happens on the phone and through online or app orders, depending on what the store offers. Phones should be answered promptly and politely, with accurate information. Pickup orders should be ready on time and easy to find. If an order is short or delayed, tell the customer before they arrive, if possible. These customers often never see your sales floor, so the phone call or the pickup is their whole impression of the store. Hold them to the same standard as in person. Ask your team what problems customers mention about orders, and fix the most common ones."
+   "text": "Let's practice turning opinions into facts. She has a bad attitude becomes: on December eighth at two PM, she told a customer that's not my job and walked away. He's always late becomes: late three times in two weeks, December first by fifteen minutes, December fifth by forty, December ninth by twenty. They don't care becomes: aisle seven not faced at close on December second and fourth, after the expectation was set on November thirtieth. Notice that the fact versions are harder to argue with, easier to fix, and fair to the person."
   },
   {
    "type": "bridge",
    "id": "b099",
    "chapter": "sr",
-   "label": "Empowering the team to fix problems",
+   "label": "Worked example: the skipped safe drop",
    "voice": "anchor",
-   "text": "Customers hate hearing let me find a manager for every small problem. So empower your team, within policy. Make clear what associates and shift leads can fix on their own: a price check, honoring the shelf price when a tag is wrong if company policy allows, a quick return with a receipt. Make clear what needs a manager. Then let them handle the small stuff, and praise good judgment when they do. When you trust people to solve problems, customers get faster help, and associates feel respected. That's a service culture and a retention tool at the same time."
+   "text": "Let's run the script on a real case. A shift lead skipped the safe drop twice this week. Facts: Monday and Wednesday, the six PM safe drop wasn't done. Impact: too much cash in the drawers is a safety risk and a loss risk, and it's policy. Listen: what got in the way? Maybe they were alone on the front. Expectation: the drop happens at six every shift, and if it's slammed, call me and I'll cover the register. Then document it and follow up Friday. If they did it right, praise it."
   },
   {
    "type": "bridge",
    "id": "b100",
    "chapter": "sr",
-   "label": "Reading survey scores",
+   "label": "Performance vs conduct",
    "voice": "anchor",
-   "text": "Most chains survey customers. Look at the trend, not one bad day. Read the written comments, because they tell you the why behind the score. Pick one driver to fix at a time, like checkout speed or cleanliness. And share the good comments with the team by name. Nothing motivates an associate like hearing a customer praised them. Survey scores are also one of the numbers your district manager watches, so improving them is a visible win."
+   "text": "It helps to separate two kinds of problems. Performance problems are when someone is trying but can't yet meet the standard, like a slow new cashier. Those call for coaching, training and time. Conduct problems are when someone chooses not to follow the rules, like rudeness, repeated lateness without calling, or ignoring safety steps. Those call for a faster, firmer response through the discipline process. Treating a performance problem like a conduct problem feels unfair and crushes people. Treating a conduct problem like a performance problem lets bad behavior spread."
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sr",
-   "label": "Turning comments into action",
+   "label": "When to call HR",
    "voice": "anchor",
-   "text": "Here's a practical way to use comments. For one month, tally every comment by theme: wait time, friendliness, cleanliness, out-of-stocks, pharmacy, prices. The top theme is your next focus. Then fix the process behind it, not just the person. If comments say long lines, the fix is the line standard and the evening schedule. If comments say rude staff, look for training, coaching and maybe a specific shift's culture. Then re-check next month. Comments are your customers telling you exactly what to work on, for free."
+   "text": "Know when to call HR right away, instead of handling it alone. Any harassment or discrimination concern. Anything about safety or violence. Possible theft or fraud, which also involves loss prevention. And anything legal or unclear, like questions about leave, accommodations or a complaint about a manager. Asking HR early is not weakness. It's how strong managers protect everyone. HR has seen these situations many times and can guide you through the correct process."
   },
   {
    "type": "bridge",
    "id": "b102",
    "chapter": "sr",
-   "label": "Mystery-shop your own store",
+   "label": "Investigations: your role",
    "voice": "anchor",
-   "text": "A simple tool: mystery-shop your own store once a week. Walk in from the parking lot like a customer. Time how long until someone greets you. Try to find three items without help, then ask someone for help with a fourth and note how they respond. Time the line at the register. Score each part, and fix the biggest gap. You can also ask a trusted friend or family member to shop the store and tell you honestly how it felt. Seeing the store through a customer's eyes keeps you from getting used to problems."
+   "text": "When something serious happens, like a harassment complaint or a suspected theft, know your role. Report the concern promptly through the right channel. Preserve the facts: write down what you know and when you learned it. Don't gossip about it with the team. Let HR or loss prevention lead the investigation, following company policy, and don't run your own beyond what they ask you to do. And protect confidentiality, for the person who complained and the person accused. Handling serious matters calmly and by the book protects people's rights, the company, and your credibility as a manager."
   },
   {
    "type": "bridge",
    "id": "b103",
    "chapter": "sr",
-   "label": "Worked example: what lost customers cost",
+   "label": "Terminations, done right",
    "voice": "anchor",
-   "text": "Let's run today's calculator. Five customers lost per week. Each visited twice a month with a fourteen dollar average ticket. One week's lost customers cost five times two visits times twelve months times fourteen dollars, sixteen hundred eighty dollars a year. If you keep losing five a week for a year, and on average each lost customer was gone for half the year, that's about forty three thousand dollars. Small service slips compound. That's why the habits we covered today matter so much."
+   "text": "Terminations are the hardest part of management, and they must be done right. Only terminate according to company policy and with HR's guidance. Keep the meeting private, short and respectful, ideally with another manager or HR present. State the facts and the decision clearly, without arguing or re-debating. Explain next steps, like final pay and returning property, per company process. Protect the person's dignity: no audience, no humiliation. And protect the store: follow procedures for keys, codes and system access. How you treat someone on their worst day says a lot about you as a leader."
   },
   {
    "type": "bridge",
    "id": "b104",
    "chapter": "sr",
-   "label": "Front end and the pharmacy",
+   "label": "After someone leaves",
    "voice": "anchor",
-   "text": "Remember that pharmacy patients judge the whole store. If a patient waits ten minutes at the pharmacy, then another five at a front register, the whole visit feels bad. Coordinate front-end coverage with pharmacy peaks, help with pickups where policy allows, and keep the waiting area clean and stocked. In the customer's mind, there's one store, not two departments. Your customer experience plan should include the pharmacy experience, built with the pharmacy manager."
+   "text": "After someone leaves, especially if they were let go, the team will have questions. Tell them briefly that the person is no longer with the company, without details, out of respect for privacy and company policy. Don't speculate or criticize the person. Make sure the schedule is covered, because the team's first worry is often extra shifts. Then reassure and refocus: here's how we're covering the gap, and here's today's priority. A calm, respectful approach keeps the team stable and shows them they'd be treated fairly too."
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "sr",
-   "label": "Scenario: the rush",
+   "label": "Handling complaints between employees",
    "voice": "anchor",
-   "text": "Scenario. It's five forty five PM, one register is open, six people are in line, and a cashier is stocking candy. What do you do? Open a second register immediately, the cashier or you. Acknowledge the line: thanks for waiting, next register is open. Afterward, set the line standard with the team, assign who backs up the front at peak times by name, and move candy stocking to a slower hour. Then praise the first person who opens a register on their own the next day."
+   "text": "You'll get complaints between employees: he's rude to me, she never helps, they talk about me. Take every complaint seriously. Listen to each person privately. If anything suggests harassment or discrimination, go to HR right away, and don't try to investigate it yourself beyond what policy allows. For everyday conflicts, coach both people on respectful behavior, set clear expectations, and follow up. Never take sides based on who you like more. Team conflict left alone spreads and drives good people away."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "sr",
-   "label": "Scenario: the coupon",
+   "label": "Scenario: top performer, bad behavior",
    "voice": "anchor",
-   "text": "Scenario. A customer's coupon won't scan, she's upset, and the line behind her is building. What do you do? Call for backup to keep the line moving. Then last. Listen fully. Apologize: I'm sorry, that's frustrating. Solve: check the coupon terms. If it's valid, apply it per policy. If it's expired or for a different product, explain kindly and offer an alternative, like the current deal. Thank her for her patience. Afterward, check whether the coupon was in your ad and set up wrong. If so, fix it, because other customers will hit the same problem."
+   "text": "Scenario. Your most productive associate is great with numbers but rude to coworkers. Two people complained. What do you do? Same standard for everyone, even top performers. Meet privately. Facts: the specific incidents. Impact: team morale and the complaints. Listen. Expectation: respectful behavior is part of the job, not optional. Next step and follow-up. Document. If it involves harassment or discrimination, involve HR right away. Letting a top performer treat people badly tells the whole team that results matter more than respect, and you'll lose your other good people."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "sr",
-   "label": "Scenario: survey scores falling",
+   "label": "Scenario: the employee in crisis",
    "voice": "anchor",
-   "text": "Scenario. Customer scores have dropped six points over two months. Comments say long lines and nothing on the shelf. Labor has been running under budget. What's the story? Hours were cut in the wrong places, so lines got long at the rush and the truck fell behind, causing out-of-stocks. Customers noticed. The fix: put hours back at the evening peak and on truck day, set the line standard, and restore in-stock. Then tell your district manager what you're doing and track scores and transactions. Remember Day five: chasing the lowest labor number can cost more than it saves."
+   "text": "Scenario. A usually reliable associate is suddenly late, distracted and making mistakes. When you ask what's going on, they tell you about a crisis at home. What do you do? Show genuine care and listen. Point them to company resources, like an employee assistance program if available, and HR for leave options. Adjust what's reasonable within policy, like a temporary schedule change. But keep the standards clear: we need to work out a plan that works for you and for the store. Follow up. Good managers can be both caring and clear at the same time."
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "sr",
-   "label": "Building a service culture",
+   "label": "Scenario: the no-call, no-show",
    "voice": "anchor",
-   "text": "A service culture is built, not announced. Hire friendly, reliable people, using the structured questions from Day nine. Set clear service goals for every role: greeting, backup, helping on the floor. Praise service by name, often, and share customer compliments. And model it yourself: greet customers on your walks, help someone find an item, jump on a register at the rush. When the team sees the store manager doing it, it becomes how things are done here."
+   "text": "Scenario. An associate didn't show up and didn't call for their shift, and it's the second time this month. What do you do? First, cover the shift using your call-out plan. Then check company policy, because no-call, no-shows usually have specific rules. When they return, have the conversation privately. Facts: two no-call, no-shows this month, on these dates. Impact: the team was short during the rush. Listen: what happened? Expectation: call before any missed shift, every time. Then document it and follow the discipline steps the policy requires."
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "sr",
-   "label": "Your service standards card",
+   "label": "Coaching your shift leads to coach",
    "voice": "anchor",
-   "text": "Let's put today on one small card you can give every team member. Our service standards. Greet every customer within seconds. Backup when the line hits three. Walk customers to what they need. When things go wrong, listen, apologize, solve and thank. And thank every customer at the register. Five standards, simple enough to remember, observable enough to praise and coach. Review them at huddles, praise them by name, and include them in every new hire's day one goals. That one card can change a store's customer scores within a couple of months."
+   "text": "You won't be there for every issue, so teach your shift leads to coach too. Teach them the facts, impact, listen, expectation script. Role-play a hard conversation with them before they need it. Back them up in front of the team, and coach them privately if they handled something poorly. Review their documentation so it stays factual. Shift leads who can coach make your store run better and build your bench. And when they eventually become store managers, they'll remember you taught them."
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "sr",
-   "label": "Your first-month service plan",
+   "label": "Your weekly people routine",
    "voice": "anchor",
-   "text": "Here's a first-month service plan for a new store. Week one: watch the evening rush several times, and read a month of survey comments, tallying the themes. Week two: launch the line standard with named backup on every shift, and adjust the schedule so the rush is covered. Week three: launch the greeting and floor-help standards, with your service card and lots of praise. Week four: re-check comments and line times against your starting point. You'll likely see improvement fast, and you'll have numbers to show your district manager."
+   "text": "Let's turn today into a weekly people routine. Daily: three coaching moments and three specific praisings, spread across the team. Weekly: review your notes from the past week, and make sure every promised follow-up happens. Weekly: one development conversation with someone on your bench, about what they want to learn next. And as needed: handle hard conversations within twenty four hours of the issue, after you've gathered facts and calmed down. This routine takes maybe two hours a week in total, and it prevents most of the people problems that eat managers' time."
   },
   {
    "type": "bridge",
    "id": "b111",
    "chapter": "sr",
-   "label": "Floating: study the front ends",
+   "label": "Interview tie-in",
    "voice": "anchor",
-   "text": "While you float, make the front end one of your study areas. In each store, time the evening line for a few minutes. Notice who greets customers and who doesn't. Ask the store manager or shift lead how they handle backup at the rush, and what they do about recurring complaints. Look at their survey scores if they'll share them, and compare. You'll quickly see that the stores with the best scores usually aren't doing anything fancy. They're doing the basics, every shift, without exception. Write down the habits you want to steal for your own store."
+   "text": "Your interview may ask about holding someone accountable or handling a difficult employee. Use the script as the shape of your story. I noticed a specific problem, I gathered the facts, I talked to them privately, explained the impact, listened to their side, set a clear expectation, documented it, and followed up. Mention that you held everyone to the same standard and followed the company process. Your Domino's story about raising an issue through the proper channel fits this well: factual, private, documented and by the book."
   },
   {
    "type": "bridge",
    "id": "b112",
    "chapter": "sr",
-   "label": "Interview tie-in",
+   "label": "Recap",
    "voice": "anchor",
-   "text": "If your interview asks how you'd improve customer experience, here's a strong answer. I'd focus on the basics customers care about most: a greeting within seconds, short lines with a clear backup standard at the rush, full shelves, and a clean store. When something goes wrong, I'd use a simple recovery approach: listen, apologize, solve it within policy, and thank them. I'd read survey comments to find the top issue, fix the process behind it, and share customer praise with the team by name. Practical, specific, and tied to results."
+   "text": "Recap. Coach daily in small doses: observe, ask, show, follow up. Set clear expectations and hold everyone to the same standard. Use the script for hard conversations: facts, impact, listen, expectation, then document. Separate performance problems from conduct problems. Follow the company's discipline steps, and call HR early for anything serious. And teach your shift leads to do the same. Now do the worked examples and the quiz. Tomorrow, Day eleven: customer experience and the front end."
   },
   {
    "type": "bridge",
    "id": "b113",
    "chapter": "sr",
-   "label": "Recap",
-   "voice": "anchor",
-   "text": "Recap. Service is a sales strategy, because it protects traffic. Greet fast and enforce a line standard with named backup. Keep the front, floors and displays clean and set, and help customers by walking them to what they need. Use last for upset customers: listen, apologize, solve, thank. Use survey trends and comments to fix one driver at a time, and share praise by name. Now do the worked examples and the quiz. Tomorrow, Day twelve: operations and compliance."
-  },
-  {
-   "type": "bridge",
-   "id": "b114",
-   "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario. It's 5:45 PM, one register is open, six people are in line, and a cashier is stocking candy. What do you do?"
+   "text": "Today's scenario. Your most productive associate is great with numbers but rude to coworkers. Two people complained. What do you do?"
   },
   {
    "type": "gap",
-   "id": "g115",
+   "id": "g114",
    "chapter": "sr",
    "sec": 45,
    "label": "scenario",
@@ -1076,23 +984,23 @@
   },
   {
    "type": "bridge",
-   "id": "b116",
+   "id": "b115",
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Open a second register immediately (the cashier or you). Acknowledge the line: 'Thanks for waiting, next register is open.' Afterward, set the line standard with the team and assign who backs up the front at peak times."
+   "text": "Here's a strong answer. Same standard for everyone, even top performers. Meet privately. Facts (specific incidents), impact (team morale, complaints), listen, expectation (respectful behavior is part of the job), next step and follow-up. Document. If it involves harassment or discrimination, involve HR right away."
   },
   {
    "type": "bridge",
-   "id": "b117",
+   "id": "b116",
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Explain how you'd make customers want to come back, like you're teaching a 10-year-old."
+   "text": "Explain how to have a hard conversation with an employee, like you're teaching a 10-year-old."
   },
   {
    "type": "gap",
-   "id": "g118",
+   "id": "g117",
    "chapter": "sr",
    "sec": 40,
    "label": "say it back",
@@ -1100,192 +1008,190 @@
   },
   {
    "type": "bridge",
-   "id": "b119",
+   "id": "b118",
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "I make sure everyone gets a hello, the lines stay short, and the store looks clean. If someone's upset, I listen, say sorry, fix it, and thank them. People come back to stores where they feel welcome and don't wait long."
+   "text": "I talk to them privately. I say exactly what happened and why it matters. Then I listen, because maybe something's wrong. Then I say clearly what I need from now on, write it down, and check back later."
   },
   {
    "type": "bridge",
-   "id": "b120",
+   "id": "b119",
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
-   "hash": "34f8f0fe86",
-   "audio": "audio/b120.mp3"
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+  },
+  {
+   "type": "quiz",
+   "id": "q120",
+   "chapter": "sr",
+   "label": "Store-Ready Q1",
+   "q": "First step before holding someone accountable?",
+   "o": [
+    "Write them up",
+    "Make sure the expectation was clear",
+    "Tell the team",
+    "Cut hours"
+   ],
+   "a": 1,
+   "why": "Fairness starts with clarity.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. First step before holding someone accountable? A: Write them up. B: Make sure the expectation was clear. C: Tell the team. D: Cut hours.",
+    "audio_right": "That's right. Fairness starts with clarity.",
+    "audio_wrong": "The answer is B, Make sure the expectation was clear. Fairness starts with clarity."
+   }
   },
   {
    "type": "quiz",
    "id": "q121",
    "chapter": "sr",
-   "label": "Store-Ready Q1",
-   "q": "Customers often remember most…",
+   "label": "Store-Ready Q2",
+   "q": "Which is a fact?",
    "o": [
-    "Parking",
-    "The last minutes at the register",
-    "Ceiling tiles",
-    "The weekly ad"
+    "He's lazy",
+    "He arrived at 11:40 for an 11:00 shift",
+    "She hates the job",
+    "They don't care"
    ],
    "a": 1,
-   "why": "The end of the visit sticks.",
+   "why": "Observable and specific.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Customers often remember most… A: Parking. B: The last minutes at the register. C: Ceiling tiles. D: The weekly ad.",
-    "audio_right": "That's right. The end of the visit sticks.",
-    "audio_wrong": "The answer is B, The last minutes at the register. The end of the visit sticks."
+    "audio_q": "Question 2. Which is a fact? A: He's lazy. B: He arrived at 11:40 for an 11:00 shift. C: She hates the job. D: They don't care.",
+    "audio_right": "That's right. Observable and specific.",
+    "audio_wrong": "The answer is B, He arrived at 11:40 for an 11:00 shift. Observable and specific."
    }
   },
   {
    "type": "quiz",
    "id": "q122",
    "chapter": "sr",
-   "label": "Store-Ready Q2",
-   "q": "LAST stands for…",
+   "label": "Store-Ready Q3",
+   "q": "A top performer breaks a rule. You…",
    "o": [
-    "Look, Ask, Sell, Tell",
-    "Listen, Apologize, Solve, Thank",
-    "Leave, Avoid, Stop, Talk",
-    "Learn, Act, Score, Track"
+    "Let it go",
+    "Hold the same standard",
+    "Promote them",
+    "Ignore complaints"
    ],
    "a": 1,
-   "why": "Recovery model.",
+   "why": "Consistency protects fairness.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. last stands for… A: Look, Ask, Sell, Tell. B: Listen, Apologize, Solve, Thank. C: Leave, Avoid, Stop, Talk. D: Learn, Act, Score, Track.",
-    "audio_right": "That's right. Recovery model.",
-    "audio_wrong": "The answer is B, Listen, Apologize, Solve, Thank. Recovery model."
+    "audio_q": "Question 3. A top performer breaks a rule. You… A: Let it go. B: Hold the same standard. C: Promote them. D: Ignore complaints.",
+    "audio_right": "That's right. Consistency protects fairness.",
+    "audio_wrong": "The answer is B, Hold the same standard. Consistency protects fairness."
    }
   },
   {
    "type": "quiz",
    "id": "q123",
    "chapter": "sr",
-   "label": "Store-Ready Q3",
-   "q": "A line standard tells you…",
+   "label": "Store-Ready Q4",
+   "q": "A harassment complaint. You…",
    "o": [
-    "When to close",
-    "When to open another register",
-    "Price",
-    "Hours"
+    "Handle it quietly",
+    "Contact HR right away",
+    "Ignore it",
+    "Tell the team"
    ],
    "a": 1,
-   "why": "Trigger for backup.",
+   "why": "Serious issues go to HR early.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. A line standard tells you… A: When to close. B: When to open another register. C: Price. D: Hours.",
-    "audio_right": "That's right. Trigger for backup.",
-    "audio_wrong": "The answer is B, When to open another register. Trigger for backup."
+    "audio_q": "Question 4. A harassment complaint. You… A: Handle it quietly. B: Contact HR right away. C: Ignore it. D: Tell the team.",
+    "audio_right": "That's right. Serious issues go to HR early.",
+    "audio_wrong": "The answer is B, Contact HR right away. Serious issues go to HR early."
    }
   },
   {
    "type": "quiz",
    "id": "q124",
    "chapter": "sr",
-   "label": "Store-Ready Q4",
-   "q": "Best use of survey scores?",
+   "label": "Store-Ready Q5",
+   "q": "Hard conversation order?",
    "o": [
-    "Blame",
-    "Trends + comments, fix one driver",
-    "Ignore",
-    "Post them only"
+    "Impact, blame, fire",
+    "Facts, impact, listen, expectation",
+    "Listen only",
+    "Email it"
    ],
    "a": 1,
-   "why": "Focused improvement.",
+   "why": "The script.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Best use of survey scores? A: Blame. B: Trends and comments, fix one driver. C: Ignore. D: Post them only.",
-    "audio_right": "That's right. Focused improvement.",
-    "audio_wrong": "The answer is B, Trends and comments, fix one driver. Focused improvement."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q125",
-   "chapter": "sr",
-   "label": "Store-Ready Q5",
-   "q": "6 in line, one register, ~1.5 min each. Last person waits about…",
-   "o": [
-    "3 min",
-    "6 min",
-    "9 min",
-    "15 min"
-   ],
-   "a": 2,
-   "why": "6 × 1.5.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 5. 6 in line, one register, ~1.5 min each. Last person waits about… A: 3 min. B: 6 min. C: 9 min. D: 15 min.",
-    "audio_right": "That's right. 6 times 1.5.",
-    "audio_wrong": "The answer is C, 9 min. 6 times 1.5."
+    "audio_q": "Question 5. Hard conversation order? A: Impact, blame, fire. B: Facts, impact, listen, expectation. C: Listen only. D: Email it.",
+    "audio_right": "That's right. The script.",
+    "audio_wrong": "The answer is B, Facts, impact, listen, expectation. The script."
    },
-   "done_id": "sr-11"
+   "done_id": "sr-10"
   },
   {
    "type": "bridge",
-   "id": "b126",
+   "id": "b125",
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The First 90 Days, Day 11: Ch8: Create alliances. Today's reading: Chapter 8, Create Alliances: read the whole chapter. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
+   "text": "The First 90 Days, Day 10: Ch7: Build your team. Today's reading: Chapter 7, Build Your Team: read the whole chapter. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
   },
   {
    "type": "ext",
-   "id": "x127",
+   "id": "x126",
    "chapter": "f90",
    "label": "Listen in Audible",
-   "text": "The First 90 Days in Audible: Chapter 8, Create Alliances: read the whole chapter.",
+   "text": "The First 90 Days in Audible: Chapter 7, Build Your Team: read the whole chapter.",
    "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
    "button": "Open in Audible",
    "sec": 900,
-   "done_id": "f90-11"
+   "done_id": "f90-10"
+  },
+  {
+   "type": "bridge",
+   "id": "b127",
+   "chapter": "omm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "The One Minute Manager, Day 10: Case: the struggling shift lead. Today's reading: No new reading.",
+   "done_id": "omm-10"
   },
   {
    "type": "bridge",
    "id": "b128",
    "chapter": "omm",
-   "label": "Today's reading",
+   "label": "Close",
    "voice": "anchor",
-   "text": "The One Minute Manager, Day 11: Case: partners you don't supervise (the pharmacy). Today's reading: No new reading.",
-   "done_id": "omm-11"
+   "text": "That's Day 10 of the Academy Channel. Tomorrow is Day 11."
   },
   {
    "type": "bridge",
    "id": "b129",
-   "chapter": "omm",
-   "label": "Close",
-   "voice": "anchor",
-   "text": "That's Day 11 of the Academy Channel. Tomorrow is Day 12."
-  },
-  {
-   "type": "bridge",
-   "id": "b130",
    "chapter": "lead",
    "label": "Leadership drive",
    "voice": "anchor",
-   "text": "Leadership drive for Day 11. Ken Blanchard on servant leadership. Today is customer service and service recovery. Serving the team so the team serves the customer."
+   "text": "Leadership drive for Day 10. Jocko Willink and Brian Stann: good leader vs bad leader. Today is merchandising standards, a struggling shift lead and building your team."
   },
   {
    "type": "clip",
-   "id": "c131",
+   "id": "c130",
    "chapter": "lead",
-   "video": "PDEgqbg40SM",
+   "video": "cxwazgkMh58",
    "start": 0,
-   "end": 1172,
-   "headline": "Ken Blanchard on servant leadership",
-   "channel": "LEAD",
-   "title": "Ken Blanchard on servant leadership",
-   "source": "LEAD",
-   "url": "https://www.youtube.com/watch?v=PDEgqbg40SM"
+   "end": 1007,
+   "headline": "Jocko Willink and Brian Stann: good leader vs bad leader",
+   "channel": "Jocko Podcast",
+   "title": "Jocko Willink and Brian Stann: good leader vs bad leader",
+   "source": "Jocko Podcast",
+   "url": "https://www.youtube.com/watch?v=cxwazgkMh58"
   },
   {
    "type": "bridge",
-   "id": "b132",
+   "id": "b131",
    "chapter": "lead",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One thing you'll do so your team can take great care of customers."
+   "text": "Take it into today. What would a good leader do with a shift lead who keeps missing the recovery standard?"
   }
  ],
  "links": [
@@ -1308,6 +1214,7 @@
  ],
  "catchup": [
   0,
+  1,
   78,
   79,
   80,
@@ -1335,13 +1242,12 @@
   102,
   103,
   104,
-  105,
+  118,
   119,
   120,
   121,
   122,
-  123,
-  124
+  123
  ],
  "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
 }
