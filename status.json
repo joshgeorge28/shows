@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-22T06:30:01",
+ "checked": "2026-12-22T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-21",
-   "title": "Monday, December 21",
+   "day": "2026-12-22",
+   "title": "Tuesday, December 22",
    "pc": "ok",
    "phone": "ok"
   },
   "faith": {
    "day": "2026-12-22",
    "title": "Tue Dec 22 · The Lamp · Lesson 3: Nothing Is Impossible With God",
-   "pc": "ok",
-   "phone": "ok"
+   "pc": "not listed in index.json",
+   "phone": "—"
   },
   "academy": {
    "day": "2026-12-22",
-   "title": "Tue Dec 22 · Manager Academy Day 3",
+   "title": null,
    "pc": "ok",
-   "phone": "ok"
+   "phone": "—"
   },
   "arena": {
    "day": "2026-12-22",
@@ -25,7 +25,12 @@
    "phone": "ok"
   }
  },
- "ok": true,
- "fixed": [],
- "problems": {}
+ "ok": false,
+ "fixed": [
+  "faith render",
+  "published to phone"
+ ],
+ "problems": {
+  "faith": "PC: not listed in index.json / phone: —"
+ }
 }
