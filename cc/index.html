@@ -497,6 +497,13 @@ table.learnt td,table.learnt th{font-size:11px;padding:3px 8px}
 </style>
 
 <style id="b3style">
+.rname .clk{display:inline-block;color:var(--gold,#D4AF37);font-size:17px;font-weight:700;margin-right:6px;white-space:nowrap}
+.panel.simple .srow .st{width:auto!important;min-width:70px!important;color:var(--gold,#D4AF37)!important;font-weight:700;font-size:15px!important;white-space:nowrap}
+.tmrb{flex:0 0 auto;min-height:34px;padding:0 10px;margin-left:6px;background:transparent;border:1px solid var(--gold,#D4AF37);border-radius:8px;color:var(--gold,#D4AF37);font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer;align-self:center}
+.tmrb i{font-style:normal}.tmrb:hover{background:rgba(212,175,55,.14)}
+#undoBar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:2147483001;display:flex;gap:14px;align-items:center;max-width:92vw;background:#111;color:#f3ead2;border:1px solid #D4AF37;border-radius:12px;padding:8px 8px 8px 16px;font-size:15px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+#undoBar button{min-height:44px;padding:0 18px;background:#D4AF37;color:#111;border:0;border-radius:8px;font-weight:700;font-size:15px;cursor:pointer}
+@media (pointer:coarse),(max-width:700px){.tmrb{min-height:44px;min-width:44px;padding:0 8px}}@media (max-width:700px){.b3simple .srow[data-key]{flex-wrap:wrap}.b3simple .srow[data-key] .sn{flex:1 0 calc(100% - 62px);min-width:0}.b3simple .srow[data-key] .st + .sn{flex-basis:calc(100% - 156px)}.b3simple .srow[data-key] .sn + *{margin-left:auto}.b3simple .srow[data-key] .sn ~ .b3mv{margin-left:6px}#undoBar{left:12px;right:12px;transform:none;max-width:none}#undoBar span{flex:1}#undoBar button{flex:0 0 auto}}
 /* Nov 27 2026: three blocks + ⋮ move menu + phone readability (<=430px). Desktop look unchanged (the ⋮ shows on touch screens / narrow windows only). */
 .b3mv{display:none}
 @media (pointer:coarse),(max-width:700px){
@@ -1709,7 +1716,8 @@ function mergeDayValue(a,b){
     la.concat(lb).forEach(function(x){
       if(!x) return;
       var id=x.id!=null? x.id : JSON.stringify(x);
-      if(seen[id]) return; seen[id]=1; out.push(x);
+      if(seen[id]){ var i0=seen[id]-1; if((x.up||0)>((out[i0]||{}).up||0)) out[i0]=x; return; }   /* Dec 22 2026: the newer time/text change wins, so a moved item doesn't snap back */
+      out.push(x); seen[id]=out.length;
     });
     return out;
   }
@@ -1751,7 +1759,7 @@ function mergeState(remoteS){
   if(remoteS.podDone){ S.podDone=Object.assign({}, remoteS.podDone, S.podDone||{}); }   /* finished episodes (Oct 31 2026) */
   if(remoteS.podSeen){ S.podSeen=S.podSeen||{}; Object.keys(remoteS.podSeen).forEach(function(k){ if(!S.podSeen[k] || remoteS.podSeen[k]>S.podSeen[k]) S.podSeen[k]=remoteS.podSeen[k]; }); }
   /* anything recorded against a date is unioned */
-  ["done","tdone","act","walk","nt","appt","pm","wd","pushed","walkMakeup","tcond","hab","dstart","dend","hold","dscore"].forEach(function(f){
+  ["done","tdone","act","walk","nt","appt","pm","wd","pushed","walkMakeup","tcond","hab","dstart","dend","hold","dscore","apHide"].forEach(function(f){
     S[f]=mergeDayMap(S[f], remoteS[f]);
   });
   /* a mode or rest-day choice is one decision per day/week: the later one wins, whichever device made it */
@@ -1814,7 +1822,7 @@ function stateSnapshot(){
    /* Nov 4 2026 */ "habOff","habReset","alias","dstart","dend","hold","dscore","prepArch","mt","optional","vlen","teaMoved",
    /* Nov 15 2026 (Plumbing Batch 2): these were merged on arrival but never sent */ "tplan","tnote","manualBlk","blockName","place","placeV",
    /* Nov 27 2026: the one-list order */ "olOrder",
-   /* Dec 15 2026: My Day planner */ "myday","pinDay"].forEach(function(f){
+   /* Dec 15 2026: My Day planner */ "myday","pinDay","apHide"].forEach(function(f){
     if(S[f]!==undefined) out[f]=S[f];
   });
   out.stamp=Date.now();
@@ -1836,7 +1844,7 @@ function pushState(){
     {method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(snap)}).catch(function(){});
 }
 function stateDiffers(v){
-  function ids(m){ var o={}; Object.keys(m||{}).forEach(function(dk){ o[dk]=(m[dk]||[]).map(function(a){ return a&&a.id; }).sort(); }); return o; }
+  function ids(m){ var o={}; Object.keys(m||{}).forEach(function(dk){ o[dk]=(m[dk]||[]).map(function(a){ return a&&(a.id+":"+(a.up||0)); }).sort(); }); return o; }
   function flags(m){ var o={}; Object.keys(m||{}).forEach(function(dk){ var k=Object.keys(m[dk]||{}).filter(function(x){ return m[dk][x]; }).sort(); if(k.length) o[dk]=k; }); return o; }
   function nums(m){ var o={}; Object.keys(m||{}).forEach(function(id){ var c=m[id]||{}; o[id]=[c.u||0,c.sub||0,c.reps||0,c.rev||0,c.at||0]; }); return o; }
   var J2=JSON.stringify;
@@ -2671,6 +2679,9 @@ function ecBlocked(key,label){ try{ var a=JSON.parse(localStorage.getItem("cc_bl
     /* Dec 22 2026 (A+ batch A): a dated one-time update (EC_KEY like "nov19:...") is automatic even right after a click. Before, a click
        within 3 s of it skipped the once-ever check: that is what pulled The Lamp back to Morning and re-added The Renewal. */
     var dated=!EC_RAW && /^[a-z]{3}\d{1,2}:/.test(EC_KEY||"");
+    /* Dec 22 2026: same for the old start-up updates known only by their message: once recorded, a click can't let them run again
+       (one on another device moved the check-in row down and put "5:35" back). Josh's own moves use the generic messages and always go through. */
+    if(!dated && !EC_RAW && !EC_KEY && msg && !/^(Order saved|Moved to|Moved in|Undone)/.test(msg)){ var p0=payload(); if(p0 && p0.applied && p0.applied["msg:"+msg]){ ecBlocked("msg:"+msg,msg); return false; } }
     if(!dated && !ecAuto()) return _ec(mut,msg);
     var key=EC_KEY || (msg? "msg:"+msg : "mut:"+ecHash(String(mut)));
     var p=payload(); if(!p || !p.tasks) return _ec(mut,msg);   /* not loaded - the original says so and stops */
@@ -5566,7 +5577,7 @@ function b3GroupOf(r, work){
 }
 function b3Final(rows, d, work){
   var all=[];
-  BLOCKS.forEach(function(b){ if(b.id==="parking") return; (rows[b.id]||[]).forEach(function(r){ if(!r._ob) r._ob=b.id; all.push(r); }); rows[b.id]=[]; });
+  BLOCKS.forEach(function(b){ if(b.id==="parking") return; (rows[b.id]||[]).forEach(function(r){ if(!r._ob) r._ob=b.id; if(r.type==="appt" && ((S.apHide||{})[keyOf(d)]||{})[itemKey(r)]) return; all.push(r); }); rows[b.id]=[]; });
   var O=(S.olOrder && S.olOrder.keys)||[], rank={}; O.forEach(function(k,i){ if(rank[k]==null) rank[k]=i; });
   var G={wake:[],work:[],afterwork:[]};
   all.forEach(function(r){ G[b3GroupOf(r, work)].push(r); });
@@ -6853,14 +6864,14 @@ function simpleList(rows, t, work){
     var p=el("div","panel simple b3panel");
     var h='<div class="ptitle"><h3 class="b3head">'+esc(b.label)+'</h3><div class="right">'+dn+'/'+L.length+(b.id==="work"? (work? ' · shift today' : ' · no work today') : '')+'</div></div><div class="pbody flush" data-block="'+b.id+'">';
     L.forEach(function(r){ var i=list.length; list.push(r); window.CC_ROWS[itemKey(r)]=r;
-      var d=itemDone(r,t), cur=(CURRENT===r), st=(r.withWalk? 'walk' : (r.type==="appt"&&r.a.at!=null)? hhmm(r.a.at) : '');
+      var d=itemDone(r,t), cur=(CURRENT===r), st=(r.withWalk? 'walk' : (r.type==="appt"&&r.a.at!=null)? clk(r.a.at) : '');
       h+='<div class="srow'+(d?' done':'')+(cur?' now':'')+'" data-key="'+esc(itemKey(r))+'" data-si="'+i+'"><button aria-label="Mark done" class="cb'+(d?' on':'')+'" data-scb="'+i+'"></button>'+
-        (st? '<div class="st">'+st+'</div>' : '')+'<div class="sn">'+esc(itemName(r).split(" — ")[0])+
+        (st? '<div class="st">'+st+'</div>' : '')+'<div class="sn">'+esc((function(x){ var h=x.split(" — ")[0]; return h.length<12? x : h; })(itemName(r)))+
         '<span>'+(r.withWalk? 'during the walk' : (r.dur||0)+' min')+'</span></div>'+(itemUrl(r)? '<button class="mini go" data-sopen="'+i+'">open</button>' : '')+'</div>'; });
     if(!L.length) h+='<div class="mono sempty">nothing here today — use ⋮ on a task to move it here</div>';
     if(b.id==="work" && work){ try{ var lw=listenAtWorkRow(t); if(lw){ var la=lw.querySelector("a"); h+='<div class="srow listenwork"><div class="sn">'+esc(lw.querySelector(".rname").firstChild.textContent.trim())+'<span>Refinery playlist · re-listen on breaks</span></div>'+(la? '<a class="mini go" href="'+esc(la.getAttribute("href")||"")+'" target="_blank">open</a>' : '')+'</div>'; } }catch(e){} }
     h+='</div>'; p.innerHTML=h;
-    $$(".srow[data-key]",p).forEach(function(row){ row.appendChild(b3MenuBtn(row.getAttribute("data-key"))); });
+    $$(".srow[data-key]",p).forEach(function(row){ var tb=tmrBtn(row.getAttribute("data-key")); if(tb) row.appendChild(tb); row.appendChild(b3MenuBtn(row.getAttribute("data-key"))); });
     wrap.appendChild(p);
   });
   var host=document.createElement("div"); host.className="b3simple"; host.appendChild(wrap);
@@ -7046,6 +7057,7 @@ function renderTodayCore(){
     list.forEach(function(r){
       var node = r.type==="class"? classRow(r.c, r) : r.type==="appt"? apptRow(r.a, r) : taskRow(r.task, r);
       window.CC_ROWS[itemKey(r)]=r;
+      if(node.getAttribute && node.getAttribute("data-key")){ var tb=tmrBtn(node.getAttribute("data-key")); if(tb) node.appendChild(tb); }
       if(olOn() && node.getAttribute && node.getAttribute("data-key")) node.appendChild(b3MenuBtn(node.getAttribute("data-key")));   /* Nov 27 2026: ⋮ move menu (touch) */
       body.appendChild(node);
       if(r.type==="class" && r.c.id==="premkt") body.appendChild(preMarketPanel());
@@ -7092,6 +7104,7 @@ function renderTodayCore(){
     if(!placed) tl.appendChild(wp);
   }
 }
+function clk(m){ m=((Math.round(m)%1440)+1440)%1440; var h=Math.floor(m/60); return ((h+11)%12+1)+":"+pad(m%60)+(h<12?" AM":" PM"); }   /* Dec 22 2026 (Josh couldn't see the times): start times are big, gold, AM/PM */
 function hhmm(m){ m=((m%1440)+1440)%1440; return pad(Math.floor(m/60))+":"+pad(m%60); }
 function parseHHMM(v){
   v=String(v||"").trim();
@@ -7260,6 +7273,7 @@ function editAppt(dk, id, patch){
   var l=(S.appt||{})[dk]||[];
   for(var i=0;i<l.length;i++) if(l[i].id===id){
     for(var k in patch) l[i][k]=patch[k];
+    l[i].up=Date.now();
     l.sort(function(x,y){ return (x.at==null?1e6:x.at)-(y.at==null?1e6:y.at); });
     save(); return true;
   }
@@ -7436,8 +7450,8 @@ function apptRow(a, it){
   if(isNow) tag+='<span class="tag live">now</span>';
   r.innerHTML='<button aria-label="Mark done" class="cb'+(d?" on":"")+'"></button>'+
     (it.t0!=null?'<div class="rtime">'+hhmm(it.t0)+'–'+hhmm(it.t1)+'</div>':'')+
-    '<div class="rmain"><div class="rname">'+esc(a.text)+' '+tag+'</div>'+
-      '<div class="rmeta"><span>'+(it.withWalk? MT_NAME[it.ride||"walk"]+' \u00b7 no extra time' : (it.dur||0)+' min')+'</span>'+(a.pod? rowInfo(it) : (a.at!=null?'<span>at '+hhmm(a.at)+'</span>':'<span>no set time</span>'))+'</div>'+
+    '<div class="rmain"><div class="rname">'+(a.at!=null? '<b class="clk">'+clk(a.at)+'</b> ' : '')+esc(a.text)+' '+tag+'</div>'+
+      '<div class="rmeta"><span>'+(it.withWalk? MT_NAME[it.ride||"walk"]+' \u00b7 no extra time' : (it.dur||0)+' min')+'</span>'+(a.pod? rowInfo(it) : (a.at!=null?'':'<span>no set time</span>'))+'</div>'+
     '</div>'+
     (a.builtin? '<button class="mini" data-open>open ↗</button>' : '<button class="mini" data-goCal>edit ↗</button>');
   $(".cb",r).onclick=function(){ setApptDone(dk,a.id,!d); renderAll(); };
@@ -7540,16 +7554,40 @@ function flowLater(it){
   L[itemKey(it)]=n+1; save(); renderToday(); toast("Later today \u2014 "+itemName(it).split(" \u2014 ")[0]+" goes to the back of the line");
 }
 function flowUnlater(it){ var m=(S.later||{})[keyOf(today())]; if(m && m[itemKey(it)]){ delete m[itemKey(it)]; save(); renderToday(); toast("Back in its normal spot"); } }
+/* ===== Dec 22 2026 (Josh, 5:32 PM): "I should have a button easily on everything that I do to move it to the next day." =====
+   One tap on any row (not his Domino's shift) moves it to the next day, with Undo. Old ids leave a deletion marker so a synced copy can't bring the
+   item back to the old day. A row that isn't due the next day (a Wednesday-only task) goes there as a one-time item. Tests: cc_tomorrow_tests.js */
+function canTomorrow(it){ if(!it || itemDone(it,today())) return false;
+  if(it.type==="appt" && /^dominos_/.test(it.a.id||"")) return false; if(it.type==="task" && it.task.id==="vmeg7b61") return false; return true; }
 function flowTomorrow(it){
-  var dk=keyOf(today()), nm=itemName(it).split(" \u2014 ")[0];
-  if(it.type==="class"){ postpone(it.c.id); return; }
-  if(it.type==="task"){ S.tpush=S.tpush||{}; S.tpush[dk]=S.tpush[dk]||{}; S.tpush[dk][it.task.id]=true; save(); renderToday(); toast("Tomorrow \u2014 "+nm+" is off today\u2019s board"); return; }
-  if(it.type==="appt" && !it.a.pod && !it.a.builtin){
-    var L=(S.appt||{})[dk]||[], i=L.findIndex? L.findIndex(function(x){ return x && x.id===it.a.id; }) : -1;
-    if(i>=0){ var a=L.splice(i,1)[0], tk=keyOf(addDays(today(),1)); S.appt[tk]=S.appt[tk]||[]; S.appt[tk].push(a); save(); renderToday(); toast("Moved to tomorrow \u2014 "+nm); return; }
-  }
-  toast("This one can\u2019t move to tomorrow from here");
+  var t=today(), dk=keyOf(t), nd=addDays(t,1), nk=keyOf(nd), nm=(function(x){ var h=x.split(" \u2014 ")[0]; h=h.length<12? x : h; return h.length>58? h.slice(0,56)+"\u2026" : h; })(itemName(it)), key=itemKey(it), when=nd.toLocaleDateString(undefined,{weekday:"long"});
+  var bd=b3Board(), blk=bd.blk[key], stamp=Date.now().toString(36);
+  function put(a){ S.appt=S.appt||{}; (S.appt[nk]=S.appt[nk]||[]).push(a); S.appt[nk].sort(function(x,y){ return (x.at==null?1e6:x.at)-(y.at==null?1e6:y.at); });
+    if(blk){ var o=S.olOrder||{keys:[],blk:{}}; S.olOrder={keys:(o.keys||[]).concat(["a:"+a.id]), blk:Object.assign({}, o.blk||{}), at:Date.now()}; S.olOrder.blk["a:"+a.id]=blk; } }
+  function drop(day,id){ S.apptDel=S.apptDel||{}; S.apptDel[id]=Date.now(); S.appt[day]=(S.appt[day]||[]).filter(function(x){ return x && x.id!==id; }); if(!S.appt[day].length) delete S.appt[day]; }
+  function once(txt,url,min){ var a={id:"mv_"+hash(key).toString(36)+"_"+stamp, text:txt+(url && txt.indexOf(url)<0? " \u2014 "+url : ""), at:null, min:min||15, up:Date.now()}; put(a); return a; }
+  if(it.type==="class"){ var cid=it.c.id; postpone(cid); if(!isPushed(cid,t)) return;
+    var x=new Date(nd); for(var i=0;i<14 && !dueOn(cid,x);i++) x=addDays(x,1); when=x.toLocaleDateString(undefined,{weekday:"long"});
+    undoBar(nm+" moved to "+when, function(){ if(keyOf(today())===dk) unpush(cid); else { if(S.pushed[dk]) delete S.pushed[dk][cid]; save(); renderAll(); } }); return; }
+  if(it.type==="task"){ var tid=it.task.id, cp=null; S.tpush=S.tpush||{}; S.tpush[dk]=S.tpush[dk]||{}; S.tpush[dk][tid]=true;
+    if(!taskDueToday(it.task, nd)) cp=once(it.task.text, taskUrl(it.task), it.dur);
+    save(); renderAll(); undoBar(nm+" moved to "+when, function(){ if(S.tpush[dk]) delete S.tpush[dk][tid]; if(cp) drop(nk,cp.id); save(); renderAll(); }); return; }
+  if(it.a.pod || it.a.builtin){ S.apHide=S.apHide||{}; S.apHide[dk]=S.apHide[dk]||{}; S.apHide[dk][key]=true; var c2=once(it.a.text, it.a.url, it.dur);
+    save(); renderAll(); undoBar(nm+" moved to "+when, function(){ S.apHide[dk][key]=false; drop(nk,c2.id); save(); renderAll(); }); return; }
+  var src=((S.appt||{})[dk]||[]).filter(function(x){ return x && x.id===it.a.id; })[0]; if(!src) return;
+  var base=/_\d{8}/.test(src.id)? src.id.replace(/_\d{8}.*$/,"_"+nk.replace(/-/g,"")+"m"+stamp) : src.id.replace(/_mv[a-z0-9]+$/,"")+"_mv"+stamp;
+  var na=Object.assign({}, src, {id:base, up:Date.now()});
+  if(na.at!=null && ((S.appt||{})[nk]||[]).some(function(y){ return y && y.at!=null && y.at<na.at+(na.min||0) && na.at<y.at+(y.min||0); })) na.at=null;   /* that time is taken - it goes on the day with no set time */
+  drop(dk,src.id); put(na); save(); renderAll();
+  undoBar(nm+" moved to "+when, function(){ drop(nk,na.id); var back=Object.assign({}, src, {id:/_\d{8}/.test(src.id)? src.id.replace(/_\d{8}.*$/,"_"+dk.replace(/-/g,"")+"u"+stamp) : na.id+"u", up:Date.now()});
+    (S.appt[dk]=S.appt[dk]||[]).push(back); if(blk){ var o=S.olOrder; o.blk["a:"+back.id]=blk; o.keys=o.keys.map(function(k){ return k===key? "a:"+back.id : k; }); o.at=Date.now(); } save(); renderAll(); });
 }
+function undoBar(msg, fn){ var o=document.getElementById("undoBar"); if(o) o.remove(); var b=document.createElement("div"); b.id="undoBar"; b.setAttribute("role","status");
+  var s=document.createElement("span"); s.textContent=msg; var u=document.createElement("button"); u.type="button"; u.textContent="Undo"; b.appendChild(s); b.appendChild(u); document.body.appendChild(b);
+  var tm=setTimeout(function(){ b.remove(); }, 9000); u.onclick=function(){ clearTimeout(tm); b.remove(); var sh=SHIFT_ON; fn(); toast("Put back"); }; }
+function tmrBtn(k){ var it=(window.CC_ROWS||{})[k]; if(!canTomorrow(it)) return null; var nx=addDays(today(),1), b=document.createElement("button"); b.className="tmrb"; b.type="button"; b.setAttribute("data-tmr",k);
+  b.title="Move this to "+nx.toLocaleDateString(undefined,{weekday:"long"}); b.setAttribute("aria-label",b.title); b.innerHTML='<i>'+nx.toLocaleDateString(undefined,{weekday:"short"})+'</i> \u2192';
+  b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); flowTomorrow((window.CC_ROWS||{})[k]||it); }); b.addEventListener("dragstart", function(e){ e.preventDefault(); }); return b; }
 function flowStartDay(){
   var dk=keyOf(today()); S.dstart=S.dstart||{}; S.dstart[dk]=nowMinute();
   if(S.hold) delete S.hold[dk];
@@ -10180,10 +10218,25 @@ function mvUndo(n){
   return ok;
 }
 /* self-check pill: rows moved by a copy from another device and not reviewed yet */
+/* Dec 22 2026 (Josh saw "136 rows moved"): count each row ONCE, and only if it is really somewhere else now than before the first unreviewed move.
+   The same move echoing between windows and devices used to be counted every time. */
+function mvNet(log, seen){
+  var bad=log.filter(function(e){ return e.at>seen && !e.undone && /another device|self-check/.test(e.src) && /section|order|removed/.test(e.kind); }).sort(function(a,b){ return a.at-b.at; });
+  var p=payload(); if(!p || !p.tasks) return bad; var now={}; p.tasks.forEach(function(t){ now[t.id]=t; });
+  var F={}; bad.forEach(function(e){ (F[e.id]=F[e.id]||[]).push(e); });
+  return Object.keys(F).map(function(id){ var L=F[id], t=now[id], last=L[L.length-1];
+    if(id===RENEW_ID) return null;   /* deleted on purpose */
+    var rm=L.filter(function(e){ return e.kind==="removed"; })[0]; if(!t) return rm? last : null;
+    var sec=L.filter(function(e){ return e.kind==="section"; }), ord=L.filter(function(e){ return e.kind==="order"; });
+    if(sec.length && sec[0].undo && sec[0].undo.blockId){ if(sec[0].undo.blockId!==t.blockId) return sec[sec.length-1]; }
+    else if(sec.length) return sec[sec.length-1];
+    if(ord.length && ord[0].undo && ord[0].undo.after!==mvAfter(p,id)) return ord[ord.length-1];
+    return null; }).filter(Boolean);
+}
 function mvPill(){
   var log=mvLoad(), seen=+(localStorage.getItem("cc_mvseen")||0);
   /* Dec 5 2026 (Josh): start-time shifts are NOT counted - most times are calculated (shift start, check-offs) and shifted every row, 215 false alarms. The pill now counts only rows that changed BLOCK, order, or went missing; time changes stay in the list below. */
-  var bad=log.filter(function(e){ return e.at>seen && !e.undone && /another device|self-check/.test(e.src) && /section|order|removed/.test(e.kind); });
+  var bad=mvNet(log, seen);
   var el=document.getElementById("mvPill");
   if(!bad.length){ if(el) el.remove(); return; }
   if(!el){ el=document.createElement("button"); el.id="mvPill";
@@ -10196,7 +10249,7 @@ function mvRender(){
   var box=document.getElementById("mvList"); if(!box) return;
   var seen=+(localStorage.getItem("cc_mvseen")||0);
   /* Dec 5 2026: rows that need review (changed block / order / went missing, not reviewed) come FIRST with a count line; time shifts after */
-  var _need=function(e){ return e.at>seen && !e.undone && /another device|self-check/.test(e.src) && /section|order|removed/.test(e.kind); };
+  var _net=mvNet(mvLoad(), seen).map(function(e){ return e.n; }), _need=function(e){ return _net.indexOf(e.n)>=0; };
   var _all=mvLoad().slice().reverse(), _rk={removed:0,order:1,section:2}, _n=_all.filter(_need).sort(function(a,b){ return (_rk[a.kind]-_rk[b.kind]) || (b.at-a.at); }), log=_n.concat(_all.filter(function(e){ return !_need(e); })).slice(0,Math.max(120,_n.length+40));
   var _c={}; _n.forEach(function(e){ var k=e.kind+" · "+e.src; _c[k]=(_c[k]||0)+1; });
   var _sum=_n.length? '<div style="padding:6px 0 10px;color:#f5c26b;font-weight:600">Needs review: '+_n.length+' — '+Object.keys(_c).map(function(k){ return _c[k]+" "+esc(k); }).join(" · ")+'</div>' : '';
@@ -10505,7 +10558,7 @@ window.CC = {
     if(!items.length) return '<p style="margin:0;opacity:.7">Nothing waiting on you. ✅</p>';
     return '<ul class="wt">'+items.map(function(x){
       var isDaily=x.due==="daily", done=isDaily? dm[x.id]===tk : !!dm[x.id], late=!isDaily && x.due<tk, soon=!isDaily && x.due<=tk;
-      var due=isDaily? "every day" : (x.due===tk? (forTomorrow?"tomorrow":"today") : late? "overdue" : new Date(x.due+"T12:00:00").toLocaleDateString(undefined,{month:"short",day:"numeric"}));
+      var due=isDaily? "every day" : (x.due===tk? (forTomorrow?"tomorrow":"today") : x.due===dk(real())? "today" : late? "overdue" : new Date(x.due+"T12:00:00").toLocaleDateString(undefined,{month:"short",day:"numeric"}));
       return '<li class="'+(done?"done":"")+'"><input type="checkbox" data-wid="'+esc(x.id)+'" data-daily="'+(isDaily?1:0)+'" '+(done?"checked":"")+' title="Done">'+
         '<span style="flex:1">'+(x.link? '<a href="'+esc(x.link)+'" target="_blank" rel="noopener">'+esc(x.t)+' ↗</a>' : esc(x.t))+' <span class="ln">· '+esc(x.lane||"")+'</span></span>'+
         '<span class="due'+((late||(soon&&!isDaily))?" late":"")+'">'+esc(due)+'</span></li>'; }).join("")+'</ul>'+
@@ -10529,27 +10582,29 @@ window.CC = {
       (V.at? '<p style="margin:-4px 0 10px;font-size:11px;opacity:.6">Numbers as of '+esc(String(V.at).replace("T"," "))+' (nightly sync). Each number is typed only in its own app.</p>':'');
   }
   function shiftRow(){
-    var k=dk(real()), w=(S.wd&&S.wd[k])||null;
+    var tm=SHIFT_ON||document.querySelector('nav [data-v="tomorrow"].active,[data-v="tomorrow"].active'), kd=real(); if(tm) kd.setDate(kd.getDate()+1);
+    var k=dk(kd), w=(S.wd&&S.wd[k])||null, W1=tm? "tomorrow" : "today";
     var s=w&&!w.off&&w.start!=null? hm(w.start) : "", e=w&&!w.off&&w.end!=null? hm(w.end) : "";
-    return '<div class="hubrow"><b>Work today:</b> <input type="time" id="hubS" value="'+s+'"> to <input type="time" id="hubE" value="'+e+'">'+
-      '<button id="hubSave">Set my day</button><button id="hubOff" class="'+(w&&w.off?"on":"")+'">Off today</button>'+
-      '<span style="font-size:12px;opacity:.7">'+(w? (w.off? "Off work — the day is yours." : "Shift "+h12(w.start)+" – "+h12(w.end)+". Your list below is built around it.") : "Tell me when you work and the list below lays out the day.")+'</span></div>';
+    return '<div class="hubrow"><b>Work '+W1+':</b> <input type="time" id="hubS" value="'+s+'"> to <input type="time" id="hubE" value="'+e+'">'+
+      '<button id="hubSave">Set my day</button><button id="hubOff" class="'+(w&&w.off?"on":"")+'">Off '+W1+'</button>'+
+      '<span style="font-size:12px;opacity:.7">'+(w? (w.off? (tm? "Off work tomorrow." : "Off work — the day is yours.") : "Shift "+h12(w.start)+" – "+h12(w.end)+". Your list below is built around it.") : "Tell me when you work and the list below lays out the day.")+'</span></div>';
   }
   function setShift(v){
-    var k=dk(real()); S.wd=S.wd||{}; S.wd[k]=v; S.wd[k].at=Date.now();
-    try{ mdShiftAppt(k); }catch(e){} try{ if(S.myday&&S.myday[k]) S.myday[k].at=0; }catch(e){} save(); try{ renderToday(); }catch(e){} paint();
+    var hp=document.getElementById("hubP"), kd=real(); if(hp && hp.getAttribute("data-day")==="1") kd.setDate(kd.getDate()+1);
+    var k=dk(kd); S.wd=S.wd||{}; S.wd[k]=v; S.wd[k].at=Date.now();
+    try{ mdShiftAppt(k); }catch(e){} try{ if(S.myday&&S.myday[k]) S.myday[k].at=0; }catch(e){} save(); try{ renderAll(); }catch(e){} paint();
   }
   function paint(){
     var vt=document.getElementById("v-today");
     if(vt){ var h=document.getElementById("hubP"); if(!h){ h=document.createElement("div"); h.id="hubP"; h.className="hub hubslim"; vt.insertBefore(h,vt.firstChild); }
       /* Dec 22 2026 (Josh: "Remove it"): the Hub box is gone - only the one-line Work today setter stays (he asked for just that). */
-      var html=shiftRow();
+      var html=shiftRow(); h.setAttribute("data-day",(html.indexOf("Work tomorrow")>=0)?"1":"0");
       if(h.contains(document.activeElement) && document.activeElement.tagName==="INPUT" && document.activeElement.type==="time") return;
       if(h.__last!==html){ h.__last=html; h.innerHTML=html; }
       wireWait(h,false);
       var sv=document.getElementById("hubSave"); if(sv) sv.onclick=function(){ var a=toMin(document.getElementById("hubS").value), b=toMin(document.getElementById("hubE").value);
         if(a==null||b==null){ try{ toast("Pick a start and end time"); }catch(e){} return; } if(b<=a) b=a+60; setShift({start:a,end:Math.min(b,1439)}); try{ toast("Work "+h12(a)+" – "+h12(Math.min(b,1439))+" — day rebuilt"); }catch(e){} };
-      var of=document.getElementById("hubOff"); if(of) of.onclick=function(){ setShift({off:true}); try{ toast("Off today — the day is yours"); }catch(e){} };
+      var of=document.getElementById("hubOff"); if(of) of.onclick=function(){ setShift({off:true}); try{ toast("Off — the day is yours"); }catch(e){} };
       if(vt.firstChild!==h) vt.insertBefore(h,vt.firstChild); }
     var ve=document.getElementById("v-evening");
     if(ve){ var w2=document.getElementById("hubEve"); if(!w2){ w2=document.createElement("div"); w2.id="hubEve"; w2.className="hub"; ve.insertBefore(w2,ve.firstChild); }
@@ -10558,7 +10613,7 @@ window.CC = {
   function start(){
     /* Dec 22 2026 (Josh, 9:45 AM): The Consecration shows Day 10 today; The Lamp = evening; walking log, social media check and Faith Channel = morning. Once. */
     try{ if(!S.consec1222){ S.settings.consecStart="2026-12-13"; try{ var cst=cls("consec"); if(cst && (cst.u||0)<9){ cst.u=9; cst.at=Date.now(); } }catch(e){} S.consec1222=1; save(); try{ renderToday(); }catch(e){} } }catch(e){}
-    tryBlocks(); tryBiz(); tryResume(); setInterval(function(){ tryBlocks(); tryBiz(); tryAdj(); tryRenewDel(); tryResume(); renewPurge(); tryPlan(); tryAplusA(); }, 3000); renewPurge(); tryAdj(); tryRenewDel(); start2();
+    tryBlocks(); tryBiz(); tryResume(); setInterval(function(){ tryBlocks(); tryBiz(); tryAdj(); tryRenewDel(); tryResume(); renewPurge(); tryPlan(); tryAplusA(); tryFit(); tryFb(); tryHand(); tryCal(); tryPa28(); tryChk(); }, 3000); renewPurge(); tryAdj(); tryRenewDel(); start2();
   }
 var BIZ_APPTS=[["2026-12-23", "🔁 Empire Lab chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 405, 10, "biz_bf1p7uip_1223"], ["2026-12-23", "🔁 Foundry & Apps chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 410, 5, "biz_qc4q39tt_1223"], ["2026-12-23", "🔁 Academy & Refinery chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 415, 5, "biz_06cktrko_1223"], ["2026-12-23", "🔁 Career chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 420, 5, "biz_fpatafi0_1223"], ["2026-12-23", "🔁 Home & Life chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 425, 5, "biz_lcmecvru_1223"], ["2026-12-23", "🔁 Scheduled Tasks chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 430, 5, "biz_49u4ihjs_1223"], ["2026-12-23", "📖 Book — print review cards + pick 3 gift-copy readers (Josh) (Book Marketing HQ)", 1275, 15, "biz_7qbbmjm7_1223"], ["2026-12-24", "📖 Book — hand out gift copies with a review card (Both) (Book Marketing HQ)", 1275, 15, "biz_bcbdc80d_1224"], ["2026-12-25", "📖 Book — Merry Christmas post (Steph, 5 min) (Book Marketing HQ)", 540, 10, "biz_dp761mf8_1225"], ["2026-12-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active", 623, 15, "biz_r33iee9n_1225"], ["2026-12-26", "📖 Book — send follow-ups (Both) (Book Marketing HQ)", 1275, 15, "biz_5l9a1shb_1226"], ["2026-12-27", "📖 Book — weekly approval + numbers with Claude (Both, 20 min) (Book Marketing HQ)", 840, 20, "biz_rmbjmjkg_1227"], ["2026-12-28", "📖 Book — Goodreads author profiles with Claude (Josh, 20 min) (Book Marketing HQ)", 1275, 20, "biz_2a1bqfhi_1228"], ["2026-12-29", "📖 Book — send the next 10 review texts (Both) (Book Marketing HQ)", 1275, 15, "biz_gqgvpi6g_1229"], ["2026-12-30", "🔁 Empire Lab chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 405, 10, "biz_bf1p7uip_1230"], ["2026-12-30", "🔁 Foundry & Apps chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 410, 5, "biz_qc4q39tt_1230"], ["2026-12-30", "🔁 Academy & Refinery chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 415, 5, "biz_06cktrko_1230"], ["2026-12-30", "🔁 Career chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 420, 5, "biz_fpatafi0_1230"], ["2026-12-30", "🔁 Home & Life chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 425, 5, "biz_lcmecvru_1230"], ["2026-12-30", "🔁 Scheduled Tasks chat: tell it \"update your handoff page\", then start a fresh chat and say \"read <its page>\"", 430, 5, "biz_49u4ihjs_1230"], ["2026-12-30", "💳 Cancel Databento yourself on their website before it renews Jan 1 ($199) — Claude says first when the last free downloads are done", 705, 15, "biz_frh8s4u2_1230"], ["2026-12-30", "📖 Book — reply to comments + mark any new reviews (Steph, 10 min) (Book Marketing HQ)", 1275, 10, "biz_dnkd686f_1230"], ["2026-12-31", "📖 Book — 5 review texts to people who have the book (Both) (Book Marketing HQ)", 1275, 15, "biz_3ns0k5bq_1231"], ["2027-01-01", "📖 Book — reply to comments (Steph, 5 min) (Book Marketing HQ)", 1275, 5, "biz_n38v2aj0_0101"], ["2027-01-02", "📖 Book — send follow-ups (Both) (Book Marketing HQ)", 1275, 15, "biz_ep1g7qj3_0102"], ["2027-01-03", "📖 Book — weekly approval + numbers with Claude (Both, 20 min) (Book Marketing HQ)", 840, 20, "biz_ua255880_0103"], ["2027-01-04", "📈 Place one small trade in each Topstep and Apex PA account so they stay active", 660, 15, "biz_v5et8nie_0104"], ["2026-12-22", "🏦 Update The Storehouse numbers with Claude in the Storehouse chat (it goes live tomorrow)", 1170, 45, "biz_store122_1222"], ["2026-12-22", "🔔 Week 49 + 50 results: open each card and tap Promote, Hold or Drop, then tell Claude \"49/50 done\"", 1140, 20, "biz_w4950_1222"], ["2027-02-26", "📈 Check how Apex will classify your market data (CME non-professional rule) before you buy a combine", null, 15, "biz_apexdata_0226"]];
 var BIZ_ROWS=[["biz_appr", "W", "daily", [], "🔔 Approvals (10 min): open the Crucible Engine's Waiting on you and tap Approve or Not yet on anything due", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 10, "Approvals \\(10"], ["biz_store", "W", "daily", [], "🏦 The Storehouse (5 min): log yesterday's delivery money and spending, then check the bills due this week", "https://claude.ai/artifact/92cJ2qzwxCRhmhestufrPz", 5, "Storehouse \\(5"], ["biz_cwed", "E", "days", [3], "🔥 Crucible results (20 min): read this week's results page and tap Promote, Hold or Drop on each card", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 20, "Crucible results"], ["biz_cthu", "E", "days", [4], "🔥 Crucible: approve next week's test ideas by 8 PM — open the Crucible Engine and tap Approve or Not yet", "https://claude.ai/artifact/MKJtYrVjMvZDXuMsqoTKpt#decisions", 15, "approve next week|approve this week"], ["biz_forge", "E", "days", [4], "🔥 The Forge: your weekly private trading lesson with Claude (about 1 hr) — open the lesson link Claude sends", "", 60, "The Forge"], ["biz_chunk", "E", "days", [6], "🔥 Crucible weekly run: tell the Empire Lab chat \"go weekly chunk\"", "", 5, "weekly chunk"], ["biz_posts", "E", "days", [0], "📣 Approve next week's posts in The Herald, then tell the Herald & Social chat \"schedule the approved posts\"", "https://claude.ai/artifact/Fo74Em7XLt7QfaMBYnbXBH", 20, "next week's posts"], ["biz_bookwk", "E", "days", [0], "📖 Book weekly check with Claude (20 min): approve next week's book tasks and look at the numbers (Book Marketing HQ)", "", 20, "Book weekly"], ["biz_weekahead", "E", "days", [0], "📰 Read the Sunday Week-Ahead Brief + Company Breakdown (30 min)", "", 30, "Week-Ahead"], ["biz_restart", "E", "days", [3], "💻 Restart the PC (weekly) — save your work first", "", 10, "Restart the PC"]];
@@ -10640,6 +10695,44 @@ var BIZ_ROWS=[["biz_appr", "W", "daily", [], "🔔 Approvals (10 min): open the 
     S.settings.consecStart="2026-12-13"; S.settings.consecSeed={d:"2026-12-22",u:9}; S.settings.planAt=now;
     syncCalendarCount("consec"); syncCalendarCount("walk"); cls("consec").at=now; cls("walk").at=now;
     save(); try{ renderAll(); }catch(e){} }catch(e){} }
+  /* Dec 22 2026 (Josh, 5:25 PM): "The overlaps, just move them to make them fit because I have tomorrow off." + the Scheduled Tasks chat reminder goes
+     (that chat no longer exists). Lengths unchanged. Waits until the synced copy is in, runs once. Backup: Command Center_BACKUP_20261222_overlaps.html */
+  var FIT1223={biz_bf1p7uip_1223:400, biz_qc4q39tt_1223:410, biz_06cktrko_1223:415, biz_fpatafi0_1223:420, biz_lcmecvru_1223:425,
+    ma_sr_20261223:430, ma_ip2_20261223:550, ru_1223:670, ma_f90_20261223:810, ma_omm_20261223:840, biz_7qbbmjm7_1223:1230};
+  function tryFit(){ try{ if(S.fit1223) return; var L=(S.appt||{})["2026-12-23"]||[]; if(!stateReady || !L.some(function(x){ return x && x.id==="ma_sr_20261223"; })) return;
+    var up=Date.parse("2026-12-22T17:25:00-05:00");
+    L.forEach(function(x){ if(x && FIT1223[x.id]!=null && !(x.up>up)){ x.at=FIT1223[x.id]; x.up=up; } });
+    L.sort(function(x,y){ return (x.at==null?1e6:x.at)-(y.at==null?1e6:y.at); });
+    S.apptDel=S.apptDel||{}; Object.keys(S.appt).forEach(function(k){ S.appt[k]=(S.appt[k]||[]).filter(function(x){ if(x && /^biz_49u4ihjs_/.test(x.id||"")){ S.apptDel[x.id]=Date.now(); return false; } return true; }); });
+    BIZ_APPTS.forEach(function(x){ if(/^biz_49u4ihjs_/.test(x[4])) S.apptDel[x[4]]=S.apptDel[x[4]]||Date.now(); });
+    S.fit1223=Date.now(); save(); try{ renderToday(); renderTomorrow(); }catch(e){} }catch(e){} }
+  /* Dec 22 2026: the weekly chat handoffs left Google Calendar; from Wed Jan 6 they are one Wednesday row here (Dec 23 + 30 already have their own items). */
+  function tryHand(){ try{ if(S.hand1222) return; var W=CID_BY_BLOCK.wake, p=payload(); if(!(W && S.settings.sync && p && p.tasks && p.tasks.length)) return;
+    S.hideTask=S.hideTask||{}; S.hideTask.biz_handoff="2027-01-06"; S.tmin=S.tmin||{}; S.tmin.biz_handoff=30;
+    var k0=EC_KEY; EC_KEY="dec22:weekly-handoffs"; try{ editChecklist(function(q){ if(q.tasks.some(function(t){ return t.id==="biz_handoff"; })) return;
+      var at=0; q.tasks.forEach(function(t,i){ if(t.blockId===W) at=i+1; });
+      q.tasks.splice(at,0,{id:"biz_handoff",blockId:W,text:"🔁 Weekly chat handoffs (30 min) — Empire Lab, Foundry & Apps, Academy & Refinery, Career, Home & Life: say \"update your handoff page\", then start a fresh chat and say \"read <its page>\"",sched:{type:"days",days:[3]}}); }, null); } finally{ EC_KEY=k0; }
+    if(taskList().some(function(t){ return t.id==="biz_handoff"; })){ S.hand1222=Date.now(); save(); } }catch(e){} }
+  /* Dec 22 2026 (Josh, 5:47 PM): moved here from Google Calendar - Treasury Saturday meeting, monthly fluid check. The Topstep/Apex "place one trade" reminders are
+     on BOTH (calendar + here), through Dec 2027; a date that falls on a weekend sits on the Friday before. */
+  var CAL_APPTS=[["2027-01-09", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270109"], ["2027-01-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270125"], ["2027-02-01", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270201"], ["2027-02-13", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270213"], ["2027-02-22", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270222"], ["2027-03-01", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270301"], ["2027-03-13", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270313"], ["2027-03-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270325"], ["2027-04-05", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270405"], ["2027-04-10", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270410"], ["2027-04-23", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270423"], ["2027-05-03", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270503"], ["2027-05-08", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270508"], ["2027-05-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270525"], ["2027-06-07", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270607"], ["2027-06-12", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270612"], ["2027-06-24", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270624"], ["2027-07-05", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270705"], ["2027-07-10", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270710"], ["2027-07-23", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270723"], ["2027-08-02", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270802"], ["2027-08-14", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270814"], ["2027-08-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270825"], ["2027-09-06", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20270906"], ["2027-09-11", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20270911"], ["2027-09-24", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20270924"], ["2027-10-04", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20271004"], ["2027-10-09", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20271009"], ["2027-10-25", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20271025"], ["2027-11-01", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20271101"], ["2027-11-13", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20271113"], ["2027-11-24", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20271124"], ["2027-12-06", "📈 Topstep: place one small trade in each PA account so they stay active (you place it)", 660, 15, "pa_top_20271206"], ["2027-12-11", "🚗 Check fluids — 1990 Chevy S10 + 2011 Ford Edge: engine cold; oil, coolant, brake, power steering, washer, tire pressure (never open the radiator cap hot)", 553, 30, "fluids_20271211"], ["2027-12-24", "📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)", 623, 15, "pa_end_20271224"]];
+  function tryCal(){ try{ if(!S.calA1222){ CAL_APPTS.forEach(function(x){ addAppt(x[0],x[1],x[2],x[3],x[4]); }); S.calA1222=Date.now(); save(); }
+    if(S.calB1222) return; var W=CID_BY_BLOCK.wake, p=payload(); if(!(W && S.settings.sync && p && p.tasks && p.tasks.length)) return;
+    S.tlink=S.tlink||{}; S.tlink.biz_treas="https://claude.ai/artifact/B3cEMswRg6BoEmocDUWyY4"; S.tmin=S.tmin||{}; S.tmin.biz_treas=20;
+    var k0=EC_KEY; EC_KEY="dec22:treasury-sat"; try{ editChecklist(function(q){ if(q.tasks.some(function(t){ return t.id==="biz_treas"; })) return;
+      var at=0; q.tasks.forEach(function(t,i){ if(t.blockId===W) at=i+1; });
+      q.tasks.splice(at,0,{id:"biz_treas",blockId:W,text:"🏛 The Treasury — weekly finance meeting (20 min): open it, then tell Claude \"finance meeting\"",sched:{type:"days",days:[6]}}); }, null); } finally{ EC_KEY=k0; }
+    if(taskList().some(function(t){ return t.id==="biz_treas"; })){ S.calB1222=Date.now(); save(); } }catch(e){} }
+  /* Dec 22 2026 (Josh, 5:57 PM): the Dec 25 "place one trade" reminder moves to Mon Dec 28, 10:23 AM (futures are closed on Christmas). Once. */
+  function tryPa28(){ try{ if(S.pa1228) return; var old=((S.appt||{})["2026-12-25"]||[]).filter(function(x){ return x && x.id==="biz_r33iee9n_1225"; })[0]; if(!old && !S.bizAppt1222) return;
+    if(old) delAppt("2026-12-25","biz_r33iee9n_1225"); else { S.apptDel=S.apptDel||{}; S.apptDel.biz_r33iee9n_1225=Date.now(); }
+    addAppt("2026-12-28","📈 Place one small trade in each Topstep and Apex PA account so they stay active (you place it; check each firm's inactivity rule first)",623,15,"pa_end_20261228"); S.pa1228=Date.now(); save(); try{ renderToday(); }catch(e){} }catch(e){} }
+  function tryChk(){ try{ if(S.chk1222) return; var p=payload(); if(!(S.settings.sync && p && p.tasks && p.tasks.length)) return;
+    var k0=EC_KEY; EC_KEY="dec22:checkin-row"; try{ editChecklist(function(q){ var i=-1; q.tasks.forEach(function(t,j){ if(t.id==="empire01") i=j; }); if(i<0) return; var t=q.tasks.splice(i,1)[0];
+      t.text=String(t.text||"").replace(/5:3[05]/,"6:00").replace("(Cowork chat)","(comes to your phone)"); var a=-1; q.tasks.forEach(function(x,j){ if(x.id==="3aitfwha" && x.blockId===t.blockId) a=j; });
+      q.tasks.splice(a>=0? a+1 : i,0,t); }, null); } finally{ EC_KEY=k0; }
+    if(ecDone1222("dec22:checkin-row")){ S.chk1222=Date.now(); save(); } }catch(e){} }
+  function tryFb(){ try{ if(S.fb1223 || !S.fit1223) return; addAppt("2026-12-23","📖 Book — set up the Facebook Page, Instagram + Pinterest with Claude in the book chat (Josh + Steph)",1305,30,"biz_l3mfcc5s_1223"); S.fb1223=Date.now(); save(); try{ renderToday(); }catch(e){} }catch(e){} }   /* moved here from Google Calendar */
   function tryAplusA(){ try{ if(S.aplusA1222) return;
     var E=CID_BY_BLOCK.afterwork, p=payload(); if(!(E && S.settings.sync && p && p.tasks && p.tasks.length)) return;
     var k0=EC_KEY; EC_KEY="dec22:aplusA";
