@@ -1,6 +1,6 @@
 {
  "date": "2027-01-06",
- "title": "Wed Jan 6 · Manager Academy Day 14",
+ "title": "Wed Jan 6 · Manager Academy Day 12",
  "chapters": [
   {
    "id": "recap",
@@ -9,27 +9,27 @@
   },
   {
    "id": "ip",
-   "title": "Interview Prep · Day 14",
+   "title": "Interview Prep · Day 12",
    "at": "07:00"
   },
   {
    "id": "sr",
-   "title": "Store-Ready · Day 14",
+   "title": "Store-Ready · Day 12",
    "at": "09:00"
   },
   {
    "id": "f90",
-   "title": "The First 90 Days · Day 14",
+   "title": "The First 90 Days · Day 12",
    "at": "13:00"
   },
   {
    "id": "omm",
-   "title": "One Minute Manager · Day 14",
+   "title": "One Minute Manager · Day 12",
    "at": "13:30"
   },
   {
    "id": "lead",
-   "title": "Leadership drive · Day 14"
+   "title": "Leadership drive · Day 12"
   }
  ],
  "items": [
@@ -39,7 +39,7 @@
    "chapter": "recap",
    "label": "Yesterday's Store-Ready",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 13: Store walk and diagnosis lab. Yesterday you learned to Run a structured 20-minute store walk; Read a store's numbers and find the top three problems; Turn the diagnosis into a 30-day action plan. Recap. Use the twenty minute walk: outside, front end, aisles, pharmacy area, and back room, the same way every time. Read the scorecard, and connect each number to what you saw. Ask why until you reach a root cause you can fix. Pick the top three, and build a thirty day plan with problem, cause, action, owner, date and measure. Fix safety issues first, always. And be able to say your plan in two minutes. Tomorrow, Day fourteen: the capstone, your first thirty days, and the final exam."
+   "text": "Good morning. Two-minute recap of yesterday before we start. Store-Ready, Day 11: Customer experience and the front end. Yesterday you learned to Explain how service connects to sales and loyalty; Run the front end: lines, registers, greeting, recovery; Handle an upset customer with a simple recovery model. Recap. Service is a sales strategy, because it protects traffic. Greet fast and enforce a line standard with named backup. Keep the front, floors and displays clean and set, and help customers by walking them to what they need. Use last for upset customers: listen, apologize, solve, thank. Use survey trends and comments to fix one driver at a time, and share praise by name. Now do the worked examples and the quiz. Tomorrow, Day twelve: operations and compliance."
   },
   {
    "type": "bridge",
@@ -47,7 +47,7 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Wednesday, January sixth, Day 14 of Manager Academy. Interview prep first: daily mock, set 10. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
+   "text": "Good morning. This is the Academy Channel for Wednesday, January sixth, Day 12 of Manager Academy. Interview prep first: daily mock, set 8. Daily mock until the interview: 14 questions. Retests (anything under 85) come first. When you land an interview, tell Claude the company and the date: Interview Prep and Store-Ready get tailored to it."
   },
   {
    "type": "bridge",
@@ -69,9 +69,9 @@
    "type": "bridge",
    "id": "b005",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Hard question",
    "voice": "anchor",
-   "text": "Chain for Your first 30–90 days"
+   "text": "Your last management role was a while ago"
   },
   {
    "type": "gap",
@@ -87,15 +87,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "secure , then listen (1:1s) , then work THE routines , then 13 weeks OF numbers , then ONE page TO THE DM , then quick wins , then top priority"
+   "text": "True, and since then I've run my own businesses, which taught me even more about margins and customers. People, standards, numbers haven't changed."
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Hard question",
    "voice": "anchor",
-   "text": "Chain for What numbers would you watch?"
+   "text": "Nights, weekends, holidays?"
   },
   {
    "type": "gap",
@@ -111,15 +111,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "sales VS plan and comp , then labor percent , then shrink , then conversion and ticket , then IN-stock and customer SAT"
+   "text": "Yes. Any shift. I've worked evenings for more than five years."
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Hard question",
    "voice": "anchor",
-   "text": "Chain for Walk me through a P&L"
+   "text": "Would you travel / transfer?"
   },
   {
    "type": "gap",
@@ -135,15 +135,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "sales , then minus cost OF goods = gross margin , then minus payroll , then minus expenses and shrink , then store profit , then what I control"
+   "text": "Yes, within a reasonable drive of Villa Rica: Carrollton, Douglasville, Newnan or Bremen. Atlanta isn't my first choice, but I'd talk about it."
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Pay",
    "voice": "anchor",
-   "text": "Chain for Walk our store and tell me what you'd do"
+   "text": "Salary expectations?"
   },
   {
    "type": "gap",
@@ -159,15 +159,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "5 stops , then safety first , then TOP 3 and root causes , then owners and dates , then 'what would you focus on?'"
+   "text": "Based on my store and district experience, I'm looking for [a number in the posted range; ask for the range first if none is posted]. (Then stop.)"
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Pay",
    "voice": "anchor",
-   "text": "The sales equation"
+   "text": "The counter, word for word"
   },
   {
    "type": "gap",
@@ -183,15 +183,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Sales = traffic times conversion times average ticket · ticket = items per basket times price per item"
+   "text": "Given my store and district management experience, is there room to come in closer to [target]?"
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "ip",
-   "label": "Card · Hard question",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "Biggest weakness"
+   "text": "Scenario questions: the priority order to say out loud"
   },
   {
    "type": "gap",
@@ -207,15 +207,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I can be quick to jump in and fix things myself, so now I coach first: show them, let them do it, give feedback. I jump in for safety or a waiting customer."
+   "text": "Safety, then customers, then compliance, then tasks."
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "RadioShack store manager (Feb 2005 – Sep 2008)"
+   "text": "Suspected employee theft"
   },
   {
    "type": "gap",
@@ -231,15 +231,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "High-traffic store · 100-plus customers on peak days · ran a Sprint store-within-a-store · trained 4 to run the Sprint side"
+   "text": "I don't confront or accuse. I pull the void and refund reports, write down dates and facts, keep it confidential, and take it to loss prevention, HR or my DM per policy."
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Situational",
    "voice": "anchor",
-   "text": "Across your career: developed and hired"
+   "text": "Cashier refused an age-restricted sale without ID; customer angry"
   },
   {
    "type": "gap",
@@ -255,7 +255,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Developed 20-plus associates into management roles · hired and trained 150-plus employees"
+   "text": "No sale without ID. I back my cashier, calmly explain it's the law and company policy, offer to ring up everything else, then praise the cashier."
   },
   {
    "type": "bridge",
@@ -269,9 +269,9 @@
    "type": "bridge",
    "id": "b030",
    "chapter": "ip",
-   "label": "Q1 · Numbers",
+   "label": "Q1 · About you",
    "voice": "interviewer",
-   "text": "Your store is 3 percent under its sales plan and payroll is 1.5 points over budget. What do you do?",
+   "text": "Tell me about yourself.",
    "speaker": "Interviewer"
   },
   {
@@ -279,8 +279,8 @@
    "id": "g031",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -288,15 +288,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b033",
    "chapter": "ip",
-   "label": "Q2 · Management",
+   "label": "Q2 · Numbers",
    "voice": "interviewer",
-   "text": "How would you run or improve this store?",
+   "text": "Transactions are flat but average ticket dropped 6 percent. What's going on, and what do you do?",
    "speaker": "Interviewer"
   },
   {
@@ -304,8 +304,8 @@
    "id": "g034",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -313,15 +313,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: respect THE system: not here to overhaul it. Two: ONE OR TWO tweaks at a time. Three: measure. Four: adjust; focus zone and on-fire zone. Five: ride the waves / goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b036",
    "chapter": "ip",
-   "label": "Q3 · Numbers",
+   "label": "Q3 · Team (STAR)",
    "voice": "interviewer",
-   "text": "Walk me through a store P&L.",
+   "text": "Tell me about a time you developed someone into a leader.",
    "speaker": "Interviewer"
   },
   {
@@ -329,8 +329,8 @@
    "id": "g037",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -338,15 +338,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b039",
    "chapter": "ip",
-   "label": "Q4 · Team (STAR)",
+   "label": "Q4 · Hard question",
    "voice": "interviewer",
-   "text": "Tell me about a time you built a team that stayed.",
+   "text": "Would you travel or transfer to another store?",
    "speaker": "Interviewer"
   },
   {
@@ -354,8 +354,8 @@
    "id": "g040",
    "chapter": "ip",
    "sec": 35,
-   "label": "Team (STAR)",
-   "text": "Answer out loud. Land on: The Standard."
+   "label": "Hard question",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -363,15 +363,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S/T: Way Out Games, people kept leaving; A1 listen: asked leavers and stayers why; A2 FIX: steadier schedules, training before the first solo shift, recognition; A3 measure: tracked monthly; R: retention about 25 percent to 80 percent; tie back to this store. Land it with: Same standard for everyone, and that's how I'd lead here."
+   "text": "The keys: short: 1 yes, within a reasonable drive of Villa Rica: Carrollton, Douglasville, Newnan, Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b042",
    "chapter": "ip",
-   "label": "Q5 · Scenario",
+   "label": "Q5 · Numbers",
    "voice": "interviewer",
-   "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
+   "text": "Walk me through a store P&L.",
    "speaker": "Interviewer"
   },
   {
@@ -379,8 +379,8 @@
    "id": "g043",
    "chapter": "ip",
    "sec": 35,
-   "label": "Scenario",
-   "text": "Answer out loud. Land on: The Fix."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -388,15 +388,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again."
+   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b045",
    "chapter": "ip",
-   "label": "Q6 · Numbers",
+   "label": "Q6 · About you",
    "voice": "interviewer",
-   "text": "What numbers would you watch as a store manager, and why?",
+   "text": "You said you developed 20-plus associates into management. How did that happen?",
    "speaker": "Interviewer"
   },
   {
@@ -404,8 +404,8 @@
    "id": "g046",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -413,15 +413,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: short and honest, about 30-45 seconds: 1 over my whole career, not one store. Two: people moved up and new hires came in. Three: that's why I've hired and trained 150-plus. Four: how: spot them, stretch tasks, teach pieces of my job. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b048",
    "chapter": "ip",
-   "label": "Q7 · Management",
+   "label": "Q7 · Numbers",
    "voice": "interviewer",
-   "text": "How would you work with department leads or partners you don't directly run?",
+   "text": "What numbers would you watch as a store manager, and why?",
    "speaker": "Interviewer"
   },
   {
@@ -429,8 +429,8 @@
    "id": "g049",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management",
-   "text": "Answer out loud. Land on: The Customer."
+   "label": "Numbers",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -438,15 +438,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it."
+   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b051",
    "chapter": "ip",
-   "label": "Q8 · About you",
+   "label": "Q8 · Company",
    "voice": "interviewer",
-   "text": "Tell me about yourself.",
+   "text": "How are we different from our competitors?",
    "speaker": "Interviewer"
   },
   {
@@ -454,8 +454,8 @@
    "id": "g052",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Company",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -463,7 +463,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
@@ -471,7 +471,7 @@
    "chapter": "ip",
    "label": "Q9 · Scenario",
    "voice": "interviewer",
-   "text": "A customer is yelling at your cashier over a sale price. What do you do?",
+   "text": "You suspect a cashier is stealing. What do you do?",
    "speaker": "Interviewer"
   },
   {
@@ -480,7 +480,7 @@
    "chapter": "ip",
    "sec": 35,
    "label": "Scenario",
-   "text": "Answer out loud. Land on: The Customer."
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -488,15 +488,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: step in. Two: move it away from the register. Three: listen and apologize for the experience. Four: fix what you can now (check the price, honor per policy). Five: thank her, check on the cashier, fix the sign. Land it with: If a customer is let down, I own it and I fix it."
+   "text": "The keys: One: don't confront or accuse. Two: pull void and refund reports. Three: write dates and facts. Four: keep it confidential. Five: take it to loss prevention / HR / the DM per policy. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
    "id": "b057",
    "chapter": "ip",
-   "label": "Q10 · Management (STAR)",
+   "label": "Q10 · Scenario",
    "voice": "interviewer",
-   "text": "Tell me about how you'd take over a store with problems and turn it around. What's your approach?",
+   "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
    "speaker": "Interviewer"
   },
   {
@@ -504,8 +504,8 @@
    "id": "g058",
    "chapter": "ip",
    "sec": 35,
-   "label": "Management (STAR)",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: The Fix."
   },
   {
    "type": "bridge",
@@ -513,15 +513,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: a store with problems (shrink up, schedule off, team frustrated); T: stabilize first, then improve; A1 fires first: safety, coverage, what customers feel today; A2 ONE category AT A time: a measured ~1 percent gain in shrink, then loss prevention / dollar protection, then labor and sales; A3 track weekly so each gain holds and they compound; R: why (data work taught small changes add up; used to take big swings) and RadioShack district: 9 stores, 35-plus associates, top of the region. No made-up shrink percentages. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again."
   },
   {
    "type": "bridge",
    "id": "b060",
    "chapter": "ip",
-   "label": "Q11 · Hard question",
+   "label": "Q11 · Scenario",
    "voice": "interviewer",
-   "text": "You're delivering for Domino's now. Why are you looking to leave?",
+   "text": "Walk our store and tell me what you'd do.",
    "speaker": "Interviewer"
   },
   {
@@ -529,8 +529,8 @@
    "id": "g061",
    "chapter": "ip",
    "sec": 35,
-   "label": "Hard question",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Scenario",
+   "text": "Answer out loud. Land on: This Store."
   },
   {
    "type": "bridge",
@@ -538,15 +538,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short, no complaints, about 30 seconds: 1 delivering evenings since 2021, still there. Two: steady work while I built my research business. Three: ready to lead a store full time again; ends on the goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
   },
   {
    "type": "bridge",
    "id": "b063",
    "chapter": "ip",
-   "label": "Q12 · Numbers",
+   "label": "Q12 · About you",
    "voice": "interviewer",
-   "text": "Shrink doubled in one department this quarter. What do you do?",
+   "text": "Why should we hire you?",
    "speaker": "Interviewer"
   },
   {
@@ -554,8 +554,8 @@
    "id": "g064",
    "chapter": "ip",
    "sec": 35,
-   "label": "Numbers",
-   "text": "Answer out loud. Land on: This Store."
+   "label": "About you",
+   "text": "Answer out loud. Land on: The Goal."
   },
   {
    "type": "bridge",
@@ -563,15 +563,15 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: I've done this job: store and district. Two: numbers: 9 stores, 35-plus associates, top of the region; 150-plus hired and trained, 20-plus into management; plus 27 percent. Three: I build teams that stay. Four: 7 years post-certified deputy: judgment, loss-prevention eye. Five: goal. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
    "id": "b066",
    "chapter": "ip",
-   "label": "Q13 · About you",
+   "label": "Q13 · Team (STAR)",
    "voice": "interviewer",
-   "text": "Why should we hire you?",
+   "text": "Tell me about a time you handled conflict between employees.",
    "speaker": "Interviewer"
   },
   {
@@ -579,8 +579,8 @@
    "id": "g067",
    "chapter": "ip",
    "sec": 35,
-   "label": "About you",
-   "text": "Answer out loud. Land on: The Goal."
+   "label": "Team (STAR)",
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -588,7 +588,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: I've done this job: store and district. Two: numbers: 9 stores, 35-plus associates, top of the region; 150-plus hired and trained, 20-plus into management; plus 27 percent. Three: I build teams that stay. Four: 7 years post-certified deputy: judgment, loss-prevention eye. Five: goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: meet each privately first. Two: facts, not sides. Three: meet together, agree on how they'll work. Four: follow up. Five: if it's conduct, follow policy and HR; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
@@ -596,7 +596,7 @@
    "chapter": "ip",
    "label": "Q14 · Scenario",
    "voice": "interviewer",
-   "text": "Walk our store and tell me what you'd do.",
+   "text": "A cashier refused to sell alcohol to someone without ID, and the customer is angry. What do you do?",
    "speaker": "Interviewer"
   },
   {
@@ -605,7 +605,7 @@
    "chapter": "ip",
    "sec": 35,
    "label": "Scenario",
-   "text": "Answer out loud. Land on: This Store."
+   "text": "Answer out loud. Land on: The Standard."
   },
   {
    "type": "bridge",
@@ -613,7 +613,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: no sale without ID. Two: back the cashier. Three: calmly: it's the law and company policy. Four: offer to ring up everything else. Five: praise the cashier afterward. Land it with: Same standard for everyone, and that's how I'd lead here."
   },
   {
    "type": "bridge",
@@ -672,7 +672,7 @@
    "label": "Close",
    "voice": "anchor",
    "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
-   "done_id": "ip-14"
+   "done_id": "ip-12"
   },
   {
    "type": "bridge",
@@ -680,299 +680,291 @@
    "chapter": "sr",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Store-Ready, Day 14: Capstone: your first 30 days and final exam. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
+   "text": "Store-Ready, Day 12: Operations and compliance. This is the lesson as audio. The calculators, the build and the quiz are in Manager Academy."
   },
   {
    "type": "bridge",
    "id": "b080",
    "chapter": "sr",
-   "label": "Day 14: the capstone",
+   "label": "Day 12: operations and compliance",
    "voice": "anchor",
-   "text": "Welcome to Day fourteen, the capstone. Two weeks ago, we started with the job and the scoreboard. Today we pull everything together. First, a fast review of all thirteen days, so the whole picture is fresh. Then we'll build your first thirty days as a store manager, week by week. Then your scorecard habits. And finally, you'll write your one-page plan and take the final exam. Take a breath before we start. You've done a lot of work these two weeks, and it shows in how you think about a store."
+   "text": "Welcome to Day twelve: operations and compliance. This is the part of the job that keeps the store safe, legal and running smoothly, the floor under everything else. Today we'll cover a daily operating rhythm with checklists for opening, mid-day and closing, cash control, the main compliance areas in a retail store, how to handle audits, and how to prepare for a district manager visit. None of this is glamorous, but stores that do it well rarely have disasters, and stores that don't eventually do."
   },
   {
    "type": "bridge",
    "id": "b081",
    "chapter": "sr",
-   "label": "Review: Day 1, the job",
+   "label": "Warm-up",
    "voice": "anchor",
-   "text": "Day one: the job. A store manager hits the numbers through a team he builds and keeps, while the store stays safe, legal and clean, and customers want to come back. The pharmacy brings the trip, and the front end earns on it. And the scoreboard has eight numbers: sales and comp, transactions and ticket, labor, shrink, in-stock, customer scores, turnover, and audits. Everything else in the course hangs on that sentence and that scoreboard."
+   "text": "Warm-up. The drawer should have two hundred dollars of starting cash plus thirteen forty two of cash sales, fifteen forty two. You counted fifteen thirty five. It's seven dollars short. Four missed ID checks at a twenty five dollar fine each is a hundred dollars, and in reality the penalties for selling age-restricted products to minors can be much bigger, including for the cashier, and can threaten the store's license to sell those products. And six scan errors out of three hundred items checked is ninety eight percent price accuracy."
   },
   {
    "type": "bridge",
    "id": "b082",
    "chapter": "sr",
-   "label": "Review: Days 2–4, the math",
+   "label": "Why operations matter",
    "voice": "anchor",
-   "text": "Days two through four: the math. Sales equals traffic times conversion times average ticket, and every sales problem lives in one of those boxes. Margin divides by price, markup divides by cost. Shrink is expensive because it takes many dollars of sales to replace each dollar lost. On the four-wall P and L, you grow sales and protect the controllables: payroll and overtime, shrink, supplies and damages. And the lab method: sales, drivers, productivity, shrink, then a one minute story with headline, why, money and plan."
+   "text": "Why do operations matter so much? Because consistency prevents disasters. A missed lock-up, a skipped safe drop, a recall left on the shelf, a blocked fire exit: each one is small until the day it isn't. Checklists beat memory, especially on busy days and with different people on each shift. Audits test what you do every day, not what you do the week before the audit. And your reputation with the district is built on reliability. A store that's always clean, safe and compliant gives your district manager one less thing to worry about."
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sr",
-   "label": "Review: Days 5–6, labor and inventory",
+   "label": "The daily rhythm",
    "voice": "anchor",
-   "text": "Days five and six: labor and inventory. Forecast becomes payroll dollars, which become hours. Schedule to traffic, not habit, and protect the coverage that keeps the pharmacy moving. Check weekly hours before adding shifts, because overtime costs time and a half. For inventory: finish the truck within twenty four hours, use the empty peg routine to find the real cause of every out-of-stock, correct on-hands, run cycle counts on risky sections, and keep the back room lean and labeled."
+   "text": "A good store runs on a daily rhythm. At open: walk the store, check for overnight issues, make sure cash is set, and hold a quick huddle with the goal and priorities. At mid-day: check sales against the goal, check labor, and walk the floor again. At close: make sure tasks are done, cash is secured per procedure, the store is recovered for tomorrow, and it's locked up by the book. Checklists make this automatic, so nothing depends on memory or on which shift lead is working."
   },
   {
    "type": "bridge",
    "id": "b084",
    "chapter": "sr",
-   "label": "Review: Days 7–8, shrink and pharmacy",
+   "label": "Opening checklist",
    "voice": "anchor",
-   "text": "Days seven and eight: shrink and the pharmacy. Shrink comes from external theft, internal theft, paperwork and vendors. Safety and policy first: never chase or detain, observe, report and document. Exception reports surface internal problems, and paperwork is the easiest money to recover. For the pharmacy: the pharmacist owns clinical and legal decisions, and you support. Meet the pharmacy manager in week one, ask what they need, set a weekly check-in, help at the peaks, and protect patient privacy."
+   "text": "Here's what a good opening checklist covers, following company procedures. Safe entry: many companies have specific rules for how and with how many people the store is opened, for safety. Walk the store: lights, alarm status, any damage or break-in signs, leaks, cooler and freezer temperatures. Registers and cash set. A short huddle with the day's goal, the one priority, who covers the front at the rush, and a praise by name. And doors open exactly on time. Customers waiting outside a store that opens late is a bad start to the day."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sr",
-   "label": "Review: Days 9–10, people",
+   "label": "Mid-day check",
    "voice": "anchor",
-   "text": "Days nine and ten: people. Turnover is expensive, and many of its causes are in a manager's control. Hire for reliability and attitude with structured questions, and be honest about the job. Win the first week with a welcome, a buddy, written goals and check-ins. Keep schedules fair, recognize people often, and build a bench. Coach daily in small doses. For hard conversations: facts, impact, listen, expectation, then document. Same standard for everyone, and call HR early for serious issues."
+   "text": "Mid-day, take ten minutes for a check. Sales against the goal so far. Labor: is the day on plan, or do you need to flex? A floor walk: empty pegs, recovery needs, how the line looks. A quick check with the pharmacy: any problems, any help needed for the evening? Then adjust the afternoon: move a person to the front before the rush, finish the truck, or fix the worst empty section. The mid-day check is where good days are made, because there's still time to act."
   },
   {
    "type": "bridge",
    "id": "b086",
    "chapter": "sr",
-   "label": "Review: Days 11–13",
+   "label": "Delegating operations",
    "voice": "anchor",
-   "text": "Days eleven through thirteen. Service is a sales strategy: greet fast, enforce a line standard with named backup, and use last when things go wrong. Run a daily rhythm with checklists, keep cash tight, check ID every time, act on recalls the same day, and treat every day like audit day. And yesterday: the twenty minute walk, connecting the scorecard to what you see, asking why until you reach a fixable cause, and building a thirty day plan with problem, cause, action, owner, date and measure."
+   "text": "You can't personally run every checklist, so delegate operations to your shift leads, the right way. Each shift lead owns their shift's checklist. Train them on every step and why it matters. Then trust them to do it. Then verify: spot check signed checklists against reality, like walking the store the next morning to see if the close was done right. Praise complete, clean closes specifically, and re-direct quickly when steps are skipped. Delegation without verification is hoping. Verification without trust is micromanaging. You want both."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sr",
-   "label": "Review: how it all connects",
+   "label": "Closing checklist",
    "voice": "anchor",
-   "text": "Before we plan, one more look at how it all connects, because this is the big idea of the whole course. The schedule drives lines, lines drive traffic, traffic drives sales, and sales drive labor percent. The truck drives in-stock, which drives sales and makes shrink visible. People drive everything: turnover creates errors, missed ID checks, slower trucks and weaker service. That's why great managers fix causes, not symptoms. When you fix the schedule, the truck process or the team, several numbers move at once. That's how a store turns around in ninety days instead of a year."
+   "text": "The closing checklist matters most, because mistakes at close often aren't discovered until the next morning. Tasks done: truck, recovery, and the next ad set if it's due. Registers counted and cash secured per procedure. A safety walk: no one hiding in the store, restrooms and back room checked, exits clear, back door locked. Alarm set and doors locked per company procedure, usually with two people present for safety. And notes for the morning team: anything broken, anything unfinished, anything they need to know. A clean close makes a clean open."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sr",
-   "label": "Review: your two book classes",
+   "label": "Shift notes: the handoff",
    "voice": "anchor",
-   "text": "And remember how your three classes fit together. Store-Ready taught you the business itself: the numbers, the processes and the people. The First 90 Days gave you the strategy for your transition: diagnose with stars, secure early wins, align with your boss, build your team and alliances, and manage yourself. The One Minute Manager gave you the daily people habits: clear goals, specific praise and fair re-directs. Three courses, one plan. Tonight's book capstones will finish the picture."
+   "text": "Stores run across many shifts, and things fall through the cracks at the handoffs. A simple fix is written shift notes: a log book or the company's tool, where each shift lead writes what's done, what's not, what's broken, and any customer issue that needs follow-up. The next shift reads it before starting. It sounds basic, but it prevents a lot of problems: the truck that nobody finished, the customer promised a call back, the cooler that started making a noise. And it gives you, the store manager, a daily window into every shift, even the ones you don't work."
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sr",
-   "label": "Your first 30 days",
+   "label": "Keys, codes and access",
    "voice": "anchor",
-   "text": "Now let's build your first thirty days as a store manager. It has four parts. Before day one: prepare. Week one: listen and learn. Weeks two through four: diagnose, land an early win, and fix one process at a time. And all the way through: a weekly update to your district manager. This plan matches your First 90 Days class, so the two courses reinforce each other. Let's take each part in turn."
+   "text": "Keys, alarm codes and system access are part of operations and loss prevention. Know exactly who has keys and alarm codes, and keep a record. When someone leaves, especially a key holder, follow the company procedure for recovering keys and changing codes, the same day. Never share codes casually, by text or written on a sticky note near the alarm. And follow company rules for system access, like register override codes. Loose access control is one of the most common causes of internal theft and after-hours problems, and it's easy to prevent."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sr",
-   "label": "Before day 1",
+   "label": "Cash control",
    "voice": "anchor",
-   "text": "Before day one. If you can, ask for the store's scorecard ahead of time, so you walk in knowing the numbers. Ask your district manager: what are the top three issues in this store, and what does success look like at ninety days? Review your notebook from floating: the best practices you saw, and the mistakes to avoid. Plan your first huddle. And prepare yourself, too: talk with your family about the schedule, and set your personal goals. You'll walk in calm, because you've done this many times in your head already."
+   "text": "Cash control. Count drawers in and out every shift. Do safe drops on schedule so drawers never hold too much cash. Investigate every over and short. Small ones repeated are a pattern. And follow any two-person verification rules. Your audit background is a real strength here: consistency and documentation are exactly what cash control needs. Deposits should follow company procedure exactly, including timing and who handles them."
   },
   {
    "type": "bridge",
    "id": "b091",
    "chapter": "sr",
-   "label": "Day 1",
+   "label": "Worked example: drawer over/short",
    "voice": "anchor",
-   "text": "Day one. Introduce yourself to the team in a short huddle: who you are, that you're here to learn first, that you'll meet each of them this week, that safety and customers come first, and one thing you already noticed they do well. Do your twenty minute walk, and fix any safety issue on the spot. Read the scorecard. If possible, meet the pharmacy manager, even briefly. And end the day by writing your first observations in your notebook. Don't announce big changes on day one. Listen."
+   "text": "Let's work a drawer. Expected cash equals starting cash plus cash sales, minus cash paid out, like cash refunds. Two hundred plus thirteen forty two minus zero is fifteen forty two. Counted fifteen thirty five. Seven dollars short. What do you do? Document it. Recount, ideally with a second person. Check the voids and refunds for that drawer. Ask the cashier if anything unusual happened, like a confusing transaction. Most small shorts come from making change wrong. If the same drawer keeps coming up short, it becomes a pattern for coaching, and possibly loss prevention."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sr",
-   "label": "Week 1: listen and learn",
+   "label": "Compliance: the big areas",
    "voice": "anchor",
-   "text": "Week one: listen and learn. Meet every team member one on one with three questions: what's working, what's getting in your way, and what would you change if you were me? Meet the pharmacy manager properly and ask the two questions: what slows you down, and what do you need from the front? Walk the store every day at different times. Learn every name, and learn the scorecard. Fix any safety issue immediately. And hold off on big changes. People will tell you almost everything if you listen first."
+   "text": "The big compliance areas in a retail store. Age-restricted sales, like tobacco and alcohol where sold: check ID every time per policy. Safety: wet floors, blocked fire exits, ladder use, safe lifting. Recalls: when one comes through, pull the product fast and document it. Price accuracy and signage, because scanning a higher price than the shelf tag is a legal issue in many states. And remember, pharmacy compliance belongs to the pharmacist. We'll take each of the store ones in turn."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sr",
-   "label": "Week 2: diagnose and choose",
+   "label": "Age-restricted sales",
    "voice": "anchor",
-   "text": "Week two: diagnose and choose. Name the top three problems with root causes, using your walks, the scorecard and what the team told you. Label each area of the store with stars: what's a turnaround, what's a realignment, what's sustaining success. Pick one visible early win, like full shelves in a key category or short lines at the rush. And share the plan with your district manager, in writing, so you're aligned on priorities and measures for thirty, sixty and ninety days."
+   "text": "Age-restricted sales deserve extra focus. Under federal law, the minimum age to buy tobacco products, including vapes, is twenty one, and states and companies may add their own rules. Many retailers require an ID check for every age-restricted sale, no matter how old the customer looks. Follow the company's policy exactly. Train it constantly, and role-play it with new cashiers. Stores can be checked without warning by inspectors using underage buyers, and a failed check can bring fines, penalties for the cashier, and loss of the right to sell those products. It's one of the most important habits in the building."
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sr",
-   "label": "Weeks 3–4: win and fix",
+   "label": "Safety",
    "voice": "anchor",
-   "text": "Weeks three and four: win and fix. Deliver the early win, and make sure the team gets the credit. Fix one process per week: the truck, the line standard, the closing checklist, the exception report routine. Coach daily and praise by name, using your One Minute habits. And send your district manager the weekly update: found, did, next, need. By the end of week four, the team should feel the store getting better, and your boss should see it in the numbers and on a visit."
+   "text": "Safety is non-negotiable. Keep fire exits and aisles clear, always. Clean spills immediately and mark wet floors. Train safe ladder use, safe lifting, and safe box cutter use, which are common causes of injuries during truck work. Report any injury, to a customer or employee, right away following company procedure, even if it seems minor. And know the store's emergency plan: fire, severe weather, medical emergency, robbery. Walk your shift leads through it. In an emergency, people do what they've practiced, so practice matters."
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sr",
-   "label": "Sample weekly update #1",
+   "label": "Customer injuries and incidents",
    "voice": "anchor",
-   "text": "Here's what your first weekly update might look like at the end of week one. Found: the truck is taking two days, on-hands are off in cough and cold, and there's no line standard at the rush. Did: met all eighteen team members and the pharmacy manager one on one, and cleared a blocked fire exit. Next: staffing the truck on Tuesday mornings and training shift leads on a three-person line standard. Need: your OK to move six hours from mornings to the four to seven PM window. Short, specific, and it shows your boss exactly how you think."
+   "text": "If a customer is hurt in the store, like a slip and fall, help first. Make sure they're okay, and call for medical help if needed. Be kind and calm, but don't admit fault or speculate about what caused it. Document the facts: time, location, what happened, witnesses, the condition of the floor. Follow the company's incident procedure exactly, which usually includes notifying specific people quickly and preserving camera footage. These situations can become legal claims, so accurate, factual documentation and following procedure protect the customer, the company and you."
   },
   {
    "type": "bridge",
    "id": "b096",
    "chapter": "sr",
-   "label": "What your DM will watch",
+   "label": "Weather and emergencies",
    "voice": "anchor",
-   "text": "What will your district manager watch in your first month? Whether you know your numbers without looking them up. Whether you own problems instead of blaming the previous manager or the team. Whether the store looks visibly better on their visit: cleaner, fuller shelves, shorter lines. Whether the team responds to you, which they'll see in how people act when you're around. And whether there are any surprises, especially bad ones they hear about from someone else. Do those five things well, and your district manager will quickly trust you."
+   "text": "Georgia gets severe storms, and occasionally ice and power outages. Know the company's plan for each: severe weather, power loss, fire, and other emergencies. Know who decides whether the store closes, and how to communicate it. Protect people first, then product. In a power outage, coolers and pharmacy medications have specific procedures, coordinated with the pharmacist. Communicate quickly with your district manager and the pharmacy. Walk your shift leads through the plan before storm season, because in a real emergency, people rely on what they've already practiced."
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sr",
-   "label": "Week-by-week measures",
+   "label": "Recalls and holds",
    "voice": "anchor",
-   "text": "Measure as you go. In week one, record a baseline for every scoreboard number: sales, transactions and ticket, labor, in-stock, shrink signals, survey scores, and the line at five PM. In week two, choose the one measure for your early win. In week three, look for the first movement, usually in in-stock and lines, which respond fastest. In week four, compare everything to your baseline and report it. Numbers that start from a clear baseline make your progress obvious, to your boss and to your team."
+   "text": "Product recalls and holds happen regularly in a retail store: a medicine, a food item, a baby product. When a notice arrives, act the same day. Pull the product from the shelves and from backstock, because recalled items hiding in the back room are a common audit failure. Document exactly what was pulled and how much. Then follow the instructions for returning or destroying it. Selling a recalled product after notice is a serious safety and legal problem. This is one area where speed and thoroughness both matter."
   },
   {
    "type": "bridge",
    "id": "b098",
    "chapter": "sr",
-   "label": "Your first huddle: a model",
+   "label": "Price accuracy and signage",
    "voice": "anchor",
-   "text": "Here's a model for your first huddle. Good morning, everyone. I'm Josh, your new store manager. I'm looking forward to working with you. My first goal is to learn, so this week I'll meet with each of you one on one to hear what's working and what's getting in your way. Two things will always come first here: safety, and taking care of our customers and patients. And I already noticed something you do really well: and then name something real you saw. That's it. Under two minutes. Warm, clear and humble. Then go do the one-on-ones you promised."
+   "text": "Price accuracy. The shelf tag must match the register price. When a new ad starts, check that the advertised items ring correctly on day one. Spot check tags after every reset. When you find an error, fix it immediately, and follow company policy for the customer, which often means honoring the lower price. In many states, inspectors check price accuracy, and overcharging customers can bring fines. Beyond the law, nothing erodes trust faster than customers feeling overcharged."
   },
   {
    "type": "bridge",
    "id": "b099",
    "chapter": "sr",
-   "label": "Your scorecard habits",
+   "label": "Other compliance you'll see",
    "voice": "anchor",
-   "text": "Your scorecard habits. Daily: sales against goal, labor, and lines. Weekly: in-stock, exception reports, the schedule, and your update to your district manager. Monthly: the P and L, the shrink trend, and service scores. And always: safety, your people, and the pharmacy partnership. If you keep these habits, you'll know your store better than anyone, and nothing on the scorecard will surprise you."
+   "text": "There are other compliance areas you'll learn on the job, depending on the store. Required postings for employees, like labor law notices. Required training completion for your team. Handling of hazardous materials, like certain cleaning chemicals or damaged aerosol cans, following the company's procedures. Cooler and freezer temperature checks, if required. And recordkeeping, following policy for how long documents are kept. You don't need to memorize all of these now. Learn where the company's compliance checklists are, and use them."
   },
   {
    "type": "bridge",
    "id": "b100",
    "chapter": "sr",
-   "label": "Your daily routine, all together",
+   "label": "Maintenance and repairs",
    "voice": "anchor",
-   "text": "Here's your daily routine, all together. Morning: the opening walk and a five minute huddle. Mid-day: a ten minute check of sales, labor and the floor, and a word with the pharmacy. Somewhere quiet: thirty protected minutes for important work, like planning, the schedule, or a development conversation. All day: three specific praisings and a few coaching moments. Evening: make sure the close notes are clear, then five minutes of reflection at home. It's a full day, but it's a calm, organized one."
+   "text": "Maintenance is part of operations. Report problems early through the company's system: a flickering light, a leaking ceiling tile, a cooler running warm, a broken cart corral, a door that doesn't close right. Keep a list of open repair tickets, and follow up until they're fixed. Treat safety issues, like a broken step, a loose shelf, or an exit door that won't open, as urgent. A well-maintained store feels cared for to customers and employees, and catching small problems early prevents expensive ones later."
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sr",
-   "label": "When the plan meets reality",
+   "label": "Opening and closing safely",
    "voice": "anchor",
-   "text": "Your plan will meet reality. Call-outs, broken coolers, a surprise audit, a holiday rush, a key person quitting. On those days, the plan bends, and that's normal. The trick is to protect your top three priorities anyway, even if you do less on them that day. Adjust timing, not priorities, unless something truly changes. And when plans do shift, tell your district manager openly, with the reason and the new timing. Managers who keep their priorities through chaos are the ones who actually deliver at ninety days."
+   "text": "Opening and closing are the most vulnerable times for a store, so follow the company's safety rules exactly. Many companies require two people to open and close. Before unlocking in the morning, look at the parking lot and the entrance for anything unusual. At close, don't reopen the door for anyone, even someone who says they just need one thing, unless company policy covers it. If something feels wrong, trust your instincts, stay inside or stay in your car, and call for help per procedure. Your background makes you naturally alert, which is an asset here. Teach your shift leads the same habits."
   },
   {
    "type": "bridge",
    "id": "b102",
    "chapter": "sr",
-   "label": "Your first hard day",
+   "label": "Audits",
    "voice": "anchor",
-   "text": "Your first truly hard day will come. Maybe two call-outs, a holiday rush, a broken register and an angry customer, all at once. Here's how to handle it. Stay calm, because the team takes its emotional cue from you. Prioritize customers and safety first: registers open, aisles safe. Jump in where you're most needed, then step back to manage as soon as you can. And that night, reflect: what went well, what you'd change, what process would prevent it. The next morning, thank the team specifically for how they handled it. Hard days handled well build more trust than easy days."
+   "text": "Audits check whether the store follows procedures: cash handling, safety, compliance, pricing and more. Some are announced, many aren't. The best approach is to treat every day like audit day, because daily habits are what audits measure. When there are findings, fix them fast and document what you did. And use auditors as teachers. Ask them what the best stores do differently. Auditors see many stores, and they usually appreciate managers who want to learn rather than argue."
   },
   {
    "type": "bridge",
    "id": "b103",
    "chapter": "sr",
-   "label": "Leading with your values",
+   "label": "The district manager visit",
    "voice": "anchor",
-   "text": "Underneath every technique in this course are a few values. Integrity: do what you say, follow the rules even when nobody's watching, and own your mistakes. Fairness: the same standard for everyone. Care: for customers, patients and your team, especially on their hard days. And humility: listen first, and keep learning. You already bring these values from your faith and your life. In a store, they show up in small daily actions, and over time, they're what people remember most about a manager."
+   "text": "When your district manager visits, know your numbers before they ask: sales, labor, shrink, customer scores. Walk the store with them and point out your own problems before they find them, along with your plan to fix each one. That shows ownership. And ask: what would you focus on if you were me? District managers remember the store managers who are honest, prepared, and coachable. A visit isn't a test to survive. It's a chance to build trust and get help."
   },
   {
    "type": "bridge",
    "id": "b104",
    "chapter": "sr",
-   "label": "Common first-month mistakes",
+   "label": "Preparing for the visit",
    "voice": "anchor",
-   "text": "Let's name the most common first-month mistakes, so you can avoid them. Changing too much too fast, before you understand why things are the way they are. Doing instead of leading, spending all day on the register or truck. Criticizing the previous manager, which makes the team defensive. Ignoring the pharmacy, or treating it as a separate business. And neglecting yourself, skipping sleep, training, prayer and family time until your judgment suffers. You now know the remedy for each one. Watch for them in yourself, especially when you're stressed."
+   "text": "Here's how to prepare. The night before, walk the whole store like your district manager would: outside, entrance, front end, aisles, pharmacy area, back room. Fix what you can quickly, like clearing a messy back room or filling empty pegs. Prepare a one-page summary: your scoreboard numbers, two wins, your top gaps and your plan for each. And brief your shift leads so they know what's going on and can speak to their areas. Don't try to hide problems or create a show for the visit. District managers can tell, and honesty earns more trust."
   },
   {
    "type": "bridge",
    "id": "b105",
    "chapter": "sr",
-   "label": "Taking care of yourself",
+   "label": "Seeing your store with fresh eyes",
    "voice": "anchor",
-   "text": "Taking care of yourself is part of the plan, not an extra. Protect your sleep, your training, your prayer and your time with family, especially in the first ninety days when it's tempting to give the store every hour. Plan tomorrow the night before, so mornings are calm. Protect your days off, and develop your shift leads so the store can run without you. And ask for help early: from your district manager, a peer store manager, or a mentor. A rested, steady store manager makes better decisions for everyone."
+   "text": "Here's a challenge every manager faces: after a few weeks, you stop noticing problems you see every day. The torn sign, the cluttered corner, the stained ceiling tile. Fight this on purpose. Walk the store at different times of day. Walk your district manager's usual route. Take photos of key areas once a week and compare them over time. Some managers walk in through the customer entrance every morning instead of the back door, just to see the store the way customers do. Fresh eyes are what let you keep raising the standard."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "sr",
-   "label": "Worked example: the big four",
+   "label": "The five-minute opening huddle",
    "voice": "anchor",
-   "text": "One last calculation, using today's calculator. Weekly sales sixty thousand dollars, gross margin twenty eight percent. Margin dollars: sixteen thousand eight hundred. Labor sixty nine hundred dollars, which is eleven and a half percent. Shrink at two point two percent is about thirteen hundred twenty dollars a week. What's left after labor and shrink? Sixteen eight minus sixty nine hundred minus thirteen twenty, about eighty five hundred eighty dollars, to cover rent, utilities, other costs and profit. Every one of those lines is something you now know how to manage."
+   "text": "Let's come back to the opening huddle, because it's the heartbeat of the daily rhythm. Same every day, five minutes. Yesterday: one win and one miss. Today: the sales goal and the one priority. Who's covering the front at the peaks. And a quick praise by name. That's it. A team that hears the same clear message every day stays aligned, and the huddle gives you a daily chance to practice your One Minute Manager habits in front of everyone."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "sr",
-   "label": "Write your one-page plan",
+   "label": "Scenario: the DM visit tomorrow",
    "voice": "anchor",
-   "text": "Now write your one-page first thirty days plan, using the template in the worked examples. Day one: introduce, walk, safety check, read the scorecard. Week one: one-on-ones, pharmacy manager, learn the numbers. Your top three problems and causes, for your best guess at a first store, or for Store C. Your early win by day fourteen. Your process fixes for weeks two through four. Your weekly district manager update format. And your measures: sales, labor, shrink, in-stock and service. Keep it. You'll actually use it."
+   "text": "Scenario. Your district manager is coming tomorrow. Your store has an out-of-stock problem in cold medicine and a shrink count coming next month. How do you prepare? Know the numbers: sales versus goal, labor, the shrink trend, in-stock. Walk the store tonight and fix what you can. Prepare a short plan: cold medicine, with on-hand corrections, the truck process and cycle counts, and shrink, with your thirty day plan. Tomorrow, show them the problems yourself, with the plan, and ask what they'd focus on."
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "sr",
-   "label": "Preview: days 31 to 90",
+   "label": "Scenario: the failed ID check",
    "voice": "anchor",
-   "text": "A quick preview beyond day thirty. Days thirty one to sixty: make the new processes stick, so they run without you pushing, and set up your team: keep, develop, move, or replace through the proper process. Days sixty one to ninety: show results, especially in the numbers that move slowly, like shrink and turnover. Develop your bench, and strengthen your alliances across the district. Your First 90 Days capstone, which you'll write tonight in that class, covers this in detail. The two plans fit together: thirty days of action inside a ninety day strategy."
+   "text": "Scenario. Your store failed an underage buyer check: a cashier sold a vape without checking ID. What now? Follow company policy and notify the right people immediately, including your district manager and HR, because there may be legal steps and specific discipline rules. Document what happened. Then focus on prevention: retrain every cashier on ID checks, role-play it at huddles, and make ID every time a One Minute goal for every cashier. Praise ID checks visibly for weeks. One failure is serious. A second one is far worse, so the response has to change the whole team's habit."
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "sr",
-   "label": "Celebrate at day 30",
+   "label": "Scenario: blocked exit at close",
    "voice": "anchor",
-   "text": "At day thirty, celebrate with your team. Share the progress in a huddle: in-stock went from eighty nine to ninety five percent, the line at five PM is down to two or three most days, and customers are noticing. Thank people by name for specific contributions. Show before and after, maybe photos of the back room or the cough and cold aisle. Then set the next goal together. Celebrating progress builds momentum, and it teaches the team that improvement is something we do together, not something the manager demands."
+   "text": "Scenario. You open the store and find boxes from the truck blocking a fire exit, left there by the closing shift lead. What do you do? Clear it immediately: safety never waits. Then check the closing checklist: did it include the exit check, and was it signed? Re-direct the shift lead privately, soon: the facts, why it matters, a fire exit is life or death, and that you trust them to get it right. If it repeats, it moves to formal discipline. And re-train all closers on the safety walk. This is the kind of small issue that becomes a tragedy if it's ignored."
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "sr",
-   "label": "Your first 30 days with the pharmacy",
+   "label": "Your weekly operations routine",
    "voice": "anchor",
-   "text": "Since the pharmacy partnership matters so much, let's make sure it's in your thirty day plan. Week one: meet the pharmacy manager and ask what slows them down and what they need from the front. Week two: build their peak-time needs into your schedule. Week three: fix the waiting area and any broken facilities. Week four: agree on one shared goal, like pickup wait at the evening rush, and make sure your ten minute weekly check-in is a habit. By day thirty, the pharmacy team should say the new store manager made their lives easier."
+   "text": "Let's turn today into a weekly routine. Daily: the opening, mid-day and closing checklists, owned by whoever runs each shift. Weekly: spot check a few signed checklists against reality, and check prices on the new ad items. Weekly: review cash overs and shorts and open repair tickets. Monthly: a safety walk with your shift leads, and a quick review of the emergency plan. Once this routine is running, operations become quiet and predictable, which is exactly what you want. It frees your time and attention for customers, people and growth."
   },
   {
    "type": "bridge",
    "id": "b111",
    "chapter": "sr",
-   "label": "About the final exam",
+   "label": "Floating: compare the checklists",
    "voice": "anchor",
-   "text": "Next, the final exam: twelve questions across the whole course. Your target is eighty five percent or better. If you miss a question, go back to that day's lesson for ten minutes, then retake it. The exam isn't about memorizing. Each question checks a judgment you'll actually make in a store: what to fix first, how to read a number, what your lane is, how to handle a person. If you can answer them, you can do the job."
+   "text": "While you float, ask to see each store's opening and closing checklists, and watch how they're actually used. Some stores will have sharp, well-used checklists. Others will have a dusty binder nobody opens. Compare the routines, note the best ideas, and ask the strong managers why they added certain steps. Then build your own master version, based on company standards plus the best practices you've seen. You'll walk into your first store with a proven system ready to go."
   },
   {
    "type": "bridge",
    "id": "b112",
    "chapter": "sr",
-   "label": "Interview tie-in: putting it together",
+   "label": "Interview tie-in",
    "voice": "anchor",
-   "text": "If your second interview ends with a big question like why should we make you a store manager, you now have a full answer. Business: I understand the scoreboard, I can read the numbers and turn them into a clear plan. People: I know how to hire, coach and keep a team, and to hold everyone to the same standard. Operations: I'm consistent, safe and compliant, and I document well. And values: integrity, fairness and care, which I've shown in every role. Say it calmly, with one short example. You're ready."
+   "text": "If your interview asks about compliance or operations, here's the shape of a strong answer. I'd run a daily rhythm with checklists for opening, mid-day and closing, so nothing depends on memory. I'd keep cash control tight with counts, scheduled drops and investigation of every over or short. I'd train ID checks constantly, act on recalls the same day, and keep exits and aisles clear. And I'd treat every day like audit day. My audit and documentation background fits this well, and I'd use it to make the store consistent."
   },
   {
    "type": "bridge",
    "id": "b113",
    "chapter": "sr",
-   "label": "You're ready",
+   "label": "Recap",
    "voice": "anchor",
-   "text": "Two weeks ago, most of this was new. Now you have a store manager's toolkit: the scoreboard, the math, labor, inventory, shrink, the pharmacy partnership, people, customers, operations, and how to walk, diagnose and plan. Keep practicing it while you float, store by store. When they hand you the keys, you won't be starting from zero. You'll be walking in ready. I'm proud of the work you've put in. Now write your plan, take the final, and go get that store."
+   "text": "Recap. Run a daily rhythm with checklists for opening, mid-day and closing. Keep cash tight: counts, scheduled drops, and investigate every over and short. Know the compliance areas: ID every time, safety first, recalls the same day, and accurate prices. Treat every day like audit day. And for a district manager visit: know your numbers, own the problems, bring a plan, and be coachable. Now do the worked examples and the quiz. Tomorrow, Day thirteen: the store walk and diagnosis lab, where we put everything together."
   },
   {
    "type": "bridge",
    "id": "b114",
    "chapter": "sr",
-   "label": "Recap",
-   "voice": "anchor",
-   "text": "Final recap. Day one: introduce yourself, listen, walk the store, fix safety, read the scorecard. Week one: one-on-ones, the pharmacy manager, and learning the numbers. Weeks two through four: name the top three, deliver an early win, fix one process a week, and send your weekly update. Keep your scorecard habits daily, weekly and monthly. And lead with integrity, fairness, care and humility. Now do the final exam and write your one-page plan. Congratulations on finishing Store-Ready."
-  },
-  {
-   "type": "bridge",
-   "id": "b115",
-   "chapter": "sr",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario. Day one. You walk in and the team is nervous about the new manager. What do you say in your first huddle?"
+   "text": "Today's scenario. Your DM is coming tomorrow. Your store has an out-of-stock problem in cold medicine and a shrink count coming next month. How do you prepare?"
   },
   {
    "type": "gap",
-   "id": "g116",
+   "id": "g115",
    "chapter": "sr",
    "sec": 45,
    "label": "scenario",
@@ -980,23 +972,23 @@
   },
   {
    "type": "bridge",
-   "id": "b117",
+   "id": "b116",
    "chapter": "sr",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Keep it short and warm: who you are, that you're here to learn first, that you'll meet each of them this week, that safety and customers come first, and one thing you already noticed they do well. Then go do the one-on-ones you promised."
+   "text": "Here's a strong answer. Know the numbers (sales vs goal, labor, shrink trend, in-stock). Walk the store tonight and fix what you can. Prepare a short plan: cold medicine (on-hand corrections, truck process, cycle counts) and shrink (30-day plan). Tomorrow, show them the problems yourself, with the plan, and ask what they'd focus on."
   },
   {
    "type": "bridge",
-   "id": "b118",
+   "id": "b117",
    "chapter": "sr",
    "label": "Say it back",
    "voice": "anchor",
-   "text": "Explain your first 30 days as a store manager, like you're teaching a 10-year-old."
+   "text": "Explain a store manager's daily rhythm, like you're teaching a 10-year-old."
   },
   {
    "type": "gap",
-   "id": "g119",
+   "id": "g118",
    "chapter": "sr",
    "sec": 40,
    "label": "say it back",
@@ -1004,15 +996,15 @@
   },
   {
    "type": "bridge",
-   "id": "b120",
+   "id": "b119",
    "chapter": "sr",
    "label": "Model say-back",
    "voice": "anchor",
-   "text": "First I listen: I meet everyone, walk the store and learn the numbers, and fix anything unsafe right away. Then I pick the three biggest problems, get one quick win everyone can see, and fix one thing each week. I coach my team every day and tell my boss every week what I found, what I did and what's next."
+   "text": "In the morning I walk the store, set up the cash and tell the team the goal. In the middle of the day I check how we're doing and walk the floor again. At night I make sure everything's done, the money's safe and the store is ready for tomorrow. And I always follow the safety and ID rules."
   },
   {
    "type": "bridge",
-   "id": "b121",
+   "id": "b120",
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1020,118 +1012,128 @@
   },
   {
    "type": "quiz",
-   "id": "q122",
+   "id": "q121",
    "chapter": "sr",
    "label": "Store-Ready Q1",
-   "q": "Sales $50,000, COGS $36,000. Gross margin %?",
+   "q": "Expected $500, counted $488. Result?",
    "o": [
-    "72%",
-    "28%",
-    "36%",
-    "14%"
+    "$12 over",
+    "$12 short",
+    "Even",
+    "$488 short"
    ],
    "a": 1,
-   "why": "14,000 ÷ 50,000.",
+   "why": "488 − 500.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Sales $50,000, cogs $36,000. Gross margin percent? A: 72 percent. B: 28 percent. C: 36 percent. D: 14 percent.",
-    "audio_right": "That's right. 14,000 divided by 50,000.",
-    "audio_wrong": "The answer is B, 28 percent. 14,000 divided by 50,000."
+    "audio_q": "Question 1. Expected $500, counted $488. Result? A: $12 over. B: $12 short. C: Even. D: $488 short.",
+    "audio_right": "That's right. 488 minus 500.",
+    "audio_wrong": "The answer is B, $12 short. 488 minus 500."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q122",
+   "chapter": "sr",
+   "label": "Store-Ready Q2",
+   "q": "ID checks for age-restricted items…",
+   "o": [
+    "Only if they look young",
+    "Every time per policy",
+    "Never",
+    "Weekends only"
+   ],
+   "a": 1,
+   "why": "Train it constantly.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. ID checks for age-restricted items… A: Only if they look young. B: Every time per policy. C: Never. D: Weekends only.",
+    "audio_right": "That's right. Train it constantly.",
+    "audio_wrong": "The answer is B, Every time per policy. Train it constantly."
    }
   },
   {
    "type": "quiz",
    "id": "q123",
    "chapter": "sr",
-   "label": "Store-Ready Q2",
-   "q": "Labor $6,000 on $50,000 sales?",
+   "label": "Store-Ready Q3",
+   "q": "A recall notice arrives. You…",
    "o": [
-    "8%",
-    "12%",
-    "6%",
-    "15%"
+    "Wait for the truck",
+    "Pull the product fast and document",
+    "Discount it",
+    "Ignore it"
    ],
    "a": 1,
-   "why": "6 ÷ 50.",
+   "why": "Safety first.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. Labor $6,000 on $50,000 sales? A: 8 percent. B: 12 percent. C: 6 percent. D: 15 percent.",
-    "audio_right": "That's right. 6 divided by 50.",
-    "audio_wrong": "The answer is B, 12 percent. 6 divided by 50."
+    "audio_q": "Question 3. A recall notice arrives. You… A: Wait for the truck. B: Pull the product fast and document. C: Discount it. D: Ignore it.",
+    "audio_right": "That's right. Safety first.",
+    "audio_wrong": "The answer is B, Pull the product fast and document. Safety first."
    }
   },
   {
    "type": "quiz",
    "id": "q124",
    "chapter": "sr",
-   "label": "Store-Ready Q3",
-   "q": "COGS $1M/yr, average inventory $250K. Turns?",
+   "label": "Store-Ready Q4",
+   "q": "Best approach on a DM visit?",
    "o": [
-    "2",
-    "4",
-    "25",
-    "0.25"
+    "Hide problems",
+    "Show problems with a plan",
+    "Talk only about wins",
+    "Cancel"
    ],
    "a": 1,
-   "why": "1,000 ÷ 250.",
+   "why": "Ownership builds trust.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. cogs $1M/yr, average inventory $250K. Turns? A: 2. B: 4. C: 25. D: 0.25.",
-    "audio_right": "That's right. 1,000 divided by 250.",
-    "audio_wrong": "The answer is B, 4. 1,000 divided by 250."
+    "audio_q": "Question 4. Best approach on a DM visit? A: Hide problems. B: Show problems with a plan. C: Talk only about wins. D: Cancel.",
+    "audio_right": "That's right. Ownership builds trust.",
+    "audio_wrong": "The answer is B, Show problems with a plan. Ownership builds trust."
    }
   },
   {
    "type": "quiz",
    "id": "q125",
    "chapter": "sr",
-   "label": "Store-Ready Q4",
-   "q": "Most common hidden cause of chronic out-of-stocks?",
-   "o": [
-    "Weather",
-    "Wrong on-hands",
-    "Ads",
-    "Rent"
-   ],
-   "a": 1,
-   "why": "Auto-replenishment trusts the on-hand.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. Most common hidden cause of chronic out-of-stocks? A: Weather. B: Wrong on-hands. C: Ads. D: Rent.",
-    "audio_right": "That's right. Auto-replenishment trusts the on-hand.",
-    "audio_wrong": "The answer is B, Wrong on-hands. Auto-replenishment trusts the on-hand."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q126",
-   "chapter": "sr",
    "label": "Store-Ready Q5",
-   "q": "You see a shoplifter. You…",
+   "q": "Federal minimum age to buy tobacco, including vapes, is…",
    "o": [
-    "Chase",
-    "Observe, report, document per policy",
-    "Block the door",
-    "Detain"
+    "18",
+    "19",
+    "21",
+    "25"
    ],
-   "a": 1,
-   "why": "Safety and policy first.",
+   "a": 2,
+   "why": "Companies and states may add rules.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. You see a shoplifter. You… A: Chase. B: Observe, report, document per policy. C: Block the door. D: Detain.",
-    "audio_right": "That's right. Safety and policy first.",
-    "audio_wrong": "The answer is B, Observe, report, document per policy. Safety and policy first."
+    "audio_q": "Question 5. Federal minimum age to buy tobacco, including vapes, is… A: 18. B: 19. C: 21. D: 25.",
+    "audio_right": "That's right. Companies and states may add rules.",
+    "audio_wrong": "The answer is C, 21. Companies and states may add rules."
    },
-   "done_id": "sr-14"
+   "done_id": "sr-12"
   },
   {
    "type": "bridge",
-   "id": "b127",
+   "id": "b126",
    "chapter": "f90",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The First 90 Days, Day 14: Capstone: your 90-day plan and final exam. Today's reading: No new reading. Skim your notes and the chapter headings.",
-   "done_id": "f90-14"
+   "text": "The First 90 Days, Day 12: Ch9: Manage yourself. Today's reading: Chapter 9, Manage Yourself: read the whole chapter. Read it in your book or listen in Audible. The button opens your copy; press Continue when you finish."
+  },
+  {
+   "type": "ext",
+   "id": "x127",
+   "chapter": "f90",
+   "label": "Listen in Audible",
+   "text": "The First 90 Days in Audible: Chapter 9, Manage Yourself: read the whole chapter.",
+   "url": "https://www.audible.com/webplayer?asin=B00CDVYKUA",
+   "button": "Open in Audible",
+   "sec": 900,
+   "done_id": "f90-12"
   },
   {
    "type": "bridge",
@@ -1139,8 +1141,8 @@
    "chapter": "omm",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "The One Minute Manager, Day 14: Final exam and your game plan. Today's reading: No new reading.",
-   "done_id": "omm-14"
+   "text": "The One Minute Manager, Day 12: The secrets on yourself. Today's reading: No new reading.",
+   "done_id": "omm-12"
   },
   {
    "type": "bridge",
@@ -1148,7 +1150,7 @@
    "chapter": "omm",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 14, the end of Manager Academy. Well done."
+   "text": "That's Day 12 of the Academy Channel. Tomorrow is Day 13."
   },
   {
    "type": "bridge",
@@ -1156,20 +1158,20 @@
    "chapter": "lead",
    "label": "Leadership drive",
    "voice": "anchor",
-   "text": "Leadership drive for Day 14. Jocko Willink: Extreme Ownership (TEDx). Capstone: turn the key and open the door. You own everything in your store."
+   "text": "Leadership drive for Day 12. How to lead well, with Dr Ken Blanchard. Today is safety, compliance, and managing yourself. Blanchard on leading well from the inside out."
   },
   {
    "type": "clip",
    "id": "c131",
    "chapter": "lead",
-   "video": "ljqra3BcqWM",
+   "video": "rDjKk1NbGdg",
    "start": 0,
-   "end": 829,
-   "headline": "Jocko Willink: Extreme Ownership (TEDx)",
-   "channel": "TEDx Talks",
-   "title": "Jocko Willink: Extreme Ownership (TEDx)",
-   "source": "TEDx Talks",
-   "url": "https://www.youtube.com/watch?v=ljqra3BcqWM"
+   "end": 3572,
+   "headline": "How to lead well, with Dr Ken Blanchard",
+   "channel": "From The Hart",
+   "title": "How to lead well, with Dr Ken Blanchard",
+   "source": "From The Hart",
+   "url": "https://www.youtube.com/watch?v=rDjKk1NbGdg"
   },
   {
    "type": "bridge",
@@ -1177,36 +1179,7 @@
    "chapter": "lead",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. Say it out loud: everything in my store is my responsibility."
-  },
-  {
-   "type": "bridge",
-   "id": "b133",
-   "chapter": "lead",
-   "label": "One more",
-   "voice": "anchor",
-   "text": "Ken Blanchard at TEDxSanDiego: collaboration. And to close the two weeks: none of us is as smart as all of us."
-  },
-  {
-   "type": "clip",
-   "id": "c134",
-   "chapter": "lead",
-   "video": "HKGkBRk1kSo",
-   "start": 0,
-   "end": 960,
-   "headline": "Ken Blanchard at TEDxSanDiego: collaboration",
-   "channel": "TEDx Talks",
-   "title": "Ken Blanchard at TEDxSanDiego: collaboration",
-   "source": "TEDx Talks",
-   "url": "https://www.youtube.com/watch?v=HKGkBRk1kSo"
-  },
-  {
-   "type": "bridge",
-   "id": "b135",
-   "chapter": "lead",
-   "label": "Take it into today",
-   "voice": "anchor",
-   "text": "Take it into today. Name the first three people you'll ask for ideas in your new store."
+   "text": "Take it into today. What's one habit that keeps you steady when the store is on fire?"
   }
  ],
  "links": [
@@ -1257,13 +1230,12 @@
   103,
   104,
   105,
-  106,
+  119,
   120,
   121,
   122,
   123,
-  124,
-  125
+  124
  ],
  "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
 }

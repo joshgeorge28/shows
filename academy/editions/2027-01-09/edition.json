@@ -1,64 +1,60 @@
 {
  "date": "2027-01-09",
- "title": "Sat Jan 9 · 182/365 Day 3",
+ "title": "Sat Jan 9 · 182/365 Day 1",
  "chapters": [
   {
-   "id": "recap",
-   "title": "Yesterday in 2 minutes"
-  },
-  {
    "id": "rm",
-   "title": "Retailing Management · Day 3"
+   "title": "Retailing Management · Day 1"
   },
   {
    "id": "sales",
-   "title": "Sales and Teaching Sales · Day 3"
+   "title": "Sales and Teaching Sales · Day 1"
   },
   {
    "id": "aron",
-   "title": "Evidence-Based Technical Analysis · Day 3"
+   "title": "Evidence-Based Technical Analysis · Day 1"
   }
  ],
  "items": [
   {
    "type": "bridge",
    "id": "b001",
-   "chapter": "recap",
-   "label": "Yesterday",
+   "chapter": "rm",
+   "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 2: Retail's economic and social significance, and the rise of retail analytics. Here's today's takeaway in one line. Retail is a giant economic engine and a local lifeline at the same time, and the people who run it well are the ones who can read the numbers and still walk the floor. Now head to the worked example. It shows you how one loyalty offer turns into real dollars, and how to read a store report the right way. Sales and Teaching Sales, Day 2: How much of your day is selling. Here's today's takeaway. Entrepreneurship, elasticity and Ed-Med pushed selling into nearly every job, including the pharmacy. Your day is full of moves, up, across, down and inside. The leaders who win are the ones who see those moves clearly and do them honestly and well. And the managers who win teach their team that they already sell, and help them do it better. Evidence-Based Technical Analysis, Day 2: Claims that can be proven wrong. Today's takeaway. A claim is only useful if it could be proven wrong. Methods that explain every outcome tell you nothing in advance. Turn beliefs into claims with exact triggers, trades, and success and failure conditions, set before you look. And don't rescue a failed rule with exceptions you found in the losers. If it can't lose, it can't teach you anything."
+   "text": "Good morning. This is the Academy Channel for Saturday, January ninth, Day 1 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 1: What retailing is, and the value a retailer creates."
   },
   {
    "type": "bridge",
    "id": "b002",
    "chapter": "rm",
-   "label": "Welcome",
+   "label": "Today's reading",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Saturday, January ninth, Day 3 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 3: Management and entrepreneurial opportunities in retail."
+   "text": "Today's reading: Chapter 1, pages 4–10, What Is Retailing? through Differences in Distribution Channels around the World. Read it in your own book, before or after this lesson. Pencil in hand."
   },
   {
    "type": "bridge",
    "id": "b003",
    "chapter": "rm",
-   "label": "Today's reading",
+   "label": "Retailing Management · Day 1",
    "voice": "anchor",
-   "text": "Today's reading: Chapter 1, pages 18–21, Opportunities in Retailing: Management Opportunities and Entrepreneurial Opportunities. Read it in your own book, before or after this lesson. Underline every founder story."
+   "text": "Welcome to Retailing Management, day one of three hundred sixty-five. This is a college course built around your own textbook, Levy and Grewal's Retailing Management. Every day you read a few pages, watch a lesson like this one, work a real example, answer a store scenario and a short quiz. Today's goal is simple: by the end of this lesson you'll be able to explain what a retailer actually does to create value, and why that matters to the store you are about to run."
   },
   {
    "type": "bridge",
    "id": "b004",
    "chapter": "rm",
-   "label": "Retailing Management · Day 3",
+   "label": "How this course works",
    "voice": "anchor",
-   "text": "Welcome to day three of Retailing Management. So far you've learned what a retailer does, and how big and important retail is. Today the book turns to you. It looks at two kinds of opportunity retail offers: management, meaning running part of a big retail business, and entrepreneurship, meaning starting your own. By the end of today you'll know why retail hands young managers real responsibility faster than most industries, what the great retail founders had in common, and how to run a store like an owner even while you're an employee."
+   "text": "Here is how every day works. First, a few minutes of spaced review, where questions from earlier days come back right before you'd forget them. Then this lesson, about twenty to twenty-five minutes. Then a worked example with real numbers, a store scenario, and a quiz. The quiz questions come back later on a schedule, one day, three days, a week, three weeks and two months out. That schedule is what moves things from short-term memory into long-term memory. If you miss a day, the course waits for you. Nothing piles up."
   },
   {
    "type": "bridge",
    "id": "b005",
    "chapter": "rm",
-   "label": "Quick look back",
+   "label": "The big map",
    "voice": "anchor",
-   "text": "Quick warm up. What's economies of scale? Costs per unit fall as a company grows. What are the four reasons a town cares when a drugstore closes? Access, jobs and taxes, the third place, and trust. What's market basket analysis? Studying which items are bought together. And the four-step reading habit? Number, compare, explain, act. If you got most of those, the review is doing its job."
+   "text": "Let's look at the whole map before we take the first step. Your book has four big sections. Section one is the world of retailing: what retailers are, the different types, digital and omnichannel selling, and how customers decide what to buy. Section two is strategy: who you serve, how you make money, where you locate, how goods flow and how you keep customers. Section three is merchandise: planning what to carry, buying it, pricing it and promoting it. Section four is the store itself: people, layout, and customer service. Then forty-three real company cases. Over the year we'll go through all of it, with extra time on the chapters a drugstore manager lives in every day."
   },
   {
    "type": "bridge",
@@ -66,219 +62,259 @@
    "chapter": "rm",
    "label": "Question to hold",
    "voice": "anchor",
-   "text": "Hold this question. A drugstore can do millions of dollars in sales a year, with twenty or more employees, a pharmacy, a big inventory and a building to protect. And yet retailers routinely put people in their twenties and thirties in charge of stores like that. In banking or law, that level of responsibility might take fifteen years. Why does retail move people up so fast? Keep that in mind. The answer says a lot about how to succeed in the job."
+   "text": "Hold one question in your head through this whole lesson. A bottle of shampoo costs the manufacturer about a dollar fifty to make. It sits on a drugstore shelf for about six dollars. Why does the customer pay the extra four and a half dollars, and pay it happily? If you can answer that well by the end, you understand the foundation of the entire industry."
   },
   {
    "type": "bridge",
    "id": "b007",
    "chapter": "rm",
-   "label": "Section one",
+   "label": "Definition",
    "voice": "anchor",
-   "text": "Your book makes the case that retail offers unusual management opportunities. There are a lot of management jobs, because every store needs managers, and big chains have thousands of stores. Retail also tends to promote from within, so people who perform on the floor become shift leads, then assistant managers, then store managers. And the results are measured clearly and quickly. Sales, profit, shrink and customer scores come out every week. When results are that visible, a company can promote based on performance instead of seniority."
+   "text": "First, a definition. Retailing is the set of business activities that add value to products and services sold to consumers for their own personal or family use. The key word is consumer. When a big drugstore chain sells a box of bandages to a mom for her kids, that's retailing. When Johnson and Johnson sells a truckload of those bandages to a drugstore chain, that is not retailing. That's a business-to-business sale. Retailing is the last step, the one that ends with the product in somebody's house."
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "rm",
-   "label": "Early responsibility",
+   "label": "Not just stores",
    "voice": "anchor",
-   "text": "The book stresses that store managers have real responsibility early in their careers. A store is a small business with its own profit and loss statement. The manager hires, schedules, trains and sometimes lets people go. They manage inventory, control costs, protect assets, deal with customers and work with the community. That's general management, the same mix of skills a small company's president uses. Most industries don't give anyone that full mix until much later."
+   "text": "Notice the definition doesn't say store. Retailing happens in a store, on a website, in an app, through a catalog, at a drive-through pharmacy window, and through a delivery driver. A doctor's office and a barbershop are retailers of services. Amazon is a retailer. The thing that makes something retail is who buys and why, not the building."
   },
   {
    "type": "bridge",
    "id": "b009",
    "chapter": "rm",
-   "label": "Answer to the question",
+   "label": "The supply chain",
    "voice": "anchor",
-   "text": "So why would a giant chain trust a thirty-year-old with a ten million dollar store? Three reasons. First, the company gives the manager a system: plan-o-grams, pricing, procedures, reports, district support. The manager doesn't have to invent the business, just run it well. Second, results show up fast, so a weak manager is spotted quickly. Third, the company needs thousands of store managers and can only find them by developing people from inside. The structure makes early trust possible."
+   "text": "Now picture the chain a product travels. It starts with a manufacturer, the company that makes it. It may go to a wholesaler, a middleman that buys in huge amounts and sells to retailers in smaller amounts. Then it reaches the retailer, and finally the consumer. Each link in this chain is a company doing a job. Your textbook calls this the supply chain, and the retailer sits right at the end, the link that touches the customer."
   },
   {
    "type": "bridge",
    "id": "b010",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Why the retailer matters",
    "voice": "anchor",
-   "text": "Pause. Say the three reasons out loud. A strong system to work within. Fast, visible results that show who's performing. And a huge need for managers that's filled by promoting from within. Now think about which of the three matters most for you in an interview. Probably the second. Show that you track results and act on them, because that's exactly what the company is betting on."
+   "text": "That end position gives the retailer a special power. The retailer is the only link that sees the customer every day. The manufacturer guesses what people want. The retailer knows, because the register tells them every hour. That's why big manufacturers fight for shelf space and pay retailers for good placement. In a drugstore, you are the person standing at the end of a chain that may stretch back to a factory on the other side of the world."
   },
   {
-   "type": "gap",
-   "id": "g011",
+   "type": "bridge",
+   "id": "b011",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Value creation",
+   "voice": "anchor",
+   "text": "So back to our question. What does a retailer do that's worth the markup? The book lists four core jobs. Number one, providing an assortment. Number two, breaking bulk. Number three, holding inventory. Number four, providing services. Let's take them one at a time, and for each one I want you to picture your store."
   },
   {
    "type": "bridge",
    "id": "b012",
    "chapter": "rm",
-   "label": "What managers are paid for",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Let's be practical about what a store manager is actually paid for. Three things. Results, meaning sales, profit, shrink and customer scores. People, meaning a team that's hired well, trained well and stays. And judgment, meaning good decisions when the manual doesn't cover the situation, which happens every day. A store manager who delivers results but burns out the team won't last. One who's loved by the team but misses numbers won't last either. You need all three."
+   "text": "Quick pause. Before I go on, say out loud: what are the four jobs? Take five seconds. If you got assortment, breaking bulk, holding inventory and services, you're ahead of most people who've worked in retail for years. If you missed one, that's fine. That's exactly the one the spaced review will bring back to you."
   },
   {
-   "type": "bridge",
-   "id": "b013",
+   "type": "gap",
+   "id": "g013",
    "chapter": "rm",
-   "label": "The merchandise path",
-   "voice": "anchor",
-   "text": "Your book also describes the other main management path, the merchandise side. Buyers decide what products the company carries and negotiate with vendors. Planners decide how much of each product goes to each store and when. These jobs are at headquarters and are very analytical. A buyer for a drugstore chain might manage a category like vitamins or cosmetics worth hundreds of millions of dollars. Some people move from stores into these roles, and the store experience makes them better, because they know what actually happens on the shelf."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "rm",
-   "label": "Corporate support paths",
+   "label": "Job 1: Assortment",
    "voice": "anchor",
-   "text": "There are many other paths too. Loss prevention protects the company from theft and fraud. Human resources handles hiring and training at scale. Real estate picks new store locations. Supply chain runs distribution centers and trucks. Marketing designs promotions and the loyalty program. Data and analytics build the reports managers read. Each of these needs people who understand stores. Your interest in loss prevention fits here. It's a real career path, and a store manager background is a strong base for it."
+   "text": "Job one is assortment. A manufacturer makes its own products. Procter and Gamble doesn't sell Colgate. But a customer with a cold wants to compare Tylenol, Advil and the store brand side by side, grab tissues, cough drops and orange juice, and pick up a prescription, all in one stop. The retailer pulls products from hundreds of manufacturers into one place. That saves the customer hours of driving and searching. Assortment is the reason one trip to a drugstore can solve five problems."
   },
   {
    "type": "bridge",
    "id": "b015",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Job 2: Breaking bulk",
    "voice": "anchor",
-   "text": "Pause. In one sentence each, how is the store path different from the merchandise path? The store path is about running a location: people, operations, customers and results in one place. The merchandise path is about deciding what to sell and how much, mostly from headquarters, using data and vendor negotiation. Both need the same base: understanding how customers shop and how a store makes money."
+   "text": "Job two is breaking bulk. Manufacturers want to ship in giant amounts because it's cheap: full trucks, full pallets, cases of forty-eight. A customer wants one bottle. The retailer buys in bulk and sells in the quantity a person can actually use. Every time a team member cuts open a case and puts six bottles on a peg, they are breaking bulk. That work costs money, and that cost is part of what the markup pays for."
   },
   {
-   "type": "gap",
-   "id": "g016",
+   "type": "bridge",
+   "id": "b016",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Job 3: Holding inventory",
+   "voice": "anchor",
+   "text": "Job three is holding inventory. A customer doesn't want to order cough medicine and wait three weeks. They want it tonight at eleven p m when their kid is sick. So the retailer buys the product ahead of time and keeps it ready on the shelf. That means the retailer's money is tied up in stock that hasn't sold yet, and some of it gets damaged, stolen or expires. Holding inventory is risky and expensive. In a twenty-four-hour pharmacy, it's also the entire promise of the brand: it's there when you need it."
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "rm",
-   "label": "Section two",
+   "label": "Job 4: Services",
    "voice": "anchor",
-   "text": "Now the second half of today's reading: entrepreneurship. Your book points out that many of the biggest retailers in the world started as one small store run by one ambitious person. Retail has a low barrier to entry compared to industries like manufacturing or airlines. You can start small, learn from customers directly, and grow one location at a time. That's why retail has produced so many self-made founders. Let's look at a few of them, starting with one very close to home."
+   "text": "Job four is providing services. Pharmacists counsel patients on drug interactions. Photo prints. Flu shots. Easy returns. Store hours. A clean, safe store. Help finding an item. Credit and payment options. Each service makes buying easier or makes the customer trust the purchase. Services are where a store manager has the most direct control, because services are delivered by your team."
   },
   {
    "type": "bridge",
    "id": "b018",
    "chapter": "rm",
-   "label": "Charles Walgreen",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "In nineteen oh one, a pharmacist named Charles Walgreen bought a small drugstore on Chicago's South Side. He was known for focusing on service and quality, and for trying new ideas. His stores added soda fountains that served food, and in the early nineteen twenties a drugstore employee is credited with popularizing the malted milkshake, which drew crowds into the stores. By the end of the decade there were hundreds of stores in the chain. The lesson is that a pharmacist with one store built a national chain by giving people reasons to come in beyond the prescription."
+   "text": "Another quick check. A team member puts a freshly opened case of forty-eight lip balms onto two pegs. Which job is that? Breaking bulk. A customer asks where the reading glasses are and gets walked right to them. Which job? Services. The store keeps three days of cough medicine on hand in January because flu season spikes demand. Which job? Holding inventory. You'll start seeing these jobs everywhere you look in a store."
   },
   {
-   "type": "bridge",
-   "id": "b019",
+   "type": "gap",
+   "id": "g019",
    "chapter": "rm",
-   "label": "Sam Walton",
-   "voice": "anchor",
-   "text": "Sam Walton started by running a Ben Franklin variety store franchise in Newport, Arkansas, in nineteen forty-five. He studied competitors constantly, drove across the country to visit other stores, and kept costs low so he could keep prices low. In nineteen sixty-two he opened the first Walmart in Rogers, Arkansas. His big insight was that small towns were being ignored by the big discounters, and that low prices with high volume could win there. That one decision built the largest retailer in the world."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "rm",
-   "label": "Jeff Bezos",
+   "label": "Jobs in a drugstore",
    "voice": "anchor",
-   "text": "Jeff Bezos left a well-paid job on Wall Street in nineteen ninety-four to start Amazon as an online bookstore, working out of a garage near Seattle. Books were a smart first product. There were millions of titles, more than any physical store could hold, and they were easy to ship. That gave Amazon an assortment advantage no bookstore could match. Remember the four jobs from day one. Amazon won the assortment job first, then built the rest of the business around it."
+   "text": "A drugstore does all four jobs, but with a twist: two businesses under one roof. The pharmacy side does the services job very heavily. A pharmacist's counsel, insurance billing and safety checks are services you can't get from a shelf. The front end leans on assortment and holding inventory: thousands of items, ready any hour. And they feed each other. The prescription brings the customer in, and the front end sells them the tissues, the vitamins and the greeting card on the way out. Many customers walk past your front end two or three times a month because of the pharmacy. Your job is to make that walk count."
   },
   {
    "type": "bridge",
    "id": "b021",
    "chapter": "rm",
-   "label": "What they had in common",
+   "label": "Answer to the question",
    "voice": "anchor",
-   "text": "Notice the patterns across these founders. They were obsessed with the customer, always asking what people actually wanted. They were disciplined about costs, because in retail small margins mean every dollar counts. They copied good ideas from anyone and kept testing new ones. And they started small, learned fast, and grew from a base that worked. None of them started with a giant plan that was right from day one. They started with one store and a habit of getting better every week."
+   "text": "Now answer the shampoo question. The extra four and a half dollars pays for assortment, breaking bulk, holding inventory and services. It pays for the rent on a corner lot, the lights, the cashier, the security, the shrink, the damaged bottles, and a profit for the company. The customer pays it happily because doing those four jobs themselves would cost them far more in time and trouble. A retailer's markup is a fee for doing work the customer doesn't want to do."
   },
   {
    "type": "bridge",
    "id": "b022",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "A morning in the store",
    "voice": "anchor",
-   "text": "Pause and match them. Charles Walgreen, one Chicago drugstore, gave customers reasons to come in beyond prescriptions, like the soda fountain. Sam Walton, small town discount stores with low costs and low prices. Jeff Bezos, an online bookstore that won on assortment. Now say the common thread in one line. Customer obsession, cost discipline, constant learning, starting small."
+   "text": "Let's walk through one morning to see all four jobs at once. Six a m, the truck arrives with totes from the distribution center. That truck exists because the company integrated the wholesaler's job. The team opens totes and fills shelves: breaking bulk. The order on that truck was set by the system weeks ago, so the store wouldn't run out: holding inventory. The ad set gets built so this week's deals are easy to find: assortment, made visible. At eight the doors open, the pharmacist logs in, a cashier greets the first customer: services. By nine, every job has happened, and it'll happen again tomorrow. Good managers design the morning so these jobs get done before customers arrive, not around them."
   },
   {
-   "type": "gap",
-   "id": "g023",
+   "type": "bridge",
+   "id": "b023",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Costs of channel activities",
+   "voice": "anchor",
+   "text": "Here's an important idea the book makes about channel costs. Those four jobs always have to be done by somebody. A warehouse club like Costco makes the customer do some of the work: buy in bulk, carry it out, store it at home. In return, prices are lower. A convenience store does all the work for you, with small sizes and long hours, and charges more. Neither one is wrong. They just split the work differently between the retailer and the customer. Where a big drugstore chain sits on that line is a strategy decision, and you'll see it shows up in prices, pack sizes and hours."
   },
   {
    "type": "bridge",
    "id": "b024",
    "chapter": "rm",
-   "label": "Walton's store visits",
+   "label": "Worked comparison",
    "voice": "anchor",
-   "text": "One habit of Sam Walton's is worth copying right now. He was famous for walking into competitors' stores with a notepad, and sometimes a tape recorder, writing down everything they did well. He didn't care who had the idea first. He cared whether it worked. You can do that this week. Walk into a CVS, a Dollar General and a Target and look like a manager. How are the end caps set? How fast is the line? Are shelves full? What do you see that your future store should copy or avoid?"
+   "text": "Let's put numbers on that. A forty-eight-pack of AA batteries at a warehouse club might cost about twenty-four dollars, which is fifty cents a battery. A four-pack at a convenience store might cost seven dollars, which is a dollar seventy-five a battery. That's three and a half times more per battery. Is the convenience store ripping people off? No. It does far more of the work: it breaks bulk into small packs, it holds inventory near your house, and it's open at two a m. The warehouse customer does that work themselves, by buying forty-eight, storing them and driving farther. The price difference is the price of the work."
   },
   {
    "type": "bridge",
    "id": "b025",
    "chapter": "rm",
-   "label": "Entrepreneurs inside a company",
+   "label": "Where a big drugstore chain sits",
    "voice": "anchor",
-   "text": "Here's an idea that connects both halves of the chapter. You don't have to own a company to think like an entrepreneur. Some people call it intrapreneurship, acting like an owner inside someone else's business. A store manager who treats the store's money like their own money, who tests small ideas, who studies the neighborhood and learns from every customer, is an entrepreneur on the inside. Companies notice that. It's one of the main reasons some managers get promoted faster than others."
+   "text": "A big drugstore chain sits closer to the convenience end of that line, with a pharmacist added. Corner locations, long hours, drive-through pharmacy, smaller pack sizes. That's why your prices on many items are higher than a supercenter's, and why customers still come: speed, location and trust. When a customer complains a price is higher than Walmart's, the honest answer is that they're paying for being close, fast and open. Your job is to make sure the store actually delivers that, every single time. A long line or an empty shelf breaks the promise the price is based on."
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "rm",
-   "label": "Owner thinking in practice",
+   "label": "Who does the work?",
    "voice": "anchor",
-   "text": "What does owner thinking look like day to day? Five habits. One, know your numbers every morning, without being asked. Two, spend money like it's yours, so no waste on overtime that wasn't needed or supplies nobody uses. Three, fix small problems before they become big, like the broken door or the end cap that fell apart. Four, know your regulars and your neighborhood. Five, try small improvements and measure them. Do those five and you'll run your store like the founders ran theirs."
+   "text": "Retailers can also take over jobs from other links in the chain. A big drugstore chain runs its own distribution centers, so it does the wholesaler's job itself. It makes store brands, which takes over part of the manufacturer's job. When a company does more than one link of the chain, that's called vertical integration. Backward integration is a retailer moving back toward making or distributing products. Forward integration is a manufacturer moving toward selling directly to consumers, like a brand that opens its own website."
   },
   {
    "type": "bridge",
    "id": "b027",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Why it matters to you",
    "voice": "anchor",
-   "text": "Pause. Try to say all five owner habits from memory. Know your numbers every morning. Spend money like it's yours. Fix small problems early. Know your regulars and the neighborhood. Try small improvements and measure them. If you missed one, say it twice. These five will show up again in the leadership section of the course."
+   "text": "Why should a store manager care about all this? Because your store's profit and loss statement is basically a bill for the four jobs. Payroll is the cost of services and breaking bulk. Inventory and shrink are the cost of holding inventory. The front-end layout is your assortment made visible. When your district manager asks why labor is high or shrink is up, they are asking how efficiently your store is doing these four jobs."
   },
   {
-   "type": "gap",
-   "id": "g028",
+   "type": "bridge",
+   "id": "b028",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Retail around the world",
+   "voice": "anchor",
+   "text": "The book also points out that retail channels differ a lot by country. The United States has big chains, big stores and wide aisles, with strong distribution systems behind them. Many other countries still run on lots of very small, family-run shops. Some countries, like China, jumped straight to mobile shopping. The lesson for you is that our way isn't the only way, and big American chains win partly because their supply chains are very efficient."
   },
   {
    "type": "bridge",
    "id": "b029",
    "chapter": "rm",
-   "label": "Why retail fits founders",
+   "label": "The social side",
    "voice": "anchor",
-   "text": "Let's come back to why retail produces so many founders. First, low barriers to entry. You can start with one location or an online shop. Second, direct feedback. Customers tell you every day, with their wallets, what works. Third, the skills transfer. Buying, pricing, staffing, location and service are the same skills whether you run a drugstore, a barbershop or a gym. That's why a store manager job can be a training ground for your own future businesses."
+   "text": "Retail is also one of the biggest employers in the country. In the U S it accounts for tens of millions of jobs, and for many people it's the first job they ever have. That's a responsibility. A store manager shapes the first working habits of young people, sometimes their first boss experience. Many leaders started on a register. You will hire some of those future leaders."
   },
   {
    "type": "bridge",
    "id": "b030",
    "chapter": "rm",
-   "label": "The risks",
+   "label": "Your first job matters",
    "voice": "anchor",
-   "text": "But your book is honest about the risks too, and so should we be. Many new retail businesses fail within a few years. Common reasons include picking the wrong location, running out of cash, underestimating costs, and not understanding the customer as well as they thought. Retail looks simple from the outside, but the margins are thin and the details matter. Learning on someone else's money first, as a manager, is a smart way to reduce those risks before you bet your own."
+   "text": "The appendix of chapter one is about careers in retailing, and it applies to you directly. The usual path runs from associate to shift lead, then assistant manager, then store manager, then district manager and beyond. Store managers are measured on results: sales, profit, people. Few jobs give a person as much responsibility as early as retail does. A store manager runs a business that brings in millions of dollars a year and leads dozens of people. That's real executive experience, and it's why so many companies promote leaders out of their stores."
   },
   {
    "type": "bridge",
    "id": "b031",
    "chapter": "rm",
-   "label": "Your path",
+   "label": "Base of the pyramid",
    "voice": "anchor",
-   "text": "Let's connect this to your plan. Your path is manager first, building the skills on a big chain's system, then owner later, applying them to your own businesses. That's a very common path for successful retail founders. Sam Walton ran someone else's franchise before he built his own chain. While you manage, keep a notebook of every lesson that would apply to your own business someday. Every staffing mistake, every pricing idea, every customer insight. That notebook becomes your business plan."
+   "text": "Your book talks about the base of the pyramid. That's the billions of people around the world who live on very little money. Smart retailers find ways to serve them with smaller sizes, lower prices and local partners. In your store, think of the customer buying one trial-size bottle because it's the end of the month. Serving that customer with respect and good options is both good business and the right thing to do."
   },
   {
    "type": "bridge",
    "id": "b032",
    "chapter": "rm",
+   "label": "Growth of retail analytics",
+   "voice": "anchor",
+   "text": "One more big idea from chapter one: retail analytics. Every scan at the register is a data point. Retailers use that data to decide what to carry, where to put it, how much to order and what price to charge. When your store gets an automatic order that's smarter than last year's, that's analytics. In this course you'll learn to read those numbers yourself, so the data works for you and you can tell when it's wrong."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Worked example",
+   "voice": "anchor",
+   "text": "Let's do a worked example. One bottle of shampoo sells for six dollars. The product cost the store three dollars and sixty cents. So gross margin is two dollars forty, which is forty percent of the price. From that two-forty the store has to pay its share of rent, lights, payroll, shrink and everything else. Let's say those costs average a dollar ninety per item sold. That leaves fifty cents of operating profit, about eight percent of the price."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Step 1 in detail",
+   "voice": "anchor",
+   "text": "Let's slow down on gross margin, because you'll use it all year. Gross margin in dollars is sales minus cost of goods. Six dollars minus three-sixty is two-forty. Gross margin percent is that margin divided by sales. Two-forty divided by six is point four, forty percent. When people in retail say a category runs a forty percent margin, that's what they mean. Health and beauty items often carry higher margins than, say, milk or soda, which stores sometimes price low to bring people in."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Step 2",
+   "voice": "anchor",
+   "text": "Notice the difference. Gross margin, two-forty, sounds big. But it isn't profit. It's the money that pays for the four jobs. Profit is what's left after you pay for them. Fifty cents. This is why retail is called a pennies business. If shrink goes up by just twenty-five cents per item, half your profit disappears."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Step 3",
+   "voice": "anchor",
+   "text": "So how does a great store manager win? By doing the same four jobs, at the same quality, for less cost. Faster truck work means cheaper bulk breaking. Better ordering means less money tied up in inventory and fewer out-of-stocks. Better staffing at the right hours means better service without extra payroll. Every one of those is a tweak, and you already have a word for that: the tweak zone."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why is managing first a smart path to owning? Because you learn the expensive lessons on someone else's money. You see what works and what doesn't across hundreds of decisions, and you build a reputation and savings at the same time. When you start your own business, you start with years of experience instead of guesses."
+   "text": "Pause and think. If a store loses one bottle of that shampoo to theft for every ten it sells, what does it cost? The stolen bottle cost three-sixty. Spread over ten sold bottles, that's thirty-six cents per bottle sold. Our profit per bottle was fifty cents. So one theft in ten wipes out more than seventy percent of the profit. That's why shrink control is one of the most important parts of your job, and why the next time you see an empty peg in cosmetics, you'll know what it really costs."
   },
   {
    "type": "gap",
-   "id": "g033",
+   "id": "g038",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
@@ -286,103 +322,47 @@
   },
   {
    "type": "bridge",
-   "id": "b034",
-   "chapter": "rm",
-   "label": "Faith and stewardship",
-   "voice": "anchor",
-   "text": "One more idea, and it connects to your faith. There's a well-known parable about servants who were each trusted with their master's money. The ones who put it to work and grew it were praised and given more. The one who hid it out of fear was not. That's a picture of good management. A store is entrusted to you. Growing it, caring for the people in it and handling the money honestly is stewardship. Doing it well is how you earn bigger responsibility, in business and beyond."
-  },
-  {
-   "type": "bridge",
-   "id": "b035",
-   "chapter": "rm",
-   "label": "The district manager's view",
-   "voice": "anchor",
-   "text": "Let's look at it from your future boss's side. A district manager oversees maybe ten to twenty stores. They can't be in every building every day. So what do they want from a new store manager? Mostly, no surprises. They want a manager who reports problems early, follows the company's systems, hits the basics every day and solves most problems without escalating them. A manager like that frees up the district manager's time, and that's the manager they'll recommend for a bigger store."
-  },
-  {
-   "type": "bridge",
-   "id": "b036",
-   "chapter": "rm",
-   "label": "The first ninety days",
-   "voice": "anchor",
-   "text": "Many retail leaders talk about a new manager's first ninety days. A common pattern is listen first, then fix the basics, then improve. In the first month, learn the people, the numbers and the routines before changing much. In the second month, fix the obvious basics, like out-of-stocks, cleanliness, schedule gaps and safety issues. In the third month, start your own improvements, with measured results. Managers who change everything in week one often lose the team. Managers who listen first earn the right to lead."
-  },
-  {
-   "type": "bridge",
-   "id": "b037",
-   "chapter": "rm",
-   "label": "Promotion math",
-   "voice": "anchor",
-   "text": "Here's a simple way to think about promotion in retail. Companies promote managers who do three things over and over. They run a clean, safe, well-stocked store that passes every audit. They hit or beat their numbers. And they develop people, so their store sends assistant managers and shift leads on to bigger roles. That last one surprises people. A manager whose team members get promoted is showing the company that they can build leaders, and that's the skill a district job needs."
-  },
-  {
-   "type": "bridge",
-   "id": "b038",
-   "chapter": "rm",
-   "label": "Developing your replacement",
-   "voice": "anchor",
-   "text": "That leads to a paradox worth remembering. The fastest way to get promoted is to train someone who can replace you. If the store falls apart the moment you leave, the company can't move you. If you have a strong assistant manager ready to step up, the company can promote you without risking the store. So from day one, think about who on your team could run the store someday, and teach them what you know. It's generous, and it's also smart career strategy."
-  },
-  {
-   "type": "bridge",
    "id": "b039",
    "chapter": "rm",
-   "label": "Founders and failure",
+   "label": "Key terms recap",
    "voice": "anchor",
-   "text": "One more founder lesson. Every one of these founders had serious setbacks. Sam Walton lost his first store in Newport because of a lease problem, even though it was doing well. He had to start over in a new town. Amazon lost money for years and many experts called it a failure before it became one of the most valuable companies in the world. The lesson for you is simple. Setbacks are part of the path, not proof that the path is wrong. What matters is what you learn and how you respond."
+   "text": "Let's lock in today's words. Retailing: selling to the final consumer for personal use. Supply chain: the links from maker to consumer. Wholesaler: the middle link that buys in bulk and sells to retailers. The four value jobs: assortment, breaking bulk, holding inventory and services. Vertical integration: one company doing more than one link. Gross margin: sales minus the cost of the goods. Say each of those out loud once before the quiz."
   },
   {
    "type": "bridge",
    "id": "b040",
    "chapter": "rm",
-   "label": "Your waiting season",
+   "label": "Connect it to your plan",
    "voice": "anchor",
-   "text": "That's worth applying right now, while you wait to hear back. Waiting can feel like lost time, but it doesn't have to be. Every chapter you read, every competitor store you walk, every owner habit you practice is preparation that will show up on day one. Founders often say their slow seasons were where they learned the most. Treat this season the same way. You're not waiting. You're preparing."
+   "text": "Tie this back to your own management approach. In the tweak zone, you're making the four jobs a little cheaper or a little better, one or two changes at a time, and measuring. In the focus zone, one job is clearly failing, maybe holding inventory with too many out-of-stocks, and it gets your full attention. On fire is when the store can't do one of the jobs at all, like a broken register on a Saturday, or no pharmacist. Every problem you'll ever face in a store is a problem with one of these four jobs."
   },
   {
    "type": "bridge",
    "id": "b041",
    "chapter": "rm",
-   "label": "Interview angle",
+   "label": "Coming up",
    "voice": "anchor",
-   "text": "Here's how to use today's lesson in your interviews. If someone asks why you want to be a store manager, you can say: retail gives real responsibility early, and the results are measured every week, so a manager who performs gets noticed. I want to run my store like an owner. Know my numbers every morning, spend like it's my money and develop my team. That answer shows you understand the business, not just the job."
+   "text": "Tomorrow we build on today. You'll learn the retail management decision process. It's a roadmap that starts with understanding the world of retailing, then developing a strategy, then putting that strategy to work in merchandise and in the store. Every chapter of this book fits somewhere on that roadmap, so once you have it, you'll always know where you are in the course and why the chapter matters."
   },
   {
    "type": "bridge",
    "id": "b042",
    "chapter": "rm",
-   "label": "Key terms",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Today's key terms. Promote from within, filling higher jobs with people already in the company. General management, running all parts of a business at once, people, money, customers and operations. Buyer, the person who decides what products the company carries. Planner, the person who decides how much goes to each store and when. Entrepreneur, someone who starts and runs their own business. Intrapreneurship, acting like an owner inside someone else's business."
+   "text": "Here's the takeaway in one line. A retailer earns its markup by doing four jobs the customer doesn't want to do: putting many brands in one place, breaking bulk, keeping stock ready and providing service. Your store's profit depends on doing those jobs well and cheaply."
   },
   {
    "type": "bridge",
    "id": "b043",
    "chapter": "rm",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow we start the retail management decision process, the framework that organizes the whole book. It starts with understanding the world of retailing, then moves to strategy. It's the map you'll use to place every chapter we study this year."
-  },
-  {
-   "type": "bridge",
-   "id": "b044",
-   "chapter": "rm",
-   "label": "Takeaway",
-   "voice": "anchor",
-   "text": "Today's takeaway. Retail gives real management responsibility early, because the system is strong, the results are visible and the need is huge. The great founders started small, obsessed over customers, controlled costs and kept learning. You can use the same habits as a manager today and as an owner later."
-  },
-  {
-   "type": "bridge",
-   "id": "b045",
-   "chapter": "rm",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The owner's choice. It's 8:40 PM. A delivery of seasonal candy arrived late. You can (a) pay two people 45 minutes of overtime to set the display tonight, or (b) leave it in the back and set it tomorrow at 7 AM, when the store opens at 8. Halloween is in 9 days. What would an owner do, and why? Use numbers if you can."
+   "text": "Today's scenario: \"Walmart has it cheaper\". A customer at your register holds a $9.49 bottle of vitamins and says, a little annoyed, \"This is two dollars cheaper at Walmart.\" There's a line behind her. What do you say, in one or two sentences, that is honest, respectful and keeps her as a customer?"
   },
   {
    "type": "gap",
-   "id": "g046",
+   "id": "g044",
    "chapter": "rm",
    "sec": 45,
    "label": "scenario",
@@ -390,15 +370,15 @@
   },
   {
    "type": "bridge",
-   "id": "b047",
+   "id": "b045",
    "chapter": "rm",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. An owner weighs the cost against the sales lost. Overtime: 2 times 0.75 hr times $27 ≈ $41. Setting it tomorrow at 7 AM loses no selling hours, since the store opens at 8, so tonight's overtime buys almost nothing. Choose (b): schedule it first thing, assign names, and make sure it's done before open. If the store were open overnight or the next morning were already overloaded, the answer might change. Owners decide with numbers, not habit."
+   "text": "Here's a strong answer. Agree honestly and point to the value or an option: \"You're right, they often are. You're paying for us being right here and open late. If you'd like to save, our store brand has the same active ingredients, it's $6.99, right below it.\" You don't argue the price. You name the value she's getting (location, hours, speed: the four jobs) and offer a cheaper choice. You keep her trust and, often, the sale."
   },
   {
    "type": "bridge",
-   "id": "b048",
+   "id": "b046",
    "chapter": "rm",
    "label": "Car quiz",
    "voice": "anchor",
@@ -406,313 +386,361 @@
   },
   {
    "type": "quiz",
-   "id": "q049",
+   "id": "q047",
    "chapter": "rm",
    "label": "Retailing Q1",
-   "q": "Why does retail give young managers real responsibility early?",
+   "q": "Retailing is best defined as:",
    "o": [
-    "Because no one else wants the job",
-    "A strong system, fast visible results and a big need for managers filled from within",
-    "Because stores are small",
-    "Because the pay is low"
+    "Selling products in a physical store",
+    "Business activities that add value to goods and services sold to consumers for personal or family use",
+    "Any sale between two companies",
+    "Manufacturing consumer goods"
    ],
    "a": 1,
-   "why": "The structure makes early trust possible.",
+   "why": "Retail is about who buys and why, not the building.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Why does retail give young managers real responsibility early? A: Because no one else wants the job. B: A strong system, fast visible results and a big need for managers filled from within. C: Because stores are small. D: Because the pay is low.",
-    "audio_right": "That's right. The structure makes early trust possible.",
-    "audio_wrong": "The answer is B, A strong system, fast visible results and a big need for managers filled from within. The structure makes early trust possible."
+    "audio_q": "Question 1. Retailing is best defined as: A: Selling products in a physical store. B: Business activities that add value to goods and services sold to consumers for personal or family use. C: Any sale between two companies. D: Manufacturing consumer goods.",
+    "audio_right": "That's right. Retail is about who buys and why, not the building.",
+    "audio_wrong": "The answer is B, Business activities that add value to goods and services sold to consumers for personal or family use. Retail is about who buys and why, not the building."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q048",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A manufacturer sells a truckload of bandages to a drugstore chain. That sale is:",
+   "o": [
+    "Retailing",
+    "Business-to-business, not retailing",
+    "Breaking bulk",
+    "Vertical integration"
+   ],
+   "a": 1,
+   "why": "Retailing ends with the final consumer.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A manufacturer sells a truckload of bandages to a drugstore chain. That sale is: A: Retailing. B: Business-to-business, not retailing. C: Breaking bulk. D: Vertical integration.",
+    "audio_right": "That's right. Retailing ends with the final consumer.",
+    "audio_wrong": "The answer is B, Business-to-business, not retailing. Retailing ends with the final consumer."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q049",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Cutting open a case of 48 lip balms and putting 6 on each peg is which value job?",
+   "o": [
+    "Assortment",
+    "Breaking bulk",
+    "Holding inventory",
+    "Services"
+   ],
+   "a": 1,
+   "why": "Turning big shipping quantities into amounts one person buys.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Cutting open a case of 48 lip balms and putting 6 on each peg is which value job? A: Assortment. B: Breaking bulk. C: Holding inventory. D: Services.",
+    "audio_right": "That's right. Turning big shipping quantities into amounts one person buys.",
+    "audio_wrong": "The answer is B, Breaking bulk. Turning big shipping quantities into amounts one person buys."
    }
   },
   {
    "type": "quiz",
    "id": "q050",
    "chapter": "rm",
-   "label": "Retailing Q2",
-   "q": "A store manager's job is a form of general management because they:",
+   "label": "Retailing Q4",
+   "q": "Keeping cough medicine in stock at 11 PM in flu season is which value job?",
    "o": [
-    "Only handle the registers",
-    "Run people, money, customers and operations together",
-    "Only report to HR",
-    "Only handle merchandise"
+    "Holding inventory",
+    "Assortment",
+    "Breaking bulk",
+    "Services"
    ],
-   "a": 1,
-   "why": "It's the full mix of business skills in one location.",
+   "a": 0,
+   "why": "Buying ahead and keeping it ready when the customer needs it.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. A store manager's job is a form of general management because they: A: Only handle the registers. B: Run people, money, customers and operations together. C: Only report to HR. D: Only handle merchandise.",
-    "audio_right": "That's right. It's the full mix of business skills in one location.",
-    "audio_wrong": "The answer is B, Run people, money, customers and operations together. It's the full mix of business skills in one location."
+    "audio_q": "Question 4. Keeping cough medicine in stock at 11 PM in flu season is which value job? A: Holding inventory. B: Assortment. C: Breaking bulk. D: Services.",
+    "audio_right": "That's right. Buying ahead and keeping it ready when the customer needs it.",
+    "audio_wrong": "The answer is A, Holding inventory. Buying ahead and keeping it ready when the customer needs it."
    }
   },
   {
    "type": "quiz",
    "id": "q051",
    "chapter": "rm",
-   "label": "Retailing Q3",
-   "q": "A buyer at a drugstore chain mainly:",
-   "o": [
-    "Runs a store",
-    "Decides what products the company carries and negotiates with vendors",
-    "Unloads trucks",
-    "Handles payroll"
-   ],
-   "a": 1,
-   "why": "Merchandise path, usually at headquarters.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 3. A buyer at a drugstore chain mainly: A: Runs a store. B: Decides what products the company carries and negotiates with vendors. C: Unloads trucks. D: Handles payroll.",
-    "audio_right": "That's right. Merchandise path, usually at headquarters.",
-    "audio_wrong": "The answer is B, Decides what products the company carries and negotiates with vendors. Merchandise path, usually at headquarters."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q052",
-   "chapter": "rm",
-   "label": "Retailing Q4",
-   "q": "Charles Walgreen started his company with:",
-   "o": [
-    "An online store",
-    "One drugstore on Chicago's South Side in 1901",
-    "A warehouse club",
-    "A franchise from CVS"
-   ],
-   "a": 1,
-   "why": "One store, grown by giving people reasons to come in.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. Charles Walgreen started his company with: A: An online store. B: One drugstore on Chicago's South Side in 1901. C: A warehouse club. D: A franchise from CVS.",
-    "audio_right": "That's right. One store, grown by giving people reasons to come in.",
-    "audio_wrong": "The answer is B, One drugstore on Chicago's South Side in 1901. One store, grown by giving people reasons to come in."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q053",
-   "chapter": "rm",
    "label": "Retailing Q5",
-   "q": "Sam Walton's key early insight was:",
+   "q": "A store sells a $6.00 item that cost $3.60. Its gross margin % is:",
    "o": [
-    "Sell only online",
-    "Low prices with high volume could win in small towns the big discounters ignored",
-    "Open only in big cities",
-    "Charge premium prices"
+    "60%",
+    "24%",
+    "40%",
+    "8%"
    ],
-   "a": 1,
-   "why": "The first Walmart opened in Rogers, Arkansas in 1962.",
+   "a": 2,
+   "why": "$2.40 ÷ $6.00 = 40%.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Sam Walton's key early insight was: A: Sell only online. B: Low prices with high volume could win in small towns the big discounters ignored. C: Open only in big cities. D: Charge premium prices.",
-    "audio_right": "That's right. The first Walmart opened in Rogers, Arkansas in 1962.",
-    "audio_wrong": "The answer is B, Low prices with high volume could win in small towns the big discounters ignored. The first Walmart opened in Rogers, Arkansas in 1962."
+    "audio_q": "Question 5. A store sells a $6.00 item that cost $3.60. Its gross margin percent is: A: 60 percent. B: 24 percent. C: 40 percent. D: 8 percent.",
+    "audio_right": "That's right. $2.40 divided by $6.00 = 40 percent.",
+    "audio_wrong": "The answer is C, 40 percent. $2.40 divided by $6.00 = 40 percent."
    }
   },
   {
    "type": "bridge",
-   "id": "b054",
+   "id": "b052",
    "chapter": "rm",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: which of the five owner habits will you practice this week, even before you're hired?",
-   "done_id": "rm-d3"
+   "text": "Take it into today. One-line takeaway: which of the four jobs will matter most in your store, and why?",
+   "done_id": "rm-d1"
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 1: Everyone sells now."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: To Sell Is Human, Introduction, pages 1–8. Read it in your own book, before or after this lesson. Count, as you read, how many times today you tried to move someone: to do something, agree to something or give you their time."
   },
   {
    "type": "bridge",
    "id": "b055",
    "chapter": "sales",
-   "label": "Sales and Teaching Sales",
+   "label": "Sales + Teaching Sales · Day 1",
    "voice": "anchor",
-   "text": "Next, Sales and Teaching Sales, Day 3: From buyer beware to seller beware."
+   "text": "Welcome to Sales and Teaching Sales, day one of three hundred sixty-five. This course has four parts that weave together all year: selling on the floor, teaching your team to sell, persuasion and influence, and selling yourself and your ideas. Your books are To Sell Is Human by Daniel Pink, The Psychology of Selling by Brian Tracy, Why We Buy by Paco Underhill, and the hospitality lessons in Setting the Table by Danny Meyer. Today's goal: understand why selling is a skill every leader uses all day, and set the foundation the whole year builds on."
   },
   {
    "type": "bridge",
    "id": "b056",
    "chapter": "sales",
-   "label": "Today's reading",
+   "label": "How each day works",
    "voice": "anchor",
-   "text": "Today's reading: To Sell Is Human, Ch 3 From Caveat Emptor to Caveat Venditor, pages 43–53. Read it in your own book, before or after this lesson. Mark the used-car story with a star."
+   "text": "Every day runs the same way. A few minutes of spaced review first, where questions from earlier days come back on a schedule. Then a lesson like this one. Then a worked example, a real scenario from a store or a meeting, and a short quiz. And because this is a sales course, many days end with a short practice line you say out loud. Selling is a spoken skill. You learn it with your mouth, not just your eyes."
   },
   {
    "type": "bridge",
    "id": "b057",
    "chapter": "sales",
-   "label": "Sales + Teaching Sales · Day 3",
+   "label": "Why this course is daily",
    "voice": "anchor",
-   "text": "Welcome to day three of Sales and Teaching Sales. On day one you got the headline: the world moved from buyer beware to seller beware. Today we go into chapter three, where Pink explains that shift in depth. You'll learn the economics behind it, a famous idea called the market for lemons, and what it means for how you and your team sell in a world where customers carry the whole internet in their pocket. By the end, you'll know where your staff still has an information edge, where they don't, and how to sell honestly in both cases."
+   "text": "You might wonder why sales gets a full year, every day. It's because selling is like a free throw. You can read about it in an afternoon, but you only get good through reps, feedback and more reps. Each day here gives you a small idea, one practice line and a scenario. Over a year, that's hundreds of reps. By next winter, the things that feel awkward today will come out of your mouth without thinking, and you'll know how to put them into your team's mouths too."
   },
   {
    "type": "bridge",
    "id": "b058",
    "chapter": "sales",
-   "label": "Quick look back",
+   "label": "Question to hold",
    "voice": "anchor",
-   "text": "Warm up. What were yesterday's three forces? Entrepreneurship, elasticity and Ed-Med. And the four directions of selling? Up, across, down and inside. What was your weakest direction from the audit? Keep it in mind. Today's lesson gives you a tool that helps in all four: honesty that's built into the situation, not just a personal virtue."
+   "text": "Hold one question through this lesson. When was the last time you sold something? Most people think of a car lot or a commission job. But think about the interviews you've been doing. You were selling yourself. Think about asking your son to do his homework, or convincing Steph about a weekend plan, or a manager getting a team to hustle on truck day. Every one of those is selling. You'll see why in a minute."
   },
   {
    "type": "bridge",
    "id": "b059",
    "chapter": "sales",
-   "label": "Question to hold",
+   "label": "Pink's big idea",
    "voice": "anchor",
-   "text": "Hold this question. Most people distrust car salesmen they've never met. But they'll hand a prescription to a pharmacist they've never met and trust what they say about a medicine they could never check themselves. Both are strangers selling something. Why the huge difference in trust? Today's lesson explains it, and it tells you a lot about how to build trust on your sales floor."
+   "text": "Daniel Pink's main idea is that we're all in sales now. He separates two kinds of selling. Traditional sales is persuading someone to buy something for money. Non-sales selling is persuading someone to give up something else: their time, their attention, their effort, their agreement. He calls all of it moving others. His surveys found that people in ordinary jobs spend a large part of their workday, around forty percent, trying to move other people. A store manager probably spends more than that."
   },
   {
    "type": "bridge",
    "id": "b060",
    "chapter": "sales",
-   "label": "The word test",
+   "label": "Your day as moving others",
    "voice": "anchor",
-   "text": "Pink did a simple exercise. He asked people to give the first word that came to mind when they thought of sales or selling. The most common answers were negative. Words like pushy, sleazy, and yuck. A few were neutral or positive, but the bad ones dominated. That tells you what your team members carry in their heads when you say the word sales. It's not a skill to them. It's a stereotype. Part of your job as a manager is to replace that picture with a better one."
+   "text": "Picture your day as a manager. You move your district manager to approve an extra truck-day shift. You move a cashier to offer an add-on to every customer. You move a frustrated customer from angry to satisfied. You move a pharmacist to try a new pickup flow. You move a new hire to stay past their first month. None of those involve a price tag, and all of them are selling. That's why this course is a leadership course just as much as a sales course."
   },
   {
    "type": "bridge",
    "id": "b061",
    "chapter": "sales",
-   "label": "Where the stereotype came from",
+   "label": "The old world of selling",
    "voice": "anchor",
-   "text": "Pink's explanation for that bad reputation is information asymmetry, one side knowing much more than the other. For most of history, the seller knew the product, the real price, the flaws and the alternatives. The buyer knew very little and had few ways to find out. In that world, a dishonest seller could make a lot of money, and the buyer's only defense was suspicion. Caveat emptor, the Latin phrase, means let the buyer beware. That was the rule of the game."
+   "text": "Pink explains why sales got such a bad reputation. For most of history, the seller knew far more than the buyer. The car salesman knew what the car was really worth, and the buyer didn't. When one side has much more information, that's called information asymmetry. And when the seller has the information, the rule was buyer beware, because the seller could take advantage. That's where the image of the slick, pushy salesman comes from."
   },
   {
    "type": "bridge",
    "id": "b062",
    "chapter": "sales",
-   "label": "The market for lemons",
+   "label": "The new world",
    "voice": "anchor",
-   "text": "An economist named George Akerlof wrote a famous paper in nineteen seventy about used cars, and later won a Nobel Prize partly for it. In the used car market, the seller knows whether a car is a good one or a lemon. The buyer can't tell. So buyers assume any car might be a lemon and won't pay full price even for good ones. Owners of good cars then don't want to sell at that price, so more of the cars for sale are lemons. Distrust feeds itself, and the whole market gets worse."
+   "text": "Then the internet changed everything. Today a customer can check reviews, compare prices and read ingredients standing in your aisle. The information gap has closed, and in many cases flipped. Pink says the rule has moved from buyer beware toward seller beware. A seller who tricks people gets found out fast, and the reviews spread. What wins now is honesty, real help and service. That's very good news for someone who wants to lead with integrity."
   },
   {
    "type": "bridge",
    "id": "b063",
    "chapter": "sales",
-   "label": "Why lemons matter for you",
+   "label": "What that means in a drugstore",
    "voice": "anchor",
-   "text": "Here's why Akerlof matters in a drugstore. When customers can't tell whether they're being treated fairly, they act defensively. They don't ask for help, they walk past suggestions, they shop on price alone and they leave at the first bad experience. Distrust makes every sale harder and every customer cheaper to lose. Trust does the opposite. A store that's trusted gets questions, gets listened to, and gets repeat visits. Trust isn't just nice. It's a business asset."
+   "text": "In your store, this means a team member who pushes an item gets an eye-roll, but a team member who helps gets trust. If a customer is holding two cold medicines, the winning move is not to push the expensive one. It's to ask a question, point them to the pharmacist for anything medical, and mention the tissues and cough drops they might need tonight. Help first, and the sale follows. Underhill's research, which we'll study later, found the same thing: shoppers who get approached by a helpful employee tend to buy more."
   },
   {
    "type": "bridge",
    "id": "b064",
    "chapter": "sales",
+   "label": "The phone in their hand",
+   "voice": "anchor",
+   "text": "Here's the new world in one picture. A customer stands in your aisle with a phone, checking whether the same vitamin is cheaper online. The old-school seller panics or argues. The modern seller helps: 'That one's a great choice. If you need it today it's right here, and if you want to save, our store brand has the same active ingredients, it's on the shelf just below.' You just gave up a little margin on that item and won a customer who'll trust what your team says next time. Trust is the real product in a world where everyone can look things up."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. In two sentences, explain the market for lemons. When the seller knows much more than the buyer, buyers assume the worst and won't pay for quality. That drives good products out and leaves the market full of lemons. Now say why that matters in a store. When customers don't trust you, they ignore help and leave fast, so distrust costs real money."
+   "text": "Quick pause. Say out loud the difference between buyer beware and seller beware. The old rule: the seller knew more, so the buyer had to protect themselves. The new rule: the buyer can know as much, so the seller who isn't honest pays the price. If you can say that in your own words, you've got the foundation of modern selling."
   },
   {
    "type": "gap",
-   "id": "g065",
+   "id": "g066",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b066",
-   "chapter": "sales",
-   "label": "What changed",
-   "voice": "anchor",
-   "text": "Then the information gap began to close. Pink points to the internet, especially sites with reviews, price comparisons and history reports. For used cars, vehicle history reports let buyers see accidents and repairs, and price guides showed what a car was really worth. Suddenly the buyer could know almost as much as the seller. And when buyers can check, dishonest sellers get caught, and the word spreads in reviews. That's caveat venditor, let the seller beware."
   },
   {
    "type": "bridge",
    "id": "b067",
    "chapter": "sales",
-   "label": "Seller beware in a drugstore",
+   "label": "Pink's new ABCs",
    "voice": "anchor",
-   "text": "Picture this in your store. A customer stands in the cold aisle reading reviews on their phone. They've already compared prices with an online retailer. They know the store brand has the same active ingredient as the name brand. If a team member pushes the expensive one without a good reason, the customer knows, and the trust is gone. But if the team member says the store brand has the same active ingredient and saves you three dollars, the customer trusts everything else they say. Honesty is now the winning strategy."
+   "text": "Old-school sales training taught A B C: always be closing. Pink replaces it with three new qualities. Attunement: getting in tune with the other person, seeing the situation from their side. Buoyancy: staying afloat through all the no's, keeping your energy and optimism. Clarity: helping people see their situation in a new way and finding the real problem they didn't know they had. Each of those gets its own week later in the course, with practice. For now, just notice that none of them are about pushing. They're about understanding, resilience and insight."
   },
   {
    "type": "bridge",
    "id": "b068",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Attunement at the register",
    "voice": "anchor",
-   "text": "Pause. Say both Latin phrases and what they mean. Caveat emptor, buyer beware, the old world where sellers knew more. Caveat venditor, seller beware, the new world where buyers can check everything. Now give one store example of each. Old world, a customer who couldn't compare prices. New world, a customer comparing prices on their phone in your aisle."
+   "text": "Here's attunement in a store. A man walks in at eleven p m in work clothes, looking tired, holding a thermometer. A cashier who's attuned doesn't run a script. They notice: late, tired, worried, probably a sick kid at home. So they say something like, 'Hope everybody's okay. Pharmacy's open till midnight if you need to ask about anything.' That one sentence is service, hospitality and selling all at once. Attunement means reading the person before you speak."
   },
   {
-   "type": "gap",
-   "id": "g069",
+   "type": "bridge",
+   "id": "b069",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Tracy's big idea",
+   "voice": "anchor",
+   "text": "Now Brian Tracy. His central point is that top salespeople aren't born, they're made. Selling is a set of skills, and skills can be learned like typing or driving. He points out that, in most sales forces, a small group at the top produces a large share of the sales, the old eighty-twenty pattern. The difference between the top group and everyone else usually isn't talent. It's a handful of skills done slightly better, practiced over and over."
   },
   {
    "type": "bridge",
    "id": "b070",
    "chapter": "sales",
-   "label": "Where asymmetry still exists",
+   "label": "Self-concept",
    "voice": "anchor",
-   "text": "Here's an important nuance. The gap didn't close everywhere. Some kinds of knowledge are still hard for customers to get. Which cold medicine interacts with their blood pressure medicine. Whether a rash needs a doctor. How their insurance will cover a prescription. That's why people trust the pharmacist. The pharmacist has deep expertise the customer can't easily get, and they're bound by professional rules to use it in the patient's interest. That's asymmetry plus trust, and it's very powerful."
+   "text": "Tracy puts a lot of weight on what he calls self-concept: what you believe about yourself as a seller. If someone believes they're bad at selling, they avoid it, they don't practice, and they stay bad. If they believe it's a skill they're building, they practice and improve. This is one reason this course builds in small wins and daily reps. Every rep is evidence that you can do it, and that evidence changes how you see yourself."
   },
   {
    "type": "bridge",
    "id": "b071",
    "chapter": "sales",
-   "label": "Answer to the question",
+   "label": "Fear of rejection",
    "voice": "anchor",
-   "text": "So why do people trust a stranger behind a pharmacy counter but not a stranger on a car lot? Because the pharmacist's incentives and rules point toward the patient's well-being. They're licensed, regulated, and professionally bound to put the patient first. And the store is visible and local. A pharmacist who misleads people loses their license and the store loses its community. The trust comes from a structure that makes honesty the only good option. Your goal is to build that kind of structure on the front-end sales floor too."
+   "text": "Tracy says the biggest thing holding most people back is fear of rejection, the fear of hearing no. In a store that looks like a cashier who skips the add-on offer because they don't want a customer to say no. The cure is to see a no for what it is: the customer saying no to an offer, not to you. If one out of four customers says yes to a pack of batteries, then three no's are just part of getting one yes. When you coach this to a team, the add-on rate goes up because the fear goes down."
   },
   {
    "type": "bridge",
    "id": "b072",
    "chapter": "sales",
-   "label": "Rule for your team",
+   "label": "Buoyancy",
    "voice": "anchor",
-   "text": "That leads to a rule every front-end team member needs. When a question is medical, the answer is the pharmacist. Cashiers and floor staff can help with where things are, what's on sale, store brand comparisons and add-ons like tissues and cough drops. But questions about whether a medicine is safe for someone, or what to take for a symptom, go to the pharmacy. That protects the customer, protects the store, and actually builds more trust, because it shows the store knows its limits."
+   "text": "Buoyancy is how you stay afloat. Pink describes three moments: before, during and after a pitch. Before: instead of hyping yourself up with 'I'm the best,' ask yourself a question, 'Can I do this? What would I say?' Asking yourself a question actually prepares you better than a pep talk, because your brain starts answering it. During: keep a healthy ratio of positive to negative. After: explain a no as temporary, specific and outside you. 'He didn't buy because he'd just bought batteries yesterday,' not 'I'm bad at this.' You'll train each of these."
   },
   {
    "type": "bridge",
    "id": "b073",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "The customer's side",
    "voice": "anchor",
-   "text": "Pause and sort. A customer asks: is the store brand ibuprofen the same as Advil? A front-end team member can point to the label and the matching active ingredient, and mention the price difference. A customer asks: can I take this with my heart medicine? That goes to the pharmacist, every time. A customer asks: what goes with this cold medicine? Front end can suggest tissues, cough drops and orange juice. Knowing the line keeps everyone honest and safe."
+   "text": "Every sale has two people in it, and the customer is thinking about three things you can't see. Their goal: why they came in. Their worry: price, time, whether this is the right product, whether they look foolish asking. And their energy: rushed, relaxed, sick, stressed. A good seller listens for all three before saying much. Most selling mistakes come from talking to the product instead of to the person."
   },
   {
-   "type": "gap",
-   "id": "g074",
+   "type": "bridge",
+   "id": "b074",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "The four parts of this course",
+   "voice": "anchor",
+   "text": "Let's map the year. Part one, selling on the floor: customer psychology, how stores are laid out to sell, add-ons, service recovery, and why people buy. Part two, teaching your team to sell: one-line offers, role plays, coaching in the moment, sales huddles and measuring attach rate. Part three, persuasion and influence: how people really decide, handling objections, closing, and negotiating with vendors and bosses. Part four, selling yourself and your ideas: pitching a plan to your district manager, getting promoted, and selling for your future businesses."
   },
   {
    "type": "bridge",
    "id": "b075",
    "chapter": "sales",
-   "label": "New jobs for the seller",
+   "label": "Part 2 matters most for you",
    "voice": "anchor",
-   "text": "Pink says that when buyers have information, the seller's job changes. It used to be about having information the buyer didn't. Now it's about helping the buyer make sense of too much information. Curating, picking the few options that fit out of hundreds. Clarifying, explaining the difference simply. And finding problems the customer didn't know they had. A customer buying a toy for a birthday party may not realize it needs batteries. The seller's value is noticing that."
+   "text": "Here's something important. As a store manager, most of your sales won't come from your own register. They'll come from twenty-five people you coach. If you can raise everyone's add-on rate a little, that adds up to far more than you could sell yourself. So in this course, every selling skill you learn, you'll also learn how to teach. The test of whether you understand a skill is whether you can get a nineteen-year-old cashier to do it on a busy Saturday."
   },
   {
    "type": "bridge",
    "id": "b076",
    "chapter": "sales",
-   "label": "Curating in a drugstore",
+   "label": "The sales huddle",
    "voice": "anchor",
-   "text": "Curation is huge in a drugstore. The pain relief aisle might have eighty products. Customers feel overwhelmed. A team member who asks two questions, is this for a headache or muscle pain, and does price matter more or brand, can narrow it to two choices. That's selling, but it feels like help. Research on choice shows that too many options can make people freeze or leave without buying. A good seller reduces the options to the ones that fit."
+   "text": "A preview of a tool you'll use as a manager: the sales huddle. Five minutes at the start of a shift. One number from yesterday, like the add-on rate. One focus for today, like water and snacks with every gas-card sale. One quick role play, two people, ten seconds each. And one shout-out for someone who made a great offer yesterday. Huddles keep selling top of mind, and they make the team feel like a team. You'll learn to run them well, keep them short and keep them fun."
   },
   {
    "type": "bridge",
    "id": "b077",
    "chapter": "sales",
-   "label": "Finding hidden problems",
+   "label": "A floor conversation",
    "voice": "anchor",
-   "text": "Finding hidden problems is the most valuable skill. It starts with one question: what's it for? A customer buying sunscreen is going to the beach. Do they have after-sun aloe? Water bottles? A customer buying a greeting card might need a gift bag and tissue paper. A parent buying children's fever medicine at night may need an oral syringe and electrolyte drinks. When you find the real situation, the right suggestions become obvious and honest."
+   "text": "Let's sketch the basic floor conversation we'll refine all year. Greet: make the person feel seen in the first few seconds. Discover: ask one question about what they need or what it's for. Suggest: offer the one thing that helps, maybe one add-on that fits. Thank: close warmly, whether or not they bought. Four steps, often under thirty seconds. It's simple to say and hard to do consistently. Consistency is what teaching is for."
   },
   {
    "type": "bridge",
    "id": "b078",
    "chapter": "sales",
+   "label": "Teaching preview",
+   "voice": "anchor",
+   "text": "A quick preview of how you'll teach this. If you only praise cashiers when a customer says yes, most of the time there's nothing to praise, and the behavior dies. Praise the attempt instead. Every time someone offers the add-on, catch it: 'Nice offer on the batteries.' That builds the habit, and the sales follow the habit. That's the One Minute Manager idea you're learning right now in Manager Academy, applied to sales. The two courses fit together on purpose."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "sales",
+   "label": "Worked example",
+   "voice": "anchor",
+   "text": "Let's put numbers on it. Say your store does twenty-two hundred transactions a week. If cashiers offer one simple add-on, like batteries, gum or a bottle of water, and one in ten customers says yes, that's two hundred twenty extra items a week. At an average of three dollars each, that's six hundred sixty dollars a week. Over a year, that's about thirty-four thousand dollars in extra sales. The only cost is one sentence. That's what a sales culture is worth."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sales",
+   "label": "Step 2",
+   "voice": "anchor",
+   "text": "Now the deeper point. Add-on items like candy, water and batteries often carry good margins. If those items average a fifty percent margin, the thirty-four thousand in sales brings in about seventeen thousand dollars of gross margin, with almost no extra labor. In your Retailing course you'll learn why that matters so much: a dollar of extra gross margin from the same staff drops almost straight to profit. That's the kind of number district managers notice."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "sales",
+   "label": "Step 3",
+   "voice": "anchor",
+   "text": "And here's how you'd run it as a tweak. Baseline: last two weeks' attach rate on the chosen item. Change: one-line offer at every register, with a praise for every attempt. Measure: attach rate and average ticket for two weeks. Keep it if both rise and line length doesn't. This is the same tweak, measure, adjust loop you already use. Selling just gives you new tweaks to try."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name the three new jobs of the seller. Curate, narrow too many options to a few that fit. Clarify, explain the differences simply. Find problems, discover what the customer needs that they didn't think of. Now give one drugstore example of each. If you can do that, you understand modern selling better than most people who sell for a living."
+   "text": "Pause and work this in your head. If the attach rate goes from one in ten to one in eight on twenty-two hundred transactions a week, how many more items is that? One in ten is two-twenty. One in eight is two-seventy-five. That's fifty-five more items a week from one small habit, about twenty-eight hundred a year. Small percentage moves on big transaction counts make big numbers. That's the math of a store."
   },
   {
    "type": "gap",
-   "id": "g079",
+   "id": "g083",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
@@ -720,91 +748,59 @@
   },
   {
    "type": "bridge",
-   "id": "b080",
-   "chapter": "sales",
-   "label": "The price-match moment",
-   "voice": "anchor",
-   "text": "Let's handle a common seller-beware moment. A customer holds up their phone: this is cheaper online. The old-world move is to argue or dismiss it. The seller-beware move is to agree honestly, then point to real value. You're right, it often is online. Here you get it today, and you can return it right here if it doesn't work out. And the store brand is close to that price. You don't fight the information. You add to it."
-  },
-  {
-   "type": "bridge",
-   "id": "b081",
-   "chapter": "sales",
-   "label": "Integrity as strategy",
-   "voice": "anchor",
-   "text": "Here's the big takeaway from chapter three. When buyers can check everything, honesty isn't just a personal value. It's the best strategy. A store that tells customers the store brand is the same, that a warranty probably isn't worth it for a cheap item, or that a pharmacist should answer their question, builds a reputation. People come back to the place they trust. Lying might win one sale, but in a seller-beware world it loses the customer and everyone they tell."
-  },
-  {
-   "type": "bridge",
-   "id": "b082",
-   "chapter": "sales",
-   "label": "Teaching it to a team",
-   "voice": "anchor",
-   "text": "How do you teach this to a team? Give them a simple standard they can remember on a busy shift. Here's one. Help, then suggest. Never push. Medical questions go to the pharmacist. Tell the truth about price and value. Four short lines. Post them in the break room, say them in a huddle, and praise people when you see them in action. Over time, your team's behavior becomes the store's reputation."
-  },
-  {
-   "type": "bridge",
-   "id": "b083",
-   "chapter": "sales",
-   "label": "Your own seller-beware moment",
-   "voice": "anchor",
-   "text": "This applies to selling yourself too. In job hunting, the employer can now check a lot. They can look at your work history, call references and search your name. Inflating your experience is an old-world move that backfires in a seller-beware world. The winning move is the honest one: your real story, your real results, told clearly and with confidence. You've done exactly that in your interviews. Keep doing it."
-  },
-  {
-   "type": "bridge",
    "id": "b084",
    "chapter": "sales",
-   "label": "Trading connection",
+   "label": "Hospitality",
    "voice": "anchor",
-   "text": "There's a trading side to this too. In trading education, you're the buyer, and the old information gap still exists. Course sellers know their real results and you often don't. That's a lemons market. Many trading courses are lemons, and the honest sellers have a hard time standing out. Your Aronson course is your vehicle history report. It lets you check the claim. When a seller won't let you check, apply caveat emptor. Buyer beware is still the right rule in some markets."
+   "text": "Danny Meyer, a famous restaurant owner, draws a line between service and hospitality. Service is the technical delivery of the product: the right item, the right price, the correct change. Hospitality is how that delivery makes the person feel. Was the cashier glad to see them? Did they feel helped or processed? Meyer believes hospitality is the real competitive advantage, because anyone can copy your products and prices, but very few copy how your people make customers feel. We'll come back to this all year."
   },
   {
    "type": "bridge",
    "id": "b085",
    "chapter": "sales",
-   "label": "Signals of trust",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Economists who studied the lemons problem found that markets fix it with signals, things that are hard to fake and show quality. Warranties, guarantees, licenses, brand names and reviews are all signals. A used car dealer who offers a thirty day guarantee is saying, I'm confident this car isn't a lemon. In a drugstore, signals include the pharmacist's license, an easy return policy, a clean and well-organized store, and a store brand with clear labels. Each one tells the customer you can trust this place."
+   "text": "Quick check. A customer gets the right prescription, on time, correctly billed. Service or hospitality? Service. Now the tech says, 'I saw your little girl's name on this, I hope she feels better soon.' Service or hospitality? Hospitality. Both matter. Only one gets talked about at the dinner table that night."
   },
   {
-   "type": "bridge",
-   "id": "b086",
+   "type": "gap",
+   "id": "g086",
    "chapter": "sales",
-   "label": "Your team as a signal",
-   "voice": "anchor",
-   "text": "The strongest trust signal in a store is the team itself. A team member who looks up, smiles, and asks if you're finding everything sends a message. So does a team member who says, I don't know, but let me find out. Customers notice when staff are honest about what they don't know. It's a signal that the person isn't just trying to sell. Teach your team that I'll find out is a great answer. It builds more trust than a confident guess."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sales",
-   "label": "Reviews and reputation",
+   "label": "Why people buy",
    "voice": "anchor",
-   "text": "In a seller-beware world, every interaction can become a review. A customer who's treated badly can post about it within minutes, and future customers will read it. A customer who's treated well might mention a team member by name. Many chains also send customer surveys after purchases, and those scores are part of a store manager's results. That means good service isn't only right. It shows up in the numbers your district manager reviews every week."
+   "text": "Paco Underhill studies shoppers with cameras and clipboards. His work shows that small physical details change sales: whether a shopper has a free hand, whether an aisle is too narrow so people get bumped from behind, how far into a store people walk before they slow down. We'll spend real time on his findings, because each one is a tweak you can test in your own store."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sales",
-   "label": "Sales vs service",
+   "label": "Selling with integrity",
    "voice": "anchor",
-   "text": "Here's an idea that ties chapter three together. In the old world, sales and service were different jobs. Salespeople closed deals, and service people handled problems afterward. In a seller-beware world they merge. Helping someone find the right product is selling. Solving a problem honestly is selling, because it brings them back. Explaining a return policy clearly is selling. When you see it this way, every team member is part of both, and that's how you teach it."
+   "text": "One rule for this whole course, and it matters in a pharmacy more than almost anywhere. Never sell something that doesn't help the person. Never give medical advice from the front end; that belongs to the pharmacist. Never pressure someone who's sick, grieving or broke. Good selling is helping people get what actually serves them. That's the only kind that builds a store that people trust for years."
   },
   {
    "type": "bridge",
    "id": "b089",
    "chapter": "sales",
-   "label": "The long game",
+   "label": "Selling yourself",
    "voice": "anchor",
-   "text": "Retailers have a name for what a customer is worth over the whole relationship. It's called customer lifetime value. A customer who spends thirty-five dollars a week for ten years is worth more than eighteen thousand dollars in sales. When you think in lifetime value, the math of honesty becomes obvious. Losing that customer to save one awkward conversation, or to push one more expensive item, is a terrible trade. Teach your team to think about the next ten years, not the next ten minutes."
+   "text": "Part four, selling yourself, isn't vanity. It's how good ideas get approved and good people get promoted. In your interviews you sold your story with endings and proof. That's the same structure we'll use when you pitch a plan to your district manager: lead with the result, show the numbers, handle the doubt, ask for the decision. You've already practiced it. Now you'll make it a skill you can teach."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sales",
-   "label": "Selling to a skeptic",
+   "label": "Selling up",
    "voice": "anchor",
-   "text": "Sometimes a customer comes in already distrustful, maybe from a bad experience somewhere else. With a skeptic, don't oversell. Be brief, be honest, give them control. Something like, the store brand and the name brand have the same active ingredient. It's your call. Let them see you won't push. Skeptics often become the most loyal customers once they learn you're straight with them, because they don't find that very often."
+   "text": "Let's try non-sales selling upward. Say you want one extra labor hour on Saturday afternoons. The weak pitch is, 'We're really busy on Saturdays, can I get another hour?' The strong pitch sounds like this: 'Saturday from two to five, our line averages six people and our customer score drops four points. If I move one hour from Tuesday morning, where we average one customer every four minutes, to Saturday afternoon, total hours stay flat. I'll measure line length and customer score for two weeks and report back.' That pitch leads with the problem in numbers, costs nothing, and offers to prove it. That's selling an idea, and it's a skill you'll build all year."
   },
   {
    "type": "bridge",
@@ -812,7 +808,7 @@
    "chapter": "sales",
    "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Three common mistakes. First, arguing with the customer's information instead of adding value to it. Second, front-end staff answering medical questions they shouldn't, which breaks trust and creates risk. Third, assuming honesty costs sales. In a seller-beware world, honesty usually wins the long game, because trust brings customers back."
+   "text": "Three mistakes to avoid from today on. One: the script that sounds like a script. Customers can hear a memorized line a mile away; we'll make every offer sound natural. Two: selling to everyone the same way. A rushed nurse on lunch and a retired couple browsing need different approaches. Three: treating a no as failure. A no is information. It tells you about the customer, the offer or the timing, and every one makes the next offer better."
   },
   {
    "type": "bridge",
@@ -820,7 +816,7 @@
    "chapter": "sales",
    "label": "Key terms",
    "voice": "anchor",
-   "text": "Today's key terms. Information asymmetry, one side knowing much more than the other. Caveat emptor, buyer beware. Caveat venditor, seller beware. Market for lemons, when distrust drives quality out of a market. Curate, narrow choices to the ones that fit. Clarify, explain differences simply. Find problems, discover needs the customer hadn't noticed."
+   "text": "Today's key words. Moving others: persuading someone to give time, effort or agreement, not just money. Non-sales selling: selling that has no price tag. Information asymmetry: when one side knows more than the other. Seller beware: the modern reality that dishonest sellers get exposed. Self-concept: how you see yourself as a seller. Hospitality: how the service makes the person feel. Say each one out loud."
   },
   {
    "type": "bridge",
@@ -828,7 +824,7 @@
    "chapter": "sales",
    "label": "Your practice line",
    "voice": "anchor",
-   "text": "Your practice line for today. A customer says, this is cheaper online. You say: You're right, it often is. Here you can have it today and return it right here if you need to. And our store brand is close to that price. Want me to show you? Say it three times out loud. Adjust the words so they sound like you."
+   "text": "Your practice line for today. Say this out loud three times as if you were at a register: 'Do you need batteries for that?' Now say it while holding a toy or a remote. Now say: 'We've got water and snacks right here if you need anything for the road.' Notice how natural it gets by the third time. That's how the fear of rejection shrinks: reps."
   },
   {
    "type": "bridge",
@@ -836,27 +832,19 @@
    "chapter": "sales",
    "label": "Takeaway",
    "voice": "anchor",
-   "text": "Today's takeaway. The world moved from buyer beware to seller beware because buyers can now check everything. When that happens, trust becomes the most valuable thing a seller has. Curate, clarify and find problems. Send medical questions to the pharmacist. Agree honestly with good information and add real value. And teach your team that helping is selling."
+   "text": "Here's the takeaway in one line. Selling is moving people, with or without a price tag, and in a world where buyers know as much as sellers, the people who win are honest, helpful and practiced. As a manager, you'll sell mostly through the team you teach."
   },
   {
    "type": "bridge",
    "id": "b095",
    "chapter": "sales",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow we switch to Brian Tracy's The Psychology of Selling, chapter one, on self-concept. It's about why the picture you have of yourself as a seller limits or unlocks how well you sell, and how to change that picture on purpose."
-  },
-  {
-   "type": "bridge",
-   "id": "b096",
-   "chapter": "sales",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: \"I can get this on Amazon\". A customer at the register holds up her phone: \"This same face cream is $4 cheaper online.\" The cashier, CSR3, gets flustered and says, \"Well, we can't price match.\" The customer puts the cream down. How would you coach CSR3 to handle this better next time, using today's ideas?"
+   "text": "Today's scenario: The cashier who won't offer. One of your cashiers, CSR2, never offers add-ons. When you ask why, CSR2 says, \"I hate bugging people. They just say no anyway.\" Using today's ideas, how would you coach CSR2? What would you say and what would you praise?"
   },
   {
    "type": "gap",
-   "id": "g097",
+   "id": "g096",
    "chapter": "sales",
    "sec": 45,
    "label": "scenario",
@@ -864,15 +852,15 @@
   },
   {
    "type": "bridge",
-   "id": "b098",
+   "id": "b097",
    "chapter": "sales",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Teach CSR3 to agree, then add value instead of defending. \"You're right, it often is online. You'd have it today, and you can bring it back here if it doesn't work for your skin. We also have a similar one in our store brand for less. Want me to grab it?\" Role-play it twice, give CSR3 the line on a card, and praise the first time they use it. The customer's information isn't the problem. Treating it like an attack is."
+   "text": "Here's a strong answer. Name the fear without judging it, then reframe the no: \"A no isn't about you. It just means they don't need it today. One in ten says yes, so nine no's are just the cost of one yes.\" Give one natural line that fits what they're ringing (\"Need batteries for that?\"), role-play it twice, then praise every attempt this week, not just the sales. The habit comes first, and the sales follow the habit."
   },
   {
    "type": "bridge",
-   "id": "b099",
+   "id": "b098",
    "chapter": "sales",
    "label": "Car quiz",
    "voice": "anchor",
@@ -880,473 +868,457 @@
   },
   {
    "type": "quiz",
-   "id": "q100",
+   "id": "q099",
    "chapter": "sales",
    "label": "Sales Q1",
+   "q": "Daniel Pink's idea of \"moving others\" includes:",
+   "o": [
+    "Only sales for money",
+    "Persuading people to give time, effort or agreement, as well as money",
+    "Only manipulation",
+    "Only advertising"
+   ],
+   "a": 1,
+   "why": "Non-sales selling has no price tag but is still selling.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Daniel Pink's idea of \"moving others\" includes: A: Only sales for money. B: Persuading people to give time, effort or agreement, as well as money. C: Only manipulation. D: Only advertising.",
+    "audio_right": "That's right. Non-sales selling has no price tag but is still selling.",
+    "audio_wrong": "The answer is B, Persuading people to give time, effort or agreement, as well as money. Non-sales selling has no price tag but is still selling."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q100",
+   "chapter": "sales",
+   "label": "Sales Q2",
    "q": "Information asymmetry means:",
    "o": [
     "Both sides know the same",
     "One side knows much more than the other",
-    "Prices are the same everywhere",
-    "The customer is always right"
+    "Prices are hidden",
+    "Customers lie"
    ],
    "a": 1,
-   "why": "It created the old buyer-beware world.",
+   "why": "Historically the seller knew more, which bred \"buyer beware.\"",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Information asymmetry means: A: Both sides know the same. B: One side knows much more than the other. C: Prices are the same everywhere. D: The customer is always right.",
-    "audio_right": "That's right. It created the old buyer-beware world.",
-    "audio_wrong": "The answer is B, One side knows much more than the other. It created the old buyer-beware world."
+    "audio_q": "Question 2. Information asymmetry means: A: Both sides know the same. B: One side knows much more than the other. C: Prices are hidden. D: Customers lie.",
+    "audio_right": "That's right. Historically the seller knew more, which bred \"buyer beware.\"",
+    "audio_wrong": "The answer is B, One side knows much more than the other. Historically the seller knew more, which bred \"buyer beware.\""
    }
   },
   {
    "type": "quiz",
    "id": "q101",
    "chapter": "sales",
-   "label": "Sales Q2",
-   "q": "In Akerlof's market for lemons, what happens when buyers can't tell good cars from bad?",
+   "label": "Sales Q3",
+   "q": "Why has selling moved toward \"seller beware\"?",
    "o": [
-    "Prices for good cars rise",
-    "Buyers won't pay for quality, so good cars leave the market and lemons dominate",
-    "Sellers become more honest",
-    "Nothing changes"
+    "Laws changed",
+    "Buyers can now look up prices, reviews and facts, so dishonest sellers get exposed",
+    "Stores pay more commission",
+    "Customers buy less"
    ],
    "a": 1,
-   "why": "Distrust feeds itself.",
+   "why": "The information gap has closed or flipped.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. In Akerlof's market for lemons, what happens when buyers can't tell good cars from bad? A: Prices for good cars rise. B: Buyers won't pay for quality, so good cars leave the market and lemons dominate. C: Sellers become more honest. D: Nothing changes.",
-    "audio_right": "That's right. Distrust feeds itself.",
-    "audio_wrong": "The answer is B, Buyers won't pay for quality, so good cars leave the market and lemons dominate. Distrust feeds itself."
+    "audio_q": "Question 3. Why has selling moved toward \"seller beware\"? A: Laws changed. B: Buyers can now look up prices, reviews and facts, so dishonest sellers get exposed. C: Stores pay more commission. D: Customers buy less.",
+    "audio_right": "That's right. The information gap has closed or flipped.",
+    "audio_wrong": "The answer is B, Buyers can now look up prices, reviews and facts, so dishonest sellers get exposed. The information gap has closed or flipped."
    }
   },
   {
    "type": "quiz",
    "id": "q102",
    "chapter": "sales",
-   "label": "Sales Q3",
-   "q": "Caveat venditor means:",
+   "label": "Sales Q4",
+   "q": "Pink's new ABCs are:",
    "o": [
-    "Buyer beware",
-    "Seller beware",
-    "Pay later",
-    "No refunds"
+    "Always Be Closing",
+    "Attunement, Buoyancy, Clarity",
+    "Ask, Build, Close",
+    "Approach, Benefit, Close"
    ],
    "a": 1,
-   "why": "Buyers can check, so dishonest sellers get exposed.",
+   "why": "Understanding, resilience and insight instead of pushing.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. Caveat venditor means: A: Buyer beware. B: Seller beware. C: Pay later. D: No refunds.",
-    "audio_right": "That's right. Buyers can check, so dishonest sellers get exposed.",
-    "audio_wrong": "The answer is B, Seller beware. Buyers can check, so dishonest sellers get exposed."
+    "audio_q": "Question 4. Pink's new ABCs are: A: Always Be Closing. B: Attunement, Buoyancy, Clarity. C: Ask, Build, Close. D: Approach, Benefit, Close.",
+    "audio_right": "That's right. Understanding, resilience and insight instead of pushing.",
+    "audio_wrong": "The answer is B, Attunement, Buoyancy, Clarity. Understanding, resilience and insight instead of pushing."
    }
   },
   {
    "type": "quiz",
    "id": "q103",
    "chapter": "sales",
-   "label": "Sales Q4",
-   "q": "Why do customers trust a pharmacist they've never met?",
+   "label": "Sales Q5",
+   "q": "Brian Tracy says top salespeople are mostly:",
    "o": [
-    "Pharmacists are always friendly",
-    "Licensing, rules and professional duty make honesty the only good option",
-    "Prices are lower",
-    "They don't"
+    "Born with talent",
+    "Made: selling is a learnable set of skills",
+    "Lucky",
+    "Extroverts"
    ],
    "a": 1,
-   "why": "Structure creates trust.",
+   "why": "Small skill differences, practiced, separate the top group.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Why do customers trust a pharmacist they've never met? A: Pharmacists are always friendly. B: Licensing, rules and professional duty make honesty the only good option. C: Prices are lower. D: They don't.",
-    "audio_right": "That's right. Structure creates trust.",
-    "audio_wrong": "The answer is B, Licensing, rules and professional duty make honesty the only good option. Structure creates trust."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q104",
-   "chapter": "sales",
-   "label": "Sales Q5",
-   "q": "A customer asks a cashier if a cold medicine is safe with her heart medicine. The right move is:",
-   "o": [
-    "Read the label and answer",
-    "Guess",
-    "Take her to the pharmacist",
-    "Suggest the cheaper one"
-   ],
-   "a": 2,
-   "why": "Medical questions go to the pharmacist, every time.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 5. A customer asks a cashier if a cold medicine is safe with her heart medicine. The right move is: A: Read the label and answer. B: Guess. C: Take her to the pharmacist. D: Suggest the cheaper one.",
-    "audio_right": "That's right. Medical questions go to the pharmacist, every time.",
-    "audio_wrong": "The answer is C, Take her to the pharmacist. Medical questions go to the pharmacist, every time."
+    "audio_q": "Question 5. Brian Tracy says top salespeople are mostly: A: Born with talent. B: Made: selling is a learnable set of skills. C: Lucky. D: Extroverts.",
+    "audio_right": "That's right. Small skill differences, practiced, separate the top group.",
+    "audio_wrong": "The answer is B, Made: selling is a learnable set of skills. Small skill differences, practiced, separate the top group."
    }
   },
   {
    "type": "bridge",
-   "id": "b105",
+   "id": "b104",
    "chapter": "sales",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: where in a drugstore does the customer now know as much as the staff, and where does the staff still know more?",
-   "done_id": "sales-d3"
+   "text": "Take it into today. One-line takeaway: where did you move someone today without a price tag, and how did it go?",
+   "done_id": "sales-d1"
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 1: Why this book, and why now."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis",
+   "label": "Today's reading",
    "voice": "anchor",
-   "text": "Next, Evidence-Based Technical Analysis, Day 3: The road through the book."
+   "text": "Today's reading: Introduction, first third (to the first major heading break). Read it in your own book, before or after this lesson. Underline one sentence that changes how you'd judge a strategy."
   },
   {
    "type": "bridge",
    "id": "b107",
    "chapter": "aron",
-   "label": "Today's reading",
+   "label": "Evidence-Based Technical Analysis · Day 1",
    "voice": "anchor",
-   "text": "Today's reading: Introduction, final third, plus a skim of the table of contents. Read it in your own book, before or after this lesson. On a blank page, draw a road with nine stops, one for each chapter."
+   "text": "Welcome to Evidence-Based Technical Analysis, day one of one hundred eighty. This course goes through David Aronson's book from cover to cover, and when it's done, the next hundred eighty days go through Kevin Davey's Building Winning Algorithmic Trading Systems. Aronson teaches you how to tell whether a trading idea really works. Davey teaches you how to build, test and trade one. Together they're the textbooks behind everything your Crucible does. Today's goal: understand Aronson's core argument and why it matters for every result the Crucible gives you."
   },
   {
    "type": "bridge",
    "id": "b108",
    "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis · Day 3",
+   "label": "How each day works",
    "voice": "anchor",
-   "text": "Welcome to day three. You've learned Aronson's main complaint, that most technical analysis was never tested, and his main tool, the falsifiable claim. Today we finish the introduction and look at the road ahead. A map makes everything easier to learn, because each new chapter has a place to land. By the end of today you'll know the nine chapters of the book, how they fit together in two parts, what the famous case study at the end found, and exactly how each part connects to the Crucible you're already running."
+   "text": "Every day runs the same way. A few minutes of spaced review, where earlier questions come back on a schedule. Your reading for the day, a few pages. A lesson like this one, about twenty minutes. Then a worked example with small round numbers, a scenario and a quiz. Many days end with a short lab that applies the idea to your real Crucible results. And if you miss a day, the course waits for you."
   },
   {
    "type": "bridge",
    "id": "b109",
    "chapter": "aron",
-   "label": "Quick look back",
+   "label": "Question to hold",
    "voice": "anchor",
-   "text": "Warm up. What does falsifiable mean? A claim where you can say in advance what result would prove it wrong. What's an ad hoc rescue? Adding an after-the-fact exception to save a claim that failed. And the five pieces of a real test? An exact rule, clean data, a benchmark, realistic costs, and a pass rule decided in advance. Good. Today's map shows where the book teaches each of those in depth."
+   "text": "Hold one question through this lesson. Suppose a strategy made money in a backtest over five years. How would you know whether it found a real edge, or just got lucky? Most traders never ask that question. Aronson's whole book is the answer to it. By the end of today you'll know the shape of that answer."
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "aron",
-   "label": "Question to hold",
+   "label": "The problem",
    "voice": "anchor",
-   "text": "Hold this question. At the end of the book, Aronson tests thousands of technical rules on decades of stock market data. Before you hear the result, make a guess. If you test about six thousand popular-style technical rules on the S and P five hundred, carefully and honestly, how many do you think will show a real edge after correcting for luck? Hundreds? Dozens? A handful? Write your guess down. We'll come back to it near the end of the lesson."
+   "text": "Aronson starts with a blunt observation. Technical analysis is a large collection of claims. Support holds. The trend is your friend. A head and shoulders predicts a drop. A moving-average crossover catches big moves. These claims get passed down in books, courses and forums. But very few of them were ever tested the way a scientist would test a claim. They were believed because they sounded right, because someone famous said them, or because the examples on the chart looked convincing."
   },
   {
    "type": "bridge",
    "id": "b111",
    "chapter": "aron",
-   "label": "Two parts",
+   "label": "Medicine as the model",
    "voice": "anchor",
-   "text": "The book has two parts. Part one, which is most of the book, builds the foundations: what an objective rule is, why subjective analysis fails, how science works, the statistics needed to judge results, and the special trap of data mining. Part two puts all of that to work in a giant case study, testing thousands of rules on real market data with the right corrections. Part one teaches you how to think. Part two shows you what happens when you actually do it."
+   "text": "His model is medicine. Before a new drug gets approved, it has to beat a placebo, a sugar pill, in a careful test. Doctors don't accept 'my patients felt better' as proof, because people often get better anyway, and people expect to feel better when they take something. A trading idea should face the same bar: does it beat a fair benchmark, by more than luck can explain, in a test designed before you look at the results? That's what evidence-based means."
   },
   {
    "type": "bridge",
    "id": "b112",
    "chapter": "aron",
-   "label": "Chapter 1",
+   "label": "Two kinds of TA",
    "voice": "anchor",
-   "text": "Chapter one defines objective rules and how to evaluate them. A rule turns market data into a position, long, short or flat, with no human judgment needed. The chapter explains how to measure a rule's performance, why you need a benchmark, and how to remove the market's general trend from the results so a rule doesn't look smart just because the market went up. We'll spend about two weeks here. It's the vocabulary for everything else."
+   "text": "Aronson splits technical analysis into two kinds. Subjective technical analysis depends on the analyst's judgment. Two traders can look at the same chart and see different patterns, or draw different trendlines. Because it isn't a clear rule, it can't be tested. Objective technical analysis is written as exact rules a computer could follow: if this, then buy; if that, then sell. Only objective rules can be tested, so only objective rules can earn real evidence. His first chapter is about exactly this split."
   },
   {
    "type": "bridge",
    "id": "b113",
    "chapter": "aron",
-   "label": "Chapter 2",
+   "label": "Why subjective can't be tested",
    "voice": "anchor",
-   "text": "Chapter two is about the illusory validity of subjective technical analysis. Aronson pulls in psychology research on how people fool themselves: seeing patterns in noise, remembering hits and forgetting misses, being overconfident, and telling stories after the fact. The key point is that feeling confident about a chart reading doesn't mean the reading is accurate. This chapter is humbling, and it's one of the most useful for any discretionary trader."
+   "text": "Think about why. If I say, 'buy at strong support,' what counts as strong? Which support? How close is close enough? If the trade fails, someone can always say, 'that wasn't really strong support.' A claim that can be rescued every time it fails can never be proven wrong, and a claim that can never be proven wrong can never be proven right either. Scientists call that unfalsifiable. Turning a fuzzy idea into an exact rule is the first step to finding out if it works."
   },
   {
    "type": "bridge",
    "id": "b114",
    "chapter": "aron",
-   "label": "Chapter 3",
+   "label": "Your rule readings",
    "voice": "anchor",
-   "text": "Chapter three covers the scientific method and how it applies to technical analysis. This is where falsifiability, which you learned yesterday, gets its full treatment, along with the logic of how evidence supports or weakens a claim. It explains why science can disprove things more easily than it can prove them, and why that means we test by trying to knock rules down."
+   "text": "You already do this step. Every time the Crucible tests a new strategy, you review the rule readings first: the places where a vague rule had to be made exact, with the high-impact choices explained. That review is Aronson's chapter one in action. You're turning subjective ideas into objective rules before any results are seen, so the results can't bend the rules."
   },
   {
    "type": "bridge",
    "id": "b115",
    "chapter": "aron",
+   "label": "Your levels, as a claim",
+   "voice": "anchor",
+   "text": "Let's apply this to your own trading history. For years you've believed your old levels hit. As a belief, that can't be tested. As a claim, it has to say something that could turn out false: price reacts at these levels more often than it reacts at random lines drawn the same way. Now it can be tested. Count reactions at your levels. Count reactions at random lines with the same spacing. Compare. If your levels win by more than luck allows, that's evidence. If they tie, the hits were real but the edge wasn't. Your level edge map in the Crucible does exactly this. A belief becomes useful the day it becomes a test."
+  },
+  {
+   "type": "bridge",
+   "id": "b116",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Say chapters one to three in two words each. Objective rules. Subjective illusions. Scientific method. Now one sentence on how they connect. Chapter one says what a testable rule is, chapter two says why we can't trust our eyes instead, and chapter three says how to test properly. That's the philosophical foundation."
+   "text": "Quick check. 'Buy when the fifty-day average crosses above the two-hundred-day average.' Subjective or objective? Objective. A computer can follow it. 'Buy when the chart looks bullish.' Subjective. 'Sell when price closes below the low of the last ten bars.' Objective. 'Sell when momentum is fading.' Subjective, unless you define exactly how momentum is measured and what fading means."
   },
   {
    "type": "gap",
-   "id": "g116",
+   "id": "g117",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b117",
-   "chapter": "aron",
-   "label": "Chapter 4",
-   "voice": "anchor",
-   "text": "Chapter four introduces the statistics you need, explained for non-mathematicians. Averages, variation, samples versus populations, and the key idea of a sampling distribution, which tells you how much a result could bounce around by luck alone. You already used a piece of this on day one, when we figured out that plus eight dollars a trade with a lot of variation was only about one standard error from zero. Chapter four makes that kind of reasoning second nature."
   },
   {
    "type": "bridge",
    "id": "b118",
    "chapter": "aron",
-   "label": "Chapter 5",
+   "label": "The scientific method",
    "voice": "anchor",
-   "text": "Chapter five builds on that with hypothesis tests and confidence intervals. A hypothesis test asks: if this rule had no edge at all, how surprising would these results be? A confidence interval gives a range where the rule's true performance probably lies. The chapter also shows computer-based methods, like bootstrapping and Monte Carlo permutation, that let you run these tests without fancy formulas. Your random-timing twins in the Crucible are a cousin of these methods."
+   "text": "Aronson leans on the scientific method. First, state a claim that could turn out false. Second, decide how you'll test it, before looking at the answer. Third, run the test on data. Fourth, compare the result to what chance alone would produce. Fifth, accept or reject the claim, and stay willing to change your mind with new evidence. It sounds simple. In trading it's rare, because results are noisy and people very badly want their ideas to work."
   },
   {
    "type": "bridge",
    "id": "b119",
    "chapter": "aron",
-   "label": "Chapter 6",
+   "label": "Why our minds fool us",
    "voice": "anchor",
-   "text": "Chapter six is the heart of the book, and Aronson calls data-mining bias the fool's gold of objective technical analysis. When you test many rules and pick the best one, its results are inflated, because the best performer is partly the luckiest. The chapter explains what makes the bias bigger or smaller: how many rules you tested, how similar they are, how much data you have, and how big the true edges are. Then it shows how to correct for it. This is the chapter that matters most for your research."
+   "text": "Chapter two of his book covers why people believe TA claims that aren't true. Our brains are pattern-finders. We see faces in clouds and trends in random coin flips. We remember the trades that worked and forget the ones that didn't. We give too much weight to a vivid example. We see what we expect to see. None of this makes anyone stupid. It's just how human minds work, and it's why we need a method that doesn't rely on our impressions."
   },
   {
    "type": "bridge",
    "id": "b120",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Coin flip demo",
    "voice": "anchor",
-   "text": "Pause. Chapters four to six in two words each. Statistical basics. Hypothesis tests. Data-mining bias. Now say why six depends on four and five. You can't correct for picking the luckiest rule until you know how much luck can do, and that's what the statistics chapters teach."
+   "text": "Here's a famous demonstration. Flip a coin a few hundred times. Heads, add one point; tails, subtract one. Plot the running total. The line will show what look like trends, double tops, support and resistance, breakouts. Show it to a chartist and they'll often find patterns to trade. But it's pure chance. If random data can produce those shapes, then seeing a shape on a real chart is not enough to prove it predicts anything."
   },
   {
-   "type": "gap",
-   "id": "g121",
+   "type": "bridge",
+   "id": "b121",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Confirmation bias",
+   "voice": "anchor",
+   "text": "One mental trap deserves special attention: confirmation bias. Once we believe something, we notice evidence that supports it and slide past evidence that doesn't. A trader who believes in a pattern remembers the five times it worked beautifully and forgets the eleven times it chopped them up. Their journal might even skip the losers. That's why the Crucible logs every trade a rule would have taken, not just the memorable ones. The computer doesn't have a favorite."
   },
   {
    "type": "bridge",
    "id": "b122",
    "chapter": "aron",
-   "label": "Chapter 7",
+   "label": "Statistics",
    "voice": "anchor",
-   "text": "Chapter seven asks a deeper question: if some rules do work, why would they? Aronson reviews theories from finance and behavioral economics about why prices might not be completely random. Investor psychology, like overreacting or underreacting to news. Limits on the smart money's ability to correct prices. And the idea that some returns are payment for taking real risks. The point is that a rule backed by a reason is more believable than a rule that just happened to fit the data."
+   "text": "So how do we separate edge from luck? With statistics, which chapters four and five teach from the ground up. The key idea is the sampling distribution. If a rule had no edge at all, its results would still bounce around zero by luck. Statistics tells us how big that bounce normally is. If a rule's result is far bigger than the normal bounce, luck becomes an unlikely explanation. If it's inside the normal bounce, we can't tell it apart from a coin flip."
   },
   {
    "type": "bridge",
    "id": "b123",
    "chapter": "aron",
-   "label": "Chapters 8 and 9",
+   "label": "Sample size",
    "voice": "anchor",
-   "text": "Part two is chapters eight and nine. Chapter eight describes the case study. Aronson builds thousands of rules from common technical ideas, trends, extremes, divergences, applied to the S and P five hundred and a range of other market data series over about twenty-five years. Then he tests every rule, corrects for data mining, and asks which rules survive. Chapter nine reports the results and talks about the future of technical analysis."
+   "text": "This is why sample size matters so much. With twenty trades, luck can easily make a worthless rule look great. With two thousand trades, luck has a much harder time hiding. That's why your Crucible refuses to call anything a winner on fewer than about two hundred trades. It isn't being picky. It's protecting you from a result that luck could easily produce."
   },
   {
    "type": "bridge",
    "id": "b124",
    "chapter": "aron",
-   "label": "The result",
+   "label": "What significant means",
    "voice": "anchor",
-   "text": "Now back to the question you held. Aronson tested about six thousand four hundred rules. After properly correcting for data-mining bias, none of them showed a statistically significant edge. Not hundreds. Not dozens. None. Many rules looked good on their own, but once you account for the fact that the best of six thousand will look good by luck alone, the apparent edges disappeared. What was your guess? Most people guess too high, and that gap is the whole reason this book matters."
+   "text": "You'll hear the word significant a lot. In statistics it doesn't mean important. It means the result would be unusual if luck were the only thing going on. Researchers often use a cutoff: if a no-edge strategy would produce a result this good less than five percent of the time, we call it significant. Five percent sounds small, but remember, if you test a hundred useless rules, about five will pass that bar just by luck. Which brings us to the biggest idea in the book."
   },
   {
    "type": "bridge",
    "id": "b125",
    "chapter": "aron",
-   "label": "What the result does NOT mean",
-   "voice": "anchor",
-   "text": "Be careful with that result. It doesn't prove that technical analysis can never work. It shows that, in that test, on that market, with those kinds of rules, no edge was strong enough to stand out from luck after the search. Aronson himself says that more complex rules, other markets, other time frames or combinations of signals might do better. The real lesson isn't TA is dead. It's that most simple rules don't beat luck, and you need rigorous testing to find the few that might."
-  },
-  {
-   "type": "bridge",
-   "id": "b126",
-   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. In one sentence, what did the case study find? After correcting for data mining, none of the roughly six thousand four hundred rules tested on the S and P five hundred showed a significant edge. And what does it not prove? That no technical rule can ever work. It's a warning about simple rules and unchecked searches, not a final verdict on everything."
+   "text": "Pause. Strategy A made plus fifteen percent on thirty trades. Strategy B made plus four percent on fifteen hundred trades. Which one gives stronger evidence of an edge? Usually B. Thirty trades leaves huge room for luck. Fifteen hundred trades leaves very little. Bigger and more exciting isn't the same as more believable."
   },
   {
    "type": "gap",
-   "id": "g127",
+   "id": "g126",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b127",
+   "chapter": "aron",
+   "label": "Data-mining bias",
+   "voice": "anchor",
+   "text": "Now the heart of the book: data-mining bias. When you test many rules on the same data and pick the best one, the winner's backtest is almost always too good. Here's why. Each rule's result is part real edge and part luck. When you pick the top performer out of hundreds, you're picking the one that got the most lucky, as well as possibly the best. So its future results will usually fall back toward normal. The more rules you test, the bigger this bias gets."
   },
   {
    "type": "bridge",
    "id": "b128",
    "chapter": "aron",
-   "label": "Your Crucible on the map",
+   "label": "Analogy",
    "voice": "anchor",
-   "text": "Now let's connect the map to your Crucible. Chapter one is how your rules are written, with exact entries, exits and sizes. Chapter two is why you moved from chart reading to testing. Chapter three is why every reading has a failure condition set in advance. Chapters four and five are your random twins and your significance numbers. Chapter six is why the count of tested rules matters and why the holdout stays sealed. Chapter seven is the reason you ask why a rule should work before you trust it."
+   "text": "Picture a hundred people each flipping a coin ten times. Somebody will probably get eight or nine heads. If you crowned that person the best coin flipper and bet on them tomorrow, you'd lose, because their streak was luck. Picking the best backtest out of many is the same thing. The best result in a big search is partly the luckiest result. Aronson's job in chapter six is to show you how to correct for that."
   },
   {
    "type": "bridge",
    "id": "b129",
    "chapter": "aron",
-   "label": "Your numbers in context",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "This also puts your own results in context. Over the last weeks, most of your Crucible readings have failed to beat your current strategy or random timing. That can feel discouraging. But Aronson's case study says that's exactly what honest testing usually finds. Most rules don't have an edge. A process that tells you that clearly is saving you from trading noise. When something finally passes all of the gates, the pass will mean something."
+   "text": "Pause and explain it in your own words. Why does the best backtest from a big search usually do worse in the future? Because its result was part edge and part luck, and choosing the very best means choosing the one with the most luck added. The luck doesn't repeat, so the future result falls back. If you can say that clearly, you understand the single most important idea in quantitative trading."
   },
   {
-   "type": "bridge",
-   "id": "b130",
+   "type": "gap",
+   "id": "g130",
    "chapter": "aron",
-   "label": "Counting your trials",
-   "voice": "anchor",
-   "text": "One practical lesson from chapter six to start using now. Keep a count of how many rule variations you've tested in total, not just the ones you liked. If you've tested three hundred variations across your batches, the best one is the winner of a three hundred-way contest, and its numbers need a bigger haircut than a rule you tested once. Your RUNNER_PLAN already logs each batch. Over the coming weeks we'll turn that into a running trial count."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b131",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Your Crucible already corrects",
    "voice": "anchor",
-   "text": "Pause. Why does the total number of rules tested matter? Because the more rules you test, the luckier the best one is likely to be. A result that would be impressive for one rule can be ordinary for the best of three hundred. Counting trials is how you know how high the bar should be."
+   "text": "Your Crucible already uses these ideas. Every combination tried goes in the trial registry, so the luck adjustment knows how many rules were searched. Random-timing twins show what luck alone would produce on the same data. The deflated score counts every combination you tried. The holdout years from twenty twenty-five on stay sealed so there's a test the search never touched. Each of those is a tool from this book. In this course you'll learn exactly why each one is there, and how to read it yourself."
   },
   {
-   "type": "gap",
-   "id": "g132",
+   "type": "bridge",
+   "id": "b132",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Benchmarks",
+   "voice": "anchor",
+   "text": "Aronson also insists on the right benchmark. If the market went up eighty percent during your test, a strategy that's long most of the time will look great just by riding the market. That's not edge, that's drift. A fair test compares a rule to what you'd expect from the same exposure with no skill. In futures day trading the drift is small, but in stocks it's large. When the Crucible compares swing strategies to buy-and-hold, that's the benchmark idea at work."
   },
   {
    "type": "bridge",
    "id": "b133",
    "chapter": "aron",
-   "label": "How to read this book",
+   "label": "Costs are part of the test",
    "voice": "anchor",
-   "text": "Here's how we'll read the book over the next one hundred eighty days. Slowly. Aronson's book is dense, and most people who start it don't finish it. We'll take about one section per day, sometimes less, with a lesson to explain it in plain English, a worked example with numbers, a scenario from your own trading, and quiz questions that come back on the review schedule. You'll also build lab work, where you apply each idea to your own Crucible readings."
+   "text": "A rule also has to beat its costs. Every trade pays fees and slippage, the gap between the price you wanted and the price you got. A rule that averages three dollars a trade before costs and pays four dollars in costs is a losing rule, no matter how good the chart looks. That's why your Crucible reports touch fills and one-tick-through fills side by side, and charges real micro fees on every trade. A fair test asks what you'd actually have kept, not what the chart promised."
   },
   {
    "type": "bridge",
    "id": "b134",
    "chapter": "aron",
-   "label": "The math worry",
+   "label": "Out-of-sample",
    "voice": "anchor",
-   "text": "A word about the math. Chapters four, five and six use statistics, and some of it looks intimidating on the page. Don't worry. Each idea will be explained with simple examples, coin flips, dice and your own trades, before any formula. You don't need to be able to derive a formula. You need to understand what it tells you and when to use it. That's the level Aronson himself aims for, and it's the level that will make you a better trader."
+   "text": "Another protection is out-of-sample testing. You design and choose a strategy on one stretch of data, then judge it on a different stretch it never saw. If it was mostly luck, it tends to fall apart on the new data. If it has real edge, it tends to hold up, maybe a little weaker. Your Crucible uses design years and confirm years, and keeps twenty twenty-five onward sealed as a final holdout. That sealed data is precious. Every time anyone peeks at it, it becomes a little less trustworthy, which is why it's locked."
   },
   {
    "type": "bridge",
    "id": "b135",
    "chapter": "aron",
-   "label": "After Aronson",
+   "label": "Worked example",
    "voice": "anchor",
-   "text": "After the book, the course moves into application. You'll spend weeks applying everything to your own strategies, building a habit of writing hypotheses, testing them, correcting for the search, and reviewing results honestly. The goal by day one hundred eighty is that you can design, run and judge a strategy test as well as a good quantitative analyst, and spot a weak claim from a mile away."
+   "text": "Let's work an example with round numbers. Strategy X made two hundred trades with an average of plus eight dollars a trade. Its trades swing a lot: the typical trade is plus or minus one hundred dollars from the average. Statistics gives us the standard error of the average: one hundred divided by the square root of two hundred. The square root of two hundred is about fourteen, so the standard error is about seven dollars."
   },
   {
    "type": "bridge",
    "id": "b136",
    "chapter": "aron",
-   "label": "Why this matters for your account",
+   "label": "Step 2",
    "voice": "anchor",
-   "text": "Let's tie it to money. Every strategy you trade that's really just noise costs you commissions, slippage, time and confidence, even if it happens to win for a while. Over a career, avoiding a few noise strategies can matter more than finding one great one. That's the practical promise of this book. It doesn't hand you a winning system. It gives you a filter that keeps the losing ones out of your account."
+   "text": "Our average was eight dollars, and luck alone would normally move the average by about seven dollars either way. Eight is only a little more than one standard error above zero. That means a strategy with no edge at all could produce plus eight dollars fairly often, roughly one time in seven. So this result is encouraging, but it's far from proof. We'd want more trades, or a bigger average, before believing it."
   },
   {
    "type": "bridge",
    "id": "b137",
    "chapter": "aron",
-   "label": "Detrending",
+   "label": "Step 3",
    "voice": "anchor",
-   "text": "Let's go a little deeper on one idea from chapter one that matters right away. From nineteen eighty to two thousand five, the stock market rose a lot. A rule that's long most of the time will look profitable over that period just because the market went up, even if its timing is no better than random. Aronson handles this by removing the market's average trend from the data before testing, so a rule only gets credit for timing, not for riding the general rise. You do something similar when you compare to buy and hold."
+   "text": "Now suppose Strategy X was the best of fifty strategies we tried. With fifty tries, getting one result a little over one standard error above zero by luck is close to guaranteed. After correcting for the search, X looks like noise. That's data-mining bias in one example, and it's why your results always show how many combinations were tried."
   },
   {
    "type": "bridge",
    "id": "b138",
    "chapter": "aron",
-   "label": "Why benchmarks differ",
+   "label": "The case study",
    "voice": "anchor",
-   "text": "In your Crucible, you use two kinds of benchmarks, and the book explains why both matter. Buy and hold asks: would I have been better off just owning the market? Random timing asks: would random entries with the same number of trades and the same holding time have done as well? A rule can beat buy and hold in a falling market just by being in cash, without any real skill. Random timing catches that. Together, they show whether a rule's result comes from real timing or from the market's direction."
+   "text": "The last part of Aronson's book is his own case study. He tested thousands of objective rules, about six thousand four hundred of them, on the S and P five hundred, and then applied a fair correction for the size of that search. The result was humbling: after the correction, none of the rules showed edge strong enough to trust. That isn't proof TA never works. It's proof that a big search plus a fair correction is a very high bar, and that most rules don't clear it."
   },
   {
    "type": "bridge",
    "id": "b139",
    "chapter": "aron",
-   "label": "Permutation in plain English",
+   "label": "Why prices might not be random",
    "voice": "anchor",
-   "text": "Here's a preview of a tool from chapter five that you'll use a lot. It's called a Monte Carlo permutation test. The idea is simple. You take the rule's signals and shuffle them randomly against the market's returns, many times, maybe a thousand. Each shuffle shows what the rule might have earned if its timing were random. If the real result beats almost all the shuffles, it's probably not just luck. It's a computer doing what a statistician would do with formulas, and it's easy to understand."
+   "text": "Is there any reason to think technical rules could work at all? Aronson spends chapter seven on that. If markets were perfectly efficient, prices would move randomly and no rule could win after costs. But markets are made of people, with fear, greed, slow reactions to news and herd behavior, and of big players who must trade for reasons that aren't about price. Those forces can create small, temporary patterns. The point isn't that edges are impossible. It's that real ones are small, rare, and need careful proof."
   },
   {
    "type": "bridge",
    "id": "b140",
    "chapter": "aron",
-   "label": "White's Reality Check",
+   "label": "What that means for you",
    "voice": "anchor",
-   "text": "In chapter six you'll also meet White's Reality Check, created by an economist named Halbert White. It's a method that corrects for testing many rules at once. Instead of asking whether the best rule beat luck on its own, it asks whether the best rule beat luck given that you tested all of those rules. It's a stricter test, and it's the kind of correction that made all six thousand four hundred rules fall short in the case study. Aronson uses this along with a permutation version."
+   "text": "That might sound discouraging, but it's good news for you. Most traders lose money on rules that never had an edge, and they never find out why. You'll know how to tell the difference. When the Crucible says a strategy survived, beat its luck twins and held up on years it never saw, you'll understand exactly how hard that is, and you can trust it. When something fails, you'll lose a week of hope instead of a year of money."
   },
   {
    "type": "bridge",
    "id": "b141",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "The real cost of fooling yourself",
    "voice": "anchor",
-   "text": "Pause. Name the three tools from this map you'll learn later. Detrending, removing the market's general direction so a rule only gets credit for timing. Permutation tests, shuffling signals to see what luck produces. And White's Reality Check, correcting for testing many rules at once. Each one closes a door that luck likes to sneak through."
+   "text": "Think about what this saves you. A trader who believes a lucky backtest spends months trading it, loses money, then blames themselves or the market, and starts over with a new lucky backtest. That loop can eat years. You've lived some of that, following methods that were never proven. The skills in this book break the loop. You stop paying the market tuition for ideas that never had an edge, and you put your money only behind ideas that have earned it."
   },
   {
-   "type": "gap",
-   "id": "g142",
+   "type": "bridge",
+   "id": "b142",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Course map",
+   "voice": "anchor",
+   "text": "Here's the road. The introduction and chapter one: objective rules. Chapter two: why our minds fool us. Chapter three: the scientific method. Chapters four and five: statistics and hypothesis tests, from scratch, with small numbers. Chapter six: data-mining bias, the longest stretch, because it matters most. Chapter seven: theories of why prices might not be random. Chapters eight and nine: the case study and its results. Then a final review. Labs along the way use your own Crucible numbers."
   },
   {
    "type": "bridge",
    "id": "b143",
    "chapter": "aron",
-   "label": "The bigger picture",
+   "label": "After Aronson",
    "voice": "anchor",
-   "text": "Step back and look at the big picture. The case study is a reminder of something every professional knows: markets are hard. Many smart people with big budgets are hunting for the same edges, and when an edge is found and traded, it tends to shrink. That doesn't mean edges don't exist. It means they're rare, small and easy to fake in a backtest. A trader who accepts that is far more likely to survive than one who believes every good-looking backtest."
+   "text": "When these hundred eighty days are done, the course switches to Kevin Davey. Davey is a trader who won real-money trading competitions using systematic strategies, and his book is the practical side: how to come up with ideas, test them, check for curve-fitting, run walk-forward and Monte Carlo tests, and decide when a system is ready to trade with real money. Aronson gives you the judge's eye. Davey gives you the builder's hands. You'll need both to take a strategy live in your funded accounts."
   },
   {
    "type": "bridge",
    "id": "b144",
    "chapter": "aron",
-   "label": "Common mistakes",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Three common mistakes readers make. First, reading the case study and concluding technical analysis is worthless, when the real lesson is that testing must be rigorous. Second, skipping the statistics chapters because they look hard, which removes the tools needed for chapter six. Third, agreeing with the book in theory but not changing how they test in practice. You're already ahead on the third, because your Crucible puts these ideas to work."
+   "text": "Today's key words. Subjective TA: depends on judgment, can't be tested. Objective TA: exact rules a computer can follow. Falsifiable: a claim that could turn out false. Sampling distribution: how much results bounce around by luck alone. Data-mining bias: the winner of a big search looks better than it really is. Benchmark: the fair comparison, like random-timing twins. Say each one out loud."
   },
   {
    "type": "bridge",
    "id": "b145",
    "chapter": "aron",
-   "label": "Key terms",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Today's key terms. Sampling distribution, the range of results you'd see from luck alone. Hypothesis test, asking how surprising a result would be if there were no edge. Confidence interval, a range where the true performance probably lies. Data-mining bias, the inflated results of the best rule picked from many. Nonrandom price motion, reasons prices might not be fully random. Trial count, the total number of rules tested in a search."
+   "text": "Here's the takeaway in one line. Technical analysis is a pile of claims, and only exact rules tested fairly against luck can earn trust. The more rules you search, the higher the bar must be. That's the job your Crucible does, and this course teaches you to judge it yourself."
   },
   {
    "type": "bridge",
    "id": "b146",
    "chapter": "aron",
-   "label": "Your practice line",
-   "voice": "anchor",
-   "text": "Your practice line. Next time a backtest looks great, say: how many did I try to find this? Say it three times. How many did I try to find this? It's chapter six in one sentence."
-  },
-  {
-   "type": "bridge",
-   "id": "b147",
-   "chapter": "aron",
-   "label": "Takeaway",
-   "voice": "anchor",
-   "text": "Today's takeaway. The book moves from philosophy, to statistics, to the data-mining trap, to why prices might not be random, and then to a giant case study. That study found no simple rule that beat luck after correcting for the search. It's not a death sentence for technical analysis. It's a warning to test hard, count your trials and trust only what survives."
-  },
-  {
-   "type": "bridge",
-   "id": "b148",
-   "chapter": "aron",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow we start chapter one. What exactly counts as a rule, what makes it objective, and how a rule turns market data into a position. We'll write a few rules together and check them against the definition."
-  },
-  {
-   "type": "bridge",
-   "id": "b149",
-   "chapter": "aron",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The backtest that's too good. After a long night, you find a version of your breakout rule that shows +$410 a week in backtest. It's the best of 86 variations you tried this month across stops, targets and time filters. Using the map of the book, what should you do before getting excited?"
+   "text": "Today's scenario: The confident YouTuber. A trader with 400,000 subscribers says his trendline setup \"works 80 percent of the time\" and shows ten great charts. What would you need to know before you believe the 80 percent?"
   },
   {
    "type": "gap",
-   "id": "g150",
+   "id": "g147",
    "chapter": "aron",
    "sec": 45,
    "label": "scenario",
@@ -1354,15 +1326,15 @@
   },
   {
    "type": "bridge",
-   "id": "b151",
+   "id": "b148",
    "chapter": "aron",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Count it as the winner of an 86-way search (chapter 6), so its result is inflated by luck. Check it against random timing (chapters 4–5) and against the current strategy. Ask why it should work (chapter 7). If it still looks strong, test it on data it never saw, but not the sealed 2025-plus holdout until the final check. Then paper trade it. Excitement comes after the gates, not before."
+   "text": "Here's a strong answer. How many charts he did not show; whether the rule is exact enough that anyone would draw the same line; how many trades the 80 percent rests on; what a win means (target before stop? after costs?); and what random entries would score on the same charts. Ten winners picked after the fact only prove he can pick winners after the fact."
   },
   {
    "type": "bridge",
-   "id": "b152",
+   "id": "b149",
    "chapter": "aron",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1370,125 +1342,125 @@
   },
   {
    "type": "quiz",
-   "id": "q153",
+   "id": "q150",
    "chapter": "aron",
    "label": "Evidence-Based Q1",
-   "q": "The book's two parts are:",
+   "q": "Aronson's main complaint about traditional TA is that:",
    "o": [
-    "Charts and indicators",
-    "Foundations, then a large case study",
-    "Stocks and futures",
-    "Theory and opinion"
+    "It only works on stocks",
+    "Most of its claims were never properly tested",
+    "It uses too many indicators",
+    "It ignores fundamentals"
    ],
    "a": 1,
-   "why": "Part 1 teaches how to think; Part 2 tests thousands of rules.",
+   "why": "He holds TA to the standard of evidence, like medicine.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. The book's two parts are: A: Charts and indicators. B: Foundations, then a large case study. C: Stocks and futures. D: Theory and opinion.",
-    "audio_right": "That's right. Part 1 teaches how to think; Part 2 tests thousands of rules.",
-    "audio_wrong": "The answer is B, Foundations, then a large case study. Part 1 teaches how to think; Part 2 tests thousands of rules."
+    "audio_q": "Question 1. Aronson's main complaint about traditional TA is that: A: It only works on stocks. B: Most of its claims were never properly tested. C: It uses too many indicators. D: It ignores fundamentals.",
+    "audio_right": "That's right. He holds TA to the standard of evidence, like medicine.",
+    "audio_wrong": "The answer is B, Most of its claims were never properly tested. He holds TA to the standard of evidence, like medicine."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q151",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Which rule is objective?",
+   "o": [
+    "Buy when the chart looks bullish",
+    "Sell when momentum fades",
+    "Buy when the 50-day average crosses above the 200-day average",
+    "Buy at strong support"
+   ],
+   "a": 2,
+   "why": "A computer can follow it exactly.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which rule is objective? A: Buy when the chart looks bullish. B: Sell when momentum fades. C: Buy when the 50-day average crosses above the 200-day average. D: Buy at strong support.",
+    "audio_right": "That's right. A computer can follow it exactly.",
+    "audio_wrong": "The answer is C, Buy when the 50-day average crosses above the 200-day average. A computer can follow it exactly."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q152",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Why can't subjective TA be tested?",
+   "o": [
+    "It's too old",
+    "There's no exact rule, so any failure can be explained away",
+    "Computers are too slow",
+    "It's always right"
+   ],
+   "a": 1,
+   "why": "A claim that can't be proven wrong can't be proven right.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why can't subjective TA be tested? A: It's too old. B: There's no exact rule, so any failure can be explained away. C: Computers are too slow. D: It's always right.",
+    "audio_right": "That's right. A claim that can't be proven wrong can't be proven right.",
+    "audio_wrong": "The answer is B, There's no exact rule, so any failure can be explained away. A claim that can't be proven wrong can't be proven right."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q153",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Which gives stronger evidence of an edge?",
+   "o": [
+    "+15% on 30 trades",
+    "+4% on 1,500 trades",
+    "They're equal",
+    "Neither can be judged"
+   ],
+   "a": 1,
+   "why": "Small samples leave huge room for luck.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Which gives stronger evidence of an edge? A: plus 15 percent on 30 trades. B: plus 4 percent on 1,500 trades. C: They're equal. D: Neither can be judged.",
+    "audio_right": "That's right. Small samples leave huge room for luck.",
+    "audio_wrong": "The answer is B, plus 4 percent on 1,500 trades. Small samples leave huge room for luck."
    }
   },
   {
    "type": "quiz",
    "id": "q154",
    "chapter": "aron",
-   "label": "Evidence-Based Q2",
-   "q": "Which chapter covers data-mining bias, \"the fool's gold\"?",
+   "label": "Evidence-Based Q5",
+   "q": "Data-mining bias means:",
    "o": [
-    "Chapter 1",
-    "Chapter 3",
-    "Chapter 6",
-    "Chapter 9"
-   ],
-   "a": 2,
-   "why": "The heart of the book.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 2. Which chapter covers data-mining bias, \"the fool's gold\"? A: Chapter 1. B: Chapter 3. C: Chapter 6. D: Chapter 9.",
-    "audio_right": "That's right. The heart of the book.",
-    "audio_wrong": "The answer is C, Chapter 6. The heart of the book."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q155",
-   "chapter": "aron",
-   "label": "Evidence-Based Q3",
-   "q": "Chapter 2 is mainly about:",
-   "o": [
-    "How to draw trendlines",
-    "Why subjective chart reading feels valid but often isn't",
-    "Futures margin",
-    "Economic theory"
+    "Data is often wrong",
+    "The best of many tested rules looks better than it really is, because it's partly the luckiest",
+    "Computers are biased",
+    "Backtests always lose"
    ],
    "a": 1,
-   "why": "Psychology research on self-deception.",
+   "why": "Picking the winner of a big search picks the most luck too.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. Chapter 2 is mainly about: A: How to draw trendlines. B: Why subjective chart reading feels valid but often isn't. C: Futures margin. D: Economic theory.",
-    "audio_right": "That's right. Psychology research on self-deception.",
-    "audio_wrong": "The answer is B, Why subjective chart reading feels valid but often isn't. Psychology research on self-deception."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q156",
-   "chapter": "aron",
-   "label": "Evidence-Based Q4",
-   "q": "Roughly how many rules did Aronson test in the case study?",
-   "o": [
-    "About 60",
-    "About 640",
-    "About 6,400",
-    "About 64,000"
-   ],
-   "a": 2,
-   "why": "About 6,400 rules on the S&P 500.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 4. Roughly how many rules did Aronson test in the case study? A: About 60. B: About 640. C: About 6,400. D: About 64,000.",
-    "audio_right": "That's right. About 6,400 rules on the S&P 500.",
-    "audio_wrong": "The answer is C, About 6,400. About 6,400 rules on the S&P 500."
-   }
-  },
-  {
-   "type": "quiz",
-   "id": "q157",
-   "chapter": "aron",
-   "label": "Evidence-Based Q5",
-   "q": "After correcting for data mining, how many showed a significant edge?",
-   "o": [
-    "Hundreds",
-    "Dozens",
-    "A handful",
-    "None"
-   ],
-   "a": 3,
-   "why": "None survived the correction.",
-   "sec": 40,
-   "tts": {
-    "audio_q": "Question 5. After correcting for data mining, how many showed a significant edge? A: Hundreds. B: Dozens. C: A handful. D: None.",
-    "audio_right": "That's right. None survived the correction.",
-    "audio_wrong": "The answer is D, None. None survived the correction."
+    "audio_q": "Question 5. Data-mining bias means: A: Data is often wrong. B: The best of many tested rules looks better than it really is, because it's partly the luckiest. C: Computers are biased. D: Backtests always lose.",
+    "audio_right": "That's right. Picking the winner of a big search picks the most luck too.",
+    "audio_wrong": "The answer is B, The best of many tested rules looks better than it really is, because it's partly the luckiest. Picking the winner of a big search picks the most luck too."
    }
   },
   {
    "type": "bridge",
-   "id": "b158",
+   "id": "b155",
    "chapter": "aron",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: what was your guess for how many of the 6,400 rules would survive, and what does the gap tell you?",
-   "done_id": "aron-d3"
+   "text": "Take it into today. One-line takeaway: which trading belief of yours would hurt the most to find out was luck?",
+   "done_id": "aron-d1"
   },
   {
    "type": "bridge",
-   "id": "b159",
+   "id": "b156",
    "chapter": "aron",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 3 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 4."
+   "text": "That's Day 1 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 2."
   }
  ],
  "links": [
@@ -1508,37 +1480,38 @@
   3,
   4,
   5,
-  6,
+  45,
+  46,
   47,
   48,
   49,
   50,
-  51,
   52,
+  53,
   54,
   55,
   56,
   57,
   58,
-  59,
+  97,
   98,
   99,
   100,
   101,
   102,
-  103,
+  104,
   105,
   106,
   107,
   108,
   109,
   110,
+  148,
+  149,
+  150,
   151,
   152,
-  153,
-  154,
-  155,
-  156
+  153
  ],
  "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
 }

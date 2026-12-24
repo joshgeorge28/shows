@@ -1,6 +1,6 @@
 {
  "date": "2027-01-19",
- "title": "Tue Jan 19 · 182/365 Day 13",
+ "title": "Tue Jan 19 · 182/365 Day 11",
  "chapters": [
   {
    "id": "recap",
@@ -8,15 +8,15 @@
   },
   {
    "id": "rm",
-   "title": "Retailing Management · Day 13"
+   "title": "Retailing Management · Day 11"
   },
   {
    "id": "sales",
-   "title": "Sales and Teaching Sales · Day 13"
+   "title": "Sales and Teaching Sales · Day 11"
   },
   {
    "id": "aron",
-   "title": "Evidence-Based Technical Analysis · Day 13"
+   "title": "Evidence-Based Technical Analysis · Day 11"
   }
  ],
  "items": [
@@ -26,7 +26,7 @@
    "chapter": "recap",
    "label": "Yesterday",
    "voice": "anchor",
-   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 12: General merchandise retailers: department, discount, specialty and category specialists. Takeaway. General merchandise formats win different trips with different mixes of breadth, depth, service and price; formats stuck in the middle struggle. Sales and Teaching Sales, Day 12: The inner game, part 3: self-talk and mental rehearsal. Takeaway. Self-talk and mental rehearsal are trainable habits that turn the inner game into better shifts, for you and your team. Evidence-Based Technical Analysis, Day 12: Confirmation bias: why we only see the evidence we like. Takeaway. Confirmation bias filters search, interpretation and memory toward what we believe; writing a kill criterion first and counting every case is the defense."
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 10: Food retailers: supermarkets, supercenters, clubs and convenience stores. Today's takeaway. Supermarkets win weekly food trips on volume and fast turns. Supercenters win one-stop trips with food as the traffic driver. Clubs win bulk trips with membership fees. Convenience stores win quick trips by selling time. A drugstore wins the close, quick, need-it-now trip and the pharmacy relationship, as long as it delivers speed, in-stocks and trust. Sales and Teaching Sales, Day 10: Ed-med selling: the pharmacy counter. Takeaway. Ed-med selling is moving people toward what's good for them; ask, inform, ask does it without pushing. Evidence-Based Technical Analysis, Day 10: Overconfidence and the illusion of control. Today's takeaway. Overconfidence comes in three forms: overestimation, overplacement and overprecision. Trading is a wicked environment where experience can raise confidence faster than accuracy. The illusion of control makes activity feel like skill. Overconfidence costs money through overtrading, oversizing and under-testing. The cure is calibration, fixed rules and humble position sizing."
   },
   {
    "type": "bridge",
@@ -34,7 +34,7 @@
    "chapter": "rm",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Tuesday, January nineteenth, Day 13 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 13: Drugstores, extreme value and off-price retailers."
+   "text": "Good morning. This is the Academy Channel for Tuesday, January nineteenth, Day 11 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 11: Practice day: format comparison lab and your competitor map."
   },
   {
    "type": "bridge",
@@ -42,15 +42,15 @@
    "chapter": "rm",
    "label": "Today's reading",
    "voice": "anchor",
-   "text": "Today's reading: Chapter 2, Drugstores, Extreme-Value Retailers and Off-Price Retailers (about 6–8 pages; stop before Services Retailing). Read it in your own book, before or after this lesson. In the drugstore section, underline every pressure the book names on drugstores."
+   "text": "Today's reading: No new reading today. Have Chapter 2 open to the pages you read on Days 8–10 for reference. Have your journal open."
   },
   {
    "type": "bridge",
    "id": "b004",
    "chapter": "rm",
-   "label": "Retailing Management · Day 13",
+   "label": "Retailing Management · Day 11",
    "voice": "anchor",
-   "text": "Welcome back. Today is the format you'll manage: the drugstore. You'll also cover two value formats, extreme value retailers like dollar stores and off-price retailers like T.J. Maxx, because both shape what customers expect to pay. This is a store-manager priority day, so we'll go a bit deeper than the book on the business side."
+   "text": "Welcome to a practice day. No new reading. Over the last three days you learned the four characteristics that separate retailers, and the four big food formats. Today you use them, the way a district manager or a strategy analyst would: compare real stores and build a one-page competitor map for a drugstore. This is a skill you'll use in interviews and in your first ninety days."
   },
   {
    "type": "bridge",
@@ -58,7 +58,7 @@
    "chapter": "rm",
    "label": "Quick look back",
    "voice": "anchor",
-   "text": "Warm up. Department stores: broad, in departments, squeezed. Full-line discounters: broad, low prices, one-stop. Specialty stores: narrow and deep with expertise. Category specialists: narrow, very deep, low priced. And the middle trap: a format that clearly wins no trip."
+   "text": "Warm up. The four characteristics? Type of merchandise, variety and assortment, services offered, and prices with the cost of offering breadth and depth. Variety is breadth, how many categories. Assortment is depth, how many choices within one. The four food formats? Supermarkets, supercenters, warehouse clubs and convenience stores. And a drugstore's sweet spot? The close, quick, need-it-now trip plus the pharmacy relationship."
   },
   {
    "type": "bridge",
@@ -66,459 +66,411 @@
    "chapter": "rm",
    "label": "Question to hold",
    "voice": "anchor",
-   "text": "Hold this question. In many drugstores, the pharmacy accounts for the majority of sales. So why do drugstore companies care so much about the front of the store, the aisles, the registers, the coolers? Keep it in mind."
+   "text": "Hold this question. Ask most people who a drugstore competes with, and they name the other drugstore chain across the street. That's part of it. But by the end of today you'll see the real list is much longer, and that each competitor wins a different trip."
   },
   {
    "type": "bridge",
    "id": "b007",
    "chapter": "rm",
-   "label": "What a drugstore is",
+   "label": "Compete by trip, not by store",
    "voice": "anchor",
-   "text": "Drugstores are specialty retailers that focus on pharmaceuticals and health and personal-care products, plus a convenience assortment: drinks, snacks, household basics, cards and seasonal items. In the US the big national chains are the large drugstore chains, alongside regional chains, grocery and supercenter pharmacies, and independents. The format's promise: close by, quick, with a pharmacist you can talk to."
+   "text": "The big idea from Day 9 was trips, not stores. Customers don't choose a store type in general; they choose a store for a particular trip. A weekly stock-up, a quick snack, a prescription, a birthday card at nine at night. So competitor mapping starts with trips: list the trips a drugstore serves, then ask who else serves each one."
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "rm",
-   "label": "The pharmacy anchor",
+   "label": "A drugstore's trips",
    "voice": "anchor",
-   "text": "For the big chains, prescriptions are typically the largest share of store sales; for a big drugstore chain's US stores, pharmacy has been roughly three quarters of sales in recent years. Prescriptions bring regular, repeat visits: a refill every month is twelve trips a year. That's why the pharmacy is the anchor of the format."
+   "text": "Here are six common drugstore trips. The prescription trip. The I'm-sick trip: cold medicine, tissues, a thermometer. The quick-need trip: a drink, a snack, a phone charger. The personal-care restock: shampoo, toothpaste, cosmetics. The photo or gift trip: prints, a card, a last-minute gift. And the service trip: a vaccine, a passport photo. Each one has a different set of rivals."
   },
   {
    "type": "bridge",
    "id": "b009",
    "chapter": "rm",
-   "label": "The pharmacy pressure",
-   "voice": "anchor",
-   "text": "But pharmacy is also the pressure. Much of a prescription's price is set by insurers and pharmacy benefit managers, the middlemen who manage drug benefits for health plans, so reimbursements to the pharmacy have been squeezed. Mail-order and online pharmacies compete for maintenance prescriptions. And supermarkets, supercenters and clubs run pharmacies too. The result: a lot of sales, under constant margin pressure."
-  },
-  {
-   "type": "bridge",
-   "id": "b010",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why is the pharmacy the anchor? It's the biggest share of sales and brings repeat visits. Why is it also the pressure? Reimbursements are squeezed by insurers and pharmacy benefit managers, and many competitors fill prescriptions too."
+   "text": "Pause. Why map by trip instead of by store? Because customers pick a store for a specific trip, and each trip has different rivals. Name four drugstore trips. Prescription, I'm-sick, quick-need, personal-care restock, photo or gift, and service."
   },
   {
    "type": "gap",
-   "id": "g011",
+   "id": "g010",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Rivals by trip",
+   "voice": "anchor",
+   "text": "Now the rivals. Prescription: other drugstores, supermarket and supercenter pharmacies, warehouse club pharmacies, and mail-order or online pharmacies. Quick-need: convenience stores and gas stations. Personal-care restock: supercenters, dollar stores, beauty specialists and online sellers. Photo and gift: supercenters and online. Notice: the other drugstore chain shows up on almost every line, but it's never alone."
   },
   {
    "type": "bridge",
    "id": "b012",
    "chapter": "rm",
-   "label": "The front of the store",
+   "label": "The comparison grid",
    "voice": "anchor",
-   "text": "Now the front of the store. Front-store products, like cosmetics, vitamins, snacks and the store brand, generally carry higher margins than prescriptions. And many of those sales come from people already in the building, often for a prescription. A good front store turns pharmacy visits into profitable baskets. That's the business logic behind the layout."
+   "text": "Here's the lab tool. A grid. Rows: three or four nearby rivals. Columns: the four characteristics. Type of merchandise: what they focus on. Variety and assortment: wide or narrow, deep or shallow. Services: self-service up to full service, including pharmacy and pickup. Prices: high, matched or low. Fill one row per rival from what you see on a visit or their app."
   },
   {
    "type": "bridge",
    "id": "b013",
    "chapter": "rm",
-   "label": "Answer to the question",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Back to our question. If the pharmacy brings most of the sales, why does the front matter so much? Because the front usually carries better margins, and it turns the pharmacy's repeat visits into profitable baskets. A store with a strong pharmacy and a weak front leaves money on the table every day. That's a store manager's daily lever."
+   "text": "Pause. What are the grid's columns? The four characteristics: type of merchandise, variety and assortment, services, and prices. What are the rows? Nearby rivals. Where do you get the data? Store visits and their apps or websites."
   },
   {
-   "type": "bridge",
-   "id": "b014",
+   "type": "gap",
+   "id": "g014",
    "chapter": "rm",
-   "label": "Pressures on the format",
-   "voice": "anchor",
-   "text": "Other pressures on drugstores: supercenters and dollar stores on front-store basics, online sellers on personal care, theft and shrink in some markets, and too many stores in some areas. The industry has been closing locations; Rite Aid went through bankruptcy and closed its stores in 2025, and the big chains have cut store counts. Stores that survive are the ones that run well."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b015",
    "chapter": "rm",
-   "label": "Where drugstores are going",
+   "label": "Answer to the question",
    "voice": "anchor",
-   "text": "Drugstores have been adding health services: vaccines, testing, and in some chains clinics staffed by nurse practitioners. The idea: use the pharmacist's trust and the store's convenience to become a neighborhood health destination. For a store manager, that means the pharmacy and front must work as one team, as you practiced in the Sales course."
+   "text": "Back to our question. Who is a drugstore really competing with? Everyone who wins one of its trips: supercenters on restocks, convenience stores on quick needs, dollar stores on basics, supermarket and club pharmacies and mail order on prescriptions, and the other drugstore chain on almost all of it. The competitor map shows which trips you're winning and which you're losing."
   },
   {
    "type": "bridge",
    "id": "b016",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Worked visit",
    "voice": "anchor",
-   "text": "Pause. Why do front-store sales matter? Higher margins, from people already in the store. Name two pressures besides pharmacy reimbursement. Supercenters and dollar stores on basics, online personal care, shrink, and too many stores. Where are drugstores heading? Health services: vaccines, testing, clinics."
+   "text": "Here's a sample row. A supercenter two miles away. Type of merchandise: everything, with groceries as the traffic driver. Variety: very wide. Assortment: deep in fast-moving items. Services: mostly self-service, with a pharmacy, pickup and a clinic in some stores. Prices: low. It wins the big restock trip. It loses the quick trip, because parking and walking the store take time."
   },
   {
-   "type": "gap",
-   "id": "g017",
+   "type": "bridge",
+   "id": "b017",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Worked visit",
+   "voice": "anchor",
+   "text": "Another row. A convenience store at the corner. Type: drinks, snacks, tobacco, fuel. Variety: narrow. Assortment: shallow, except drinks. Services: fast checkout, long hours. Prices: higher. It wins the quick-need trip, especially drinks and snacks. It doesn't touch prescriptions or most personal care."
   },
   {
    "type": "bridge",
    "id": "b018",
    "chapter": "rm",
-   "label": "Extreme value retailers",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Extreme value retailers are small discount stores with a limited assortment at very low prices, often in neighborhoods and small towns. Think Dollar General and Dollar Tree, which also owned Family Dollar. They win the small fill-in trip close to home and often price items in small packs to hit low price points. For a drugstore, they compete on household basics, snacks and some personal care."
+   "text": "Pause. Which trip does a supercenter win, and which does it lose? It wins the big restock, loses the quick trip because of time. Which trip does a convenience store win? The quick need, especially drinks and snacks."
   },
   {
-   "type": "bridge",
-   "id": "b019",
+   "type": "gap",
+   "id": "g019",
    "chapter": "rm",
-   "label": "Off-price retailers",
-   "voice": "anchor",
-   "text": "Off-price retailers, like T.J. Maxx, Marshalls, Ross and Burlington, sell brand-name merchandise at prices well below department stores. Their secret is opportunistic buying: purchasing excess inventory, closeouts and canceled orders from manufacturers and other retailers at deep discounts. The assortment changes constantly, so shopping feels like a treasure hunt, which brings people back often."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Your store's row",
    "voice": "anchor",
-   "text": "Pause. What is an extreme value retailer? A small store with a limited assortment at very low prices, close to home. What makes off-price work? Opportunistic buying of excess and closeout merchandise, and a treasure-hunt experience."
+   "text": "The hardest row is your own. Fill it in as a customer would, not as a manager. Are the shelves full at five PM? Is there one register open with eight people in line? Is the pharmacy wait posted and accurate? Your own row decides which trips you can actually defend, no matter what the strategy deck says."
   },
   {
-   "type": "gap",
-   "id": "g021",
+   "type": "bridge",
+   "id": "b021",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "From grid to map",
+   "voice": "anchor",
+   "text": "Turn the grid into a one-page map with three zones. Defend: trips you win now and must protect, usually prescriptions and the quick need. Attack: trips you could win with small changes, maybe the I'm-sick trip with better signage and pharmacist access. Concede: trips you won't win, like the bulk stock-up, so you don't waste space and labor chasing them."
   },
   {
    "type": "bridge",
    "id": "b022",
    "chapter": "rm",
-   "label": "What value formats teach",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Both value formats shape what customers expect to pay. A shopper who buys detergent at a dollar store sees your price and decides you're expensive, even if your store brand is close. So drugstores lean on store brands, rewards programs and digital coupons to show value on the items customers compare most."
+   "text": "Pause. Name the three zones of the competitor map. Defend, attack and concede. Why have a concede zone? So you don't spend space, labor and money chasing trips another format wins on structure."
   },
   {
-   "type": "bridge",
-   "id": "b023",
+   "type": "gap",
+   "id": "g023",
    "chapter": "rm",
-   "label": "A store manager's playbook",
-   "voice": "anchor",
-   "text": "Here's the playbook for a drugstore manager. One: make the pharmacy experience smooth: accurate waits, fast pickup, a front that helps. Two: keep the front's top sellers and drinks in stock at peak times. Three: turn pharmacy visits into baskets with smart placement and one helpful line at the register. Four: show value with store brands and rewards. Five: control shrink with presence and process."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b024",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Manager actions",
    "voice": "anchor",
-   "text": "Pause. Name the five levers. A smooth pharmacy experience, in-stocks at peak, turning pharmacy visits into baskets, showing value with store brands and rewards, and controlling shrink."
+   "text": "Many format decisions are made at headquarters. But a store manager controls a lot of the defend and attack zones: in-stocks on top items at peak hours, register coverage, pharmacy-to-front links, cleanliness and speed. Your map should end with three actions you control, not three wishes for headquarters."
   },
   {
-   "type": "gap",
-   "id": "g025",
+   "type": "bridge",
+   "id": "b025",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. If an interviewer asks, 'Who are our competitors?', don't just name the other drugstore. Say: 'It depends on the trip. On prescriptions it's supermarket and club pharmacies and mail order; on quick needs it's convenience stores; on restocks it's supercenters and dollar stores. A store wins by protecting the prescription and quick trips with speed and in-stocks.' That answer sounds like a manager."
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "rm",
-   "label": "Interview angle",
+   "label": "How to do a store visit",
    "voice": "anchor",
-   "text": "Interview angle. A strong line for a drugstore interview: 'The pharmacy brings people in and keeps them coming back; the front is where the margin is. My job is to make the pharmacy experience smooth and turn those visits into baskets, while keeping in-stocks and shrink under control.' That shows you understand how the store makes money."
+   "text": "Here's how to do a competitor visit in twenty minutes. Walk in like a customer. Note the first thing you see inside the door. Walk the main path and count open registers. Check five items you sell: price, size and whether they're in stock. Look at the pharmacy: wait time posted, line length, drive-through. Note cleanliness and staff contact: did anyone greet you? Leave and write it down in the car before you forget."
   },
   {
    "type": "bridge",
    "id": "b027",
    "chapter": "rm",
-   "label": "How a prescription is paid",
+   "label": "Five items to price",
    "voice": "anchor",
-   "text": "Let's make the pharmacy pressure concrete. When a patient with insurance fills a prescription, three parties are usually involved: the patient, who pays a copay; the health plan, which pays most of the cost; and the pharmacy benefit manager, which negotiates prices and sets how much the pharmacy is reimbursed. The pharmacy often learns what it'll be paid only at the counter. That's why pharmacy margins can feel out of a store's control."
+   "text": "Pick five items that customers compare often: a gallon of milk or a case of water, a common pain reliever, a toothpaste, a box of tissues, a sports drink. Write each store's price and size, and note the store brand. Comparing the same five items every visit makes your grid fair and lets you see price changes over time."
   },
   {
    "type": "bridge",
    "id": "b028",
    "chapter": "rm",
-   "label": "Generics and brands",
-   "voice": "anchor",
-   "text": "Most prescriptions filled in the US are generics, which cost far less than brand-name drugs. Generics can carry healthier margins for pharmacies than many brand drugs, depending on reimbursement. Brand drugs bring big dollar sales but often thin margins. A store manager doesn't set any of this, but knowing it explains why company decisions about pharmacy hours, staffing and services look the way they do."
-  },
-  {
-   "type": "bridge",
-   "id": "b029",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name the three parties in an insured prescription. The patient, the health plan, and the pharmacy benefit manager. Who sets the pharmacy's reimbursement? Largely the pharmacy benefit manager, under the health plan. What share of US prescriptions are generics? Most of them."
+   "text": "Pause. How long does a competitor visit take? About twenty minutes. Name three things you note. First thing inside the door, open registers, five item prices and stock, the pharmacy, cleanliness and staff contact. Why the same five items each visit? Fair comparison and visible changes over time."
   },
   {
    "type": "gap",
-   "id": "g030",
+   "id": "g029",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Online counts too",
+   "voice": "anchor",
+   "text": "Don't forget online rivals. Open the competitor's app: pickup times, delivery fees, digital coupons, prescription transfer offers. Many customers decide before they leave home. A drugstore whose app shows a prescription ready in fifteen minutes may win the trip against a rival whose app says two hours. Add an online row to your grid."
   },
   {
    "type": "bridge",
    "id": "b031",
    "chapter": "rm",
-   "label": "Pharmacy staffing",
+   "label": "Mail-order pharmacy",
    "voice": "anchor",
-   "text": "Pharmacy staffing is a real bottleneck. Pharmacists and technicians handle filling, insurance problems, vaccines, counseling and phone calls. When they're stretched, waits grow and patients leave. A store manager can't fill prescriptions, but can help: front staff handling pickup payments, routing calls, keeping the pharmacy area organized, and protecting pharmacy time from avoidable interruptions."
+   "text": "One rival never shows up on a street: mail-order pharmacy. Many insurance plans steer maintenance prescriptions, like monthly blood-pressure or cholesterol medicines, to mail order. That's a big share of a pharmacy's steady business. A drugstore defends with convenience, service and relationships: same-day needs, questions answered in person, and vaccines and services mail order can't give."
   },
   {
    "type": "bridge",
    "id": "b032",
    "chapter": "rm",
-   "label": "Front-store categories",
-   "voice": "anchor",
-   "text": "Which front-store categories matter most? Health care products like cough and cold, pain relief and first aid. Vitamins and supplements. Beauty and personal care. Consumables like drinks, snacks and household basics, which bring frequent trips. Seasonal and photo. And the store brand across all of them. Each has a different role: some drive traffic, some drive margin. Category management, in Chapter 12, will make this precise."
-  },
-  {
-   "type": "bridge",
-   "id": "b033",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. How can a store manager help a stretched pharmacy? Front staff take pickup payments, route calls, keep the area organized and protect pharmacy time. Name three front-store categories. Health care, vitamins, beauty and personal care, consumables, seasonal and photo."
+   "text": "Pause. What do you check in a rival's app? Pickup times, delivery fees, digital coupons, transfer offers. What does mail-order pharmacy target? Maintenance prescriptions. How does a drugstore defend? Same-day convenience, in-person service and relationships, and services mail order can't give."
   },
   {
    "type": "gap",
-   "id": "g034",
+   "id": "g033",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Weighting the trips",
+   "voice": "anchor",
+   "text": "Not all trips are worth the same. A prescription trip often brings a refill every month plus front-store purchases. A quick-need trip is small but frequent. A photo trip may be rare. When you build the map, rank trips by value: how often, how big, and how much margin. Defend the most valuable first."
   },
   {
    "type": "bridge",
    "id": "b035",
    "chapter": "rm",
-   "label": "Traffic drivers vs margin drivers",
+   "label": "A value ranking",
    "voice": "anchor",
-   "text": "Products do two jobs. Traffic drivers bring people in: milk, water, a low-priced generic, a weekly ad item. Margin drivers earn the profit once people are inside: cosmetics, vitamins, store brands, impulse items. A good drugstore uses traffic drivers to start trips and margin drivers to fill baskets. Pricing traffic drivers too high, or ignoring margin drivers, breaks the model."
+   "text": "A sample ranking for a drugstore: one, prescriptions, frequent and anchoring; two, the I'm-sick trip, urgent and higher margin; three, personal-care restocks, frequent but price-compared; four, quick needs, small but frequent; five, photo and gifts, occasional. Your store's order may differ. The point is to decide on purpose where your labor and attention go."
   },
   {
    "type": "bridge",
    "id": "b036",
    "chapter": "rm",
-   "label": "Shrink in drugstores",
-   "voice": "anchor",
-   "text": "Shrink, inventory lost to theft, damage and errors, is a serious cost in drugstores, especially on high-value small items like cosmetics, razors and some medicines. It can force locked cases, which slow customers down and hurt sales. Managers fight shrink with presence on the floor, greeting customers, smart placement, and accurate receiving and counts. Chapter 16 covers it in depth."
-  },
-  {
-   "type": "bridge",
-   "id": "b037",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What's a traffic driver? A product that brings people in, like water or a weekly ad item. A margin driver? A product that earns profit once they're in, like cosmetics or store brands. How do managers fight shrink? Floor presence, greeting, smart placement, accurate receiving and counts."
+   "text": "Pause. What three things decide a trip's value? How often, how big, and how much margin. Which trip usually ranks first for a drugstore? Prescriptions. Why rank at all? To decide on purpose where labor and attention go."
   },
   {
    "type": "gap",
-   "id": "g038",
+   "id": "g037",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "rm",
+   "label": "Your lab, step by step",
+   "voice": "anchor",
+   "text": "Here's your lab, step by step. One: list six trips. Two: for each, list two or three rivals. Three: build a grid for three rivals plus your own store, honestly. Four: rank the trips by value. Five: sort them into defend, attack and concede. Six: write three actions you control. If you can't visit a store this week, use what you know from shopping and their websites."
   },
   {
    "type": "bridge",
    "id": "b039",
    "chapter": "rm",
-   "label": "Dollar stores up close",
+   "label": "Using it at a big chain",
    "voice": "anchor",
-   "text": "Extreme value stores have grown fast, especially in rural and small-town areas, by being close and cheap. A trick they use: smaller pack sizes to hit low price points, so the shelf price looks lower even when the price per unit isn't. Teaching customers to compare price per unit, and showing a store brand's unit price, is a fair way to show value."
+   "text": "This map is a first-ninety-days tool. In a new store, walking the competition in week one tells you what your customers compare you to. It also gives you a strong conversation with your district manager: 'Here's who we're losing trips to and the three things I'm fixing.' New managers who arrive with a map are taken seriously quickly."
   },
   {
    "type": "bridge",
    "id": "b040",
    "chapter": "rm",
-   "label": "Off-price up close",
-   "voice": "anchor",
-   "text": "Off-price retailers keep people coming with constant change: new merchandise arrives often and doesn't come back once it's gone. That creates urgency and a reason to visit weekly. A drugstore can borrow a little of that idea with seasonal and limited items near the front, giving regular customers something new to notice."
-  },
-  {
-   "type": "bridge",
-   "id": "b041",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What pricing trick do extreme value stores use? Smaller pack sizes to hit low price points. How can a drugstore show fair value? Price per unit and store-brand comparisons. What keeps off-price shoppers coming back? Constant new merchandise and urgency."
+   "text": "Pause. Name the six lab steps. List trips, list rivals, build the grid, rank trips by value, sort into defend, attack and concede, write three actions. When is this especially useful? Your first ninety days in a new store."
   },
   {
    "type": "gap",
-   "id": "g042",
+   "id": "g041",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "rm",
+   "label": "Revisiting the map",
+   "voice": "anchor",
+   "text": "A competitor map isn't permanent. Stores open and close, prices change, rivals add services. Revisit it every quarter: re-visit the top two rivals, re-price your five items, and check whether your three actions worked. Retailing Management will come back to competition in the strategy chapters; today's map is the habit those chapters build on."
   },
   {
    "type": "bridge",
    "id": "b043",
    "chapter": "rm",
-   "label": "Your first week in a drugstore",
+   "label": "Mystery shopping yourself",
    "voice": "anchor",
-   "text": "Picture your first week managing a drugstore. Look at the pharmacy wait and staffing by hour. Look at front-store in-stocks on the top sellers at peak. Watch whether pharmacy customers shop the front. Check shrink reports and where the locked cases are. And learn the people. Those five things tell you how the store makes, and loses, money."
+   "text": "Run the same twenty-minute visit on your own store, as if it were a rival. Time the checkout. Check the same five items. Count the greetings you get. Many managers find their own store scores lower than they expected on the things they stopped seeing. Do this monthly, and ask a friend or family member to do it sometimes too, since they'll notice what you can't."
   },
   {
    "type": "bridge",
    "id": "b044",
    "chapter": "rm",
-   "label": "Clinics and health services",
+   "label": "Sharing the map",
    "voice": "anchor",
-   "text": "Some drugstores have expanded into clinics and health services, with nurse practitioners treating minor illnesses, testing, and vaccines. Results have been mixed: some chains have scaled clinics back where they weren't profitable. The direction is still clear: drugstores want to be part of everyday health care, because health visits bring trust and repeat trips. Know what services your store offers and how the front can support them."
+   "text": "Share a simple version of the map with your team. Associates don't need the whole grid, but they should know which trips matter most and why: 'People come here for prescriptions and quick needs. That's why we keep the coolers full at four and open a second register when the line hits four.' When the team understands the why, they make better choices without being told."
   },
   {
    "type": "bridge",
    "id": "b045",
    "chapter": "rm",
-   "label": "Hours and access",
-   "voice": "anchor",
-   "text": "Convenience is the drugstore's core promise, and hours are part of it. Some locations stay open late or around the clock, with drive-through pharmacies. Others have cut hours because of staffing and costs. When hours change, customers notice fast. A manager can protect the promise within whatever hours the store has: fast checkout, accurate pickup times and in-stocks at the busy hours."
-  },
-  {
-   "type": "bridge",
-   "id": "b046",
-   "chapter": "rm",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What have some drugstores added beyond the pharmacy counter? Clinics, testing and vaccines. Why do health services matter? They bring trust and repeat trips. How does a manager protect the convenience promise? Fast checkout, accurate pickup times and in-stocks at busy hours."
+   "text": "Pause. Why mystery-shop your own store? You'll see what you've stopped noticing. Why share the map with the team? When they understand which trips matter and why, they make better decisions on their own."
   },
   {
    "type": "gap",
-   "id": "g047",
+   "id": "g046",
    "chapter": "rm",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "rm",
+   "label": "Practice drill",
+   "voice": "anchor",
+   "text": "Practice drill. Sort each into defend, attack or concede for a typical drugstore: prescriptions; bulk paper towels; cold and flu; a quick drink; large televisions; photo prints; vaccines. Say your answer and one reason for each. Prescriptions, cold and flu, quick drinks and vaccines are usually defend or attack. Bulk paper towels and televisions are concede. Photo depends on the store."
   },
   {
    "type": "bridge",
    "id": "b048",
    "chapter": "rm",
-   "label": "Comparing value formats",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Don't confuse the two value formats. Extreme value retailers sell mostly basics and consumables at very low prices in small stores close to home. Off-price retailers sell mostly apparel and home goods, often brand names, at deep discounts through opportunistic buying, with a changing assortment. One wins the quick basics trip; the other wins the treasure-hunt trip."
+   "text": "Common mistakes. Listing only the same kind of store. Filling your own row with the brand promise instead of reality. And ending with headquarters wishes instead of store actions. Keep it trip-based, honest and actionable."
   },
   {
    "type": "bridge",
    "id": "b049",
    "chapter": "rm",
-   "label": "The front-store P&L",
+   "label": "Worked example one",
    "voice": "anchor",
-   "text": "In Chapter 7 you'll do the P&L deep dive. A preview: a store P&L shows sales, cost of goods, gross margin, labor, other expenses and store profit. Front-store margin is where a manager has the most influence on that P&L. Shrink, labor scheduling and in-stocks show up there too. Everything in today's lesson ends up as a line you'll learn to read."
+   "text": "Let's talk through worked example one before you do it yourself: A four-rival competitor grid. Step 1: Supercenter: everything · very wide, deep in fast movers · self-service and pharmacy and pickup · low prices, which gives wins restocks. Step 2: Convenience store: drinks, snacks, fuel · narrow, shallow · fast checkout, long hours · high prices, which gives wins quick needs. Step 3: Dollar store: basics, household, snacks · moderate variety, shallow · self-service · very low prices, which gives wins small basic fill-ins."
   },
   {
    "type": "bridge",
    "id": "b050",
    "chapter": "rm",
-   "label": "Pause and check",
+   "label": "Worked example one, continued",
    "voice": "anchor",
-   "text": "Pause. What does an extreme value retailer mainly sell? Basics and consumables at very low prices. An off-price retailer? Brand-name apparel and home goods at deep discounts. Where does a store manager have the most P&L influence? Front-store margin, shrink, labor and in-stocks."
+   "text": "Continuing. Step 4: Other drugstore chain: same type · similar variety · pharmacy and photo and clinic services · matched prices, which gives contests every trip. Step 5: Your store (honest): good pharmacy, slow front lines at 5–6 PM, drinks often out at the cooler. The point to keep: Four rows show four different fights; your own honest row shows where you're exposed."
   },
   {
-   "type": "gap",
-   "id": "g051",
+   "type": "bridge",
+   "id": "b051",
    "chapter": "rm",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: From grid to three actions. Step 1: Defend: prescription trip; keep posted wait times accurate and pickup fast. Step 2: Defend: quick-need trip; fill the drink cooler before 4 PM rush, open a second register when 4-plus wait. Step 3: Attack: I'm-sick trip; signs at cough and cold pointing to free pharmacist questions."
   },
   {
    "type": "bridge",
    "id": "b052",
    "chapter": "rm",
-   "label": "Practice drill",
+   "label": "Worked example two, continued",
    "voice": "anchor",
-   "text": "Practice drill before the quiz. Explain, out loud in thirty seconds, how a drugstore makes money: the pharmacy brings repeat visits under margin pressure, the front carries higher margins, and the manager connects the two with service, in-stocks and value, while controlling shrink. Time yourself. If it takes longer than thirty seconds, cut words until it doesn't."
+   "text": "Continuing. Step 4: Concede: bulk paper goods and big packs; don't expand space for them. Step 5: Three store actions, each one something the manager controls. The point to keep: A map is only useful if it ends in actions you can take this week."
   },
   {
    "type": "bridge",
    "id": "b053",
    "chapter": "rm",
-   "label": "The neighborhood role",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Drugstores built dense networks of locations so customers are rarely far from one. That density is part of the convenience promise, but it also means some areas have more stores than they need, which is one reason chains have closed locations. For a manager, it means the store down the road may be your own company's. Your store's job is to be the one customers choose, through speed, in-stocks and service."
+   "text": "Words to know. Trip: the reason for one visit. Competitor grid: rivals scored on the four characteristics. Competitor map: trips sorted into defend, attack and concede. Intertype competition: rivals of different formats competing for the same trip."
   },
   {
    "type": "bridge",
    "id": "b054",
    "chapter": "rm",
-   "label": "Common mistakes",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Common mistakes. Treating the pharmacy as a separate business. Chasing dollar-store prices on everything instead of showing value on key items. And ignoring the front at peak hours, when the most pharmacy customers are walking past the shelves."
+   "text": "Takeaway. Compete by trip: score rivals on the four characteristics, then defend your strong trips, attack the near ones and concede the rest."
   },
   {
    "type": "bridge",
    "id": "b055",
    "chapter": "rm",
-   "label": "Worked example one",
+   "label": "Coming up",
    "voice": "anchor",
-   "text": "Let's talk through worked example one before you do it yourself: Why the front matters, in round numbers. Step 1: Model store: $8 million in sales a year; pharmacy 75 percent equals $6.0M, front 25 percent equals $2.0M. Step 2: Assume gross margin: pharmacy 20 percent, which gives $1.2M; front 35 percent, which gives $0.7M. Step 3: Front is 25 percent of sales but about 37 percent of gross margin ($0.7M divided by $1.9M)."
+   "text": "Tomorrow, new reading: general merchandise retailers, department stores, full-line discount stores, specialty stores and category specialists. You'll see how each one positions itself, and which of them takes trips from a drugstore."
   },
   {
    "type": "bridge",
    "id": "b056",
    "chapter": "rm",
-   "label": "Worked example one, continued",
-   "voice": "anchor",
-   "text": "Continuing. Step 4: If the front grows 5 percent ($100K) at 35 percent: +$35K margin. Pharmacy would need about $175K more sales at 20 percent to match. Step 5: Front gains go further per dollar. The point to keep: The front's higher margin makes it the store manager's best daily lever. (Illustrative margins, not company data.)."
-  },
-  {
-   "type": "bridge",
-   "id": "b057",
-   "chapter": "rm",
-   "label": "Worked example two",
-   "voice": "anchor",
-   "text": "Let's talk through worked example two before you do it yourself: Turning pharmacy visits into baskets. Step 1: Pharmacy pickups a day: 250. Step 2: Share who also buy something in the front: 30 percent, which gives 75 baskets. Step 3: Raise that to 34 percent with placement and one register line, which gives 85 baskets (plus 10 a day)."
-  },
-  {
-   "type": "bridge",
-   "id": "b058",
-   "chapter": "rm",
-   "label": "Worked example two, continued",
-   "voice": "anchor",
-   "text": "Continuing. Step 4: Average front add-on: $9, which gives +$90 a day about +$2,700 a month. Step 5: At a 35 percent margin: about $950 a month more gross margin from the same visits. The point to keep: Small gains in pharmacy-to-front conversion compound. (Model numbers.)."
-  },
-  {
-   "type": "bridge",
-   "id": "b059",
-   "chapter": "rm",
-   "label": "Key terms",
-   "voice": "anchor",
-   "text": "Words to know. Drugstore: a specialty store focused on pharmacy, health and personal care, plus convenience items. Pharmacy benefit manager: a middleman that manages drug benefits and reimbursement for health plans. Front store: everything outside the pharmacy. Extreme value retailer: small, limited assortment, very low prices. Off-price retailer: brand names below department-store prices through opportunistic buying."
-  },
-  {
-   "type": "bridge",
-   "id": "b060",
-   "chapter": "rm",
-   "label": "Takeaway",
-   "voice": "anchor",
-   "text": "Takeaway. The pharmacy brings the visits and the pressure; the front brings the margin; a drugstore manager wins by connecting the two and showing value."
-  },
-  {
-   "type": "bridge",
-   "id": "b061",
-   "chapter": "rm",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow is the week two review and Case 5, Tractor Supply, on page 545. You'll run the five-question case method on a retailer that found its own trip and owns it."
-  },
-  {
-   "type": "bridge",
-   "id": "b062",
-   "chapter": "rm",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: Busy pharmacy, empty front. Your store fills a lot of prescriptions, and the pharmacy line is often long, but front-store sales are below the district average. Pharmacy customers walk straight from the door to the counter and back out. Using today's lesson, explain why this matters and give three actions you'd take as store manager."
+   "text": "Today's scenario: A dollar store opens across the street. A dollar store opens across the street from your drugstore. Your assistant manager wants to cut prices on everything to compete. Using the competitor map, which trips does the dollar store threaten, which doesn't it touch, and what would you do instead of cutting all prices?"
   },
   {
    "type": "gap",
-   "id": "g063",
+   "id": "g057",
    "chapter": "rm",
    "sec": 45,
    "label": "scenario",
@@ -526,15 +478,15 @@
   },
   {
    "type": "bridge",
-   "id": "b064",
+   "id": "b058",
    "chapter": "rm",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. The pharmacy is bringing the visits, but the front, where margin is higher, isn't converting them. Actions: (1) put high-need items (cough and cold, vitamins, drinks, seasonal) on the path to and from the pharmacy and near the pickup line; (2) train one helpful register or pickup line, such as a store-brand saving or a rewards offer, and point the right customers to pharmacist services; (3) shorten the pharmacy wait with accurate posted times and front help at peak, so people have time to shop. Track pharmacy-to-front basket conversion weekly."
+   "text": "Here's a strong answer. A dollar store threatens small basic fill-in trips (household items, snacks, some personal care) at very low prices. It does not touch the prescription trip, pharmacist services, or most of the I'm-sick and photo trips. Don't cut prices across the board; that gives away margin where you aren't threatened. Defend prescriptions and quick needs with speed and in-stocks, use store brands to offer value on the overlapping basics, and concede the cheapest bulk items. Track whether front-store transactions actually fall before changing more."
   },
   {
    "type": "bridge",
-   "id": "b065",
+   "id": "b059",
    "chapter": "rm",
    "label": "Car quiz",
    "voice": "anchor",
@@ -542,377 +494,417 @@
   },
   {
    "type": "quiz",
-   "id": "q066",
+   "id": "q060",
    "chapter": "rm",
    "label": "Retailing Q1",
-   "q": "A drugstore is mainly a specialty retailer focused on:",
+   "q": "Competitor mapping should start with:",
    "o": [
-    "Apparel",
-    "Pharmacy, health and personal care, plus convenience items",
-    "Home improvement",
-    "Bulk groceries"
+    "The store's square footage",
+    "The trips customers make",
+    "Headquarters' strategy deck",
+    "Last year's sales"
    ],
    "a": 1,
-   "why": "Pharmacy, health, personal care, convenience.",
+   "why": "Trips, not stores.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. A drugstore is mainly a specialty retailer focused on: A: Apparel. B: Pharmacy, health and personal care, plus convenience items. C: Home improvement. D: Bulk groceries.",
-    "audio_right": "That's right. Pharmacy, health, personal care, convenience.",
-    "audio_wrong": "The answer is B, Pharmacy, health and personal care, plus convenience items. Pharmacy, health, personal care, convenience."
+    "audio_q": "Question 1. Competitor mapping should start with: A: The store's square footage. B: The trips customers make. C: Headquarters' strategy deck. D: Last year's sales.",
+    "audio_right": "That's right. Trips, not stores.",
+    "audio_wrong": "The answer is B, The trips customers make. Trips, not stores."
    }
   },
   {
    "type": "quiz",
-   "id": "q067",
+   "id": "q061",
    "chapter": "rm",
    "label": "Retailing Q2",
-   "q": "For big US drugstore chains, the largest share of store sales usually comes from:",
+   "q": "The grid's columns are:",
    "o": [
-    "Cosmetics",
-    "Snacks",
-    "Prescriptions",
-    "Photo"
+    "Price, place, promotion, product",
+    "The four retailer characteristics",
+    "Sales, margin, labor, shrink",
+    "Morning, afternoon, evening, night"
    ],
-   "a": 2,
-   "why": "The pharmacy is the anchor.",
+   "a": 1,
+   "why": "Merchandise type, variety and assortment, services, prices.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. For big US drugstore chains, the largest share of store sales usually comes from: A: Cosmetics. B: Snacks. C: Prescriptions. D: Photo.",
-    "audio_right": "That's right. The pharmacy is the anchor.",
-    "audio_wrong": "The answer is C, Prescriptions. The pharmacy is the anchor."
+    "audio_q": "Question 2. The grid's columns are: A: Price, place, promotion, product. B: The four retailer characteristics. C: Sales, margin, labor, shrink. D: Morning, afternoon, evening, night.",
+    "audio_right": "That's right. Merchandise type, variety and assortment, services, prices.",
+    "audio_wrong": "The answer is B, The four retailer characteristics. Merchandise type, variety and assortment, services, prices."
    }
   },
   {
    "type": "quiz",
-   "id": "q068",
+   "id": "q062",
    "chapter": "rm",
    "label": "Retailing Q3",
-   "q": "A pharmacy benefit manager is:",
+   "q": "Which rival most often wins the quick-need trip?",
    "o": [
-    "A store pharmacist",
-    "A middleman that manages drug benefits and reimbursements for health plans",
-    "A drug manufacturer",
-    "A store manager"
+    "Warehouse club",
+    "Convenience store",
+    "Department store",
+    "Mail-order pharmacy"
    ],
    "a": 1,
-   "why": "PBMs manage benefits and reimbursement.",
+   "why": "Fast, close, long hours.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. A pharmacy benefit manager is: A: A store pharmacist. B: A middleman that manages drug benefits and reimbursements for health plans. C: A drug manufacturer. D: A store manager.",
-    "audio_right": "That's right. PBMs manage benefits and reimbursement.",
-    "audio_wrong": "The answer is B, A middleman that manages drug benefits and reimbursements for health plans. PBMs manage benefits and reimbursement."
+    "audio_q": "Question 3. Which rival most often wins the quick-need trip? A: Warehouse club. B: Convenience store. C: Department store. D: Mail-order pharmacy.",
+    "audio_right": "That's right. Fast, close, long hours.",
+    "audio_wrong": "The answer is B, Convenience store. Fast, close, long hours."
    }
   },
   {
    "type": "quiz",
-   "id": "q069",
+   "id": "q063",
    "chapter": "rm",
    "label": "Retailing Q4",
-   "q": "Why does the front store matter so much?",
+   "q": "Which is NOT usually a prescription-trip rival?",
    "o": [
-    "It's open longer",
-    "It generally carries higher margins and turns pharmacy visits into baskets",
-    "It needs fewer staff",
-    "It has no competition"
+    "Supermarket pharmacy",
+    "Mail-order pharmacy",
+    "Convenience store",
+    "Warehouse club pharmacy"
    ],
-   "a": 1,
-   "why": "Higher margin, existing visitors.",
+   "a": 2,
+   "why": "Convenience stores don't fill prescriptions.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Why does the front store matter so much? A: It's open longer. B: It generally carries higher margins and turns pharmacy visits into baskets. C: It needs fewer staff. D: It has no competition.",
-    "audio_right": "That's right. Higher margin, existing visitors.",
-    "audio_wrong": "The answer is B, It generally carries higher margins and turns pharmacy visits into baskets. Higher margin, existing visitors."
+    "audio_q": "Question 4. Which is NOT usually a prescription-trip rival? A: Supermarket pharmacy. B: Mail-order pharmacy. C: Convenience store. D: Warehouse club pharmacy.",
+    "audio_right": "That's right. Convenience stores don't fill prescriptions.",
+    "audio_wrong": "The answer is C, Convenience store. Convenience stores don't fill prescriptions."
    }
   },
   {
    "type": "quiz",
-   "id": "q070",
+   "id": "q064",
    "chapter": "rm",
    "label": "Retailing Q5",
-   "q": "Dollar General is an example of:",
+   "q": "The three zones of the competitor map are:",
    "o": [
-    "An off-price retailer",
-    "An extreme value retailer",
-    "A category specialist",
-    "A department store"
+    "Buy, hold, sell",
+    "Defend, attack, concede",
+    "High, medium, low",
+    "Front, middle, back"
    ],
    "a": 1,
-   "why": "Small, limited, very low prices.",
+   "why": "Defend, attack, concede.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Dollar General is an example of: A: An off-price retailer. B: An extreme value retailer. C: A category specialist. D: A department store.",
-    "audio_right": "That's right. Small, limited, very low prices.",
-    "audio_wrong": "The answer is B, An extreme value retailer. Small, limited, very low prices."
+    "audio_q": "Question 5. The three zones of the competitor map are: A: Buy, hold, sell. B: Defend, attack, concede. C: High, medium, low. D: Front, middle, back.",
+    "audio_right": "That's right. Defend, attack, concede.",
+    "audio_wrong": "The answer is B, Defend, attack, concede. Defend, attack, concede."
    }
   },
   {
    "type": "bridge",
-   "id": "b071",
+   "id": "b065",
    "chapter": "rm",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: which of the five levers do you think most drugstores neglect, and how would you check it in your first week?",
-   "done_id": "rm-d13"
+   "text": "Take it into today. One-line takeaway: name the one trip your store (or a store you know) is losing right now, and one action a store manager could take this week to win it back.",
+   "done_id": "rm-d11"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 11: Information parity and the new ABCs."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: To Sell Is Human, Ch 3 From Caveat Emptor to Caveat Venditor, pages 54–64. Read it in your own book, before or after this lesson. Finish chapter three and Part One."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Sales + Teaching Sales · Day 11",
+   "voice": "anchor",
+   "text": "Welcome back. Day 3 introduced the move from buyer beware to seller beware. Today you finish chapter three, eleven pages, and with it Part One of Pink's book. You'll see why the seller's old edge, knowing more than the buyer, has mostly gone, and the three qualities Pink says replace it. Those three qualities organize the rest of his book and a big part of this course."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Caveat emptor means buyer beware: the seller knew more, so the buyer had to be careful. Caveat venditor means seller beware: buyers can now check almost anything, so sellers who mislead get caught. And yesterday: ask, inform, ask, the respectful way to move someone toward a choice."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. A customer standing in your aisle can check prices, reviews and ingredients on a phone in seconds. If information isn't the seller's advantage anymore, what is? Keep it in mind. The answer is the new ABCs."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Information asymmetry",
+   "voice": "anchor",
+   "text": "Pink leans on an idea from economics: information asymmetry, when one side of a deal knows more than the other. The classic paper is George Akerlof's 'The Market for Lemons,' about used cars. The seller knows if the car is a lemon; the buyer doesn't. So buyers assume the worst, offer low, and good cars get pushed out of the market. Where sellers hold the information, buyers distrust them, and the low-road seller thrives."
   },
   {
    "type": "bridge",
    "id": "b072",
    "chapter": "sales",
-   "label": "Sales and Teaching Sales",
+   "label": "The shift",
    "voice": "anchor",
-   "text": "Next, Sales and Teaching Sales, Day 13: Watching shoppers: the science of the floor."
+   "text": "Pink's argument: for many purchases, that gap has narrowed sharply. Buyers can compare prices, read reviews, look up a car's history, check a product's ingredients. When buyers have roughly as much information as sellers, Pink calls it something close to information parity. The low road stops working, because buyers find out. Honesty becomes not just right but practical."
   },
   {
    "type": "bridge",
    "id": "b073",
    "chapter": "sales",
-   "label": "Today's reading",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Today's reading: Why We Buy, Ch 1 A Science Is Born, pages 15–27. Read it in your own book, before or after this lesson. Finish chapter one."
+   "text": "Pause. What is information asymmetry? One side of a deal knows more than the other. What did Akerlof's lemons paper show? Hidden information drives distrust and low offers. What does information parity change? Misleading stops working, because buyers can check."
   },
   {
-   "type": "bridge",
-   "id": "b074",
+   "type": "gap",
+   "id": "g074",
    "chapter": "sales",
-   "label": "Sales + Teaching Sales · Day 13",
-   "voice": "anchor",
-   "text": "Welcome back. On Day 6 you read the first part of Underhill's first chapter and practiced the floor conversation: greet, discover, suggest, thank. Today you finish the chapter, thirteen pages. Underhill explains how his research works: people watching people shop, and writing down what actually happens instead of what managers assume happens. You'll leave with a floor-watching exercise you can do this week."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b075",
    "chapter": "sales",
-   "label": "Quick look back",
+   "label": "Where gaps remain",
    "voice": "anchor",
-   "text": "Warm up. The floor conversation? Greet, discover, suggest, thank. Pink's new ABCs? Attunement, buoyancy, clarity. Tracy's tools from yesterday? Self-talk and mental rehearsal. Underhill adds the outside view: what shoppers really do."
+   "text": "Pink is careful: some gaps remain. In a drugstore, a customer can read the box but may not know which cold medicine is safe with their blood pressure pill. That's a real knowledge gap. The rule for a seller-beware world is simple: when you know more, use it for the customer, never against them. That's what earns the trust that brings people back."
   },
   {
    "type": "bridge",
    "id": "b076",
    "chapter": "sales",
-   "label": "Question to hold",
+   "label": "The old ABC",
    "voice": "anchor",
-   "text": "Hold this question. A manager is in the store fifty hours a week. You'd think nobody knows the floor better. Yet Underhill's research keeps finding that managers are surprised by what shoppers actually do. Why? Keep it in mind."
+   "text": "Now the old ABC. You may know it from the film 'Glengarry Glen Ross': Always Be Closing. It came from the asymmetry era: push, pressure, get the signature. Pink says that model fits a world where the seller holds the cards. In a parity world, constant pushing mostly drives customers away."
   },
   {
    "type": "bridge",
    "id": "b077",
    "chapter": "sales",
-   "label": "Envirosell",
+   "label": "The new ABC",
    "voice": "anchor",
-   "text": "Underhill founded a research firm, Envirosell, built on a simple method: observe real shoppers in real stores. His researchers, whom he calls trackers, follow shoppers at a discreet distance and record what they do: where they go, what they touch, how long they stay, whether they talk to an employee, whether they buy. Cameras add more. It's anthropology applied to a store aisle."
+   "text": "Pink's replacement: Attunement, Buoyancy and Clarity. Attunement is seeing the situation from the other person's side. Buoyancy is staying afloat in an ocean of rejection. Clarity is helping people see their situation in a fresh way and finding the problem they didn't know they had. These are Part Two of his book, one chapter each, and you'll read them over the coming weeks."
   },
   {
    "type": "bridge",
    "id": "b078",
    "chapter": "sales",
-   "label": "Why observation beats opinion",
-   "voice": "anchor",
-   "text": "Why watch instead of ask? Because what people say about shopping and what they do are often different. A shopper may say she came for one item and leave with five. A manager may believe a display is popular because it looks good, while trackers see that most people walk right past it. Observation shows behavior. Opinion shows beliefs. You need behavior."
-  },
-  {
-   "type": "bridge",
-   "id": "b079",
-   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What do Underhill's trackers do? Follow real shoppers discreetly and record where they go, what they touch, how long they stay, whether they talk to staff and whether they buy. Why watch instead of ask? What people say and what they do often differ."
+   "text": "Pause. What did the old ABC stand for? Always Be Closing. Name the new ABC. Attunement, buoyancy, clarity. Give one line for each. Attunement: see it from their side. Buoyancy: stay afloat through no. Clarity: help them see their situation and the real problem."
   },
   {
    "type": "gap",
-   "id": "g080",
+   "id": "g079",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. If the customer can look up everything, what's left? Not information, but how you use it: attunement to what this person actually needs, buoyancy to keep helping after a no, and clarity to sort through too much information and find what matters. The value moved from knowing facts to understanding people and problems."
   },
   {
    "type": "bridge",
    "id": "b081",
    "chapter": "sales",
-   "label": "The measures",
+   "label": "Clarity in the aisle",
    "voice": "anchor",
-   "text": "You met conversion, interception and waiting time on Day 6. Here is how they fit together. Underhill cares about a handful of measures. Conversion: of the people who come in, what share buys something. Time in store: longer visits tend to mean bigger baskets. Contact with staff: how many shoppers speak with an employee, sometimes called interception. And the path: where shoppers actually walk and what they never see. You'll meet these throughout the book."
+   "text": "Clarity deserves a store example now, because it's the most underrated. Customers today often have too much information, not too little. Twelve allergy products, all claiming relief. The associate who helps is not the one who recites more facts. It's the one who asks two questions and narrows twelve to two. Curating beats informing."
   },
   {
    "type": "bridge",
    "id": "b082",
    "chapter": "sales",
-   "label": "Conversion",
+   "label": "Attunement on the floor",
    "voice": "anchor",
-   "text": "Conversion is the one to master. Many stores track sales and transactions but not how many people walked in. Without that, a bad day could mean fewer shoppers or fewer buyers, and you can't tell which. If two hundred people came in and one hundred forty bought, conversion is seventy percent. Drugstores usually convert highly because people come with a purpose, which makes every lost sale more visible."
+   "text": "Attunement on the floor. Before suggesting anything, see the situation from the customer's side. A parent with a feverish toddler at nine at night doesn't want a product tour. They want the right thing fast and someone calm. Attuned service sounds like: 'Is it for your little one? How old? Let me show you the two that are right for that age.'"
   },
   {
    "type": "bridge",
    "id": "b083",
    "chapter": "sales",
+   "label": "Buoyancy at the counter",
+   "voice": "anchor",
+   "text": "Buoyancy at the counter. A customer turns down the rewards card, sharply. The buoyant associate doesn't take it personally, doesn't argue, and is just as warm with the next person. Buoyancy is what keeps a team from going quiet after a few rough customers. You'll see Pink's tools for it, and Tracy's, in the weeks ahead."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Define conversion. The share of people who come in and buy. Name two other measures Underhill uses. Time in store, contact with staff, and the path shoppers take. Why can't you read a bad sales day without conversion? You can't tell fewer shoppers from fewer buyers."
+   "text": "Pause. Match each to an ABC. Narrowing twelve allergy products to two: clarity. 'Is it for your little one? How old?': attunement. Staying warm after a sharp no: buoyancy."
   },
   {
    "type": "gap",
-   "id": "g084",
+   "id": "g085",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b085",
-   "chapter": "sales",
-   "label": "Answer to the question",
-   "voice": "anchor",
-   "text": "Back to our question. Why do managers misjudge their own floor? Because they're busy doing, not watching; they see the store through their own habits; and they notice what goes wrong loudly, not the quiet walk-outs. Underhill's whole method is the cure: stop, watch, count. A manager who watches for thirty minutes learns things fifty working hours never show."
   },
   {
    "type": "bridge",
    "id": "b086",
    "chapter": "sales",
-   "label": "Your floor watch",
+   "label": "Teaching it",
    "voice": "anchor",
-   "text": "Here's your exercise, adapted from Underhill's method. Pick a busy half hour. Stand somewhere unobtrusive. Count three things: people who enter, people who leave with a bag, and people who speak with an associate. Then write down three surprises: anything shoppers did that you didn't expect. That's it. It costs thirty minutes and almost always changes something."
+   "text": "Teaching half. A first ABC huddle, five minutes. Write A, B and C on a whiteboard. Ask the team for one moment from this week that fits each. Then pick one letter as the shift's focus. 'Today is C: when someone looks lost, ask two questions and narrow it down.' One letter per shift, so it's easy to remember."
   },
   {
    "type": "bridge",
    "id": "b087",
    "chapter": "sales",
-   "label": "Reading your watch",
+   "label": "Seller beware, store version",
    "voice": "anchor",
-   "text": "Read it like this. Entries and bags give a rough conversion for that half hour. Contacts show how often staff engage. The surprises show where your assumptions are wrong. Example: if many people linger at the cosmetics wall but no associate ever approaches, that's a missed floor conversation. If people walk past an endcap without slowing down, the endcap isn't working, however good it looks."
+   "text": "Seller beware in a store means: never overstate what a product does, never hide a better deal, and never steer someone to a pricier item that isn't better for them. Customers check, and one bad experience gets told to many people. Honest help is the long game, and in retail the long game is the whole game."
   },
   {
    "type": "bridge",
    "id": "b088",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "The lemon problem in a store",
    "voice": "anchor",
-   "text": "Pause. What three things do you count in the floor watch? Entries, people leaving with a bag, and staff contacts. What else do you write down? Three surprises. What does lingering with no staff contact suggest? A missed floor conversation."
+   "text": "Where does the lemon problem still live in a drugstore? Anywhere the customer can't easily judge quality: vitamins and supplements, where labels promise a lot; health devices like blood-pressure monitors; and services like photo prints. In those spots, your honesty is the product. Saying 'this store brand has the same active ingredient' or 'the pharmacist can tell you if this interacts with your medicine' is how you earn trust where the customer is most exposed."
   },
   {
-   "type": "gap",
-   "id": "g089",
+   "type": "bridge",
+   "id": "b089",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Online reviews",
+   "voice": "anchor",
+   "text": "Reviews and price checks are the customer's new information. A customer who read twenty reviews knows things about a product your associates don't. Don't compete with that. Use it: 'What did the reviews say? Let's see which of these fits.' Treat the customer's research as part of the conversation. That's selling with information parity, not against it."
   },
   {
    "type": "bridge",
    "id": "b090",
    "chapter": "sales",
-   "label": "Connecting the books",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Notice how the books connect. Pink's attunement says see it from the other person's side. Underhill gives you a method for literally doing that: watch what shoppers do. Tracy's inner game gets associates to approach. Underhill shows you where approaching matters. This course braids the three, with Meyer's hospitality added later."
+   "text": "Pause. Name a place in a drugstore where buyers still can't easily judge quality. Supplements, health devices or services. How should an associate handle a customer who's read reviews? Use their research as part of the conversation instead of competing with it."
   },
   {
-   "type": "bridge",
-   "id": "b091",
+   "type": "gap",
+   "id": "g091",
    "chapter": "sales",
-   "label": "Teaching it",
-   "voice": "anchor",
-   "text": "Teaching half. Once a month, give one associate a fifteen-minute watch during a slow stretch, with the same three counts and one surprise. Then share it in a huddle. Associates who've watched shoppers start serving them differently, because they've seen the floor the way Underhill does."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b092",
    "chapter": "sales",
-   "label": "Respect and privacy",
+   "label": "Attunement preview",
    "voice": "anchor",
-   "text": "A note on respect. The point is patterns, not individuals. Don't follow anyone closely, don't record personal details, and never use a watch to judge a particular customer. Watch the floor, count behaviors, and keep the notes general. Stores already have strict rules about cameras and privacy; follow them."
+   "text": "You'll read Pink's attunement chapter soon. A preview: Pink describes research suggesting that people who feel slightly less powerful are often better at seeing others' perspectives, and that taking someone's perspective, not just feeling their emotions, helps in negotiation. For a manager, that's a warning: authority can make you worse at seeing your team's side unless you work at it."
   },
   {
    "type": "bridge",
    "id": "b093",
    "chapter": "sales",
-   "label": "Why anthropology",
+   "label": "Buoyancy preview",
    "voice": "anchor",
-   "text": "Underhill's background matters. He came to retail through urban studies and the observation of how people use public spaces, the tradition of watching how people actually move through plazas and streets. He applied the same eye to stores. That's why his findings often feel obvious once you hear them, and yet stores miss them for years: nobody was standing there watching."
+   "text": "Buoyancy preview. Pink offers practical tools for before, during and after a moving-people moment: questioning self-talk before, a healthy ratio of positive to negative emotion during, and an explanatory style after that sees setbacks as temporary and specific. Tracy's inner game, which you finish tomorrow, gives you daily habits for the same goal."
   },
   {
    "type": "bridge",
    "id": "b094",
    "chapter": "sales",
-   "label": "What trackers notice",
-   "voice": "anchor",
-   "text": "Trackers notice small things with big effects. Whether shoppers can reach an item without bending. Whether people with their hands full can pick anything up. Whether a sign can be read in the time it takes to walk past. Whether a narrow aisle makes people uncomfortable. You'll read chapters on each, but the habit starts now: notice small physical details that block or help a purchase."
-  },
-  {
-   "type": "bridge",
-   "id": "b095",
-   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Where did Underhill's way of seeing come from? Studying how people actually use public spaces. Name two small behaviors trackers notice. Reaching items, full hands, readable signs, crowded aisles."
+   "text": "Pause. What warning does the attunement preview give managers? Authority can make you worse at seeing others' side. What does buoyancy give you before, during and after? Questioning self-talk, positive emotion during, and an explanatory style that sees setbacks as temporary and specific."
   },
   {
    "type": "gap",
-   "id": "g096",
+   "id": "g095",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "sales",
+   "label": "Clarity preview",
+   "voice": "anchor",
+   "text": "Clarity preview. Pink argues that in a world of too much information, the skill shifts from solving problems to finding them: helping people see a problem they didn't know they had. In a store: the customer asks for a stronger pain reliever, and the real issue is that she's taking two products with the same ingredient. Finding that is clarity, and it can matter for her safety. That's a pharmacist's call, so point her there."
   },
   {
    "type": "bridge",
    "id": "b097",
    "chapter": "sales",
-   "label": "Measures for a drugstore",
+   "label": "Contrast and framing",
    "voice": "anchor",
-   "text": "For a drugstore, which measures matter most? Conversion, because most people come with a purpose and walkouts are costly. Waiting time at the pharmacy and registers, because long waits drive people to rivals. And contact at key spots: the pharmacy line, cosmetics and cough and cold, where help changes what people buy. Those three tell you most of what's working."
+   "text": "Pink also talks about framing: how choices are presented changes what people pick. Showing two options side by side, or describing what someone keeps rather than what they lose, makes a choice clearer. In a store, comparing the store brand next to the national brand, same ingredient, three dollars less, is a clarity frame. It helps the customer see the real choice."
   },
   {
    "type": "bridge",
    "id": "b098",
    "chapter": "sales",
-   "label": "Perceived wait",
-   "voice": "anchor",
-   "text": "On waiting time, Underhill's broader point is that perceived wait matters as much as actual wait. Idle waiting feels longer than occupied waiting. A pharmacy line with nothing to look at feels longer than one with useful signs or products nearby. An associate who acknowledges a waiting customer, 'I'll be right with you,' makes the same wait feel shorter. You'll read his time chapter later in the course."
-  },
-  {
-   "type": "bridge",
-   "id": "b099",
-   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name the three measures that matter most in a drugstore. Conversion, waiting time, and contact at key spots. Why does perceived wait matter? Idle waiting feels longer; acknowledgment and something useful to look at make it feel shorter."
+   "text": "Pause. What's the shift Pink describes in clarity? From solving problems to finding them. Give a store example of finding a problem. Spotting two products with the same ingredient, and sending her to the pharmacist. What's a clarity frame? Showing options side by side, like store brand next to national brand."
   },
   {
    "type": "gap",
-   "id": "g100",
+   "id": "g099",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "sales",
+   "label": "The ABCs and leadership",
+   "voice": "anchor",
+   "text": "The ABCs work on your team too. Attunement: see the shift from the associate's side before assigning tasks. Buoyancy: stay steady after a bad district visit so the team stays steady. Clarity: help an associate see the real problem behind a recurring mistake. A manager who practices the ABCs with the team gets a team that practices them with customers."
   },
   {
    "type": "bridge",
    "id": "b101",
    "chapter": "sales",
-   "label": "A floor watch at the pharmacy",
+   "label": "Interview angle",
    "voice": "anchor",
-   "text": "Try a floor watch at the pharmacy line. Stand where you can see the line without hovering. Count how many people join, how long the longest wait is, how many leave the line before being served, and whether anyone shops while waiting. One walk-away from a prescription line is a big loss, because that patient may move their prescriptions elsewhere."
+   "text": "Interview angle. If asked how you'd lead a team to sell, say: 'Customers can look everything up now, so pushy doesn't work. I'd train the team to see the customer's side, stay warm after a no, and narrow choices down to what really fits. Honest help brings people back.' That shows modern sales thinking, not old-style pressure."
   },
   {
    "type": "bridge",
    "id": "b102",
    "chapter": "sales",
-   "label": "Turning the watch into action",
-   "voice": "anchor",
-   "text": "After the pharmacy watch, pick one change. If people leave the line, look at staffing at that hour or a sign with real wait times. If nobody shops while waiting, put high-need items within reach of the line. Change one thing, then watch again a week later. That's how a manager becomes a researcher of his own store."
-  },
-  {
-   "type": "bridge",
-   "id": "b103",
-   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What do you count at the pharmacy line? People joining, the longest wait, people leaving before being served, and anyone shopping while waiting. Why is one walk-away so costly? The patient may move their prescriptions to a rival."
+   "text": "Pause. Give a team example of attunement. Seeing the shift from the associate's side before assigning tasks. Of buoyancy? Staying steady after a bad district visit. Of clarity? Helping an associate see the real problem behind a recurring mistake."
   },
   {
    "type": "gap",
-   "id": "g104",
+   "id": "g103",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
@@ -920,19 +912,27 @@
   },
   {
    "type": "bridge",
+   "id": "b104",
+   "chapter": "sales",
+   "label": "Practice drill",
+   "voice": "anchor",
+   "text": "Practice drill before the quiz. Say out loud what you'd do for three customers. A man asking for 'the strongest thing you have' for a headache. A teenager who looks lost in the cosmetics aisle. A woman who says, 'I saw this cheaper online.' For each, name the ABC you'd lead with and your first sentence. Speaking it out loud is what makes it available on the floor."
+  },
+  {
+   "type": "bridge",
    "id": "b105",
    "chapter": "sales",
-   "label": "Data you already have",
+   "label": "Why parity raises the bar",
    "voice": "anchor",
-   "text": "You may have more data than you think. Register systems count transactions by hour. Some stores have door counters for traffic. Pharmacy systems log waits. Combine those with a floor watch and you can estimate conversion by hour and see when you're losing people. Ask your district manager what reports exist before you build your own."
+   "text": "Information parity raises the bar on store execution, too. Customers compare your shelf price to the app, your app to the competitor's, and your service to what they read in reviews. A wrong shelf tag, an out-of-stock ad item, or a coupon that doesn't scan breaks trust fast, because customers can see it immediately. In a parity world, accuracy is part of selling."
   },
   {
    "type": "bridge",
    "id": "b106",
    "chapter": "sales",
-   "label": "Interview angle",
+   "label": "Price integrity",
    "voice": "anchor",
-   "text": "Interview angle. A strong line: 'I don't guess about the floor. I'd watch the busiest hours, count entries, buyers and staff contacts, check pharmacy waits, and fix one thing at a time. Conversion on the traffic we already have is the cheapest growth there is.' District managers love a store manager who measures."
+   "text": "So price integrity becomes a daily habit: shelf tags that match the system, ad items on the floor and correctly signed, and a fast, friendly fix when something's wrong. 'You're right, the tag says less. I'll honor it.' That one sentence, said without arguing, does more for trust than a week of good service elsewhere. Many retailers have policies for this; know yours."
   },
   {
    "type": "bridge",
@@ -940,7 +940,7 @@
    "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Name two data sources a store may already have. Register transactions by hour, door counters, pharmacy wait logs. What's the core of the interview line? Watch, count, fix one thing at a time, because conversion on existing traffic is the cheapest growth."
+   "text": "Pause. Why does information parity raise the bar on execution? Customers can instantly see wrong tags, missing ad items and failed coupons. What's the best response to a wrong tag? Fix it without arguing, according to store policy. Why does it matter? It does more for trust than almost anything else."
   },
   {
    "type": "gap",
@@ -954,181 +954,133 @@
    "type": "bridge",
    "id": "b109",
    "chapter": "sales",
-   "label": "Practice drill",
+   "label": "Old ABC habits",
    "voice": "anchor",
-   "text": "Practice drill before the quiz. Write a plan for your first floor watch: which store (it could be the Domino's lobby or a drugstore you visit), which half hour, where you'll stand, the three counts, and one surprise you expect. You'll do the watch this week and bring the results to the training-plan lab tomorrow."
+   "text": "Some associates and managers carry old ABC habits from past jobs: pressure closes, rushing customers, scripted upsells. Unlearning takes practice. Replace each old habit with a new one: instead of 'You want the extended warranty, right?', ask 'How long do you usually keep these?' Instead of rushing, slow down for the confused customer. Name the swap in a huddle so people know what to practice."
   },
   {
    "type": "bridge",
    "id": "b110",
    "chapter": "sales",
-   "label": "Why stores go blind",
+   "label": "A personal ABC plan",
    "voice": "anchor",
-   "text": "Why do managers miss what trackers see? Familiarity. After a few weeks in a store, your eye stops seeing the stack of boxes blocking an aisle, the sign that's too high, the basket rack nobody can find. Customers see it every time. One trick: walk in through the front door like a first-time customer at least once a week, slowly, and ask what you'd notice if you'd never been there."
+   "text": "Before the quiz, make a personal plan. Pick the one ABC letter you most need. If it's attunement, practice asking one question before every suggestion. If it's buoyancy, use tomorrow's Tracy tools after every no. If it's clarity, practice narrowing to two options. One letter for two weeks, then switch. Focus beats trying to fix everything at once."
   },
   {
    "type": "bridge",
    "id": "b111",
    "chapter": "sales",
-   "label": "The decompression zone",
-   "voice": "anchor",
-   "text": "Underhill's third chapter, coming later in the reading map, is about the space just inside the entrance, where shoppers are still adjusting and don't notice much. He calls it the decompression zone. Signs and offers placed right at the door often go unseen. You touched this on Day 6. For now, during your floor watch, notice where people actually start looking, not where you'd expect."
-  },
-  {
-   "type": "bridge",
-   "id": "b112",
-   "chapter": "sales",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why do managers miss what trackers see? Familiarity makes problems invisible. What's the weekly fix? Walk in slowly as a first-time customer. What's the decompression zone? The space just inside the door where shoppers notice little."
+   "text": "Pause. Give one old-ABC habit and its replacement. A pressure upsell, replaced by a discovery question like 'How long do you usually keep these?' How long should you work on one letter? About two weeks, then switch."
   },
   {
    "type": "gap",
-   "id": "g113",
+   "id": "g112",
    "chapter": "sales",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "sales",
+   "label": "Pink's Part One in one breath",
+   "voice": "anchor",
+   "text": "You've now read all of Part One. In one breath: everyone sells now, through non-sales selling, pushed by entrepreneurship, elasticity and ed-med; and because buyers can check almost everything, the seller's edge moved from information to how you treat people. Part Two, how to be, teaches the three qualities that edge needs: attunement, buoyancy and clarity. Say it once out loud. It's the backbone of the first half of this course."
   },
   {
    "type": "bridge",
    "id": "b114",
    "chapter": "sales",
-   "label": "Hands and baskets",
+   "label": "Teaching the parity idea",
    "voice": "anchor",
-   "text": "Another small thing trackers notice: shoppers with full hands buy less, because they can't pick anything else up. A customer carrying a toddler and two items isn't going to grab a third. Offering a basket, or placing baskets deeper in the store, can lift what people buy. It's a two-second gesture with a measurable effect, and it fits the greet step of the floor conversation."
+   "text": "In a huddle, ask: 'What did a customer look up on their phone in front of you this week?' Let people share. Then: 'So what's left for us to offer?' Guide them to the answer: understanding what the customer needs, staying friendly when they say no, and narrowing it down. That's the new ABCs in their own words, which is how ideas stick."
   },
   {
    "type": "bridge",
    "id": "b115",
    "chapter": "sales",
-   "label": "Writing up a watch",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "After each watch, write a one-paragraph report: when and where, the three counts, the three surprises, and the one change you'll make. Keep them in a folder. After a few months, you'll have a record of your floor no one else has, and you'll be able to show your district manager how changes affected conversion and contact."
+   "text": "Common mistakes. Reciting facts the customer can already read. Treating a no as an attack and going cold. And confusing clarity with complexity, giving more options instead of fewer. Attune first, stay buoyant, then narrow it down."
   },
   {
    "type": "bridge",
    "id": "b116",
    "chapter": "sales",
-   "label": "Pause and check",
+   "label": "Worked example one",
    "voice": "anchor",
-   "text": "Pause. Why do full hands matter? Shoppers who can't carry more buy less. What's the fix? Offer a basket. What goes in a watch report? When and where, the three counts, three surprises, and one change."
+   "text": "Let's talk through worked example one before you do it yourself: Narrowing 12 options to 2. Step 1: Shelf: 12 allergy products. Step 2: Question 1: 'Is it for an adult or a child?', which gives adult (rules out 4 child products): 8 left. Step 3: Question 2: 'Do you need it to be non-drowsy?', which gives yes (rules out 4 more): 4 left."
   },
   {
-   "type": "gap",
-   "id": "g117",
+   "type": "bridge",
+   "id": "b117",
    "chapter": "sales",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Show the 2 the pharmacist recommends most among the 4, and mention the store brand of the same ingredient. Step 5: Two questions turned 12 into 2, about a minute of work. The point to keep: Clarity means fewer, better choices, not more facts."
   },
   {
    "type": "bridge",
    "id": "b118",
    "chapter": "sales",
-   "label": "The Domino's version",
+   "label": "Worked example two",
    "voice": "anchor",
-   "text": "You can practice the floor watch at Domino's during a carryout rush. Count customers entering, how long they wait, whether staff greet them, and whether anyone adds an item at the counter. Note surprises. It's a real retail floor, small but busy, and the habit transfers directly to a drugstore."
+   "text": "Let's talk through worked example two before you do it yourself: What one misleading sale costs. Step 1: A customer is steered to a $24 product when an $11 store brand with the same active ingredient would do; extra revenue: $13. Step 2: She finds out on her phone at home and stops shopping at the store. Step 3: If she spent about $40 a month at the store: $480 a year walks away."
   },
   {
    "type": "bridge",
    "id": "b119",
    "chapter": "sales",
-   "label": "Watching with the team's eyes",
+   "label": "Worked example two, continued",
    "voice": "anchor",
-   "text": "When associates do floor watches, they notice different things than managers do. A cashier sees which questions customers ask at checkout. A stocker sees which shelves get messy fastest, a sign of what people touch most. Ask each person what surprised them. Combining views gives a fuller picture than any single watcher, and it builds a team that thinks about the customer's experience."
+   "text": "Continuing. Step 4: $13 gained vs about $480 a year lost, before she tells anyone else. Step 5: Seller beware is also simple math. The point to keep: In a parity world, misleading for $13 can cost hundreds. (Illustrative numbers.)."
   },
   {
    "type": "bridge",
    "id": "b120",
    "chapter": "sales",
-   "label": "From watching to selling",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "The floor watch feeds the ABCs directly. Attunement: you see what shoppers actually struggle with. Clarity: you find where choices overwhelm people, like the allergy wall. Buoyancy: you see that most shoppers are friendly and most no's are about time, not you. Watching shoppers makes every other skill in this course more accurate."
+   "text": "Words to know. Information asymmetry: one side knows more. Information parity: both sides know about the same. Caveat venditor: seller beware. Attunement, buoyancy, clarity: Pink's new ABCs of moving people."
   },
   {
    "type": "bridge",
    "id": "b121",
    "chapter": "sales",
-   "label": "Common mistakes",
+   "label": "Your practice line",
    "voice": "anchor",
-   "text": "Common mistakes. Watching once and drawing big conclusions from a single half hour. Watching only when the store is quiet. And counting but never acting. Watch a few times at different hours, look for patterns, and change one thing at a time."
+   "text": "Practice line: 'Customers can look everything up now, so my job isn't knowing more. It's seeing their side, staying steady through no, and helping them find the one thing that matters. Attunement, buoyancy, clarity.'"
   },
   {
    "type": "bridge",
    "id": "b122",
    "chapter": "sales",
-   "label": "Worked example one",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Let's talk through worked example one before you do it yourself: Reading a 30-minute floor watch. Step 1: Entries counted: 64. People leaving with a bag: 46. Staff contacts: 11. Step 2: Conversion for the half hour: 46 divided by 64 about 72 percent. Step 3: Contact rate: 11 divided by 64 about 17 percent of shoppers spoke with staff."
+   "text": "Takeaway. When buyers can check everything, the seller's edge moves from information to attunement, buoyancy and clarity."
   },
   {
    "type": "bridge",
    "id": "b123",
    "chapter": "sales",
-   "label": "Worked example one, continued",
+   "label": "Coming up",
    "voice": "anchor",
-   "text": "Continuing. Step 4: Surprise noted: 9 people lingered at the cosmetics wall; none was approached; 3 left without buying. Step 5: Action: one associate checks the cosmetics wall every 10 minutes at this hour, with one discovery question. The point to keep: Counts show the size of the gap; the surprise shows where to act."
+   "text": "Tomorrow you finish Tracy's first chapter: the last part of the inner game. You'll practice the self-talk and mental rehearsal Tracy prescribes, and see why the best sellers start every shift in the right frame of mind."
   },
   {
    "type": "bridge",
    "id": "b124",
    "chapter": "sales",
-   "label": "Worked example two",
-   "voice": "anchor",
-   "text": "Let's talk through worked example two before you do it yourself: What two points of conversion are worth. Step 1: Daily shoppers: 900. Average sale per buyer: $18. Step 2: At 70 percent conversion: 630 buyers times $18 equals $11,340 a day. Step 3: At 72 percent: 648 buyers times $18 equals $11,664 a day."
-  },
-  {
-   "type": "bridge",
-   "id": "b125",
-   "chapter": "sales",
-   "label": "Worked example two, continued",
-   "voice": "anchor",
-   "text": "Continuing. Step 4: Difference: $324 a day times 30 days about $9,720 a month, with no extra traffic. Step 5: Conversion gains come from the floor: contact, clarity, short lines. The point to keep: Small conversion gains on existing traffic are worth real money. (Model numbers.)."
-  },
-  {
-   "type": "bridge",
-   "id": "b126",
-   "chapter": "sales",
-   "label": "Key terms",
-   "voice": "anchor",
-   "text": "Words to know. Tracker: a researcher who follows and records shopper behavior. Conversion: the share of shoppers who buy. Time in store: how long a visit lasts. Interception: a shopper having contact with an employee. Floor watch: your 30-minute version of Underhill's method."
-  },
-  {
-   "type": "bridge",
-   "id": "b127",
-   "chapter": "sales",
-   "label": "Your practice line",
-   "voice": "anchor",
-   "text": "Practice line: 'I don't guess about my floor. I watch it. Entries, buyers and contacts tell me what's really happening, and the surprises tell me what to fix.'"
-  },
-  {
-   "type": "bridge",
-   "id": "b128",
-   "chapter": "sales",
-   "label": "Takeaway",
-   "voice": "anchor",
-   "text": "Takeaway. Watching shoppers beats assuming; a 30-minute floor watch with three counts shows what fifty hours of busyness hides."
-  },
-  {
-   "type": "bridge",
-   "id": "b129",
-   "chapter": "sales",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow is the week two review and lab. You'll build your first team training plan: a four-week plan that teaches your team the floor conversation, the ABCs and the inner game, using everything from these two weeks."
-  },
-  {
-   "type": "bridge",
-   "id": "b130",
-   "chapter": "sales",
    "label": "Scenario",
    "voice": "anchor",
-   "text": "Today's scenario: The beautiful endcap. Your seasonal endcap looks great and the district manager praised it on a visit. But sales of the items on it are flat. Your assistant says, 'People love it, I see them looking all the time.' How would you use Underhill's method to find out what's really happening, and what would you look for?"
+   "text": "Today's scenario: The allergy aisle at 6 PM. A customer is reading allergy boxes on her phone and says, 'Every one of these says it's the best. I've read reviews for twenty minutes and I'm more confused than when I started.' Using the new ABCs, write what you'd say and do, in order."
   },
   {
    "type": "gap",
-   "id": "g131",
+   "id": "g125",
    "chapter": "sales",
    "sec": 45,
    "label": "scenario",
@@ -1136,15 +1088,15 @@
   },
   {
    "type": "bridge",
-   "id": "b132",
+   "id": "b126",
    "chapter": "sales",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. Don't trust the impression; watch. Do two or three 15–30 minute watches at different hours and count how many shoppers pass the endcap, how many slow down or stop, how many touch or pick up an item, and how many take one. Note surprises, like people stopping only to look at the sign or not being able to reach items. If many pass and few stop, the location or sign isn't working; if many touch but few take, look at price, clarity of the offer or a missing basket. Change one thing, then watch again."
+   "text": "Here's a strong answer. Attunement first: she's tired and overloaded, so slow down and keep it short ('Long day? Let's make this quick.'). Clarity: two or three questions (adult or child, drowsy okay or not, any other medicines) to narrow to two options, and mention the store brand with the same active ingredient. Point her to the pharmacist if she takes other medicines. If she decides not to buy, stay just as warm; that's buoyancy, and she'll remember the help next time."
   },
   {
    "type": "bridge",
-   "id": "b133",
+   "id": "b127",
    "chapter": "sales",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1152,289 +1104,345 @@
   },
   {
    "type": "quiz",
-   "id": "q134",
+   "id": "q128",
    "chapter": "sales",
    "label": "Sales Q1",
-   "q": "Underhill's research method is mainly:",
+   "q": "Information asymmetry means:",
    "o": [
-    "Customer surveys",
-    "Observing real shoppers in real stores",
-    "Sales reports",
-    "Focus groups only"
+    "Prices differ by store",
+    "One side of a deal knows more than the other",
+    "Both sides know the same",
+    "Information is free"
    ],
    "a": 1,
-   "why": "Watch what people do.",
+   "why": "One side knows more.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Underhill's research method is mainly: A: Customer surveys. B: Observing real shoppers in real stores. C: Sales reports. D: Focus groups only.",
-    "audio_right": "That's right. Watch what people do.",
-    "audio_wrong": "The answer is B, Observing real shoppers in real stores. Watch what people do."
+    "audio_q": "Question 1. Information asymmetry means: A: Prices differ by store. B: One side of a deal knows more than the other. C: Both sides know the same. D: Information is free.",
+    "audio_right": "That's right. One side knows more.",
+    "audio_wrong": "The answer is B, One side of a deal knows more than the other. One side knows more."
    }
   },
   {
    "type": "quiz",
-   "id": "q135",
+   "id": "q129",
    "chapter": "sales",
    "label": "Sales Q2",
-   "q": "Underhill's company is called:",
+   "q": "Akerlof's 'The Market for Lemons' was about:",
    "o": [
-    "Envirosell",
-    "ShopTrack",
-    "RetailWatch",
-    "StoreLab"
+    "Fruit pricing",
+    "Used cars and hidden quality",
+    "Grocery stores",
+    "Advertising"
    ],
-   "a": 0,
-   "why": "Envirosell.",
+   "a": 1,
+   "why": "Used cars: the seller knows if it's a lemon.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. Underhill's company is called: A: Envirosell. B: ShopTrack. C: RetailWatch. D: StoreLab.",
-    "audio_right": "That's right. Envirosell.",
-    "audio_wrong": "The answer is A, Envirosell. Envirosell."
+    "audio_q": "Question 2. Akerlof's 'The Market for Lemons' was about: A: Fruit pricing. B: Used cars and hidden quality. C: Grocery stores. D: Advertising.",
+    "audio_right": "That's right. Used cars: the seller knows if it's a lemon.",
+    "audio_wrong": "The answer is B, Used cars and hidden quality. Used cars: the seller knows if it's a lemon."
    }
   },
   {
    "type": "quiz",
-   "id": "q136",
+   "id": "q130",
    "chapter": "sales",
    "label": "Sales Q3",
-   "q": "Why does observation beat asking shoppers?",
+   "q": "Information parity changes selling because:",
    "o": [
-    "It's cheaper",
-    "What people say and what they do often differ",
-    "Shoppers lie on purpose",
-    "It's faster"
+    "Prices rise",
+    "Misleading stops working when buyers can check",
+    "Sales jobs disappear",
+    "Customers stop asking"
    ],
    "a": 1,
-   "why": "Behavior vs beliefs.",
+   "why": "Buyers find out.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. Why does observation beat asking shoppers? A: It's cheaper. B: What people say and what they do often differ. C: Shoppers lie on purpose. D: It's faster.",
-    "audio_right": "That's right. Behavior vs beliefs.",
-    "audio_wrong": "The answer is B, What people say and what they do often differ. Behavior vs beliefs."
+    "audio_q": "Question 3. Information parity changes selling because: A: Prices rise. B: Misleading stops working when buyers can check. C: Sales jobs disappear. D: Customers stop asking.",
+    "audio_right": "That's right. Buyers find out.",
+    "audio_wrong": "The answer is B, Misleading stops working when buyers can check. Buyers find out."
    }
   },
   {
    "type": "quiz",
-   "id": "q137",
+   "id": "q131",
    "chapter": "sales",
    "label": "Sales Q4",
-   "q": "Conversion is:",
+   "q": "The old ABC stood for:",
    "o": [
-    "The share of shoppers who buy",
-    "The number of items per basket",
-    "Sales per labor hour",
-    "Returns divided by sales"
+    "Always Be Courteous",
+    "Always Be Closing",
+    "Ask, Build, Close",
+    "Attention, Benefit, Call"
    ],
-   "a": 0,
-   "why": "Buyers ÷ entries.",
+   "a": 1,
+   "why": "Always Be Closing.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. Conversion is: A: The share of shoppers who buy. B: The number of items per basket. C: Sales per labor hour. D: Returns divided by sales.",
-    "audio_right": "That's right. Buyers divided by entries.",
-    "audio_wrong": "The answer is A, The share of shoppers who buy. Buyers divided by entries."
+    "audio_q": "Question 4. The old ABC stood for: A: Always Be Courteous. B: Always Be Closing. C: Ask, Build, Close. D: Attention, Benefit, Call.",
+    "audio_right": "That's right. Always Be Closing.",
+    "audio_wrong": "The answer is B, Always Be Closing. Always Be Closing."
    }
   },
   {
    "type": "quiz",
-   "id": "q138",
+   "id": "q132",
    "chapter": "sales",
    "label": "Sales Q5",
-   "q": "If 200 people enter and 140 buy, conversion is:",
+   "q": "Pink's new ABCs are:",
    "o": [
-    "60%",
-    "70%",
-    "140%",
-    "14%"
+    "Ask, Benefit, Close",
+    "Attunement, Buoyancy, Clarity",
+    "Attention, Belief, Commitment",
+    "Action, Balance, Courage"
    ],
    "a": 1,
-   "why": "140 ÷ 200 = 70%.",
+   "why": "Attunement, buoyancy, clarity.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. If 200 people enter and 140 buy, conversion is: A: 60 percent. B: 70 percent. C: 140 percent. D: 14 percent.",
-    "audio_right": "That's right. 140 divided by 200 = 70 percent.",
-    "audio_wrong": "The answer is B, 70 percent. 140 divided by 200 = 70 percent."
+    "audio_q": "Question 5. Pink's new ABCs are: A: Ask, Benefit, Close. B: Attunement, Buoyancy, Clarity. C: Attention, Belief, Commitment. D: Action, Balance, Courage.",
+    "audio_right": "That's right. Attunement, buoyancy, clarity.",
+    "audio_wrong": "The answer is B, Attunement, Buoyancy, Clarity. Attunement, buoyancy, clarity."
    }
   },
   {
    "type": "bridge",
-   "id": "b139",
+   "id": "b133",
    "chapter": "sales",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: what do you think your store's conversion is at its busiest hour, and what's one thing you expect a floor watch would surprise you with?",
-   "done_id": "sales-d13"
+   "text": "Take it into today. One-line takeaway: which of the new ABCs is your strongest and which is your weakest, and what's one thing you'll do on your next shift to work on the weak one?",
+   "done_id": "sales-d11"
+  },
+  {
+   "type": "bridge",
+   "id": "b134",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 11: Lab day: coin-flip charts vs real charts."
+  },
+  {
+   "type": "bridge",
+   "id": "b135",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Have a coin (or a phone coin-flip app), graph paper or a notebook, and one real daily chart you know. Have your journal open."
+  },
+  {
+   "type": "bridge",
+   "id": "b136",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 11",
+   "voice": "anchor",
+   "text": "Welcome to a lab day. No new reading. On Day 9 you learned that random sequences look streakier than we expect, and that random charts can look just like real ones; that's the point Harry Roberts made back in 1959. Today you don't take that on faith. You make random charts yourself and test your own eye. It's one of the most humbling and useful half hours in this course."
+  },
+  {
+   "type": "bridge",
+   "id": "b137",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Knowledge versus belief? Knowledge is belief that's been tested and survived. Why do streaks prove little? Randomness is streakier than we expect. Illusory correlation? Remembering hits and forgetting misses. The four boxes? Pattern or no pattern, times up or down. And overconfidence? Feeling surer than the evidence allows."
+  },
+  {
+   "type": "bridge",
+   "id": "b138",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. If, after today's lab, you can't reliably tell a coin-flip chart from a real market chart, what follows about the patterns you see on real charts? Don't answer yet. Let the lab answer it."
+  },
+  {
+   "type": "bridge",
+   "id": "b139",
+   "chapter": "aron",
+   "label": "The setup",
+   "voice": "anchor",
+   "text": "Here's the setup. A coin, or a coin-flip app. Graph paper, or a notebook with a grid. Start a price at one hundred. Each flip is one day: heads, price goes up one; tails, price goes down one. That's it. Two hundred flips gives you about ten months of trading days. If you want it faster, do one hundred flips twice."
   },
   {
    "type": "bridge",
    "id": "b140",
    "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis",
+   "label": "Step 1",
    "voice": "anchor",
-   "text": "Next, Evidence-Based Technical Analysis, Day 13: Hindsight bias and the trouble with stories."
+   "text": "Step one. Flip and plot. One hundred flips, one dot per flip, connect the dots. Don't think about it, just plot. It takes about ten minutes. Then do a second chart the same way. You now have two price charts made entirely by chance. Nothing about them can predict anything."
   },
   {
    "type": "bridge",
    "id": "b141",
    "chapter": "aron",
-   "label": "Today's reading",
+   "label": "Step 2",
    "voice": "anchor",
-   "text": "Today's reading: Chapter 2, the sections on hindsight bias and on secondhand information and stories (about 8 pages; start where Day 12 stopped). Read it in your own book, before or after this lesson. Before reading, write down one market move you're sure you 'saw coming.' After reading, write what you actually wrote or did before it happened."
+   "text": "Step two. Mark up your random charts exactly as you would a real one. Look for trends, support and resistance, double tops, a head and shoulders, breakouts, ranges. Label what you see. Most people find several clear patterns in a hundred-flip chart. Write each one down. You're watching your own pattern-finding machine at work."
   },
   {
    "type": "bridge",
    "id": "b142",
    "chapter": "aron",
-   "label": "Evidence-Based Technical Analysis · Day 13",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Welcome back. Yesterday was confirmation bias and belief persistence. Today, about eight pages, two more ways the mind fools a chart reader: hindsight bias, the feeling that we knew it all along, and the power of stories and secondhand claims, which persuade far more than they should."
+   "text": "Pause. How many patterns did you label on your random charts? Most people find at least three or four: a trend, a range, a double top or bottom, a breakout. Remember: these charts were made by a coin. Every one of those patterns is real-looking and meaningless."
   },
   {
-   "type": "bridge",
-   "id": "b143",
+   "type": "gap",
+   "id": "g143",
    "chapter": "aron",
-   "label": "Quick look back",
-   "voice": "anchor",
-   "text": "Warm up. Confirmation bias works through search, interpretation and memory. Belief persistence: beliefs survive after their evidence is gone. The defense: write a kill criterion first, then count every case from the log."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b144",
    "chapter": "aron",
-   "label": "Question to hold",
+   "label": "Step 3",
    "voice": "anchor",
-   "text": "Hold this question. Look at any chart after a big move, and the move looks obvious: the breakout, the reversal, the trend. So why was it so hard to trade in real time? Keep it in mind."
+   "text": "Step three, the blind test. Take your two random charts and a real daily chart of a market you don't follow closely, drawn the same way, as a simple line with no labels or dates. Shuffle them. Ask someone at home, or test yourself the next day, to pick which is real. Record the answer and how sure the person was, from fifty to one hundred percent."
   },
   {
    "type": "bridge",
    "id": "b145",
    "chapter": "aron",
-   "label": "Hindsight bias",
+   "label": "Step 4",
    "voice": "anchor",
-   "text": "Hindsight bias is the tendency, once we know an outcome, to believe we could have predicted it. After the fact, the path that happened feels like the only path that could have happened. Researchers have found that people who learn an outcome rate it as much more predictable than people who don't know it."
+   "text": "Step four, score it. Do the blind test five times with different charts, if you can. If someone picks the real chart right about one time in three with three charts, that's what guessing gives. Even experienced chart readers often do little better than guessing on tests like this. Compare their confidence with their accuracy, the overconfidence lesson from Day 10."
   },
   {
    "type": "bridge",
    "id": "b146",
    "chapter": "aron",
-   "label": "Hindsight on charts",
-   "voice": "anchor",
-   "text": "Charts are a hindsight machine. When you look back, you see the whole move, start to finish. In real time you stood at the right edge, with the future blank and several outcomes possible. A pattern that 'obviously' led to a breakout was, at the time, one of several possibilities, and many similar-looking setups went the other way. Those failures don't stand out on the chart."
-  },
-  {
-   "type": "bridge",
-   "id": "b147",
-   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What is hindsight bias? Believing, after an outcome, that we could have predicted it. What's the right edge problem? In real time the future is blank and several outcomes are possible; looking back, only the one that happened is visible."
+   "text": "Pause. In a three-chart blind test, what accuracy does pure guessing give? About one in three. What else do you record? How sure the person felt. Why? To compare confidence with accuracy."
   },
   {
    "type": "gap",
-   "id": "g148",
+   "id": "g147",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b148",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. If you can't reliably tell random from real, the eye alone can't establish that a pattern means anything. It doesn't prove patterns never work. It proves you can't know by looking. That's the whole argument of chapter two, and it's why Aronson insists on objective rules tested against random benchmarks."
   },
   {
    "type": "bridge",
    "id": "b149",
    "chapter": "aron",
-   "label": "Answer to the question",
+   "label": "Step 5",
    "voice": "anchor",
-   "text": "Back to our question. Why does every chart look obvious afterward? Because you're seeing it with the outcome, and hindsight bias rewrites how predictable it was. The many look-alike setups that failed don't stand out. So studying old charts by eye mostly trains confidence, not accuracy, unless you test the rule on every case, including the failures."
+   "text": "Step five, a bonus. Pick one pattern you labeled, say 'buy after three up days in a row.' Go back through your flips and count every time three heads came in a row and what the next flip was. On fair coin flips, the next flip is about half heads, half tails, no matter what came before. Your rule has no edge on random data, as it shouldn't. That's what a benchmark looks like."
   },
   {
    "type": "bridge",
    "id": "b150",
    "chapter": "aron",
-   "label": "What hindsight does to learning",
+   "label": "Pause and check",
    "voice": "anchor",
-   "text": "Hindsight bias damages learning in a specific way. If you believe you 'saw it coming,' you don't examine what you actually knew and did at the time. You learn the wrong lesson: trust my read. The fix is to write things down before the outcome, so your past self can't be rewritten."
+   "text": "Pause. On a fair coin, after three heads in a row, what's the chance the next flip is heads? About half, fifty percent. What does it mean if a rule shows a 'win rate' well above fifty percent on a small random sample? It's probably luck from a small sample, not an edge."
   },
   {
-   "type": "bridge",
-   "id": "b151",
+   "type": "gap",
+   "id": "g151",
    "chapter": "aron",
-   "label": "The prediction journal",
-   "voice": "anchor",
-   "text": "Here's the habit. A prediction journal. Before the session, write your read in one line with a probability: 'ES more likely to test the prior day high than the low, sixty percent.' After, mark it right or wrong. After fifty entries, you have a real record of your read, not a remembered one. It also checks the calibration you learned on Day 10."
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
   },
   {
    "type": "bridge",
    "id": "b152",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Why this matters for the Crucible",
    "voice": "anchor",
-   "text": "Pause. What's the prediction journal? A one-line read with a probability, written before the outcome, then scored. Why does it work? Hindsight can't rewrite what you wrote down, and after enough entries you have a real track record."
+   "text": "Why does this matter for your own research? Because every strategy you test should be compared with what random entries would do on the same data. If a rule can't beat random by more than luck allows, it's not an edge yet. You saw the seven-step checklist on Day 7; today you felt step six, benchmarks, in your hands."
   },
   {
-   "type": "gap",
-   "id": "g153",
+   "type": "bridge",
+   "id": "b153",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Faith and humility",
+   "voice": "anchor",
+   "text": "A note on humility. Scripture says we see through a glass, darkly. In markets that's literally true: the data is noisy and our eyes add meaning. Humility here isn't weakness. It's the starting point of finding a real edge, because the trader who knows his eyes can lie is the one who builds tests."
   },
   {
    "type": "bridge",
    "id": "b154",
    "chapter": "aron",
-   "label": "Stories",
+   "label": "Leadership connection",
    "voice": "anchor",
-   "text": "Now stories. Aronson points out that much of what traders believe comes secondhand: a book, a course, a forum, a guru's example chart. Those examples are chosen because they're vivid and they worked. A single dramatic story persuades more than a table of numbers, even when the numbers are the better evidence. Our minds are built for stories."
+   "text": "The same thing happens in a store. A manager sees three bad Mondays and decides Mondays are cursed, or sees one associate make two mistakes and labels her careless. Small samples, vivid memories, quick labels. The fix is the same: count, compare and test before you conclude."
   },
   {
    "type": "bridge",
    "id": "b155",
    "chapter": "aron",
-   "label": "Secondhand information",
+   "label": "What a random walk looks like",
    "voice": "anchor",
-   "text": "Secondhand information passes through filters you can't see. The teacher picks the best examples. The trader who posts results is more likely to post winners. People who lost with a method rarely write books about it. By the time a claim reaches you, it's been filtered toward success. That's a cousin of survivorship bias, which you'll meet properly in later chapters."
+   "text": "One thing that surprises everyone in this lab: random walks make long trends. In a hundred flips, it's common for price to drift ten or more steps away from where it started and stay there for a while. Trend followers would call that a trend. It is, in the sense that price moved. But nothing caused it except chance. That doesn't mean real trends don't exist; it means a trend on a chart isn't proof of a cause."
   },
   {
    "type": "bridge",
    "id": "b156",
    "chapter": "aron",
+   "label": "Support and resistance in noise",
+   "voice": "anchor",
+   "text": "You probably drew support and resistance on your random chart too. Random walks often bounce near the same price several times, simply because price spends a lot of time in some zones by chance. Three touches at the same level can happen with no buyers or sellers defending anything. That's why the course insists on testing levels objectively instead of trusting how many touches they have."
+  },
+  {
+   "type": "bridge",
+   "id": "b157",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why do stories persuade more than data? Our minds are built for vivid narratives. Why is secondhand information filtered toward success? Teachers pick the best examples, winners post more, and losers rarely write books."
+   "text": "Pause. Can random walks produce long trends? Yes, drifts of ten or more steps are common in a hundred flips. Can they produce support and resistance? Yes, repeated touches happen by chance. What follows? A pattern on a chart isn't proof of a cause; it needs a test."
   },
   {
    "type": "gap",
-   "id": "g157",
+   "id": "g158",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
    "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b158",
-   "chapter": "aron",
-   "label": "Your own history",
-   "voice": "anchor",
-   "text": "You know this from experience: about three years following a guru early on. The examples were clean, the stories were vivid, and the method felt proven. Today's chapter explains why that felt so convincing without being tested. It's not a judgment on you. It's how human minds take in secondhand claims. The cure is the habit you're building now."
   },
   {
    "type": "bridge",
    "id": "b159",
    "chapter": "aron",
-   "label": "The story test",
+   "label": "Why markets aren't coins",
    "voice": "anchor",
-   "text": "Use a three-question story test on any trading claim you hear. One: is the rule exact enough that two people would take the same trades? Two: how many cases is the claim based on, and were the failures counted? Three: has it been compared with random or a simple benchmark? If the answers are no, unknown and no, it's a story, not evidence."
+   "text": "An honest caveat: real markets aren't coin flips. Prices react to news, volatility clusters, and there's evidence some effects exist, which Aronson discusses in chapter seven. The lab doesn't prove markets are random. It proves something narrower and just as useful: random data can look like real data, so looking is not testing."
   },
   {
    "type": "bridge",
    "id": "b160",
    "chapter": "aron",
+   "label": "Volatility clustering",
+   "voice": "anchor",
+   "text": "One real difference you might notice: real markets have quiet periods and wild periods, called volatility clustering, while a simple coin walk moves the same size every step. If your tester spotted the real chart, that might be how. It's a sign that real data has structure, which is exactly why careful tests are worth doing: there may be something real to find."
+  },
+  {
+   "type": "bridge",
+   "id": "b161",
+   "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Say the three questions. Is the rule exact? How many cases, with failures counted? Compared with a benchmark? What is a claim that fails all three? A story, not evidence."
+   "text": "Pause. Does the lab prove markets are random? No, it proves random data can look like real data. What's volatility clustering? Quiet and wild periods grouping together in real markets. Why does it matter? Real data has structure, so careful tests can find real effects."
   },
   {
    "type": "gap",
-   "id": "g161",
+   "id": "g162",
    "chapter": "aron",
    "sec": 10,
    "label": "pause",
@@ -1442,27 +1450,19 @@
   },
   {
    "type": "bridge",
-   "id": "b162",
-   "chapter": "aron",
-   "label": "Leadership connection",
-   "voice": "anchor",
-   "text": "In a store, hindsight and stories show up after every bad day. 'I knew we'd be short-staffed.' Did you write it down? And company stories, like the manager who turned a store around with one trick, get repeated without the counts. Use the same tools: write predictions before, ask for the numbers behind the story."
-  },
-  {
-   "type": "bridge",
    "id": "b163",
    "chapter": "aron",
-   "label": "Creeping determinism",
+   "label": "The size of a sample",
    "voice": "anchor",
-   "text": "Researchers sometimes call hindsight bias creeping determinism: once we know the outcome, it starts to feel not just predictable but inevitable. 'Of course the market sold off, look at that top.' But before the outcome, the same top looked like a pause in an uptrend to half the people watching. The feeling of inevitability is created by knowing the end."
+   "text": "How many cases do you need before a win rate means something? More than most traders think. With twenty trades, a true fifty-percent coin can easily show anywhere from about thirty to seventy percent. With a hundred trades, the range narrows a lot. You'll learn the exact math in chapter four. For now: treat anything under fifty cases as a first look, not a verdict."
   },
   {
    "type": "bridge",
    "id": "b164",
    "chapter": "aron",
-   "label": "Outcome bias",
+   "label": "A second lab",
    "voice": "anchor",
-   "text": "A close cousin is outcome bias: judging a decision by how it turned out instead of how good it was when you made it. A trade that broke your rules but won feels like a good trade. A trade that followed every rule but lost feels like a mistake. Over time, outcome bias trains you to break rules, because lucky rule-breaking gets rewarded."
+   "text": "Here's an optional second lab for the weekend. Take the 'three up days' rule and count it on the real daily chart you used, then on your coin-flip chart. Compare the next-day results. If the real chart looks much better, ask: is the difference bigger than what the coin chart's variation shows? That question is the heart of chapter five."
   },
   {
    "type": "bridge",
@@ -1470,7 +1470,7 @@
    "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. What is creeping determinism? The feeling, after an outcome, that it was inevitable. What is outcome bias? Judging a decision by its result rather than its quality. Why is it dangerous in trading? Lucky rule-breaking gets rewarded, so you learn to break rules."
+   "text": "Pause. With twenty trades, what range can a true fifty-percent rule show? Roughly thirty to seventy percent. How should you treat results from under fifty cases? As a first look, not a verdict. What's the key question in the second lab? Whether the real chart's difference is bigger than random variation."
   },
   {
    "type": "gap",
@@ -1484,17 +1484,17 @@
    "type": "bridge",
    "id": "b167",
    "chapter": "aron",
-   "label": "Grading process, not outcome",
+   "label": "Doing it with Eli",
    "voice": "anchor",
-   "text": "The fix for outcome bias is grading the process. For each trade, ask: did I follow my rules on entry, stop, size and exit? Grade that A to F, separate from profit or loss. A losing A-trade is fine. A winning F-trade is a warning. Over months, your process grades predict your results better than any single outcome."
+   "text": "This lab works well with family. Have Eli flip and call out heads or tails while you plot. Then let him mark the patterns and guess which chart is real. Teaching it is the best way to own it, and a teenager will often see patterns faster than an adult, which makes the point even stronger."
   },
   {
    "type": "bridge",
    "id": "b168",
    "chapter": "aron",
-   "label": "Backtests and hindsight",
+   "label": "Connecting to the Crucible",
    "voice": "anchor",
-   "text": "Hindsight has a cousin in backtesting: look-ahead bias, using information in a test that wasn't available at the time. Using the day's high to decide a trade at ten in the morning is one example. It's hindsight written into code. That's why your research checks every rule for look-ahead; you saw it in the seven-step checklist on Day 7."
+   "text": "This lab is the reason your Crucible research compares strategies with random entries and benchmarks. Every result you've reviewed, with a 'vs random' line, is today's lab done at scale by a computer. When a strategy can't beat random by more than luck allows, it's the same as your eye picking the coin chart: confident, and not yet proven."
   },
   {
    "type": "bridge",
@@ -1502,7 +1502,7 @@
    "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. How do you grade process? Did I follow my rules on entry, stop, size and exit, graded separately from profit. What's look-ahead bias? Using information in a test that wasn't available at the time. How is it related to hindsight? It's hindsight written into code."
+   "text": "Pause. Why is teaching the lab to someone else useful? Teaching it is the best way to own it. How does the lab connect to your research? Comparing strategies with random entries is this lab done at scale."
   },
   {
    "type": "gap",
@@ -1516,17 +1516,17 @@
    "type": "bridge",
    "id": "b171",
    "chapter": "aron",
-   "label": "Survivorship in trading media",
+   "label": "Recording the lab",
    "voice": "anchor",
-   "text": "Secondhand information is also shaped by who survives to be heard. Traders who blew up don't run popular channels. Methods that failed don't get books. So the trading information around you comes mostly from survivors, which makes every method seem to work better than it does across everyone who tried it. Aronson treats survivorship carefully later in the book."
+   "text": "Keep a record of the lab in your journal: the number of flips, the patterns you labeled, the blind-test results and confidence levels, and the three-up-days count. Date it. In a few months, after chapters four and five, you'll come back to these numbers and analyze them with real statistics. Your own lab becomes a worked example in your own handwriting."
   },
   {
    "type": "bridge",
    "id": "b172",
    "chapter": "aron",
-   "label": "Narrative fallacy",
+   "label": "What experts found",
    "voice": "anchor",
-   "text": "Market commentary adds another layer: stories built after the fact. 'Stocks fell on rate fears.' Maybe. But commentators explain every move, up or down, with a story chosen afterward. Those stories feel like knowledge but rarely predict anything. Treat after-the-fact market explanations as entertainment unless someone shows the same story predicted moves beforehand."
+   "text": "Tests in the spirit of Roberts' work have been repeated in many forms over the years, and the general finding holds up: people, including people who read charts for a living, often have a hard time telling random price series from real ones. That doesn't make charts worthless. It means a chart is a place to form a hypothesis, and a test is the place to judge it."
   },
   {
    "type": "bridge",
@@ -1534,7 +1534,7 @@
    "chapter": "aron",
    "label": "Pause and check",
    "voice": "anchor",
-   "text": "Pause. Why does trading media make methods look better than they are? It comes mostly from survivors. What's wrong with after-the-fact market explanations? They're chosen after the move and rarely predict anything. How should you treat them? As entertainment unless they predicted beforehand."
+   "text": "Pause. What do you record from the lab? Flips, patterns labeled, blind-test results and confidence, and the three-up-days count. What's the role of a chart, in Aronson's view? A place to form a hypothesis. The role of a test? To judge it."
   },
   {
    "type": "gap",
@@ -1548,213 +1548,93 @@
    "type": "bridge",
    "id": "b175",
    "chapter": "aron",
-   "label": "The pre-mortem",
+   "label": "Practice drill",
    "voice": "anchor",
-   "text": "One more tool against hindsight: the pre-mortem. Before a trade plan or a big decision, imagine it's a month later and it failed. Write down why. This flips hindsight around: you use your mind's story-building to find weaknesses before the outcome, while you can still act on them."
+   "text": "Practice drill. Explain the lab's lesson in thirty seconds, as if to a trader friend who swears by chart patterns: 'I flipped a coin to make charts, and they were full of patterns that looked real. People couldn't tell them from real charts. So I don't trust a pattern because it looks right. I write it down as a rule and test it against random.' Say it twice."
   },
   {
    "type": "bridge",
    "id": "b176",
    "chapter": "aron",
-   "label": "Using it at work",
+   "label": "Common mistakes",
    "voice": "anchor",
-   "text": "Pre-mortems work for a store manager too. Before a big reset or a holiday weekend, ask the team: 'It's Monday, and this weekend went badly. What happened?' People will name real risks: not enough staff on Saturday, the ad items not on the floor, the pharmacy line backing up. Fix two of them before Friday."
+   "text": "Common mistakes. Stopping the flips early because the chart 'looks done.' Telling your tester which chart is real by accident. And concluding that all technical analysis is useless. The lesson is narrower: the eye can't tell, so tests must."
   },
   {
    "type": "bridge",
    "id": "b177",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Worked example one",
    "voice": "anchor",
-   "text": "Pause. What's a pre-mortem? Imagining a plan already failed and writing why, before it starts. How does it use hindsight? It turns story-building into a tool for finding weaknesses early. How would you use it in a store? Ask the team before a big weekend what went wrong, then fix two risks."
+   "text": "Let's talk through worked example one before you do it yourself: Counting a 'three up days' rule on 100 flips. Step 1: In 100 flips, find every run of 3 heads in a row, and look at the next flip. Step 2: Example result: 11 times; next flip was heads 6 times, tails 5 times. Step 3: 'Win rate' equals 6 divided by 11 about 55 percent."
   },
   {
-   "type": "gap",
-   "id": "g178",
+   "type": "bridge",
+   "id": "b178",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Expected on a fair coin: 50 percent. With only 11 cases, 55 percent is well within luck. Step 5: Conclusion: no edge; the sample is far too small to say otherwise. The point to keep: A small random sample can show a 'win rate' above 50 percent by luck alone."
   },
   {
    "type": "bridge",
    "id": "b179",
    "chapter": "aron",
-   "label": "A hindsight experiment you can run",
+   "label": "Worked example two",
    "voice": "anchor",
-   "text": "Try a small experiment on yourself. Tonight, write down the probability you'd give to three things tomorrow: the market closes up, a certain stock moves more than one percent, and your favorite team wins its next game. Tomorrow evening, before looking at your notes, write down what you think you predicted. Then compare. Many people remember being more right than they were. That gap is hindsight bias measured on you."
+   "text": "Let's talk through worked example two before you do it yourself: Scoring a blind test. Step 1: 5 rounds, 3 charts each (1 real, 2 coin-flip). Step 2: Guessing gives about 1 right in 3: 5 times 1/3 about 1.7 correct expected. Step 3: Result: 2 correct out of 5 (40 percent)."
   },
   {
    "type": "bridge",
    "id": "b180",
    "chapter": "aron",
-   "label": "Why the journal must be timed",
+   "label": "Worked example two, continued",
    "voice": "anchor",
-   "text": "A prediction journal only works if entries are truly written before the outcome. Writing after the open, or editing later, lets hindsight back in. Time-stamp each entry, or use a dated app or a sent text to yourself. It feels strict, but the whole value is that your past self can't be edited by your present self."
+   "text": "Continuing. Step 4: Average confidence before each pick: 80 percent. Step 5: Accuracy close to guessing, confidence far higher: the eye can't tell, and it feels sure anyway. The point to keep: Compare accuracy with the guess rate, and confidence with accuracy."
   },
   {
    "type": "bridge",
    "id": "b181",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Key terms",
    "voice": "anchor",
-   "text": "Pause. What does the self-experiment measure? The gap between what you predicted and what you remember predicting. How do you keep the journal honest? Time-stamp entries before the outcome and never edit them."
+   "text": "Words to know. Random walk: a price path made by chance steps. Blind test: judging charts without knowing which is real. Guess rate: the accuracy pure guessing gives, one in three with three charts. Random benchmark: what a rule would do on random data or with random entries."
   },
   {
-   "type": "gap",
-   "id": "g182",
+   "type": "bridge",
+   "id": "b182",
    "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'A coin can draw every pattern I know. So my eye can't tell me a pattern works. Only a test against random can.'"
   },
   {
    "type": "bridge",
    "id": "b183",
    "chapter": "aron",
-   "label": "Stories that are useful",
+   "label": "Takeaway",
    "voice": "anchor",
-   "text": "Stories aren't useless. They're good for teaching, for remembering an idea, and for forming a hypothesis worth testing. The problem is only when a story is treated as proof. A useful rule: stories start investigations; counts finish them. When you hear a great trading story, write down the hypothesis it suggests, then put it in your research queue."
+   "text": "Takeaway. Coin-flip charts are full of convincing patterns, and blind tests show the eye can't tell random from real; that's why rules must be tested against random benchmarks."
   },
   {
    "type": "bridge",
    "id": "b184",
    "chapter": "aron",
-   "label": "A story becomes a test",
+   "label": "Coming up",
    "voice": "anchor",
-   "text": "For example, a trader tells you he catches big moves by buying the first pullback after a gap up. Turn it into a test: define the gap size, what counts as the first pullback, the entry, stop and exit, then count every case over years of data and compare with random entries on gap-up days. Whatever the result, you'll know more than the story could tell you."
+   "text": "Tomorrow, new reading: confirmation bias, the habit of looking for evidence that agrees with us, and why beliefs survive even after the evidence turns against them."
   },
   {
    "type": "bridge",
    "id": "b185",
    "chapter": "aron",
-   "label": "Pause and check",
+   "label": "Scenario",
    "voice": "anchor",
-   "text": "Pause. What are stories good for? Teaching, remembering and forming hypotheses. What's the rule? Stories start investigations; counts finish them. What does it take to turn a gap-pullback story into a test? Define each part exactly, count every case and compare with random."
+   "text": "Today's scenario: The perfect head and shoulders. While doing the lab, Eli looks at one of your coin-flip charts and says, 'That's a perfect head and shoulders. Price is going to drop.' How would you explain what just happened, using Days 8 to 11, in a way a teenager would get?"
   },
   {
    "type": "gap",
    "id": "g186",
-   "chapter": "aron",
-   "sec": 10,
-   "label": "pause",
-   "text": "Pause and answer out loud."
-  },
-  {
-   "type": "bridge",
-   "id": "b187",
-   "chapter": "aron",
-   "label": "Hindsight in reviewing others",
-   "voice": "anchor",
-   "text": "Hindsight also makes us unfair to others. After a bad outcome, we judge the person who decided as if they should have known. A manager who scheduled lightly on a day that turned out busy looks careless afterward, even if the forecast was reasonable. Judge decisions by what was knowable at the time. It's fairer, and it teaches the right lessons."
-  },
-  {
-   "type": "bridge",
-   "id": "b188",
-   "chapter": "aron",
-   "label": "Practice drill",
-   "voice": "anchor",
-   "text": "Practice drill before the quiz. Write three prediction-journal entries now, each one line with a probability: one about the market, one about your week, and one about something at work. Put today's date and time on them. Check them in a week. This is the habit that protects you from hindsight for the rest of your trading life."
-  },
-  {
-   "type": "bridge",
-   "id": "b189",
-   "chapter": "aron",
-   "label": "Hindsight and regret",
-   "voice": "anchor",
-   "text": "Hindsight also makes losses feel worse than they should. After a losing trade, the exit that would have saved you looks obvious, so you blame yourself for missing it. That regret pushes traders to change rules after every loss. If the trade followed the rules and the rules are tested, the loss is part of the plan's normal variation. Grade the process, accept the variance, and save rule changes for tested evidence."
-  },
-  {
-   "type": "bridge",
-   "id": "b190",
-   "chapter": "aron",
-   "label": "Charts in books and courses",
-   "voice": "anchor",
-   "text": "Notice that almost every chart in a trading book or course is chosen after the fact, to show a pattern working. That's not dishonest; it's how teaching examples are picked. But it means you've seen hundreds of hindsight-selected charts and few unselected ones. A good habit: whenever you study an example chart, pull up five random dates for the same pattern and see how many look as clean."
-  },
-  {
-   "type": "bridge",
-   "id": "b191",
-   "chapter": "aron",
-   "label": "Common mistakes",
-   "voice": "anchor",
-   "text": "Common mistakes. Studying old charts by eye and calling it practice. Trusting an example chart because it's beautiful. And keeping a journal after the session instead of before. The value is in writing first."
-  },
-  {
-   "type": "bridge",
-   "id": "b192",
-   "chapter": "aron",
-   "label": "Worked example one",
-   "voice": "anchor",
-   "text": "Let's talk through worked example one before you do it yourself: Scoring a prediction journal. Step 1: 40 entries, each a one-line read with a probability. Step 2: Reads marked 60 percent: 25 entries, 14 right (56 percent). Step 3: Reads marked 80 percent: 15 entries, 8 right (53 percent)."
-  },
-  {
-   "type": "bridge",
-   "id": "b193",
-   "chapter": "aron",
-   "label": "Worked example one, continued",
-   "voice": "anchor",
-   "text": "Continuing. Step 4: Overall right: 22 of 40 equals 55 percent. Step 5: The 80 percent reads did no better than the 60 percent reads: confidence isn't adding information yet. The point to keep: Written-before records show your real read; memory would have said you 'saw most of it coming.' (Example numbers.)."
-  },
-  {
-   "type": "bridge",
-   "id": "b194",
-   "chapter": "aron",
-   "label": "Worked example two",
-   "voice": "anchor",
-   "text": "Let's talk through worked example two before you do it yourself: The filter behind a success story. Step 1: Suppose 1,000 traders try a method; by luck alone, about 50 have a great first year. Step 2: Of those 50, 10 post their results; 1 writes a course. Step 3: Of the 950 others, almost none post anything."
-  },
-  {
-   "type": "bridge",
-   "id": "b195",
-   "chapter": "aron",
-   "label": "Worked example two, continued",
-   "voice": "anchor",
-   "text": "Continuing. Step 4: What you see: 1 course and 10 great posts. Step 5: What happened: results consistent with luck across 1,000 people. The point to keep: Secondhand success is filtered; you rarely see the failures. (Illustrative numbers.)."
-  },
-  {
-   "type": "bridge",
-   "id": "b196",
-   "chapter": "aron",
-   "label": "Key terms",
-   "voice": "anchor",
-   "text": "Words to know. Hindsight bias: believing after the fact that an outcome was predictable. Right edge: the real-time edge of the chart, where the future is unknown. Prediction journal: reads written with a probability before the outcome. Secondhand information: claims that reach you through others, often filtered toward success."
-  },
-  {
-   "type": "bridge",
-   "id": "b197",
-   "chapter": "aron",
-   "label": "Your practice line",
-   "voice": "anchor",
-   "text": "Practice line: 'The past always looks obvious. So I write my read before, I score it after, and I treat stories as stories until they've been counted and tested.'"
-  },
-  {
-   "type": "bridge",
-   "id": "b198",
-   "chapter": "aron",
-   "label": "Takeaway",
-   "voice": "anchor",
-   "text": "Takeaway. Hindsight makes charts look predictable and stories make claims feel proven; writing predictions first and testing every claim protect you from both."
-  },
-  {
-   "type": "bridge",
-   "id": "b199",
-   "chapter": "aron",
-   "label": "Coming up",
-   "voice": "anchor",
-   "text": "Tomorrow is the week two review and lab: you'll put the whole of this part of chapter two together and audit one of your own trading beliefs with everything from this week."
-  },
-  {
-   "type": "bridge",
-   "id": "b200",
-   "chapter": "aron",
-   "label": "Scenario",
-   "voice": "anchor",
-   "text": "Today's scenario: The course ad. An ad for a trading course shows five beautiful charts where the 'Power Reversal' pattern caught big moves, plus a testimonial from a student who made $40,000 in three months. Use today's lesson and the three-question story test to evaluate the ad."
-  },
-  {
-   "type": "gap",
-   "id": "g201",
    "chapter": "aron",
    "sec": 45,
    "label": "scenario",
@@ -1762,15 +1642,15 @@
   },
   {
    "type": "bridge",
-   "id": "b202",
+   "id": "b187",
    "chapter": "aron",
    "label": "Scenario answer",
    "voice": "anchor",
-   "text": "Here's a strong answer. The charts are chosen after the fact (hindsight and selection: look-alike setups that failed aren't shown), and the testimonial is secondhand information filtered toward success. Story test: (1) Is 'Power Reversal' defined exactly enough that two people would take the same trades? Unknown. (2) How many cases, with failures counted? Five winners shown, no total. (3) Compared with random or a benchmark? No. It's a story, not evidence. To take it seriously, you'd need the exact rule and a full count of every case, tested against random."
+   "text": "Here's a strong answer. The chart was made by flipping a coin, so the next flip is still 50/50; the 'head and shoulders' can't predict anything. Our brains are built to find patterns, even in randomness (pattern-seeking from Day 9), and the pattern looks just like ones on real charts. That's why traders can't trust their eyes alone: they need a written rule, tested on lots of data and compared with what random would do. You could test it together: count how often the coin 'dropped' after similar shapes in your flips."
   },
   {
    "type": "bridge",
-   "id": "b203",
+   "id": "b188",
    "chapter": "aron",
    "label": "Car quiz",
    "voice": "anchor",
@@ -1778,125 +1658,125 @@
   },
   {
    "type": "quiz",
-   "id": "q204",
+   "id": "q189",
    "chapter": "aron",
    "label": "Evidence-Based Q1",
-   "q": "Hindsight bias is:",
+   "q": "In the coin-flip chart, each flip moves price by:",
    "o": [
-    "Looking at old charts",
-    "Believing, after an outcome, that we could have predicted it",
-    "Using a long lookback",
-    "Planning ahead"
+    "A random amount",
+    "Up one for heads, down one for tails",
+    "Up only",
+    "Nothing"
    ],
    "a": 1,
-   "why": "'I knew it all along.'",
+   "why": "A simple random walk.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 1. Hindsight bias is: A: Looking at old charts. B: Believing, after an outcome, that we could have predicted it. C: Using a long lookback. D: Planning ahead.",
-    "audio_right": "That's right. 'I knew it all along.'",
-    "audio_wrong": "The answer is B, Believing, after an outcome, that we could have predicted it. 'I knew it all along.'"
+    "audio_q": "Question 1. In the coin-flip chart, each flip moves price by: A: A random amount. B: Up one for heads, down one for tails. C: Up only. D: Nothing.",
+    "audio_right": "That's right. A simple random walk.",
+    "audio_wrong": "The answer is B, Up one for heads, down one for tails. A simple random walk."
    }
   },
   {
    "type": "quiz",
-   "id": "q205",
+   "id": "q190",
    "chapter": "aron",
    "label": "Evidence-Based Q2",
-   "q": "The 'right edge' of a chart is where:",
+   "q": "Why do people find patterns in coin-flip charts?",
    "o": [
-    "The future is unknown in real time",
-    "The highest price is",
-    "Indicators are drawn",
-    "Volume is shown"
+    "The coin is biased",
+    "The brain finds patterns even in randomness",
+    "Coins follow trends",
+    "The chart is real"
    ],
-   "a": 0,
-   "why": "Real-time uncertainty.",
+   "a": 1,
+   "why": "Pattern-seeking.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 2. The 'right edge' of a chart is where: A: The future is unknown in real time. B: The highest price is. C: Indicators are drawn. D: Volume is shown.",
-    "audio_right": "That's right. Real-time uncertainty.",
-    "audio_wrong": "The answer is A, The future is unknown in real time. Real-time uncertainty."
+    "audio_q": "Question 2. Why do people find patterns in coin-flip charts? A: The coin is biased. B: The brain finds patterns even in randomness. C: Coins follow trends. D: The chart is real.",
+    "audio_right": "That's right. Pattern-seeking.",
+    "audio_wrong": "The answer is B, The brain finds patterns even in randomness. Pattern-seeking."
    }
   },
   {
    "type": "quiz",
-   "id": "q206",
+   "id": "q191",
    "chapter": "aron",
    "label": "Evidence-Based Q3",
-   "q": "Why does studying old charts by eye mostly train confidence?",
+   "q": "In a blind test with one real and two random charts, guessing gives about:",
    "o": [
-    "Old charts are fake",
-    "You see outcomes, and failed look-alike setups don't stand out",
-    "Charts are too small",
-    "It's too slow"
+    "10%",
+    "33%",
+    "50%",
+    "90%"
    ],
    "a": 1,
-   "why": "Hindsight hides failures.",
+   "why": "One in three.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 3. Why does studying old charts by eye mostly train confidence? A: Old charts are fake. B: You see outcomes, and failed look-alike setups don't stand out. C: Charts are too small. D: It's too slow.",
-    "audio_right": "That's right. Hindsight hides failures.",
-    "audio_wrong": "The answer is B, You see outcomes, and failed look-alike setups don't stand out. Hindsight hides failures."
+    "audio_q": "Question 3. In a blind test with one real and two random charts, guessing gives about: A: 10 percent. B: 33 percent. C: 50 percent. D: 90 percent.",
+    "audio_right": "That's right. One in three.",
+    "audio_wrong": "The answer is B, 33 percent. One in three."
    }
   },
   {
    "type": "quiz",
-   "id": "q207",
+   "id": "q192",
    "chapter": "aron",
    "label": "Evidence-Based Q4",
-   "q": "A prediction journal works because:",
+   "q": "What does it mean if testers can't beat the guess rate?",
    "o": [
-    "It's long",
-    "Reads are written before the outcome, so hindsight can't rewrite them",
-    "It uses indicators",
-    "It's online"
+    "Chart patterns always work",
+    "The eye alone can't tell whether a pattern means anything",
+    "Markets are rigged",
+    "The test is broken"
    ],
    "a": 1,
-   "why": "Write first, score after.",
+   "why": "Tests, not eyes.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 4. A prediction journal works because: A: It's long. B: Reads are written before the outcome, so hindsight can't rewrite them. C: It uses indicators. D: It's online.",
-    "audio_right": "That's right. Write first, score after.",
-    "audio_wrong": "The answer is B, Reads are written before the outcome, so hindsight can't rewrite them. Write first, score after."
+    "audio_q": "Question 4. What does it mean if testers can't beat the guess rate? A: Chart patterns always work. B: The eye alone can't tell whether a pattern means anything. C: Markets are rigged. D: The test is broken.",
+    "audio_right": "That's right. Tests, not eyes.",
+    "audio_wrong": "The answer is B, The eye alone can't tell whether a pattern means anything. Tests, not eyes."
    }
   },
   {
    "type": "quiz",
-   "id": "q208",
+   "id": "q193",
    "chapter": "aron",
    "label": "Evidence-Based Q5",
-   "q": "Why do stories persuade more than data?",
+   "q": "After three heads in a row, the chance of heads on a fair coin is about:",
    "o": [
-    "They're longer",
-    "Minds are built for vivid narratives",
-    "They're always true",
-    "They have charts"
+    "25%",
+    "50%",
+    "75%",
+    "100%"
    ],
    "a": 1,
-   "why": "Vivid beats valid.",
+   "why": "Independent flips.",
    "sec": 40,
    "tts": {
-    "audio_q": "Question 5. Why do stories persuade more than data? A: They're longer. B: Minds are built for vivid narratives. C: They're always true. D: They have charts.",
-    "audio_right": "That's right. Vivid beats valid.",
-    "audio_wrong": "The answer is B, Minds are built for vivid narratives. Vivid beats valid."
+    "audio_q": "Question 5. After three heads in a row, the chance of heads on a fair coin is about: A: 25 percent. B: 50 percent. C: 75 percent. D: 100 percent.",
+    "audio_right": "That's right. Independent flips.",
+    "audio_wrong": "The answer is B, 50 percent. Independent flips."
    }
   },
   {
    "type": "bridge",
-   "id": "b209",
+   "id": "b194",
    "chapter": "aron",
    "label": "Take it into today",
    "voice": "anchor",
-   "text": "Take it into today. One-line takeaway: write tomorrow's first prediction-journal entry now: one market read with a probability.",
-   "done_id": "aron-d13"
+   "text": "Take it into today. One-line takeaway: how many patterns did you find on your coin-flip charts, and how did the blind test go?",
+   "done_id": "aron-d11"
   },
   {
    "type": "bridge",
-   "id": "b210",
+   "id": "b195",
    "chapter": "aron",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Day 13 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 14."
+   "text": "That's Day 11 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 12."
   }
  ],
  "links": [
@@ -1919,43 +1799,41 @@
   6,
   7,
   8,
-  9,
-  64,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
   65,
   66,
   67,
   68,
   69,
+  70,
   71,
   72,
-  73,
-  74,
-  75,
-  76,
-  77,
-  78,
-  80,
-  132,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
   133,
   134,
   135,
   136,
   137,
+  138,
   139,
   140,
   141,
-  142,
-  143,
-  144,
-  145,
-  146,
-  148,
-  202,
-  203,
-  204,
-  205,
-  206,
-  207
+  187,
+  188,
+  189,
+  190,
+  191,
+  192
  ],
  "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
 }

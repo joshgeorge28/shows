@@ -14,7 +14,10 @@
    "chapter": "lamp",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning, and welcome to the Faith Channel for Thursday, December twenty-fourth. It's Christmas Eve, and this is Day One. Today we begin The Lamp, a walk through the life of Jesus in the order it happened. Lesson One: The Word Became Flesh. We'll study Luke chapter 1, verses 1 through 4 and John chapter 1, verses 1 through 18, verse by verse. Let's begin with prayer."
+   "text": "Good morning, and welcome to the Faith Channel for Thursday, December twenty-fourth. It's Christmas Eve, and this is Day One. Today we begin The Lamp, a walk through the life of Jesus in the order it happened. Lesson One: The Word Became Flesh. We'll study Luke chapter 1, verses 1 through 4 and John chapter 1, verses 1 through 18, verse by verse. Let's begin with prayer.",
+   "audio": "audio/b01.mp3",
+   "hash": "d4bfed112b",
+   "sec": 27.1
   },
   {
    "type": "bridge",
@@ -254,7 +257,15 @@
     "audio_q": "Which Gospel writer says he investigated eyewitness accounts carefully to write an orderly account? A. Matthew. B. Mark. C. Luke. D. John.",
     "audio_right": "Right. Luke chapter 1, verses 1 through 4, written for Theophilus.",
     "audio_wrong": "The answer is C, Luke. Luke chapter 1, verses 1 through 4, written for Theophilus."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "ada6c1312c",
+    "audio_right": "31a44649b5",
+    "audio_wrong": "752436f0d2"
+   },
+   "audio_q": "audio/q22_audio_q.mp3",
+   "audio_right": "audio/q22_audio_right.mp3",
+   "audio_wrong": "audio/q22_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -274,7 +285,15 @@
     "audio_q": "John chapter 1, verse 1 deliberately echoes which verse? A. Psalm chapter 23, verse 1. B. Genesis chapter 1, verse 1. C. Isaiah chapter 53, verse 5. D. Exodus chapter 20, verse 1.",
     "audio_right": "Right. 'In the beginning…' — John reaches back to creation.",
     "audio_wrong": "The answer is B, Genesis chapter 1, verse 1. 'In the beginning…' — John reaches back to creation."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "8e2751501c",
+    "audio_right": "f0b2d2115e",
+    "audio_wrong": "aeca4b8a4e"
+   },
+   "audio_q": "audio/q23_audio_q.mp3",
+   "audio_right": "audio/q23_audio_right.mp3",
+   "audio_wrong": "audio/q23_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -294,7 +313,15 @@
     "audio_q": "The Greek word for 'made his dwelling' (skenoo) literally means… A. to build a house. B. to pitch a tent. C. to sit on a throne. D. to walk.",
     "audio_right": "Right. It points back to the tabernacle, where God's glory lived among Israel.",
     "audio_wrong": "The answer is B, to pitch a tent. It points back to the tabernacle, where God's glory lived among Israel."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "01a56de299",
+    "audio_right": "8fc38fa4d5",
+    "audio_wrong": "23fb0b32b8"
+   },
+   "audio_q": "audio/q24_audio_q.mp3",
+   "audio_right": "audio/q24_audio_right.mp3",
+   "audio_wrong": "audio/q24_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -314,7 +341,15 @@
     "audio_q": "According to John chapter 1, verse 18, what has Jesus done? A. Hidden the Father. B. Made the Father known. C. Replaced the law. D. Built the temple.",
     "audio_right": "Right. Exegeomai — Jesus explains God to us.",
     "audio_wrong": "The answer is B, Made the Father known. Exegeomai — Jesus explains God to us."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "52fe8db7f1",
+    "audio_right": "8b5bd3b4ef",
+    "audio_wrong": "558468f8b9"
+   },
+   "audio_q": "audio/q25_audio_q.mp3",
+   "audio_right": "audio/q25_audio_right.mp3",
+   "audio_wrong": "audio/q25_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -334,7 +369,15 @@
     "audio_q": "P52, the oldest known New Testament fragment, is from which Gospel? A. Matthew. B. Mark. C. Luke. D. John.",
     "audio_right": "Right. A few lines of John 18, found in Egypt.",
     "audio_wrong": "The answer is D, John. A few lines of John 18, found in Egypt."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "295b1fd335",
+    "audio_right": "c1d7d93196",
+    "audio_wrong": "7a63be2213"
+   },
+   "audio_q": "audio/q26_audio_q.mp3",
+   "audio_right": "audio/q26_audio_right.mp3",
+   "audio_wrong": "audio/q26_audio_wrong.mp3"
   },
   {
    "type": "bridge",
@@ -364,7 +407,10 @@
    "chapter": "lamp",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Lesson 1 of The Lamp. Go with God."
+   "text": "That's Lesson 1 of The Lamp. Go with God.",
+   "audio": "audio/b29.mp3",
+   "hash": "0c96970eba",
+   "sec": 3.0
   }
  ],
  "links": [],
@@ -376,5 +422,7 @@
  "prayer": "Lord, write John 1:14 on my heart this week: And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
  "takeaways": [
   "Memory verse this week: John 1:14."
- ]
+ ],
+ "rendered": "2026-12-23T12:41:47",
+ "render_failures": 0
 }
