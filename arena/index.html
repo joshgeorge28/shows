@@ -478,7 +478,9 @@ async function rExtras(){
   /* Dec 9 2026 (Josh): Dale Jr. Download + Door Bumper Clear clips, "From the garage" - official YouTube uploads found by shared/arena_garage.py */
   let garage=[],buzz=[];try{const gr=await fetch(RYT+'garage.json',{cache:'no-store'}).then(r=>r.json());garage=(gr.clips||[]).filter(c=>Date.now()-new Date(c.published).getTime()<3*86400e3);buzz=(gr.buzz||[]).filter(b=>Date.now()-new Date(b.published).getTime()<36*3600e3);}catch(e){}
   /* Dec 17 2026: the nightly Arena producer's deep stories (shared/arena_desk.json -> desk.json) */
-  let desk=null;try{const dk=await fetch(RYT+'desk.json',{cache:'no-store'}).then(r=>r.json());if(dk&&Array.isArray(dk.segments)&&Date.now()-new Date(dk.made).getTime()<30*3600e3)desk=dk.segments.filter(x=>x&&x.headline&&x.script);}catch(e){}
+  let desk=null,pods=[];try{const dk=await fetch(RYT+'desk.json',{cache:'no-store'}).then(r=>r.json());if(dk&&Array.isArray(dk.segments)&&Date.now()-new Date(dk.made).getTime()<30*3600e3)desk=dk.segments.filter(x=>x&&x.headline&&x.script);
+    /* Dec 23 2026 (Josh: Dale Jr. Download + Door Bumper Clear by the Watchman's rules): complete stories the producer picked from the transcripts */
+    if(dk&&Array.isArray(dk.pods)&&Date.now()-new Date(dk.made).getTime()<30*3600e3)pods=dk.pods.filter(p=>p&&p.id&&p.end>p.start&&Date.now()-new Date(p.published).getTime()<78*3600e3);}catch(e){}
   const ufcNews=all.filter(a=>a.lg==='UFC'&&(a.type==='Story'||a.type==='HeadlineNews')&&!RVAGUE.test(a.headline)).slice(0,4);
   /* Dec 10 2026 (Josh: "each sport needs to be much deeper"): every sport gets its own stories, rumors and what's next */
   const byLg={};['NFL','College','NBA','MLB'].forEach(k=>{byLg[k]={heads:all.filter(a=>a.lg===k&&!rum.includes(a)&&(a.type==='Story'||a.type==='HeadlineNews')&&!RVAGUE.test(a.headline+' '+(a.description||''))).slice(0,3),rum:rum.filter(a=>a.lg===k).slice(0,3)};   /* Dec 13 2026: 3 rumors per sport */});
@@ -489,7 +491,7 @@ async function rExtras(){
     slate[lg]=evs.sort((a,b)=>sc(b)-sc(a)||new Date(a.date)-new Date(b.date)).slice(0,4).map(ev=>({ev,fav:sc(ev)>=100}));}catch(e){}}));
   const headsX=heads.filter(a=>a.lg!=='UFC');heads.length=0;heads.push(...headsX);
   await Promise.all([...new Set([...heads.slice(0,8),...rum.slice(0,6),...ufcNews,...Object.values(byLg).flatMap(b=>[...b.heads,...b.rum])])].map(rStory));
-  return RECAP_EXTRAS={heads:heads.slice(0,8),rumors:rum.slice(0,6),moves,ufc:ufcX,nascar:nas,icymi,garage,ufcNews,byLg,slate,buzz,desk};}
+  return RECAP_EXTRAS={heads:heads.slice(0,8),rumors:rum.slice(0,6),moves,ufc:ufcX,nascar:nas,icymi,garage,ufcNews,byLg,slate,buzz,desk,pods};}
 function rTake(shelf,used,grp,maxClips,maxSec){const pool=shelf.filter(c=>(typeof grp==='function'?grp(c):(grp==='*'||c.group===grp))&&!used.has(c.id)).sort((a,b)=>new Date(b.published)-new Date(a.published));
   const first=[],rest=[],seen=new Set();pool.forEach(c=>{if(seen.has(c.ch))rest.push(c);else{seen.add(c.ch);first.push(c);}});
   const out=[];let t=0;for(const c of first.concat(rest)){if(out.length>=maxClips)break;const d=Math.max(20,(c.end||60)-(c.start||0));if(t+d>maxSec)continue;out.push(c);used.add(c.id);t+=d;}return out;}
@@ -534,6 +536,9 @@ function rSlate(lg,X){const s=((X&&X.slate)||{})[lg]||[];if(!s.length)return nul
 /* Dec 17 2026 (Josh: 'the stories are underwhelming - it reads the headline and doesn't go deep'): producer-written segments */
 function rStoryItems(list,X,usedYT){const out=[];const shelf=(X&&X.garage)||[];(list||[]).forEach(s=>{if(s._used)return;s._used=true;out.push({k:'story',s,say:s.script});
   if(s.clip&&!usedYT.has(s.clip)){const c=shelf.find(x=>x.id===s.clip);if(c){usedYT.add(c.id);out.push({k:'yt',c:Object.assign({},c,s.start!=null?{start:s.start}:{},s.end!=null?{end:s.end}:{}),say:c.title});}}});return out;}
+const rPodSeg=(X,n)=>{const all=((X&&X.pods)||[]).slice(0,n),nas=p=>/dale jr|door bumper/i.test(p.name||'');
+  const seg=(l,title,say)=>l.length?[{k:'bump',title,sub:[...new Set(l.map(p=>p.name))].join(' · '),say},...l.map(c=>({k:'yt',c,say:c.title}))]:[];
+  return [...seg(all.filter(p=>!nas(p)),'On the podcasts',"Here's what they're talking about on the podcasts."),...seg(all.filter(nas),'From the garage',"Let's head to the garage and hear from the NASCAR shows.")];};
 const rDeskOf=(X,f)=>((X&&X.desk)||[]).filter(s=>!s._used&&f(s));
 const rBuzzItem=b=>({k:'news',a:{headline:b.title,lg:b.lg,card:b.summary,description:b.summary},tag:b.lg+' \u00b7 '+String(b.source).toUpperCase(),say:`From ${b.source}: ${String(b.title).replace(/\.?$/,'.')} ${rCut(b.text||b.summary,140).replace(/\.\.\.$/,'.')}`});
 function rBuild(items){((RECAP_EXTRAS&&RECAP_EXTRAS.desk)||[]).forEach(s=>delete s._used);const Q=rDeep(items)?rBuildDeep(items):rBuildLight(items);try{rGrade(Q,items);}catch(e){}return Q;}
@@ -572,7 +577,8 @@ function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDate
   if(D){const rest=rDeskOf(X,()=>true);if(rest.length)Q.push({k:'bump',title:'Around the sports world',sub:'NASCAR · UFC · wrestling · more',say:"Let's go around the rest of the sports world."},...rStoryItems(rest,X,usedYT));}
   Q.push(...rUfcSeg(X.ufc,X,shelf,usedYT,false));
   if(X.nascar)Q.push(...rNasSeg(X.nascar));
-  Q.push(slot('garage',3,'From the garage','NASCAR',"Let's head to the garage. Here's what the NASCAR world is talking about."));
+  Q.push(...rPodSeg(X,9));
+  Q.push(slot('garage',3,(X.pods||[]).length?'More from the garage':'From the garage','NASCAR',(X.pods||[]).length?'More from the garage.':"Let's head to the garage. Here's what the NASCAR world is talking about."));
   Q.push(slot('wrestling',2,'Wrestling talk','Inside The Ropes · Maven',"Wrestling talk. Here's what they're saying around the business."));
   const filler=slot('*',20,'Around the sports world','More from your channels',"Let's go around the sports world.");
   /* fill the shows' clips round by round so every sport and show gets a turn before anyone gets a second clip */
@@ -602,7 +608,7 @@ function rBuildDeep(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';
   const mcaSeg=ytSeg(mcaf,'The Pat McAfee Show','Best of the show',"From The Pat McAfee Show.");
   headSeg.push(...mcaSeg);
   const trend=rTake(shelf,usedYT,'trending',full?6:2,full?1e9:480);headSeg.push(...ytSeg(trend,"What they're saying",'Interviews · press conferences',"Here's what the athletes are saying."));
-  const fightSeg=[...garSeg,...rUfcSeg(X.ufc,X,shelf,usedYT),...(X.nascar?rNasSeg(X.nascar):[]),...wreSeg];
+  const fightSeg=[...rPodSeg(X,full?9:2),...garSeg,...rUfcSeg(X.ufc,X,shelf,usedYT),...(X.nascar?rNasSeg(X.nascar):[]),...wreSeg];
   const extraT=[...headSeg,...rumSeg,...fightSeg].reduce((t,x)=>t+rEst(x),0);
   const budget=full?1e9:Math.max(12*60,RTARGET-extraT-45);
   const cand=items.filter(x=>x.clips.length).sort((a,b)=>rWeight(b)-rWeight(a));const chosen=new Set();let used=0;

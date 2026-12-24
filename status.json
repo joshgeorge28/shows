@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-23T06:30:01",
+ "checked": "2026-12-23T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-22",
-   "title": "Tuesday, December 22",
+   "day": "2026-12-23",
+   "title": "Wednesday, December 23",
    "pc": "ok",
    "phone": "ok"
   },
   "faith": {
    "day": "2026-12-23",
-   "title": "Wed Dec 23 · The Lamp · Lesson 1: The Word Became Flesh",
+   "title": null,
    "pc": "ok",
-   "phone": "ok"
+   "phone": "—"
   },
   "academy": {
    "day": "2026-12-23",
-   "title": "Wed Dec 23 · Manager Academy Day 1",
+   "title": null,
    "pc": "ok",
-   "phone": "ok"
+   "phone": "—"
   },
   "arena": {
    "day": "2026-12-23",
@@ -26,6 +26,8 @@
   }
  },
  "ok": true,
- "fixed": [],
+ "fixed": [
+  "published to phone"
+ ],
  "problems": {}
 }
