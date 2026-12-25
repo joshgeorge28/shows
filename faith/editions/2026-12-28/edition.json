@@ -14,7 +14,10 @@
    "chapter": "lamp",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning, and welcome to the Faith Channel for Monday, December twenty-eighth. This is Day Two of The Lamp. Lesson Two: A Priest, a Promise, and Silence. We'll study Luke chapter 1, verses 5 through 25, verse by verse, the morning God broke four hundred years of silence inside His own temple. Let's begin with prayer."
+   "text": "Good morning, and welcome to the Faith Channel for Monday, December twenty-eighth. This is Day Two of The Lamp. Lesson Two: A Priest, a Promise, and Silence. We'll study Luke chapter 1, verses 5 through 25, verse by verse, the morning God broke four hundred years of silence inside His own temple. Let's begin with prayer.",
+   "audio": "audio/b01.mp3",
+   "hash": "74306b22ac",
+   "sec": 24.7
   },
   {
    "type": "bridge",
@@ -254,7 +257,15 @@
     "audio_q": "How was a priest chosen to burn incense in the Holy Place? A. By age. B. By lot. C. By the high priest's choice. D. By family.",
     "audio_right": "Right. So many priests served that it was chosen by lot — often once in a lifetime.",
     "audio_wrong": "The answer is B, By lot. So many priests served that it was chosen by lot — often once in a lifetime."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "adacd5a104",
+    "audio_right": "e96af803f9",
+    "audio_wrong": "5a83a2bae4"
+   },
+   "audio_q": "audio/q22_audio_q.mp3",
+   "audio_right": "audio/q22_audio_right.mp3",
+   "audio_wrong": "audio/q22_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -274,7 +285,15 @@
     "audio_q": "Gabriel's words about turning hearts of parents to children echo… A. Genesis 1. B. Psalm 23. C. Malachi chapter 4, verses 5 through 6, the end of the Old Testament. D. Isaiah 53.",
     "audio_right": "Right. The New Testament picks up where the Old Testament left off.",
     "audio_wrong": "The answer is C, Malachi chapter 4, verses 5 through 6, the end of the Old Testament. The New Testament picks up where the Old Testament left off."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "3a6ead19b8",
+    "audio_right": "2ea6f1d7d6",
+    "audio_wrong": "4e2668216a"
+   },
+   "audio_q": "audio/q23_audio_q.mp3",
+   "audio_right": "audio/q23_audio_right.mp3",
+   "audio_wrong": "audio/q23_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -294,7 +313,15 @@
     "audio_q": "What does the name John mean? A. God is mighty. B. The LORD is gracious. C. Prince of peace. D. Son of my right hand.",
     "audio_right": "Right. From the Hebrew Yochanan.",
     "audio_wrong": "The answer is B, The LORD is gracious. From the Hebrew Yochanan."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "6edba2df1b",
+    "audio_right": "c5ed5ca0c8",
+    "audio_wrong": "630c633ae9"
+   },
+   "audio_q": "audio/q24_audio_q.mp3",
+   "audio_right": "audio/q24_audio_right.mp3",
+   "audio_wrong": "audio/q24_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -314,7 +341,15 @@
     "audio_q": "Why was Zechariah made unable to speak? A. He was sick. B. He asked for proof instead of believing. C. He told others about the angel. D. He left the temple early.",
     "audio_right": "Right. 'How can I be sure of this?'",
     "audio_wrong": "The answer is B, He asked for proof instead of believing. 'How can I be sure of this?'"
-   }
+   },
+   "tts_hash": {
+    "audio_q": "49bcfbdf82",
+    "audio_right": "de99e506eb",
+    "audio_wrong": "a184ad7aa8"
+   },
+   "audio_q": "audio/q25_audio_q.mp3",
+   "audio_right": "audio/q25_audio_right.mp3",
+   "audio_wrong": "audio/q25_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -334,7 +369,15 @@
     "audio_q": "The Caesarea inscription lists… A. Herod's sons. B. The 24 priestly divisions. C. Roman governors. D. The twelve apostles.",
     "audio_right": "Right. Including Abijah, Zechariah's division.",
     "audio_wrong": "The answer is B, The 24 priestly divisions. Including Abijah, Zechariah's division."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "53d60ee31d",
+    "audio_right": "f9a223523f",
+    "audio_wrong": "379c345b80"
+   },
+   "audio_q": "audio/q26_audio_q.mp3",
+   "audio_right": "audio/q26_audio_right.mp3",
+   "audio_wrong": "audio/q26_audio_wrong.mp3"
   },
   {
    "type": "bridge",
@@ -364,7 +407,10 @@
    "chapter": "lamp",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Lesson 2 of The Lamp. Tomorrow on The Lamp: Lesson 3, Nothing Is Impossible With God. Go with God."
+   "text": "That's Lesson 2 of The Lamp. Tomorrow on The Lamp: Lesson 3, Nothing Is Impossible With God. Go with God.",
+   "audio": "audio/b29.mp3",
+   "hash": "12509f79cb",
+   "sec": 8.3
   }
  ],
  "links": [],
@@ -376,5 +422,7 @@
  "prayer": "Lord, write Luke 2:11 on my heart this week: For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
  "takeaways": [
   "Memory verse this week: Luke 2:11."
- ]
+ ],
+ "rendered": "2026-12-25T04:30:50",
+ "render_failures": 0
 }
