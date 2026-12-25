@@ -385,6 +385,7 @@ const RFAVLG={nfl:'nfl',cfb:'cfb',nba:'nba',mlb:'mlb'};
 let RS=Object.assign({day:-1,lgs:['nfl','cfb','nba','mlb'],mode:'quick',voice:true,rate:1.08},ls.get('recap')||{});
 /* Dec 9 2026 (Josh): doesn't watch college hoops and not much hockey - both off by default (tap their buttons to add them back for a night) */
 if(!RS.focus1209){RS.lgs=(RS.lgs||[]).filter(x=>x!=='cbb'&&x!=='nhl');RS.focus1209=1;try{ls.set('recap',RS)}catch(e){}}
+if(!RS.smooth1224){RS.voiceName='neural:smooth';RS.rate=1.08;RS.smooth1224=1;try{ls.set('recap',RS)}catch(e){}}   /* Dec 24 2026 (Josh): one smooth voice; once, his own later pick stays */
 const rsave=()=>ls.set('recap',RS);
 const rFav=(lg,ev)=>!!RFAVLG[lg]&&ev.competitions[0].competitors.some(x=>isFav(RFAVLG[lg],x.team&&x.team.id));
 const rDate=()=>addD(new Date(),RS.day);
@@ -399,9 +400,10 @@ function rName(x){const t=x.team||{};return t.shortDisplayName||t.name||t.displa
 function rRank(x){const r=x.curatedRank&&x.curatedRank.current;return r&&r<=25?r:null;}
 function rWeight(it){const {w,l}=rTeams(it.ev);const m=Math.abs((+w.score||0)-(+l.score||0));const ot=/OT|SO|F\/\d/.test(it.ev.status.type.detail||it.ev.status.type.shortDetail||'');let s=0;if(it.fav)s+=1000;if(rRank(w)||rRank(l))s+=60-Math.min(rRank(w)||99,rRank(l)||99);if(rRank(l)&&(!rRank(w)||rRank(w)>rRank(l)))s+=80;if(ot)s+=30;s+=Math.max(0,20-m);s+=Math.min(it.clips.length,4)*3;return s;}
 function rVerb(lg,m){const big=lg==='nba'||lg==='cbb'?20:lg==='nhl'||lg==='mlb'?5:21,close=lg==='nba'||lg==='cbb'?4:lg==='nhl'||lg==='mlb'?1:3;
-  const p=a=>a[Math.floor(Math.random()*a.length)];return m<=close?p(['edge','hold off','survive','slip past']):m>=big?p(['roll past','blow out','run away from','cruise past']):p(['beat','top','take down','handle']);}
+  const p=rPick;return m<=close?p(['edge','hold off','survive','slip past']):m>=big?p(['roll past','blow out','run away from','cruise past']):p(['beat','top','take down','handle']);}
 const rAgree=(n,v)=>/s$/i.test(String(n).trim())?v:v.replace(/^(\w+)/,'$1s');
-const rPick=a=>a[Math.floor(Math.random()*a.length)];
+/* Dec 24 2026 (Josh: smoother Arena voice): picks stay the same all night for the same game, so every line can be recorded ahead of time */
+let RSEED='';const rPick=a=>{const t=RSEED+'|'+a.join('|');let h=2166136261;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619);}h^=h>>>13;h=Math.imul(h,1540483477);h^=h>>>15;return a[(h>>>0)%a.length];};
 const RFLAV0={blow:["That one was over early.","Somebody check on the scoreboard operator.","A statement game, start to finish.","They put this one away and never looked back."],
  close:["Down to the wire!","Nail-biter. Not for the faint of heart.","Ice in the veins when it mattered.","They had to sweat that one out."],
  ot:["Bonus time, and they made it count!","Extra session, extra drama!","Regulation wasn't enough for these two!"],
@@ -431,7 +433,8 @@ const RCALLS=[[/walk-?off/i,["Walk it off! Ballgame!","Ballgame! Walk-off winner
 const RTEAM={Braves:["Chop on, Braves Country!","Chop, chop, Braves win!"],Seminoles:["Nole Nation, light the spear!","The Seminoles get it done!"],'Florida State':["Nole Nation, light the spear!","Florida State gets it done!"]};
 function rCall(text){for(const [re,arr] of RCALLS)if(re.test(text||''))return rPick(arr);return '';}
 function RFAV_W(){return RFLAV.fav;}
-function rSpoken(it){const {c,w,l}=rTeams(it.ev);const m=Math.abs((+w.score||0)-(+l.score||0));const rk=x=>rRank(x)?'number '+rRank(x)+' ':'';
+function rSpoken(it){RSEED=ymd(rDate())+'|'+(it.ev.id||it.ev.name||'');try{return rSpoken0(it);}finally{RSEED=ymd(rDate());}}
+function rSpoken0(it){const {c,w,l}=rTeams(it.ev);const m=Math.abs((+w.score||0)-(+l.score||0));const rk=x=>rRank(x)?'number '+rRank(x)+' ':'';
   const hd=c.headlines&&c.headlines[0];const sl=hd&&(hd.shortLinkText||hd.description)||'';const det=it.ev.status.type.detail||'';const ot=/OT/.test(det)?(/2OT|3OT/.test(det)?' in multiple overtimes':' in overtime'):/SO/.test(det)?' in a shootout':'';
   const close=m<=(it.lg==='nba'||it.lg==='cbb'?4:it.lg==='nhl'||it.lg==='mlb'?1:3);const big=m>=(it.lg==='nba'||it.lg==='cbb'?20:it.lg==='nhl'||it.lg==='mlb'?5:21);
   const upset=rRank(l)&&(!rRank(w)||rRank(w)>rRank(l));const favWon=it.fav&&RFAVLG[it.lg]&&isFav(RFAVLG[it.lg],w.team&&w.team.id);
@@ -541,7 +544,7 @@ const rPodSeg=(X,n)=>{const all=((X&&X.pods)||[]).slice(0,n),nas=p=>/dale jr|doo
   return [...seg(all.filter(p=>!nas(p)),'On the podcasts',"Here's what they're talking about on the podcasts."),...seg(all.filter(nas),'From the garage',"Let's head to the garage and hear from the NASCAR shows.")];};
 const rDeskOf=(X,f)=>((X&&X.desk)||[]).filter(s=>!s._used&&f(s));
 const rBuzzItem=b=>({k:'news',a:{headline:b.title,lg:b.lg,card:b.summary,description:b.summary},tag:b.lg+' \u00b7 '+String(b.source).toUpperCase(),say:`From ${b.source}: ${String(b.title).replace(/\.?$/,'.')} ${rCut(b.text||b.summary,140).replace(/\.\.\.$/,'.')}`});
-function rBuild(items){((RECAP_EXTRAS&&RECAP_EXTRAS.desk)||[]).forEach(s=>delete s._used);const Q=rDeep(items)?rBuildDeep(items):rBuildLight(items);try{rGrade(Q,items);}catch(e){}return Q;}
+function rBuild(items){RSEED=ymd(rDate());((RECAP_EXTRAS&&RECAP_EXTRAS.desk)||[]).forEach(s=>delete s._used);const Q=rDeep(items)?rBuildDeep(items):rBuildLight(items);try{rGrade(Q,items);}catch(e){}return Q;}
 /* Dec 10 2026: Arena report card (console + desk): 20+ minutes, at least one clip plays, your teams first when they played */
 let RGRADE=null;
 function rGrade(Q,items){const min=Q.reduce((t,x)=>t+rEst(x),0)/60;const fails=[];if(min<20)fails.push(`only ${Math.round(min)} min (need 20+)`);
@@ -564,7 +567,7 @@ function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDate
     Q.push({k:'bump',title:RL[lg][2]+' desk',sub:all.length?all.length+' final'+(all.length>1?'s':''):'Stories · rumors · what\'s next',say:rPick([`Let's go deep on ${RL[lg][3]}.`,`Time for the ${RL[lg][2].toLowerCase()} desk.`,`Over to ${RL[lg][3]}, and there's plenty to get to.`])});
     cand.filter(x=>x.lg===lg&&!x.fav).forEach(addGame);
     const rest=all.filter(x=>!x.clips.length&&!x.fav).sort((a,b)=>rWeight(b)-rWeight(a));for(let i=0;i<rest.length;i+=8){const chunk=rest.slice(i,i+8);Q.push({k:'board',lg,list:chunk,say:(i===0?'Around '+RL[lg][3]+'. ':'')+chunk.slice(0,4).map(it=>{const {w,l}=rTeams(it.ev);return `${rName(w)} ${w.score}, ${rName(l)} ${l.score}`;}).join('. ')+'.'});}
-    if(DS.length){Q.push(...rStoryItems(DS.filter(s=>!/RUMOR|REPORT/.test(s.kicker||'')),X,usedYT));const dr=rStoryItems(DS,X,usedYT);if(dr.length){dr[0].say='From the rumor mill, and remember, reported is not done. '+dr[0].say;Q.push(...dr);}if(moves.length)Q.push(...moves.map(t=>({k:'news',a:{headline:t.description,lg:'MLB'},tag:'MLB · OFFICIAL',say:t.description})));}
+    if(DS.length){Q.push(...rStoryItems(DS.filter(s=>!/RUMOR|REPORT/.test(s.kicker||'')),X,usedYT));const dr=rStoryItems(DS,X,usedYT);if(dr.length){Q.push({k:'bump',title:'Rumor mill',sub:'Reported is not done',say:'From the rumor mill, and remember, reported is not done.'},...dr);}if(moves.length)Q.push(...moves.map(t=>({k:'news',a:{headline:t.description,lg:'MLB'},tag:'MLB · OFFICIAL',say:t.description})));}
     else{B.heads.forEach(a=>Q.push({k:'news',a,tag:a.lg,say:rNewsSay(a)}));
     const rm=[...moves.map(t=>({k:'news',a:{headline:t.description,lg:'MLB'},tag:'MLB · OFFICIAL',say:t.description})),...B.rum.map(a=>({k:'news',a,tag:a.lg+' · REPORTED',say:rNewsSay(a)}))];
     rm.push(...((X.buzz||[]).filter(b=>b.lg===RLGK[lg]).slice(0,2).map(rBuzzItem)));
@@ -636,7 +639,7 @@ function rBuildDeep(items){const X=RECAP_EXTRAS||{};const full=RS.mode==='full';
   Q.push({k:'close',say:`That's the show.${fr.length?` Your teams went ${wins} and ${fr.length-wins}.`:''} That's your night in sports. Keep your head up and your heart right. Good night, and God bless.`});return Q;}
 
 function rClips(it){const cs=it.clips.slice().sort((a,b)=>{const r=h=>/recap|highlights|top plays/i.test(h.headline||'')?0:1;return r(a)-r(b);});return RS.mode==='quick'?cs.slice(0,1):cs.slice(0,4);}
-async function recapDesk(){const [items]=await Promise.all([rLoad(),rExtras().catch(()=>null)]);RECAP_ITEMS=items;const d=rDate();const withC=items.filter(x=>x.clips.length);const _q=rBuild(items);const clips=_q.filter(x=>x.k==='clip').length;const secs=_q.reduce((t,x)=>t+rEst(x),0);
+async function recapDesk(){const [items]=await Promise.all([rLoad(),rExtras().catch(()=>null),rLoadLines()]);RECAP_ITEMS=items;const d=rDate();const withC=items.filter(x=>x.clips.length);const _q=rBuild(items);const clips=_q.filter(x=>x.k==='clip').length;const secs=_q.reduce((t,x)=>t+rEst(x),0);
   const lgBtn=lg=>`<button class="sub" data-rlg="${lg}" aria-pressed="${RS.lgs.includes(lg)}">${RL[lg][2]}</button>`;
   const fav=items.filter(x=>x.fav);
   return `<div class="card recapHero"><div class="rhTop"><div><div class="rhKick">${rKick()}</div><div class="rhDate">${E(rDateLab(d))}</div></div>
@@ -648,6 +651,11 @@ async function recapDesk(){const [items]=await Promise.all([rLoad(),rExtras().ca
       <label class="note" style="margin:0">Speed <input id="rRate" type="range" min="0.85" max="1.35" step="0.05" value="${RS.rate||1.08}"></label><button class="sub" id="rTest">▶ Test voice</button></div>
     <button class="btn rhGo" id="rGo" ${_q.length>2?'':'disabled'}>▶ Start the show</button>
     ${items.length?'':`<p class="note">No games finished ${RS.day===-1?'last night':'that day'} in your leagues, so tonight's show goes deep on every sport: the stories, the rumors, your shows and what's coming up.</p>`}</div>`;}
+const RTESTLINE="Good evening, and welcome to The Arena! What a night across the league, folks. Let's get right to it!";
+/* Dec 24 2026: The Arena.html#voicelines lists every line the show will say (read by shared/arena_voice_job.py on the PC) */
+async function rVoiceLines(){const out=new Set([RTESTLINE]),day=RS.day,mode=RS.mode,h=new Date().getHours();
+  for(const d of (h<15?[-1]:[0,-1])){RS.day=d;const [items]=await Promise.all([rLoad(),rExtras().catch(()=>null)]);for(const m of ['quick','full']){RS.mode=m;try{rBuild(items).forEach(x=>{if(x.say&&x.k!=='yt'&&x.k!=='clip'&&x.k!=='story')out.add(String(x.say));});}catch(e){console.log('voicelines',e);}}}
+  RS.day=day;RS.mode=mode;const p=document.createElement('pre');p.id='voicelines';p.textContent=JSON.stringify([...out]);document.body.appendChild(p);document.title='voice lines ready';}
 let RECAP_ITEMS=[],RQ=[],RI=0,RGEN=0,RPAUSE=false;
 function rTicker(){const all=RECAP_ITEMS.slice().sort((a,b)=>Object.keys(RL).indexOf(a.lg)-Object.keys(RL).indexOf(b.lg));return all.map(it=>{const {w,l}=rTeams(it.ev);return `<span class="${it.fav?'tf':''}"><b>${E(RL[it.lg][2].toUpperCase())}</b> ${E((w.team&&w.team.abbreviation)||rName(w))} ${E(w.score)} · ${E((l.team&&l.team.abbreviation)||rName(l))} ${E(l.score)}${/OT/.test(it.ev.status.type.detail||'')?' (OT)':''}</span>`;}).join('');}
 function rOpen(){RQ=rBuild(RECAP_ITEMS);RI=0;RPAUSE=false;let o=$('rShow');if(!o){o=document.createElement('div');o.id='rShow';document.body.appendChild(o);}
@@ -657,31 +665,45 @@ function rOpen(){RQ=rBuild(RECAP_ITEMS);RI=0;RPAUSE=false;let o=$('rShow');if(!o
   o.hidden=false;document.body.style.overflow='hidden';const tk=o.querySelector('.rTickIn');tk.style.animationDuration=Math.max(40,RECAP_ITEMS.length*4)+'s';rStep(++RGEN);}
 function rClose(){RGEN++;rStopAudio();try{speechSynthesis.cancel();}catch(e){}const o=$('rShow');if(o){o.querySelectorAll('video').forEach(v=>v.pause());o.hidden=true;o.innerHTML='';}document.body.style.overflow='';}
 /* Dec 8 (Josh: browser voices sound robotic): natural neural voices from the local voice server (shared/tts_server.py, port 8725). Falls back to the browser voice when it isn't running (e.g. on the phone). */
-const RNEURAL=[ /* [key, voice, label, extra speed %, pitch Hz] — "hype" presets push speed and pitch up for an excited, live-announcer feel */
- ['hype-guy','en-US-GuyNeural','🔥 Guy — announcer (default)',4,2],['hype-christopher','en-US-ChristopherNeural','🔥 Christopher — big-game announcer',6,2],['hype-andrew','en-US-AndrewMultilingualNeural','🔥 Andrew — excited',8,2],['hype-brian','en-US-BrianMultilingualNeural','🔥 Brian — excited',8,2],
+const RNEURAL=[['smooth','en-US-AndrewMultilingualNeural','★ The Arena voice (smooth, recorded)',0,0], /* [key, voice, label, extra speed %, pitch Hz] — "hype" presets push speed and pitch up for an excited, live-announcer feel */
+ ['hype-guy','en-US-GuyNeural','🔥 Guy — old announcer',4,2],['hype-christopher','en-US-ChristopherNeural','🔥 Christopher — big-game announcer',6,2],['hype-andrew','en-US-AndrewMultilingualNeural','🔥 Andrew — excited',8,2],['hype-brian','en-US-BrianMultilingualNeural','🔥 Brian — excited',8,2],
  ['andrew','en-US-AndrewMultilingualNeural','★ Andrew (natural, calm)',0,0],['christopher','en-US-ChristopherNeural','★ Christopher (deep)',0,0],['roger','en-US-RogerNeural','★ Roger (gravelly)',4,0],['eric','en-US-EricNeural','★ Eric (steady)',0,0]];
-const rNeuralPick=()=>{const n=RS.voiceName||'neural:hype-guy';if(!n.startsWith('neural:'))return null;return RNEURAL.find(x=>x[0]===n.slice(7))||RNEURAL[0];};
+const rNeuralPick=()=>{const n=RS.voiceName||'neural:smooth';if(!n.startsWith('neural:'))return null;return RNEURAL.find(x=>x[0]===n.slice(7))||RNEURAL[0];};
 const rNeural=()=>{const x=rNeuralPick();return x?x[0]:null;};
-let RAUDIO=null;const rWarmed=new Set();function rStopAudio(){try{if(RAUDIO){RAUDIO.pause();RAUDIO.src='';}}catch(e){}RAUDIO=null;}
-function rSayNeural(text,g,pick){const voice=pick[1];return new Promise(res=>{const a=new Audio();RAUDIO=a;let done=false;const fin=ok=>{if(done)return;done=true;clearTimeout(t);res(ok);};
-  const t=setTimeout(()=>fin(true),Math.max(9000,text.length*130));
-  const rate=Math.round(((RS.rate||1.08)-1)*100)+pick[3];
-  a.src='http://127.0.0.1:8725/tts?v='+encodeURIComponent(voice)+'&r='+rate+'&p='+pick[4]+'&t='+encodeURIComponent(text);
+let RAUDIO=null,RAEL=null,RTOK=0,RLINES={};const RBLOB={};
+/* Dec 24 2026 (Josh: "make the arena voice smoother"): ONE audio player for the whole show (phones keep it unlocked after the Start tap), every line comes from its
+   recording first (lines.json, made by shared/arena_voice_job.py), the next lines are loaded ahead so there is no gap, and the robot voice is only the last resort. */
+const rEl=()=>RAEL||(RAEL=new Audio());
+function rStopAudio(){RTOK++;if(RAUDIO){try{RAUDIO.onended=RAUDIO.onerror=null;RAUDIO.pause();}catch(e){}}RAUDIO=null;}
+const RLOCAL=location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+async function rLoadLines(){try{const j=await fetch(RYT+'lines.json',{cache:'no-store'}).then(r=>r.json());RLINES=(j&&j.lines)||{};}catch(e){}}
+const RPACK=()=>Object.keys(RLINES).length>0;
+const rTts=(text,p)=>'http://127.0.0.1:8725/tts?v='+encodeURIComponent(p[1])+'&r='+(Math.round(((RS.rate||1.08)-1)*100)+p[3])+'&p='+p[4]+'&t='+encodeURIComponent(text);
+/* where a line can come from, best first: [address, speed] */
+function rUrls(x){let p=rNeuralPick();if(!p||!x)return [];
+  /* Dec 24 2026, 11:49 AM (Josh: "not working on some of the stories, or runs late"): the new voice is slow to make live, so until tonight's lines are recorded the PC keeps the old voice and its recordings */
+  const ready=Object.keys(RLINES).length>0;if(RLOCAL&&!ready&&p[0]==='smooth')p=['smooth','en-US-GuyNeural','',4,2];const text=String(x.say||''),out=[],sp=(RS.rate||1.08)/1.08;
+  if(x.s&&x.s.audio&&(p[0]==='smooth'||!RLOCAL))out.push([RYT+x.s.audio,sp]);
+  if(RLINES[text]&&(p[0]==='smooth'||!RLOCAL))out.push([RYT+RLINES[text],sp]);
+  if(RLOCAL&&text)out.push([rTts(text,p),1],[rTts(text,p),1]);return out;}
+function rAhead(){for(const k of [1,2,3]){const x=RQ[RI+k];if(!x||!x.say||x.k==='clip'||x.k==='yt')continue;const u=rUrls(x)[0];if(!u||RBLOB[u[0]])continue;RBLOB[u[0]]='wait';
+  fetch(u[0]).then(r=>r.ok?r.blob():Promise.reject()).then(b=>{RBLOB[u[0]]=URL.createObjectURL(b);}).catch(()=>{delete RBLOB[u[0]];});}}
+function rFree(u){const b=RBLOB[u];if(b&&b!=='wait'){delete RBLOB[u];setTimeout(()=>URL.revokeObjectURL(b),60000);}}
+function rPlayUrl(url,speed,g){return new Promise(res=>{rStopAudio();const my=RTOK,a=rEl();RAUDIO=a;let done=false,last=-1,still=Date.now();
+  const fin=ok=>{if(done)return;done=true;clearInterval(chk);if(my===RTOK){a.onended=a.onerror=null;}rFree(url);res(ok);};
+  const b=RBLOB[url];a.src=b&&b!=='wait'?b:url;a.defaultPlaybackRate=a.playbackRate=speed||1;try{a.preservesPitch=true;}catch(e){}
   a.onended=()=>fin(true);a.onerror=()=>fin(false);
-  try{for(const k of [1,2]){const nx=typeof RQ!=='undefined'&&RQ[RI+k];if(nx&&nx.say&&!rWarmed.has(nx.say)){rWarmed.add(nx.say);fetch('http://127.0.0.1:8725/tts?v='+encodeURIComponent(voice)+'&r='+rate+'&p='+pick[4]+'&t='+encodeURIComponent(nx.say),{mode:'no-cors'}).catch(()=>{});}}}catch(e){}
-  const chk=setInterval(()=>{if(done)return clearInterval(chk);if(g!=null&&g!==RGEN){clearInterval(chk);rStopAudio();fin(true);}},200);
-  a.play().catch(()=>fin(false));});}
-/* Dec 17 2026: play a pre-rendered announcer file (the producer's stories) - same pause/stop handling as the live voice */
-function rPlayFile(url,g){return new Promise(res=>{rStopAudio();try{speechSynthesis.cancel();}catch(e){}const a=new Audio(url);RAUDIO=a;let done=false;
-  const fin=ok=>{if(done)return;done=true;clearInterval(chk);res(ok);};a.onended=()=>fin(true);a.onerror=()=>fin(false);
-  const chk=setInterval(()=>{if(g!=null&&g!==RGEN){rStopAudio();fin(true);}else if(typeof RPAUSE!=='undefined'){if(RPAUSE&&!a.paused)a.pause();else if(!RPAUSE&&a.paused&&!a.ended&&a.currentTime>0)a.play().catch(()=>{});}},250);
-  a.play().catch(()=>fin(false));});}
+  const chk=setInterval(()=>{if(my!==RTOK)return fin(true);if(g!=null&&g!==RGEN){rStopAudio();return fin(true);}
+    if(RPAUSE){if(!a.paused)a.pause();still=Date.now();return;}if(a.paused&&!a.ended&&a.currentTime>0)a.play().catch(()=>{});
+    if(a.currentTime!==last){last=a.currentTime;still=Date.now();}else if(Date.now()-still>(last>0?6000:/\/tts\?/.test(url)?(RPACK()?9000:20000):8000))fin(last>0);},200);
+  a.play().catch(e=>{if(my===RTOK&&!(e&&e.name==='AbortError'))fin(false);});});}
+async function rVoiceItem(x,g){if(RS.voice&&x&&x.say){try{speechSynthesis.cancel();}catch(e){}rAhead();for(const u of rUrls(x)){if(await rPlayUrl(u[0],u[1],g))return;if(g!=null&&g!==RGEN)return;}}return rSayBrowser(x&&x.say,g);}
+const rSay=(text,g)=>rVoiceItem({say:text},g);
 let RVOICE=null;function rVoices(){return ((window.speechSynthesis&&speechSynthesis.getVoices())||[]).filter(v=>/^en/i.test(v.lang));}
 function rVoice(){if(RVOICE)return RVOICE;const vs=rVoices();if(RS.voiceName){const v=vs.find(v=>v.name===RS.voiceName);if(v)return RVOICE=v;}
   const pref=[/(Guy|Andrew|Christopher|Eric|Davis|Brian|Roger|Steffan|Tony|Jason).*(Natural|Online)/i,/Google US English/i,/Google UK English Male/i,/Microsoft (Guy|Mark|David)/i,/en[-_]US/i];
   for(const p of pref){const v=vs.find(v=>p.test(v.name));if(v)return RVOICE=v;}return vs[0]||null;}
 /* Dec 8: smoother voice - speak one sentence at a time (long utterances stutter, especially on network voices) */
-async function rSay(text,g){const nv=RS.voice&&text&&rNeuralPick();if(nv){rStopAudio();try{speechSynthesis.cancel();}catch(e){}if(await rSayNeural(String(text),g,nv))return;}return rSayBrowser(text,g);}
 function rSayBrowser(text,g){return new Promise(res=>{if(!RS.voice||!window.speechSynthesis||!text){setTimeout(res,Math.min(7000,1600+String(text||'').length*45));return;}
   const parts=String(text).match(/[^.!?]+[.!?]+|\S[^.!?]*$/g)||[text];let i=0,done=false;const fin=()=>{if(!done){done=true;clearTimeout(t);res();}};const t=setTimeout(fin,Math.max(6000,text.length*110));
   try{speechSynthesis.cancel();}catch(e){}
@@ -710,7 +732,7 @@ async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;const
   else if(it.k==='story'){const s=it.s;const kk=String(s.kicker||'STORY').toUpperCase();const kc=/BREAK/.test(kk)?'kB':/RUMOR/.test(kk)?'kR':/REPORT/.test(kk)?'kP':/OFFICIAL|FINAL|CONFIRMED/.test(kk)?'kO':'kS';
     body.innerHTML=`<div class="rCard rBoard rNews rStory">${s.img?`<img class="rNImg" src="${E(s.img)}" alt="">`:''}<div class="rLg"><span class="rKick ${kc}">${E(kk)}</span> ${E([s.lg,s.desk&&s.desk!==s.lg?s.desk:''].filter(Boolean).join(' \u00b7 '))}</div><div class="rNH">${E(s.headline)}</div>`+
       `${(s.points||[]).length?`<ul class="rPts">${s.points.map((p,i)=>`<li style="animation-delay:${1.2+i*2.6}s">${E(p)}</li>`).join('')}</ul>`:''}${s.quote&&s.quote.text?`<blockquote class="rQ">\u201c${E(s.quote.text)}\u201d<cite>\u2014 ${E(s.quote.who||'')}</cite></blockquote>`:''}<div class="rSrc">${E(s.source?'Source: '+s.source:'')}</div></div>`;
-    if(!(s.audio&&RS.voice&&await rPlayFile(RYT+s.audio,g)))await rSay(it.say,g);await new Promise(r=>setTimeout(r,700));}
+    await rVoiceItem(it,g);await new Promise(r=>setTimeout(r,700));}
   else if(it.k==='news'){const a=it.a;const img=a.images&&a.images[0]&&a.images[0].url;body.innerHTML=`<div class="rCard rBoard rNews">${img?`<img class="rNImg" src="${E(img)}" alt="">`:''}<div class="rLg">${E(it.tag||a.lg||'')}</div><div class="rNH">${E(a.headline||'')}</div>${a.card?`<div class="rHd" style="text-align:left;white-space:pre-line;font-size:clamp(14px,1.7vw,18px);line-height:1.45">${E(a.card)}</div>`:a.description?`<div class="rHd">${E(rCut(a.description,40))}</div>`:''}</div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,600));}
   else if(it.k==='list'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">${E(it.sub||'')}</div><div class="rNH">${E(it.title||'')}</div>${(it.rows||[]).map(r=>`<div class="rNRow">${E(r)}</div>`).join('')}</div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,1000));}
   else if(it.k==='board'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">Around ${E(RL[it.lg][2].toLowerCase())}</div><div class="rRows">${it.list.map(x=>{const {w,l}=rTeams(x.ev);return `<div class="rRow ${x.fav?'isFav':''}"><span>${E(rName(w))}</span><b>${E(w.score)}</b><span>${E(rName(l))}</span><b class="m">${E(l.score)}</b><em>${E(x.ev.status.type.shortDetail||'Final')}</em></div>`;}).join('')}</div></div>`;await rSay(it.say,g);await new Promise(r=>setTimeout(r,1200));}
@@ -722,7 +744,7 @@ async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;const
   if(!(await rWait(g)))return;if(g!==RGEN)return;RI++;rStep(g);}
 function rListHtml(){return RQ.map((x,i)=>{const t=x.k==='card'?(()=>{const {w,l}=rTeams(x.it.ev);return rName(w)+' '+w.score+', '+rName(l)+' '+l.score;})():x.k==='clip'?'   ▸ '+(x.h.headline||'clip'):x.k==='bump'?'— '+x.title+' —':x.k==='board'?'Around '+RL[x.lg][2].toLowerCase():x.k==='news'?'   • '+(x.a.headline||''):x.k==='story'?'   \u25c6 '+(x.s.headline||''):x.k==='yt'?'   ▸ '+(x.c.name||'')+': '+(x.c.title||''):x.k==='list'?'— '+x.title+' —':x.k==='open'?'Opening':'Closing';return `<button class="rLi ${i===RI?'on':''} ${x.k}" data-rgo="${i}">${E(t)}</button>`;}).join('');}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.id==='rGo'){rWhoosh();try{if(window.speechSynthesis){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(''));}}catch(x){}rOpen();return;}
+  if(b.id==='rGo'){rWhoosh();try{const a=rEl();a.src='data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA==';a.play().catch(()=>{});}catch(x){}try{if(window.speechSynthesis){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(''));}}catch(x){}rOpen();return;}
   if(b.dataset.rday){const v=+b.dataset.rday;RS.day=Math.min(0,RS.day+v);rsave();render();return;}
   if(b.dataset.rlg){const lg=b.dataset.rlg,i=RS.lgs.indexOf(lg);if(i>=0)RS.lgs.splice(i,1);else{RS.lgs.push(lg);RS.lgs.sort((a,c)=>Object.keys(RL).indexOf(a)-Object.keys(RL).indexOf(c));}rsave();render();return;}
   if(b.dataset.rmode){RS.mode=b.dataset.rmode;rsave();render();return;}
@@ -737,10 +759,10 @@ document.addEventListener('keydown',e=>{const o=$('rShow');if(!o||o.hidden)retur
 if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{RVOICE=null;};
 document.addEventListener('change',e=>{if(e.target.id==='rVoiceSel'){RS.voiceName=e.target.value;RVOICE=null;rsave();}});
 document.addEventListener('input',e=>{if(e.target.id==='rRate'){RS.rate=+e.target.value;rsave();}});
-document.addEventListener('click',e=>{if(e.target.id==='rTest'){rSay("Good evening, and WELCOME to The Arena Tonight! What a night across the league, folks! Let's get right to it!",null);}});
+document.addEventListener('click',e=>{if(e.target.id==='rTest'){rSay(RTESTLINE,null);}});
 if(window.speechSynthesis&&speechSynthesis.getVoices().length===0)speechSynthesis.addEventListener('voiceschanged',()=>{if(S.desk==='recap'&&!document.getElementById('rShow')?.offsetParent)render();},{once:true});
 
-render();
+if(location.hash==='#voicelines')rVoiceLines();else render();
 }
 </script>
 <script>/* Shows home 'Today' line (Dec 8 2026): mark The Arena as opened today in shows.progress (only its own entry) */
