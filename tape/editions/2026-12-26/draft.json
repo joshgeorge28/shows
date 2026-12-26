@@ -1,0 +1,1480 @@
+{
+ "built": "2026-12-26T00:20:07+00:00",
+ "date": "2026-12-26",
+ "title": "Week of Dec 21–24",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "chapters": [
+  {
+   "id": "open",
+   "title": "The week in one minute"
+  },
+  {
+   "id": "board",
+   "title": "Scoreboard"
+  },
+  {
+   "id": "why",
+   "title": "What moved it and why"
+  },
+  {
+   "id": "data",
+   "title": "The reports"
+  },
+  {
+   "id": "report",
+   "title": "Report of the week: PCE"
+  },
+  {
+   "id": "dollar",
+   "title": "The dollar"
+  },
+  {
+   "id": "futures",
+   "title": "Your futures"
+  },
+  {
+   "id": "stocks",
+   "title": "Big movers"
+  },
+  {
+   "id": "earnings",
+   "title": "Earnings"
+  },
+  {
+   "id": "company",
+   "title": "Company deep dive: Nvidia"
+  },
+  {
+   "id": "under",
+   "title": "Under the hood"
+  },
+  {
+   "id": "levels",
+   "title": "Key levels"
+  },
+  {
+   "id": "lesson",
+   "title": "Chart lesson"
+  },
+  {
+   "id": "long",
+   "title": "Long-term corner"
+  },
+  {
+   "id": "ahead",
+   "title": "The week ahead"
+  },
+  {
+   "id": "close",
+   "title": "Three things"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "open",
+   "label": "The week in one minute",
+   "text": "Good morning, Josh, and Merry Christmas. This is The Weekly Tape for the week of December 21 through December 24, 2026. A short week, three and a half days of trading, and a lot packed into it. Here it is in three sentences. Congress sent the president a bill that limits chip sales to China, and chip stocks took their second beating of the month. Then Washington and Beijing stretched their trade truce by six months, and the rest of the market kept climbing without the chips. And the Fed's favorite inflation gauge came in at its highest yearly rate in three years, while the 10-year Treasury yield closed above 5% all four days. Last weekend that would have sounded like a recipe for a bad week. The S&P 500 gained 1.78% instead, and closed Thursday at its highest level since the middle of November. So here's our question for the show. When a market gets bad news and goes up anyway, is that strength, or is that just an empty room on a holiday? We'll look at both answers.",
+   "src": [
+    "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/",
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "open",
+   "label": "How the show runs",
+   "text": "The plan. Scoreboard first. Then what really moved prices, with the evidence. Then the economic reports, and right after them something new, a full lesson on one report. This week it's PCE inflation, the one the Fed watches most. Then the dollar, your futures, the big stock moves and earnings. After that, the other new piece, a deep dive on one company. We start with Nvidia, because this fall's whole story runs through it. We finish under the hood, with key levels, a chart lesson, the long-term corner, and next week. Same ground rule as always. When I say something caused a move, I'll tell you how good the evidence is. When nobody knows, I'll say so. This is education, not financial advice, and nobody here will tell you to buy or sell anything."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "open",
+   "label": "Catching you up: the story so far",
+   "text": "Before we start, let me catch you up, in case the last few weeks are a blur. All year there's been a war with Iran, and it squeezed the world's oil. Expensive oil pushed up inflation. So in September the Federal Reserve raised interest rates for the first time in three years. On December 9 it raised them again, by a unanimous vote, to a range of 4.00% to 4.25%. Meanwhile the stock market had been carried by artificial intelligence, the chips and the data centers. The S&P 500 set its record on October 6, at 7,818.93. Then people started asking who pays for all that building when money is expensive. From that top to December 15, the S&P fell almost 12%, and Nvidia was cut in half. Then came a sharp turn. In three days, the 16th through the 18th, the S&P gained back nearly 6%, with chips leading. That's where last week's show ended.",
+   "src": [
+    "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+    "https://finance.yahoo.com/quote/%5EGSPC/history/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "open",
+   "label": "Catching you up: where we stand now",
+   "text": "So where does that leave us this morning? The S&P closed Thursday at 7,430.93. It has now made back 58% of what it lost in the fall. It's about 5% under the record. Three words still explain nearly everything. Oil, rates, and AI. Oil has calmed down some, to about $81. Rates have not calmed down at all. And AI has split in two. The companies that make the chips had a rough week. The big companies that use them had a good one. Hold on to that split. It's the most important thing that happened, and most headlines missed it. If you want one market to follow into Monday, follow the 10-year Treasury yield. It ended the week at 5.03%. Stocks have been ignoring it for two weeks. See if they still are. You don't need a position on to learn from that. You just need to look once in the morning and once at the close, and write down what each one did.",
+   "src": [
+    "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/",
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "board",
+   "label": "The scoreboard: stocks",
+   "text": "The scoreboard. Index futures are all the March contract, last Friday's close to Thursday's early close. S&P 500 futures finished at 7,494.25, up 1.66%. Dow futures led the way, at 50,880, up 1.75%. Nasdaq futures closed at 28,272.50, up only 0.55%. And the Russell 2000, the small companies, closed at 2,719.50, up 0.45%. Compare that with the week before. Then, the Nasdaq led by a mile and the Dow lagged. This week they traded places. The old, steady companies carried the market, and technology rode in the back seat. And notice the small companies. A strong week usually brings them along. Less than half a percent isn't coming along. Small companies borrow more, and they borrow at rates that move, so a 5% world is hardest on them. That gap is a small piece of evidence that rates still matter, even on days when the S&P pretends they don't.",
+   "table": {
+    "head": [
+     "Market",
+     "Close",
+     "Week",
+     "High",
+     "Low"
+    ],
+    "rows": [
+     [
+      "S&P 500 futures",
+      "7,494.25",
+      "+1.66%",
+      "7,499.75",
+      "7,344.25"
+     ],
+     [
+      "Nasdaq futures",
+      "28,272.50",
+      "+0.55%",
+      "28,389.50",
+      "27,577.75"
+     ],
+     [
+      "Dow futures",
+      "50,880.00",
+      "+1.75%",
+      "50,921.00",
+      "49,897.00"
+     ],
+     [
+      "Russell 2000 futures",
+      "2,719.50",
+      "+0.45%",
+      "2,728.20",
+      "2,686.40"
+     ],
+     [
+      "Gold",
+      "3,646.70",
+      "-0.85%",
+      "3,708.00",
+      "3,581.60"
+     ],
+     [
+      "Silver",
+      "42.75",
+      "-0.89%",
+      "43.84",
+      "40.84"
+     ],
+     [
+      "Crude oil",
+      "80.93",
+      "+0.30%",
+      "85.08",
+      "80.19"
+     ],
+     [
+      "U.S. dollar index",
+      "106.06",
+      "-0.22%",
+      "106.48",
+      "105.97"
+     ],
+     [
+      "10-year Treasury yield",
+      "5.028",
+      "+5 bps",
+      "5.04",
+      "5.00"
+     ],
+     [
+      "VIX",
+      "14.82",
+      "-14.78%",
+      "18.22",
+      "14.69"
+     ],
+     [
+      "Bitcoin",
+      "49,880",
+      "+7.49%",
+      "50,583",
+      "44,472"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "board",
+   "label": "The scoreboard: everything else",
+   "text": "Everything else. Gold closed at $3,646.70, down 0.85%. Silver closed at $42.75, down 0.89%. Crude oil finished at $80.93, up 0.3%. That sounds sleepy, but it was above $85 on Tuesday, so there's a story in there. The dollar index eased to 106.06, down 0.22%. The 10-year Treasury yield rose about 5 basis points, to 5.03%. A basis point is one hundredth of a percent. The VIX, the market's fear gauge, dropped to 14.82. Remember that number. Five weeks ago it was near 36. We'll count how rare that is later on. And Bitcoin, one line. It's up about 7% on the week, close to $50,000, and still down 43% for the year. Add it up. Stocks up, yields up, fear way down, gold down. That's a market that has decided the economy is fine and the danger has passed. Our job is to ask whether it checked."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "board",
+   "label": "Day by day",
+   "text": "Now walk through it with me, in S&P futures. Monday, up 0.58%. A calm, friendly day. Carmakers and big internet names led. Chip equipment companies were already falling, because the House was about to vote on the export bill. Tuesday, down 0.42%. The bill had passed, chips were hit hard, and the Nasdaq lost 1.29%. If you only watched the Nasdaq, it felt ugly. If you watched the Dow, it felt like nothing happened. The Dow was basically flat. Wednesday, up 0.79%. The big inflation report came out at 8:30 in the morning. Stocks dipped for about an hour, then climbed all afternoon, and got one more push ten minutes before the close when the trade truce was announced. Thursday, half a day, up 0.71%, and it closed near the high of the week. So three up days and one small down day. The average day covered about 82 points from high to low. Over the four weeks before, it was 165. The market moved half as much and still made progress. After the month we just had, a trader would have felt that quiet right away.",
+   "src": [
+    "https://finance.yahoo.com/markets/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "why",
+   "label": "The big question",
+   "text": "So why did it move? Four things. One, the chip bill in Congress. Two, the trade truce with China. Three, a tug of war in oil. And four, something missing, which was fear, and most of the traders. I want to take them in order and test each one the same way. Did the timing fit? Did the right stocks move? And what would prove it wrong?",
+   "src": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "why",
+   "label": "One: the chip bill",
+   "text": "Start with the bill. It's called the Export Controls Modernization Act. It keeps the most powerful AI chips away from China, it limits some of the next tier, and it also reaches the machines that make chips. On Monday the House passed it 331 to nothing. The Senate had already passed it without a single objection. You don't see votes like that very often. Now look at who fell. On Tuesday, KLA lost 5.88%. Lam Research lost 5.78%. Applied Materials lost 5.6%. AMD lost 5.8%, and Nvidia lost 4.6%. Here's why the first three got it worst. They don't sell chips. They sell the machines that make them, and China buys a lot of machines. By one count, China is about a third of sales at Lam and KLA, and about a quarter at Applied Materials. So the companies with the most to lose lost the most. And while all that was going on, eight of the eleven sectors in the S&P were higher at midday. That's not a market selling off. That's a market changing its mind about one group.",
+   "src": [
+    "https://pro.thestreet.com/stock-market-today/2026-12-22",
+    "https://cnttrading.substack.com/p/daily-market-2026-12-22",
+    "https://startupfortune.com/a-nvidia-chip-bill-hit-kla-applied-materials-and-lam-research-hardest/",
+    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c01",
+   "chapter": "why",
+   "video": "jLjZOZsI-t8",
+   "start": 0,
+   "end": 110,
+   "source": "cme",
+   "channel": "CME Group",
+   "title": "Nasdaq-100 futures snapped 4-day streak on export concerns. 12/22/26",
+   "headline": "CME Group: Nasdaq futures snap a four-day streak on export worries",
+   "url": "https://www.youtube.com/watch?v=jLjZOZsI-t8",
+   "cue": null,
+   "cue_end": null,
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "why",
+   "label": "Grading the chip evidence",
+   "text": "That was the exchange's own floor report from Tuesday. Notice he mentioned a second thing. The same day, S&P Global cut Nvidia's credit rating by one notch, to double A minus. We'll get to why in the company section. It matters here because Nvidia had two pieces of bad news on one day, so you can't pin its whole drop on the bill. But the equipment makers had no such excuse. They got hit first and hardest, before Nvidia really moved, and on the day of the vote. The timing fits. The order of the losers fits. I'd call that strong evidence. What would prove it wrong? If those stocks had bounced right back once the president started talking about a veto. Here's what they did on Wednesday. Nvidia jumped 4.36%, and won back most of its loss. Applied Materials gained 0.72%. Lam gained 0.67%. So the equipment names barely bounced. The market is treating the damage to them as real, and that makes the case stronger.",
+   "src": [
+    "https://thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+    "https://pro.thestreet.com/stock-market-today/2026-12-22"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "why",
+   "label": "Will he, won't he",
+   "text": "Now the president's part, because the words moved prices three days in a row. On Tuesday, asked if he'd sign it, he said, we'll see. He told the Wall Street Journal that the bill could push these stocks down very substantially. At about two in the morning on Wednesday, he texted the same paper that it would likely set off a large trade war. Traders heard a veto coming, and chips rallied. Then on Thursday, just after noon, he told NBC News he will sign it, and that he won't veto it. As of Thursday evening it wasn't on the list of signed bills. He has until January 1. So look at the sequence. Wednesday's chip rally was built partly on hope for a veto. By Thursday afternoon that hope was gone. And the chip index slipped 0.9% on Thursday while everything else went up. That tells you some of Wednesday's gain was borrowed. It's a good lesson in general. A rally on something a politician might do is only as solid as his next sentence.",
+   "src": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+    "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "why",
+   "label": "Two: the trade truce",
+   "text": "Second driver. On Wednesday, at 3:50 in the afternoon, the Treasury secretary and the trade representative announced that the truce with China runs another six months, to July 10. It was due to end January 10. How do we know that moved prices? We can look at the clock. S&P futures were at 7,435 just before it, and 7,441 a few minutes later. Nasdaq futures jumped about 45 points in that same window. Rare earth miners, the American companies that do well when China cuts off supply, dropped within a minute. Critical Metals was up 36% on the day before the news. It closed up 14%. That's as clean as evidence gets. A known minute, and opposite moves in exactly the stocks that should move opposite. But now the size. The S&P had already gained most of its day before 3:50. The truce added a little on Wednesday, and probably helped Thursday's open. So it's a real cause, and a smaller one than the headlines made it sound. One warning label. The truce covers tariffs. Officials say it doesn't cover the chip bill, and China has promised what it calls resolute countermeasures if that bill becomes law.",
+   "src": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+    "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill",
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "why",
+   "label": "Three: the oil tug of war",
+   "text": "Third, oil. This one had two chapters. Tuesday, crude jumped 3.27%, and touched $85.08. Yemen's Houthis said they had hit Saudi energy sites, including Aramco facilities in Riyadh. The same day, Iran's Revolutionary Guard said four tankers were on fire near the Strait of Hormuz. Wednesday, it gave all of it back, down 3.62%. The president said there was no immediate plan for new action against Iran. On top of that, the government's count showed American crude in storage went up by 828,000 barrels, when it was expected to fall. So by Thursday, crude was $80.93, almost exactly where it began. Two big days that canceled out. If you only looked at the weekly number, you'd say nothing happened in oil. Somebody who traded it would tell you a very different story.",
+   "src": [
+    "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+    "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-2026"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c02",
+   "chapter": "why",
+   "video": "Ve85raN1hXM",
+   "start": 43,
+   "end": 137,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "Oil Prices Fall, but AI Could Keep Energy Costs Climbing",
+   "headline": "Schwab Network: why oil and diesel eased into Christmas",
+   "url": "https://www.youtube.com/watch?v=Ve85raN1hXM",
+   "cue": "We've got oil closer to $80 a barrel.",
+   "cue_end": "So I wouldn't be surprised to see diesel fuel cross below $4.50 a gallon middle of the year.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "why",
+   "label": "Four: the missing fear",
+   "text": "Diesel under $5 is worth more to the average trucker than anything the S&P did this week, and cheaper fuel is the friendliest thing that could happen to inflation. He runs a propane trade group, so weigh that, but the price is the price. Fourth driver, the quiet. This is the one I can't prove, so I'll label it that way. Volume was thin. One market reporter on the floor said Wednesday's volume in S&P futures was among the lowest of the whole year. Last week's record options expiration was behind us. And with fear dropping, people who had bought protection let it go, and that tends to lift prices a little by itself. Put together, that gives you a market that drifts up unless something pushes it down. The chip bill pushed on one group. Nothing pushed on the rest. What would prove me wrong? If heavy volume comes back in January and prices keep climbing just the same, then this was real demand all along, and not just an empty room.",
+   "src": [
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+    "https://www.youtube.com/watch?v=WMKfm5q9lm8"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "why",
+   "label": "Putting it in order",
+   "text": "Let me rank them. The chip bill was the biggest single force, but only for one corner of the market. For everything else, the biggest force was the absence of bad news plus a holiday drift. The truce comes third, and it was real but small. Oil was loud and ended up nowhere. Now go back to the question from the top. Strength, or an empty room? Here's one point for strength. Chips are the heart of this market, the fund that tracks them lost 4.67%, and the S&P still gained almost 2%. A month ago that couldn't have happened. When chips fell in November, everything fell. This time the money moved to other stocks instead of leaving. And here's the point for the empty room. It took place in three and a half days, at Christmas, on thin volume. You don't grade a boxer on shadow boxing. January is when the other fighter shows up.",
+   "src": [
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "data",
+   "label": "The reports: a worried shopper",
+   "text": "Now the scheduled events. What was expected, what came out, and what the market did. Tuesday, 10:00 AM. Consumer confidence for December. Forecasters expected about 101.6. It came in at 92.2, down from 102.4 in November. That's a big miss. The part that asks about the next six months fell to 73.8. The people who run the survey say that under 80 has often been a warning sign of recession. So what did markets do with it? Almost nothing. The 10-year yield ended Tuesday right where it started. Traders were busy with chips. Why the shrug? Because lately people have been telling surveys that they feel terrible, and then going out and spending anyway. The survey was also taken from December 1 through the 16th, which was the worst stretch for stocks. So it measured people's mood at the bottom. I'd watch the January number. If stocks are back up and confidence isn't, then the worry is about jobs and prices, and that would be a different animal.",
+   "src": [
+    "https://finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-december-150000829.html",
+    "https://au.investing.com/news/stock-market-news/us-weekly-economic-data-growth-holds-housing-and-sentiment-weaken-93CH-4853726"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "data",
+   "label": "The reports: Wednesday morning",
+   "text": "Wednesday, 8:30 AM, everything landed at once. Economic growth for the third quarter, the final count, 4.3% a year. Exactly as expected, and up from 2.2% in the spring. That's a strong number. New claims for unemployment, 181,000. Forecasters had around 190,000. Lower is better. Very few people are being laid off. Then a weak spot. Orders for durable goods, the big things meant to last, like machines and planes. They fell 1.6% in November, and forecasters wanted a drop of about half that or less. The part economists watch, business equipment without aircraft, fell 1.5%. And at 10:00 AM, new home sales came in at a yearly pace of 562,000, about 26% lower than a year ago. So the shopper and the job market are fine. Factories and housing are not. That's what higher interest rates look like in real life. They don't hit everybody. They hit whoever needs a loan.",
+   "src": [
+    "https://www.briefing.com/page-one",
+    "https://au.investing.com/news/stock-market-news/us-weekly-economic-data-growth-holds-housing-and-sentiment-weaken-93CH-4853726",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "data",
+   "label": "The reports: the one everyone waited for",
+   "text": "And in that same minute, the big one. Core PCE, the Fed's inflation gauge without food and energy. For the month, up 0.2%, right on the forecast. For the year, 3.4%. The month before it was 3.3%. That's the highest since November of 2023, and the Fed's goal is 2%. We'll take that report apart in the next section. Here's just the first reaction. S&P futures were near 7,400 before the number, and about 15 points lower twenty minutes later. Gold slid from about $3,618 to around $3,589 by ten o'clock. The dollar ticked up. So the first move said, higher rates, and I don't like it. Then it all reversed. By the close the S&P was up 0.79% and gold was up 0.31%. The first hour was wrong about the day. It often is. Here's how the bond pit saw it that same morning.",
+   "src": [
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "https://hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-as-headline-inflation-falls-and-core-inflation-rises/"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c03",
+   "chapter": "data",
+   "video": "cYXItntwonk",
+   "start": 0,
+   "end": 132,
+   "source": "cme",
+   "channel": "CME Group",
+   "title": "10-Year T-Note futures fall to 2.5-week low on firm data. 12/23/26",
+   "headline": "CME Group: Treasury futures hit a two-and-a-half-week low on the data",
+   "url": "https://www.youtube.com/watch?v=cYXItntwonk",
+   "cue": null,
+   "cue_end": null,
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "data",
+   "label": "What it did to the Fed's odds",
+   "text": "He said the core number was a tick higher than expected. To be exact, the monthly number matched the forecast. It was the yearly rate that some forecasters had a tenth lower. Now, the Fed. Before the report, traders saw about an 85% chance of another quarter point hike on January 27. After the report, about 85%. So a report the whole week was built around changed the odds by roughly nothing. That's worth understanding. Markets don't move on whether news is good or bad. They move on whether it's different from what's already in the price. A hike in January was already in there. To move the odds, this report needed to be shocking, and it was only stubborn. The Fed's own forecast points the same way. The middle estimate has two more hikes in 2027. And here's a detail for your calendar. The next PCE report comes out January 28, the day after the Fed decides. So the January decision will lean on the jobs report on January 8, and on consumer prices on January 13.",
+   "src": [
+    "https://hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-as-headline-inflation-falls-and-core-inflation-rises/",
+    "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot",
+    "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "report",
+   "label": "What PCE is",
+   "text": "New segment. Every week, one report, from the inside out. We start with the one the Fed cares about most. PCE. It stands for personal consumption expenditures, which is a very government way of saying, everything people buy. The report actually has three things in it. How much money Americans made last month. How much they spent. And how much the prices of the things they bought went up. That last piece is the PCE price index, and it's the one traders wait for. You'll hear two versions. Headline is everything. Core leaves out food and energy. People get mad about that, and I understand it, because everybody eats and everybody drives. But core isn't pretending those don't matter. Gas and grocery prices jump around with weather and war. Core tries to see the slower thing underneath, the part the Fed can actually do something about. Here's what people get wrong. They think inflation coming down means prices come down. It doesn't. If inflation goes from 4% to 3%, prices are still going up, just more slowly. Your grocery bill doesn't go back to what it was. It just stops running away so fast.",
+   "src": [
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "https://www.bea.gov/resources/learning-center/what-to-know-prices-inflation"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "report",
+   "label": "Who makes the number",
+   "text": "Who decides this number? It isn't the Fed, and it isn't the White House. It comes from the Bureau of Economic Analysis, a small agency inside the Commerce Department. The same people count GDP. Taxpayers pay for it. The Fed is just the most famous customer. For years the Fed leaned on the other inflation report, CPI. It moved toward PCE around the year 2000, and in 2012 it made it official. When you hear the Fed has a 2% goal, that's 2% on this index, the headline version, measured over a year. How does it stay secret? The numbers are finished the afternoon before. The staff who see them work locked in. The president gets an early copy, through his economic advisers. A few Commerce officials can see it, no more than thirty minutes ahead. Everyone else on earth, the biggest bank and you, gets it at the same second. 8:30 in the morning, Eastern. That matters to a trader. Nobody at a desk has it early. What they have is a computer that reads it in a tiny fraction of a second. So you're never going to be first. That isn't the game you're playing.",
+   "src": [
+    "https://www.bea.gov/about/policies-and-information/data-dissemination",
+    "https://www.bea.gov/sites/default/files/2018-04/BEA%20Data%20Integrity%20Final_0.pdf",
+    "https://www.schwab.com/learn/story/cpi-vs-pce-inflation-whats-difference"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "report",
+   "label": "How the number is made",
+   "text": "Now, how do you actually make it? Here's the surprise. For the most part, the agency doesn't send anybody to check prices. It borrows them. By one Fed estimate, more than 70% of the prices come straight out of the CPI report that came out two weeks earlier. A good part of the rest, especially medical care, comes from the producer price report. So by the time PCE shows up, most of the ingredients have been sitting on the counter for days. That's why forecasters are usually so close. What makes PCE different is the basket, how much of each thing counts. CPI asks households what they paid out of their own pocket. PCE looks at what businesses sold, and it also counts what somebody else paid for you. If your employer pays for your health insurance, or Medicare pays a parent's doctor, that's in PCE, and it isn't in CPI. So medical care is much bigger in PCE. And housing is much smaller. Rent and housing are about a third of CPI, but only about 16% of PCE. Keep those two facts in your pocket. They explain nearly every gap you'll ever see between the two reports.",
+   "src": [
+    "https://www.schwab.com/learn/story/cpi-vs-pce-inflation-whats-difference",
+    "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/understanding-pce-deflators-a-primer-on-the-fe",
+    "https://www.bea.gov/help/faq/555"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "report",
+   "label": "The beef and chicken example",
+   "text": "There's one more difference, and it's the clever one. Let me show you with groceries. Say last month you bought ten pounds of beef at $5 and ten pounds of chicken at $3. That's $80. This month beef jumps to $6, and chicken stays at $3. One way to measure it is to keep the old cart. Same ten and ten. Now it costs $90. That's 12.5% inflation. But you're not a robot. You see the beef price and you buy eight pounds of beef and twelve of chicken. If you measure with this new cart, prices went up about 10.5%. Which one's right? PCE says, both, and takes a middle number, about 11.5%. It refreshes the cart all the time. CPI mostly holds the cart still for a year. So CPI usually runs a little hotter. From 2000 through 2024 it ran higher by about four tenths of a point a year. Usually. Not right now. The latest core CPI is 2.9%. Core PCE is 3.4%. It's flipped upside down, and that's rare. In records going back to 1960, core PCE has been above core CPI only about one month in five.",
+   "src": [
+    "https://www.schwab.com/learn/story/cpi-vs-pce-inflation-whats-difference",
+    "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/understanding-pce-deflators-a-primer-on-the-fe",
+    "https://maseconomics.com/us-pce-inflation-november-2026/",
+    "https://www.bea.gov/help/faq/555"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "report",
+   "label": "Why it's upside down this year",
+   "text": "So why is the Fed's number hotter than the famous one? Go back to those two facts in your pocket. Housing inflation has been cooling. Housing is a huge piece of CPI, so CPI got to cool down with it. It's a small piece of PCE, so PCE didn't get as much help. Medical care and financial services have been running hot. Those are bigger in PCE. So PCE got pulled up by things that CPI barely sees. There's something else in there that sounds crazy. Part of PCE is the price of managing money. When the stock market goes up, the fees people pay their money managers go up, and for years that counted as inflation. This September the agency changed how it measures that piece, so the number means something a little different now. So picture it. Two honest agencies, two honest numbers, half a point apart, and they can both be right. One is closer to what leaves your wallet. The other is closer to what the whole country consumes. The Fed picked the second one. And right now that choice is a big reason rates are going up instead of holding still. Here's a strategist from Schwab on why this inflation is hard to shake.",
+   "src": [
+    "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/understanding-pce-deflators-a-primer-on-the-fe",
+    "https://www.schwab.com/learn/story/cpi-vs-pce-inflation-whats-difference",
+    "https://maseconomics.com/us-pce-inflation-november-2026/"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c04",
+   "chapter": "report",
+   "video": "hE9ULk66IoA",
+   "start": 374,
+   "end": 517,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "Why AI CapEx Slowdown Matters; 2027's Earnings, Inflation Backdrop | 2027 Schwab Market Outlook",
+   "headline": "Schwab's Liz Ann Sonders: the problem is how many prices are rising",
+   "url": "https://www.youtube.com/watch?v=hE9ULk66IoA",
+   "cue": "And let's talk about where inflation fits in all of this",
+   "cue_end": "They don't just look at the TV, see the headline and say, okay, I feel better.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "report",
+   "label": "The chain from the number to your chart",
+   "text": "She said the problem is breadth, how many different prices are rising at once. That was recorded a week earlier, before this report, and the report backed her up. Now the part you trade. How does one number get from Washington to a gold chart? It's a chain. Link one, the number is hotter than expected. Link two, traders decide the Fed will hike more, or hold high for longer. Link three, Treasury yields go up, the 2-year most of all. Link four, the dollar gets a lift, because it pays more to hold dollars. Link five, gold gets squeezed twice, by the dollar and by the yield. Stocks come last, and they're the messy ones. Higher rates hurt what future profits are worth today. But a strong economy means more profits. So stocks can go either way, and they often change their mind by lunch. You saw that whole chain on Wednesday. Yields up, dollar up, gold down about $29 in ninety minutes, stocks down fifteen points. Textbook. And then by noon nobody cared. The chain is real. What it doesn't tell you is how long it lasts.",
+   "src": [
+    "https://hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-as-headline-inflation-falls-and-core-inflation-rises/",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "report",
+   "label": "Does it really move markets? I counted",
+   "text": "So does PCE day really shake things up? I counted, because everybody says it does. There were 13 of these releases in 2026. On those days the S&P 500 moved an average of 0.57%, up or down. On all days this year, the average was 0.72%. So PCE day was quieter than a normal day. Gold, the same. An average move of 1.05% on PCE days, against 1.34% on a regular day. The dollar, 0.20% against 0.27%. The 10-year yield moved two and a half basis points, against about three and a half. Every one of them was quieter than normal. I didn't expect it to be that lopsided. Why? You already know. The ingredients came out two weeks earlier, in CPI and producer prices. By the time PCE arrives, it's old news in a new suit. And direction? The S&P was up on 7 of the 13 and down on 6. Gold was up on 9 of 12, in a year when gold had a rough time. That's a small sample, so please don't build anything on it. One caution about all this. Daily closes hide the first hour. The minute after 8:30 can still be wild, even when the day ends up dull.",
+   "src": [
+    "https://fred.stlouisfed.org/releases/calendar?rid=54&y=2026",
+    "https://finance.yahoo.com/quote/%5EGSPC/history/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "report",
+   "label": "How to read one on release morning",
+   "text": "Here's how to read one yourself, in order. It takes about two minutes. First, before it comes out, write down the forecast. Core for the month is the line that matters most. If you don't know what was expected, the number means nothing. Second, at 8:30, compare core for the month to that forecast. One tenth higher or lower is a surprise. Two tenths is a big one. Third, find the unrounded number. News sites post it within minutes. This week the headline said 0.2%. The real figure was 0.246%. That's a hair from rounding up to 0.3%. Same report, but one is good news and the other isn't. Fourth, check the revision. Last month's number often changes. This time October's headline rate was bumped up to 3.9%. Fifth, look at the last three months together. One month is noise. The last three, stretched to a yearly pace, come to 3.7%. The Fed wants 2. Now put it together. On the forecast, but only just. The past revised up. And the recent trend is faster than the yearly rate. So that report was a little worse than its headline. The 10-year yield rose, and it stayed up. The bond market read the fine print.",
+   "src": [
+    "https://hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-as-headline-inflation-falls-and-core-inflation-rises/",
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c05",
+   "chapter": "report",
+   "video": "MArt5ByIsWo",
+   "start": 180,
+   "end": 286,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "McCurdy: Why Bonds and TIPS Deserve a Closer Look Over AI",
+   "headline": "Casey McCurdy: hitting 2% and averaging 2% are not the same thing",
+   "url": "https://www.youtube.com/watch?v=MArt5ByIsWo",
+   "cue": "You make an interesting distinction between inflation reaching 2% and averaging 2%.",
+   "cue_end": "And that's what matters when it comes to inflation protected securities.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "report",
+   "label": "What it means at your kitchen table",
+   "text": "That's a point almost nobody makes. If inflation runs over 3% for a few years and then finally touches 2, you don't get those years back. The higher prices stay. So let's bring this report home. In November, Americans' income went up 0.3%. Spending went up 0.4%. When spending grows faster than income, the difference comes out of savings, or goes on a card. People saved 4.2% of what they took home. For a family, that's the line I'd watch, more than the inflation rate. If your pay goes up 3% this year and prices go up 3.8%, you got a pay cut, and nobody sent you a letter about it. That's also worth knowing when you're looking at a new job. Ask what the raises have been like, and compare that with this number. And for a store or a restaurant, it's the same squeeze from the other side. Costs go up, and customers have less room to pay more. A good manager knows both of those numbers. That's PCE. Next one comes January 28. You'll hear it differently now.",
+   "src": [
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "dollar",
+   "label": "The dollar this week",
+   "text": "Now the section you asked for, how the dollar moves with the market. The dollar index slipped 0.22%, to 106.06. Its high on Wednesday was 106.48, just short of last week's peak. Last week I told you gold and the dollar moved in opposite directions five days out of five, and that you wouldn't see it that clean very often. Well, here's this week. Monday, the dollar slipped a little, and gold fell anyway, 1.14%. Tuesday, the dollar was flat, and gold fell again. Wednesday, both of them went up. Thursday, finally, the dollar fell and gold rose, the way the book says. So, one day out of four. The rule that looked perfect last week looked broken this week. Is it broken? No. Look at the size of the dollar's moves. On Monday it moved 0.12%. On Tuesday, 0.05%. Those aren't moves. That's the dollar standing still. When it's standing still, gold has to listen to something else. The rule only speaks when the dollar does.",
+   "table": {
+    "head": [
+     "Against the dollar",
+     "Last 20 days",
+     "Last 60 days"
+    ],
+    "rows": [
+     [
+      "S&P 500 futures",
+      "-0.27",
+      "-0.02"
+     ],
+     [
+      "Nasdaq futures",
+      "-0.15",
+      "+0.12"
+     ],
+     [
+      "Gold",
+      "-0.50",
+      "-0.22"
+     ],
+     [
+      "Silver",
+      "-0.36",
+      "-0.13"
+     ],
+     [
+      "Crude oil",
+      "+0.13",
+      "+0.09"
+     ],
+     [
+      "10-year Treasury yield",
+      "+0.20",
+      "+0.21"
+     ],
+     [
+      "Bitcoin",
+      "-0.27",
+      "-0.15"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "dollar",
+   "label": "So what was gold listening to?",
+   "text": "If it wasn't the dollar, what pushed gold down on Monday and Tuesday? Rates are the best candidate. The 10-year yield went back over 5% on Monday and stayed there. Gold pays you nothing. So each time a Treasury bond pays more, holding gold costs you a little more in income you gave up. There's a second reason, and it has to do with mood. Stocks were calm. The VIX was falling. When people feel safe, they don't pay extra for insurance, and gold is partly insurance. How strong is that evidence? Medium. The timing fits, and the direction fits. But on Tuesday, tankers were burning in the Gulf, which is exactly when gold should shine, and it fell anyway. That tells me sellers were in charge early in the week, whatever the reason was. On Thursday the dollar dropped 0.29%, its biggest move of the week. And gold got its best day of the week. Here's the exchange's report from that morning.",
+   "src": [
+    "https://www.youtube.com/watch?v=IURO-AupCcc",
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c06",
+   "chapter": "dollar",
+   "video": "IURO-AupCcc",
+   "start": 0,
+   "end": 118,
+   "source": "cme",
+   "channel": "CME Group",
+   "title": "Gold futures rise for 2nd session as dollar weakens. 12/24/26",
+   "headline": "CME Group: gold up a second day as the dollar weakens",
+   "url": "https://www.youtube.com/watch?v=IURO-AupCcc",
+   "cue": null,
+   "cue_end": null,
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "dollar",
+   "label": "The dollar and stocks",
+   "text": "Gold and silver, both making higher lows than in November. Keep that in mind for the levels section. Now stocks and the dollar. Monday, the dollar was down a hair and stocks were up. Tuesday, both down. Wednesday, both up. Thursday, opposite again. Two out of four. A coin flip, same as last week. The longer record agrees. Remember the number called correlation. Minus one means always opposite, plus one means always together, and zero means they ignore each other. Over the last 20 days, the dollar and the S&P are at -0.27. Over 60 days, -0.02. Anything between plus and minus 0.3 is basically nothing. Gold is a little different. Over 20 days it's -0.50 now. A week ago it was only -0.09. So the link between gold and the dollar has been getting tighter, even though this particular week was messy. So here's your real answer again. For gold, look at the dollar first. For stocks, look somewhere else. That's two weeks in a row now. When we've done this ten times, you'll have a record that most people who trade gold never bother to keep.",
+   "src": [
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "dollar",
+   "label": "Why the dollar is this strong",
+   "text": "One bigger question. Why is the dollar near its highest level in almost two years, when America has 3.8% inflation? Because currencies are a beauty contest, and rates are the swimsuit round. Our Fed is raising rates, and the 10-year pays 5%. If you run money in Tokyo or Frankfurt, that pulls you here. You have to buy dollars to do it. For the year, the dollar index is up about 8%. That does some of the Fed's job for it. Imports get cheaper, and that leans on inflation. But it also hurts American companies that sell overseas, because their foreign money turns into fewer dollars when it comes home. You'll hear about that when earnings start in the middle of January. The phrase is currency headwinds. So what would turn the dollar? The Fed hinting that it's nearly done. Which brings us to the one thing on next week's calendar that could do it, the minutes from the last Fed meeting, Wednesday at 2:00 PM. Gold traders will be reading those as closely as anyone.",
+   "src": [
+    "https://finance.yahoo.com/markets/",
+    "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "futures",
+   "label": "S&P 500 futures up close",
+   "text": "Your markets, one at a time. S&P futures, March contract. The chart's on your screen. The range was 7,344.25 to 7,499.75, and it closed at 7,494.25. That's about five points under the high. Closing at the top of the range on a holiday Thursday means nobody was in a hurry to get out before a three-day weekend. The key day was Tuesday. That's the day the market had its excuse. The chip bill, weak confidence, oil jumping. Price dropped to 7,344.25, and buyers were there. On Wednesday morning it went back down to test that spot, stopped at 7,353.75, a little higher, and turned. A higher low on bad news is one of the better signs a chart can give you. But look at what's straight ahead. The high on December 2 was 7,508. Thursday's high was 7,499.75. Eight points short. Last week I told you that 7,508 is the one that would change the bigger picture. The market walked right up to the door and didn't open it. So that's still unsettled.",
+   "img": "charts/es.png"
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "futures",
+   "label": "Nasdaq futures",
+   "text": "Nasdaq futures. Range, 27,577.75 to 28,389.50. Close, 28,272.50, up 0.55%. Tuesday did the damage. It opened with chips falling, lost more than 300 points, and closed at 27,814.50. That closed it back under that shelf from early December, near 28,040, that I told you to watch. I said last week that falling under it would be a sign that this was only a bounce. Then on Wednesday it climbed back above, and stayed there. So the warning light came on for one day and went off again. An honest reading is that it's a scratch, not a break. What I'd take from this chart is the difference between it and the S&P. The S&P closed about 8 points under its December high. The Nasdaq is actually above its own December high, but it still sits almost 12% under October's top. One market is nearly healed. The other one is still on crutches, and it's the one with the chips in it.",
+   "img": "charts/nq.png"
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "futures",
+   "label": "The Dow and the Russell",
+   "text": "Dow futures were the quiet star. They closed at 50,880, up 1.75%, and finished about 40 points under the high. The Dow index itself closed over 50,000 on Wednesday, for the first time in a while, and held it. Why the Dow? There are fewer chips in it, and more banks, more industrial companies, more health care. Those were the groups people were moving into. Russell futures closed at 2,719.50. The high was 2,728.20, and that's barely over last week's high. So while the Dow broke out, small companies poked their head up and stopped. If this rally is going to be the real kind, the Russell is where I'd want to see it next."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "futures",
+   "label": "Gold futures",
+   "text": "Gold, February contract. The range was $3,581.60 to $3,708, and it closed at $3,646.70. Here's the important part. Gold broke last week's low of $3,632.70 on Monday and kept going down to $3,581.60 by Wednesday. A break like that often picks up speed. This one didn't. It sat between about $3,582 and $3,646 for two days, and then turned back up. By Thursday's close it was above that old low again. When a market breaks a level, fails to run, and climbs back over it, traders call that a failed breakdown. It means that sellers got their chance and couldn't do much with it. It isn't a promise. It just moves the burden of proof over to them. The bigger picture hasn't changed, though. Gold was above $4,100 in early November, and its high for this month is $3,881.20. Until it starts taking out old highs, it's a market building a floor, and not a market going up.",
+   "img": "charts/gc.png"
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "futures",
+   "label": "Silver and crude",
+   "text": "Silver closed at $42.75, down 0.89%. It fell to $40.84 on Wednesday, then gained 2.26% on Thursday. Same path as gold, only louder, every single day. Four for four. Crude oil, February contract. It opened the week quietly, ran to $85.08 on Tuesday, and closed Thursday at $80.93. So the chart shows a tall spike with nothing under it. Prices went up on fear, and the fear left. That spike is useful, though. It shows you where sellers were waiting, around $85, a bit under this month's high of $86.89. Below, crude never got back under $80 all week, and last week's lows near $75 weren't touched. One more metal, because it ties the week together. Copper goes into every data center. Listen to how this floor report connects copper to that same chip bill.",
+   "img": "charts/cl.png"
+  },
+  {
+   "type": "clip",
+   "id": "c07",
+   "chapter": "futures",
+   "video": "T9-r4_s1ZLQ",
+   "start": 0,
+   "end": 113,
+   "source": "cme",
+   "channel": "CME Group",
+   "title": "Copper futures pared losses as Congo exports resumed. 12/22/26",
+   "headline": "CME Group: copper, Congo, and the chip bill",
+   "url": "https://www.youtube.com/watch?v=T9-r4_s1ZLQ",
+   "cue": null,
+   "cue_end": null,
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "futures",
+   "label": "How much room each market gave you",
+   "text": "See how one vote in Congress showed up in chips, in rare earths and in copper, all in the same day? That's why it pays to look past your own chart. Last piece here, for the day trader. How far did each market travel in a day, from high to low? S&P futures averaged 82 points. The four weeks before, 165. So, half. Nasdaq futures averaged 505 points. Before that, 881. Gold averaged about $65 a day, against $113. Crude barely changed. $2.68, against $2.89. What does that mean in practice? The same target that got hit three times a day in early December might not get hit at all in a week like this. When ranges shrink by half, a plan built for wide days stops fitting. That isn't bad trading. It's the wrong size of shoe. So one of the first things to check every morning is how big the last few days have been. It takes ten seconds, and it tells you what kind of day is normal right now.",
+   "src": [
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b039",
+   "chapter": "stocks",
+   "label": "The split: who makes it, who uses it",
+   "text": "Single stocks. Of the 123 big names I track, 102 finished higher. That's a broad week. But here's the pattern, and it's the one I asked you to hold on to. The companies that make AI hardware went down. Applied Materials, down 9.36%. KLA, down 9.31%. Lam, down 9.19%. AMD, down 6.19%. Micron, down 5.73%. The companies that buy that hardware went up. Amazon, up 3.72%. Google's parent, up 3.69%. Meta, up 3.43%. Microsoft, up 3.2%. Why would the seller fall and the customer rise? Part of it is the bill. Amazon doesn't sell chip machines to China. But there's a bigger idea growing under it. For three years, the big companies spent whatever it took, and the chip makers got rich on it. If that spending slows down, the chip makers lose sales and the big spenders keep more cash. Nobody knows yet if that's how it goes. But that's what this week's prices were saying, and they said it plainly.",
+   "src": [
+    "https://finance.yahoo.com/markets/",
+    "https://pro.thestreet.com/stock-market-today/2026-12-22"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c08",
+   "chapter": "stocks",
+   "video": "xDRBKVfdBgE",
+   "start": 0,
+   "end": 186,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "SKHY Takes on Samsung & MU in the AI Memory Boom",
+   "headline": "Schwab Network: why memory chip makers are being careful this time",
+   "url": "https://www.youtube.com/watch?v=xDRBKVfdBgE",
+   "cue": "We're back on Morning Trade Live. Let's focus on the memory",
+   "cue_end": "And of course, everything associated with those including data centers.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b040",
+   "chapter": "stocks",
+   "label": "The other big movers",
+   "text": "Remember what he said about that business being deeply cyclical. Memory makers have been burned before by building too much. That's why Micron can post the best quarter of its life and still see its stock fall. Now the rest. General Motors, up 7.72%, and Ford, up 7.5%. For GM the cause is unusually clear. It joined the Nasdaq-100 on Monday, so index funds had to buy it. Goldman Sachs also predicted a jump in carmaker profits. Ford joined nothing and got pulled along. Disney, up 5.54%, to its best price since 2022, after several firms raised their targets. GE Aerospace, up 6.09%. An airline order for sixteen Boeing jets helped, but that's thin for a move that size. Coinbase and Strategy, up 8.59% and 11.41%. Those just follow Bitcoin. Bitcoin popped on Tuesday after a research note on protecting it from quantum computers. The note came from Anthropic. In fairness you should know that Anthropic also makes the AI that helps write this show. On the downside, Target lost 5.32%. No news from the company. Goldman had told clients to sell two weeks ago, and money was leaving safe, boring stores for everything else. Netflix and Shopify had big weeks too, and I couldn't find a solid reason for either one.",
+   "src": [
+    "https://pomegra.io/news/gm-stock-jumps-74-on-nasdaq-100-debut-goldman-call",
+    "https://cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+    "https://kalkine.com/news/general-news/why-did-ge-aerospace-nysege-stock-gain-after-eva-airs-board-approved-16-boeing-787-9-jets",
+    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/64354481/why-is-target-stock-falling-monday"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "earnings",
+   "label": "Earnings: two companies, two economies",
+   "text": "Earnings. This was the quietest week of the quarter. Only two companies of any size reported, both on Tuesday, and between them they told you a lot. Paychex does payroll for small businesses. Profit was $1.30 a share, a couple of cents better than expected. Sales were $1.63 billion, up 4%. It trimmed the growth forecast for its biggest business, and the stock still rose 1.9% that day. Paychex sees the paychecks of small companies all over the country, and it isn't seeing a collapse. That matches those low unemployment claims. Then KB Home, which builds houses mostly for first-time buyers. This one was rough. Profit was $1.07 a share, down from $1.55 a year ago, and short of the forecast. New orders fell 24%. And one buyer in four who signed a contract walked away. A year earlier it was fewer than one in five. The company thinks this coming quarter will be the low point. Maybe so. But look at its guess for profit on each house. Around 12%, where analysts had hoped for about 15.",
+   "src": [
+    "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026",
+    "https://www.fool.com/investing/2026/12/22/why-paychex-stock-jumped-after-earnings-today/",
+    "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/",
+    "https://finviz.com/news/436142/kb-home-misses-on-margin-erosion-guides-q1-toward-near-breakeven-and-defers-2027-outlook",
+    "https://kalkine.com.au/news/real-estate/what-pushed-kb-home-nysekbh-down-about-5-in-extended-trading-after-orders-fell-24"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "earnings",
+   "label": "What to take from it",
+   "text": "Put those two side by side, and you have the whole economy in one picture. People have jobs. People don't have cheap loans. There's a business lesson in KB Home, too. The company chose to cut prices to move finished houses that were sitting. That hurt profit now, but it turned stale inventory into cash. Any manager with a cooler full of product about to expire knows that decision. You don't get to keep the old price just because you need it. You decide how fast you want to face the truth. The real earnings season starts in the middle of January, with the big banks. Watch what they say about loans going bad. That's where a 5% world shows up first.",
+   "src": [
+    "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/",
+    "https://stockstory.org/us/stocks/nyse/kbh/news/earnings-call/kb-home-q4-2026-deep-dive-market-headwinds-and-cost-actions-shape-outlook"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "company",
+   "label": "Nvidia: how it makes money",
+   "text": "New segment. One company, all the way through. We start with Nvidia, because you can't understand this market without it. What does it sell? Chips, and the systems built around them. Its chips do one thing very well. They do thousands of small calculations at the same time. That turned out to be exactly what artificial intelligence needs. Here's the last quarter, the three months through October. Sales were $115.8 billion. A year earlier, $57 billion. So it doubled. Of that, $107.6 billion came from data centers. That's 93 cents of every dollar. Gaming, cars and everything else shared the rest. Now the part that makes other companies jealous. Out of every $100 in sales, about $75 is left after the cost of making the product. That's called gross margin. After every bill and all the taxes, it kept about $56. A good grocery store keeps two or three. Who pays? A handful of giants. Last fiscal year one customer was 22% of sales, and another was 14%. So it's an amazing business with very few customers. Keep that in mind for later, because it's the best thing about Nvidia and also the scariest.",
+   "src": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "company",
+   "label": "Nvidia: the history",
+   "text": "Three engineers started it in 1993. They used to meet in a booth at a Denny's in San Jose. That's not a legend. The founder has told it himself, and he'd been a dishwasher and a busboy at Denny's as a kid. They wanted to make better graphics for video games. The first chip was built the wrong way, and it flopped. They had a contract with Sega for a game console, and they figured out they couldn't deliver it. So the CEO went to Sega and told them the truth. Our chip won't work, you should find somebody else, and we need you to pay us anyway or we're finished. Sega put in $5 million. That bought them about six months. They cut the staff way down and bet it all on one more chip, in 1997. It sold about a million units in four months. For years afterward the company's unofficial motto was, we're thirty days from going out of business. The second big turn came in 2006. They released software called CUDA that let scientists use a game chip for any kind of math. For years it cost a lot and earned very little. Then AI researchers discovered it, and everybody else was a decade behind.",
+   "src": [
+    "https://www.sequoiacap.com/?p=16103",
+    "https://www.inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-the-1990s/91065579",
+    "https://finance.yahoo.com/news/nvidia-how-the-chipmaker-evolved-from-a-gaming-startup-to-an-ai-giant-140140110.html"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "company",
+   "label": "Nvidia: the CEO",
+   "text": "Jensen Huang has run Nvidia since the first day. Thirty-three years. That's almost unheard of in technology. His best decision was CUDA. He paid for something for close to ten years before it made real money. His worst may be Arm, the British chip designer. He agreed to buy it in 2020 for about $40 billion. Regulators fought it, the deal died in early 2022, and Nvidia lost a $1.25 billion deposit. Then came this November. On the 11th he resigned. The company's own filing says he violated its code of conduct and its conflict of interest policy. The finance chief, Colette Kress, stepped in. Twelve days later the board voted unanimously to bring him back. It cost him. He gave up unvested stock worth about $189 million. His salary was cut to $1. He gets no bonus through fiscal 2028. And for the first time, the board has its own chairman, separate from the CEO. Last year his total pay was about $36 million. He controls roughly 3.6% of the company, so that stock is what really matters to him. The stock closed at $125.53 on the last trading day before he came back. The next trading day it closed at $165.05, up 31%. Other things were moving too, but that gives you an idea of what investors thought one man was worth.",
+   "src": [
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm",
+    "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited",
+    "https://fortune.com/2022/02/07/nvidia-drops-acquisition-arm-chips-softbank/",
+    "https://finance.yahoo.com/quote/NVDA/history/"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c09",
+   "chapter": "company",
+   "video": "V5-OWC6dvRw",
+   "start": 66,
+   "end": 163,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "Wall Street Trapper's Leon Howard: NVDA \"Not Going Anywhere;\" AMD, MU Other Top Chips",
+   "headline": "A guest on Schwab Network: what Nvidia is without its founder",
+   "url": "https://www.youtube.com/watch?v=V5-OWC6dvRw",
+   "cue": "One of those strong companies, based on the numbers, is Nvidia.",
+   "cue_end": "But I do think this company has a strong foundation no matter where that went at.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "company",
+   "label": "Nvidia: the numbers",
+   "text": "Let's look at the money. Last quarter it brought in $48 billion in cash from running the business. It gave $28 billion of that back to shareholders, mostly by buying its own stock. It has about $98 billion in cash and investments. It also has $32 billion in long-term debt, and that's up from $7.5 billion in January. That's a change worth watching. What does the stock cost? Take last quarter's profit, $2.70 a share, and multiply by four. That's $10.80. At Thursday's price of $141.83, you're paying about 13 times that. For a company that just doubled its sales, that's low. It says that investors don't believe the profit will last. They have a reason. The company's own forecast for this quarter has gross margin slipping from 75% to about 72%. Now the record. Over the last ten years, one dollar in Nvidia became about $53. One dollar in the S&P 500 became about $3.30. But this year Nvidia is down 24%, and the S&P is up almost 9%. And here's the price of that ride. Since 1999, this stock has been cut in half, or worse, eight separate times. This fall was the eighth.",
+   "src": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+    "https://finance.yahoo.com/quote/NVDA/history/",
+    "https://finance.yahoo.com/quote/%5EGSPC/history/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "company",
+   "label": "Nvidia: what could go right, what could break it",
+   "text": "The case for it. It has roughly three quarters of the market for AI chips, by one outside estimate. Its software is what most AI engineers already know. Demand still looks huge. It forecast $130 billion in sales for this quarter, and that assumes nothing from data centers in China. The case against it. First, its biggest customers are building their own chips. Google, Amazon, Microsoft and Meta all have one. That same outside estimate had Nvidia at 87% two years ago. Second, all of this depends on a few giants continuing to spend. Third, China. The new bill makes that door heavier. And fourth, trust. S&P Global cut its credit rating on Tuesday, and pointed at weak oversight of top executives and at investigations into where its chips ended up. An outside investigation was still open earlier this month. To be fair, double A minus is still a very strong rating, and Moody's hasn't moved. So the bull says, best business in the world, on sale. The bear says, best profits it will ever have, and few customers. Both of them are looking at the same page. I'm not going to tell you which one's right. I'd rather you know what each one is betting on.",
+   "src": [
+    "https://computecensus.com/guides/data-center-gpu-market-share/",
+    "https://chartsview.co.uk/research/technology/research-nvda",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+    "https://thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-",
+    "https://leverageshares.com/us/insights/nvidia-ceo-jensen-huang-return/",
+    "https://www.nst.com.my/business/corporate/2026/12/1604716/sp-downgrades-nvidia-credit-rating-over-huang-scandal"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "company",
+   "label": "Nvidia: one idea to take to work",
+   "text": "One thing to carry out of this story, and it isn't about chips. Go back to that meeting with Sega. The young CEO had bad news, a signed contract, and no money. Most people hide that for as long as they can. He walked in and said it early, all of it, while there was still time for the other side to do something. And the man across the table backed him. Bad news told early is a problem. Bad news told late is a betrayal. That holds for a manager and a boss, for a business and a customer, and for a family. And the same man learned the other half of that lesson this November, in public. Trust took him thirty-three years to build, and it was gone in a week. He's the one who has to earn it back now. Proverbs says a good name is more desirable than great riches. He's worth a fortune, and I'd bet he'd agree.",
+   "src": [
+    "https://www.sequoiacap.com/?p=16103",
+    "https://www.inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-the-1990s/91065579",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "under",
+   "label": "Under the hood: sectors",
+   "text": "Under the hood. The sector table's on your screen. Communication led, up 3.54%. That's Google, Meta, Netflix and Disney. Energy, up 3.38%, even though crude itself went nowhere. Industrials, up 2.22%. Banks and financials, up 2.17%. At the bottom, consumer staples, down 0.15%, and technology, down 0.42%. Nine of eleven sectors up, and the most famous one down. The chip fund lost 4.67%. The odd one is energy. Oil ended flat, and oil stocks jumped. One guess is that investors stopped worrying about crude falling to $70. Another is that money leaving chips needed somewhere to go, and energy is this year's best sector, up almost 39%. Winners attract money in December. I can't prove either one.",
+   "table": {
+    "head": [
+     "Sector",
+     "Week"
+    ],
+    "rows": [
+     [
+      "Communication",
+      "+3.54%"
+     ],
+     [
+      "Energy",
+      "+3.38%"
+     ],
+     [
+      "Industrials",
+      "+2.22%"
+     ],
+     [
+      "Financials",
+      "+2.17%"
+     ],
+     [
+      "Real estate",
+      "+1.96%"
+     ],
+     [
+      "Health care",
+      "+1.93%"
+     ],
+     [
+      "Utilities",
+      "+1.68%"
+     ],
+     [
+      "Materials",
+      "+1.57%"
+     ],
+     [
+      "Consumer discretionary",
+      "+1.14%"
+     ],
+     [
+      "Consumer staples",
+      "-0.15%"
+     ],
+     [
+      "Technology",
+      "-0.42%"
+     ]
+    ]
+   },
+   "src": [
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "under",
+   "label": "Under the hood: did everybody join in?",
+   "text": "Breadth. How many stocks took part? 102 of my 123 went up, and that's excellent. But the version of the S&P that counts every company the same gained 1.31%, and the regular one gained 1.77%. So the average stock still lagged. How can both be true? Lots of stocks went up a little. A few of the giants, Amazon, Google, Meta, Microsoft and Apple, went up a lot. So it was wide and shallow. For the whole year it's still the other way around. The equal version is up 13.7%, and the regular one is up 8.6%. The average company has beaten the giants in 2026. So what's the grade? Better than last week, when the average stock made less than half of what the index did. This time it made about three quarters. It's improving. It isn't there yet. There's a question under all this, about how much of next year's profit depends on one group. Here's that same Schwab strategist, on what happens when AI spending slows down.",
+   "src": [
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c10",
+   "chapter": "under",
+   "video": "hE9ULk66IoA",
+   "start": 38,
+   "end": 113,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "Why AI CapEx Slowdown Matters; 2027's Earnings, Inflation Backdrop | 2027 Schwab Market Outlook",
+   "headline": "Schwab's Liz Ann Sonders: why slower growth hurts even when growth is huge",
+   "url": "https://www.youtube.com/watch?v=hE9ULk66IoA",
+   "cue": "But that year-over-year growth in hyperscalers' forward 12-month capex recently topped 140%.",
+   "cue_end": "So I think to some degree, the valuation reset we've seen, the equity price reset we've seen is reflective of that direction of travel being less good.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "under",
+   "label": "Under the hood: fear left the building",
+   "text": "Capex means capital spending, the money companies put into buildings and machines. And her line is worth keeping. Better or worse matters more than good or bad. Now fear. The VIX closed Thursday at 14.82. On November 20 it closed at 35.89. So I looked up how often it has fallen that far that fast, from above 35 to under 15 inside thirty trading days. Since 1990 it has happened twice before. March of 2018, and August of 2024. In 2018, the S&P was down almost 5% a month later. At the worst point it was down more than 7%. In 2024, it was up about 1.5% a month later, and up 7% after three. One bad, one good. Two cases can't teach you a rule, and anyone who says they can is selling something. What they do tell you is how unusual this is. And here's the practical meaning. Insurance is cheap when nobody wants it. The market is priced for calm, going into a January that has a jobs report, an inflation report, bank earnings, a chip law, and a Fed meeting. Listen to how one floor reporter put it.",
+   "src": [
+    "https://finance.yahoo.com/quote/%5EVIX/history/"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c11",
+   "chapter": "under",
+   "video": "WMKfm5q9lm8",
+   "start": 638,
+   "end": 684,
+   "source": "schwabnet",
+   "channel": "Schwab Network",
+   "title": "SPX Eyes a Year-End Rally, But Thin Trading Raises Questions",
+   "headline": "Schwab Network: a VIX near 15 doesn't usually sit still",
+   "url": "https://www.youtube.com/watch?v=WMKfm5q9lm8",
+   "cue": "What are you watching out for when it comes to flows?",
+   "cue_end": "So good activity hedging portfolios is actually where we are at from a given technical standpoint for the S&P 500.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "under",
+   "label": "Under the hood: options and the big short",
+   "text": "Two more pieces of plumbing. First, options. There's a big pile of them expiring on Thursday, December 31. By one firm's count, close to 50,000 put contracts sit right around 7,250 on the S&P index. A put is insurance against a drop. Part of that pile belongs to one giant fund that resets every quarter. When price gets near a pile like that, the dealers on the other side have to trade more, and moves can speed up. But the index is 180 points above it now. The farther away price stays, the less that pile matters. Second, who's betting on what. The latest government report has large speculators net short about 112,000 S&P contracts. A week before, it was about 46,000. So while the market climbed off its low, the big speculators added to their bets against it. A lot. Some of that can be traders moving from the December contract to the March one, so don't treat it as exact. They could be right. They could also be early, and if price keeps rising, some of them will have to buy to get out, and that pushes it up even more. In small caps they're short too, about 51,000. So the calm in the VIX and that big short don't agree with each other. Somebody's wrong. That's one of the most interesting things on the whole board.",
+   "src": [
+    "https://spotgamma.com/why-spx-7250-matters-into-year-end/",
+    "https://longbridge.com/en/news/309330835",
+    "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "levels",
+   "label": "Levels: S&P and Nasdaq",
+   "text": "Key levels for next week. These are facts from the chart, places where price has turned before. They're not predictions and they're not signals. The table is on your screen. S&P futures, March contract. Above, Thursday's high, 7,499.75, and right behind it the December 2 high, 7,508. Those two are really one level. Beyond that there's 7,749, from November 12. That's a long way with not much in between. Below, 7,440, Thursday's low. Then 7,353.75, Wednesday's low, and 7,344.25, the low of the week. Last, 7,218.50, from December 18. Nasdaq futures. Above, this week's high at 28,389.50, and then the area near 29,000 from the middle of November. Below, 28,057.75, Thursday's low. Then two lows that nearly match, 27,585 and 27,577.75. When a market stops at almost the same price two days in a row, that's a level other people can see too.",
+   "table": {
+    "head": [
+     "Market",
+     "Week high",
+     "Week low",
+     "Close"
+    ],
+    "rows": [
+     [
+      "S&P 500 futures",
+      "7,499.75",
+      "7,344.25",
+      "7,494.25"
+     ],
+     [
+      "Nasdaq futures",
+      "28,389.50",
+      "27,577.75",
+      "28,272.50"
+     ],
+     [
+      "Dow futures",
+      "50,921.00",
+      "49,897.00",
+      "50,880.00"
+     ],
+     [
+      "Russell 2000 futures",
+      "2,728.20",
+      "2,686.40",
+      "2,719.50"
+     ],
+     [
+      "Gold",
+      "3,708.00",
+      "3,581.60",
+      "3,646.70"
+     ],
+     [
+      "Silver",
+      "43.84",
+      "40.84",
+      "42.75"
+     ],
+     [
+      "Crude oil",
+      "85.08",
+      "80.19",
+      "80.93"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "levels",
+   "label": "Levels: gold, silver, oil, the Dow and the Russell",
+   "text": "Gold, February contract. Above, this week's high at $3,708, then $3,770.50, last week's high. Below, $3,581.60, this week's low, and it was tested two days in a row. Under that, $3,453.80, the November low. Silver. $43.84 is this week's high. $40.84 is the low, with $40.88 the day before, so that's another pair. Crude oil. Above, $85.08, this week's high, and $86.89, the high for December. Below, $80.19, and then that double floor around $75.15. Dow futures, 50,921 on top and 49,897 underneath. Russell futures, 2,728.20 on top and 2,686.40 below. Same reminder as last week. It's another holiday week, with thin trading. A level that gets poked means less than usual. A level that breaks and holds into the close means more."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "lesson",
+   "label": "Chart lesson: the 200-day line",
+   "text": "Chart lesson. On Thursday something happened that'll be in every market newsletter this weekend. The S&P 500 closed back above its 200-day average. So let's learn what that is, and then test whether it matters. The chart's on your screen. The solid white line is the average closing price over the last 200 days. About ten months of trading. It moves slowly, and that's the point. It shows you the general direction with the daily noise washed out. The dashed blue line is the same idea with 50 days. Price above the line means that the average buyer of the last ten months is making money. Price below it means the average buyer is losing. That changes how people behave. A person who's ahead is patient. A person who's behind is looking for the exit. The line is at 7,391. The S&P closed at 7,431. It had been under that line for three weeks. One detail, though. The March futures contract has its own 200-day line, near 7,553, and futures haven't crossed theirs. So even the famous signal depends on which chart you open.",
+   "img": "charts/lesson.png",
+   "src": [
+    "https://finance.yahoo.com/quote/%5EGSPC/history/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "lesson",
+   "label": "Chart lesson: what the count says",
+   "text": "So does crossing back above it mean anything? I went back to 1950. I looked for every time the S&P closed above its 200-day line after at least ten straight days below. There were 75 before this one. A week later it was higher 65% of the time. On any ordinary week it's 57%. A month later, 69%, against a normal 62. Three months later, also 69%, against 67. After six months, it's 72, against 71. So there's a small edge for the first few weeks, and then it fades to nothing. Now the part the newsletters leave out. In 41 of those 75, price fell back under the line within ten trading days. More than half. So if a trader bought every cross and sold every time it slipped back, he'd have been whipped around constantly. Here's how I'd use it. The 200-day isn't a trigger. It's a weather report. Above it, drops have tended to be smaller and calmer. Below it, everything gets wilder. Know which weather you're in, and then make your decision with something more precise. And whenever somebody shows you a famous line, ask the question we just asked. Compared to what?",
+   "src": [
+    "https://finance.yahoo.com/quote/%5EGSPC/history/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "long",
+   "label": "Long-term corner",
+   "text": "Slow down with me for a few minutes. This is the money you don't touch for ten years. The S&P 500 fund, VOO, gained about 1.5% this week and is up 8.5% for the year. The total market fund, VTI, is up 8.8%. The dividend fund, SCHD, gained 1.8%, and it's up almost 27% for the year. High dividend, VYM, up 12%. International, up 4%. Bonds, down about 4.5% in price, though they paid interest along the way. Look at that dividend number again. In a year when everyone talked about AI, the boring fund full of oil, health care and drink companies beat the exciting ones by a mile. Nobody on television was telling you to look there last January. That isn't a reason to chase it now. Last year's winner is a terrible guide to next year's. It's a reason to own more than one kind of thing, so that you don't have to guess. And what did this week mean for a ten-year holder? Almost nothing. The chip bill might matter to Nvidia for years. To the whole market, it was a Tuesday.",
+   "src": [
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "long",
+   "label": "Long-term corner: the 2027 forecasts",
+   "text": "It's also the season when every big bank tells you where the S&P will be a year from now. Here's a short piece that does something smart. It takes those targets and checks them against what options traders are actually paying for. When he says delta, think of it as rough odds of finishing there.",
+   "src": [
+    "https://www.youtube.com/watch?v=wvYYIL9mkMs"
+   ]
+  },
+  {
+   "type": "clip",
+   "id": "c12",
+   "chapter": "long",
+   "video": "wvYYIL9mkMs",
+   "start": 0,
+   "end": 264,
+   "source": "tastylive",
+   "channel": "tastylive",
+   "title": "Every Big 2027 S&P Target, Checked Against the Options",
+   "headline": "tastylive: every big 2027 target, checked against the odds",
+   "url": "https://www.youtube.com/watch?v=wvYYIL9mkMs",
+   "cue": "Wall Street says the S&P 500 will go up in 2027.",
+   "cue_end": "Nobody has any clue how it's going to play out.",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "long",
+   "label": "Long-term corner: what to do with a forecast",
+   "text": "That last line is the most honest thing said on financial video all week. Notice the spread. One big bank says 7,700. Another says 9,000. Same market, same facts, and 1,300 points apart. And the options market says that a drop of a thousand points is about as likely as a gain of a thousand. So what's a forecast good for? It's good for hearing somebody's reasons. It's no good for making plans. A plan that only works if one number comes true isn't a plan, it's a bet. For the long-term account, the better questions are boring. Am I putting something in regularly? Am I spread out? Could I leave it alone if it fell 20%? Those three have done more for regular people than any price target ever printed.",
+   "src": [
+    "https://www.youtube.com/watch?v=wvYYIL9mkMs"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "ahead",
+   "label": "Grading last week",
+   "text": "Now, what I promised you. I grade the last show before I say one word about the next one. There were four questions. One. Would S&P futures get above 7,383.75 or lose 7,218.50 first? They went above it on Monday and never came near the low. Up won. Two. Core PCE against a forecast of 0.2%. It came in at 0.2%. But I also gave you a map. I said that if it's 0.2% or lower, yields and the dollar should ease and gold should rise. The first hour did the opposite. I missed that the yearly rate could tick up while the month looked fine. That's a miss, and I learned something from it. Three. Would gold and the dollar keep moving in opposite directions? One day out of four. No. Four. Would the average stock catch up to the giants? Not yet. Closer. And I listed three things that would say it was only a bounce. The Nasdaq losing 28,040. New limits on chips. The 10-year over 5% with stocks finally caring. The first two happened, and so did half of the third. Yet the S&P went up anyway. I'd rather tell you that than pretend. The market took three punches I thought would hurt it, and it's still standing.",
+   "src": [
+    "https://hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-as-headline-inflation-falls-and-core-inflation-rises/",
+    "https://finance.yahoo.com/markets/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "ahead",
+   "label": "The week ahead: the calendar",
+   "text": "Next week. Four trading days, and thin again. All times are Eastern. Monday, December 28. The trade balance in goods at 8:30 AM, and a Dallas factory survey at 10:30. At 1:00 PM the Treasury sells 2-year and 5-year notes, about $139 billion between them. With yields at 5%, how well those sell matters. Tuesday, December 29. Home prices at 9:00 AM, and a 7-year note sale at 1:00 PM. Wednesday, December 30. The Chicago business survey at 9:45 AM. Oil inventories at 10:30. And at 2:00 PM, the minutes from the Fed's December meeting. That's the main event of the week. Thursday, December 31. Jobless claims at 8:30 AM, then a full day of stock trading, with that big batch of options expiring at the close. Friday, January 1, everything is closed. That's also the president's deadline on the chip bill. No big companies report. The next heavy week starts January 8, with the jobs report.",
+   "src": [
+    "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/",
+    "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike",
+    "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill",
+    "https://spotgamma.com/why-spx-7250-matters-into-year-end/"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "ahead",
+   "label": "The week ahead: reading the minutes",
+   "text": "How do you read Fed minutes? You're not looking for the decision, because everybody knows it. You're looking for the argument. Two things. First, how many officials talked about going faster. In December, nine of them saw two more hikes in 2027, and eight saw three. So one or two people changing their minds would change the middle. Second, whether anyone worried out loud about housing or falling stock prices. If that worry shows up, traders will hear that the end is near. So here's the map, and I'll be graded on it again. If the tone is tougher than people expect, look for the 10-year to push above this week's high near 5.04%, with the dollar up and gold down. If it's softer, the reverse. And remember what we learned on Wednesday. The first hour can be wrong about the whole day, and in a thin week, it's wrong more often.",
+   "src": [
+    "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike",
+    "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "ahead",
+   "label": "The Santa window, and what would change the story",
+   "text": "One bit of fun. The Santa Claus window opened Thursday. That's the last five trading days of December and the first two of January. I counted it for you last week. Up 75% of the time since 1947, and down in each of the last three years. Day one was up 0.71%. When the first day has been up, the whole stretch ended higher 33 times out of 48. That's 69%, a little under the usual rate. So a good first day tells you nothing extra. It ends Tuesday, January 5. What would tell me this rally is real? S&P futures closing above 7,508. The Russell getting over this week's high. And buyers still there when volume comes back in January. What would worry me? China answering the chip bill by cutting off rare earths. Losing 7,344. Or the 10-year heading for 5.3% while the VIX is still asleep. On the scorecard for next Saturday. Does the S&P close above 7,508, or lose 7,344 first? Does the president sign, and does China answer? Do the minutes push the 10-year over 5.04%? And do the chip makers win anything back?",
+   "src": [
+    "https://finance.yahoo.com/quote/%5EGSPC/history/",
+    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+   ]
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "close",
+   "label": "The three things to remember",
+   "text": "Let's bring it home. Three things. One. The S&P climbed 1.78% without its favorite stocks. Chips fell nearly 5%, and the money moved over instead of moving out. Two. The Fed's inflation gauge is at 3.4% and going the wrong way. The 10-year is over 5%. Stocks are acting like that doesn't matter, and that's the argument to watch in January. Three. Fear is almost gone, the VIX is under 15, and the big speculators more than doubled their bets against the market. Those can't all be right. Your one job for Monday, if you want one, is still the 10-year yield. Look twice, and write it down. Once more, this is education, not financial advice. Merry Christmas to you and yours, Josh. Thank you for letting me into your Saturday. Plan the week, then trade the plan. Go with God, and I'll see you next week.",
+   "src": [
+    "https://finance.yahoo.com/markets/",
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   ]
+  }
+ ],
+ "takeaways": [
+  "The S&P 500 rose 1.78% without its favorite stocks: chips fell nearly 5% and the money moved to other groups instead of leaving.",
+  "The Fed's inflation gauge (core PCE) is at 3.4%, a three-year high, and the 10-year yield closed above 5% all four days. Stocks ignored both.",
+  "The VIX is under 15 while big speculators more than doubled their bets against the S&P. Both can't be right."
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  75
+ ],
+ "links": [
+  {
+   "label": "mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-",
+   "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+  },
+  {
+   "label": "bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  {
+   "label": "cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.ht",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "label": "advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-d",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026"
+  },
+  {
+   "label": "finance.yahoo.com/quote/%5EGSPC/history/",
+   "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+  },
+  {
+   "label": "finance.yahoo.com/markets/",
+   "url": "https://finance.yahoo.com/markets/"
+  },
+  {
+   "label": "stocktitan.net/articles/stock-market-today-live-december-23-2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+  },
+  {
+   "label": "pro.thestreet.com/stock-market-today/2026-12-22",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+  },
+  {
+   "label": "cnttrading.substack.com/p/daily-market-2026-12-22",
+   "url": "https://cnttrading.substack.com/p/daily-market-2026-12-22"
+  },
+  {
+   "label": "startupfortune.com/a-nvidia-chip-bill-hit-kla-applied-materials-and-la",
+   "url": "https://startupfortune.com/a-nvidia-chip-bill-hit-kla-applied-materials-and-lam-research-hardest/"
+  },
+  {
+   "label": "aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+  },
+  {
+   "label": "thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-ratin",
+   "url": "https://thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-"
+  },
+  {
+   "label": "stocktitan.net/articles/stock-market-today-live-december-24-2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+  },
+  {
+   "label": "thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill",
+   "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+  },
+  {
+   "label": "cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+   "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html"
+  },
+  {
+   "label": "admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-2026"
+  },
+  {
+   "label": "youtube.com/watch?v=WMKfm5q9lm8",
+   "url": "https://www.youtube.com/watch?v=WMKfm5q9lm8"
+  },
+  {
+   "label": "finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-de",
+   "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-december-150000829.html"
+  },
+  {
+   "label": "au.investing.com/news/stock-market-news/us-weekly-economic-data-growth",
+   "url": "https://au.investing.com/news/stock-market-news/us-weekly-economic-data-growth-holds-housing-and-sentiment-weaken-93CH-4853726"
+  },
+  {
+   "label": "briefing.com/page-one",
+   "url": "https://www.briefing.com/page-one"
+  },
+  {
+   "label": "hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-a",
+   "url": "https://hubbardobrieneconomics.com/2026/12/23/bea-confirms-strong-gdp-growth-as-headline-inflation-falls-and-core-inflation-rises/"
+  },
+  {
+   "label": "bondsavvy.com/fixed-income-investments-blog/fed-dot-plot",
+   "url": "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot"
+  },
+  {
+   "label": "regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-j",
+   "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+  },
+  {
+   "label": "bea.gov/resources/learning-center/what-to-know-prices-inflation",
+   "url": "https://www.bea.gov/resources/learning-center/what-to-know-prices-inflation"
+  },
+  {
+   "label": "bea.gov/about/policies-and-information/data-dissemination",
+   "url": "https://www.bea.gov/about/policies-and-information/data-dissemination"
+  },
+  {
+   "label": "bea.gov/sites/default/files/2018-04/BEA%20Data%20Integrity%20Final_0.p",
+   "url": "https://www.bea.gov/sites/default/files/2018-04/BEA%20Data%20Integrity%20Final_0.pdf"
+  },
+  {
+   "label": "schwab.com/learn/story/cpi-vs-pce-inflation-whats-difference",
+   "url": "https://www.schwab.com/learn/story/cpi-vs-pce-inflation-whats-difference"
+  },
+  {
+   "label": "rbc.com/en/economics/us-analysis/us-featured-analysis/understanding-pc",
+   "url": "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/understanding-pce-deflators-a-primer-on-the-fe"
+  },
+  {
+   "label": "bea.gov/help/faq/555",
+   "url": "https://www.bea.gov/help/faq/555"
+  },
+  {
+   "label": "maseconomics.com/us-pce-inflation-november-2026/",
+   "url": "https://maseconomics.com/us-pce-inflation-november-2026/"
+  },
+  {
+   "label": "fred.stlouisfed.org/releases/calendar?rid=54&y=2026",
+   "url": "https://fred.stlouisfed.org/releases/calendar?rid=54&y=2026"
+  },
+  {
+   "label": "youtube.com/watch?v=IURO-AupCcc",
+   "url": "https://www.youtube.com/watch?v=IURO-AupCcc"
+  },
+  {
+   "label": "pomegra.io/news/gm-stock-jumps-74-on-nasdaq-100-debut-goldman-call",
+   "url": "https://pomegra.io/news/gm-stock-jumps-74-on-nasdaq-100-debut-goldman-call"
+  },
+  {
+   "label": "cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-",
+   "url": "https://cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html"
+  },
+  {
+   "label": "kalkine.com/news/general-news/why-did-ge-aerospace-nysege-stock-gain-a",
+   "url": "https://kalkine.com/news/general-news/why-did-ge-aerospace-nysege-stock-gain-after-eva-airs-board-approved-16-boeing-787-9-jets"
+  },
+  {
+   "label": "finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-re",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html"
+  },
+  {
+   "label": "benzinga.com/trading-ideas/movers/26/12/64354481/why-is-target-stock-f",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64354481/why-is-target-stock-falling-monday"
+  },
+  {
+   "label": "regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026"
+  },
+  {
+   "label": "fool.com/investing/2026/12/22/why-paychex-stock-jumped-after-earnings-",
+   "url": "https://www.fool.com/investing/2026/12/22/why-paychex-stock-jumped-after-earnings-today/"
+  },
+  {
+   "label": "247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-price",
+   "url": "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/"
+  },
+  {
+   "label": "finviz.com/news/436142/kb-home-misses-on-margin-erosion-guides-q1-towa",
+   "url": "https://finviz.com/news/436142/kb-home-misses-on-margin-erosion-guides-q1-toward-near-breakeven-and-defers-2027-outlook"
+  },
+  {
+   "label": "kalkine.com.au/news/real-estate/what-pushed-kb-home-nysekbh-down-about",
+   "url": "https://kalkine.com.au/news/real-estate/what-pushed-kb-home-nysekbh-down-about-5-in-extended-trading-after-orders-fell-24"
+  },
+  {
+   "label": "stockstory.org/us/stocks/nyse/kbh/news/earnings-call/kb-home-q4-2026-d",
+   "url": "https://stockstory.org/us/stocks/nyse/kbh/news/earnings-call/kb-home-q4-2026-deep-dive-market-headwinds-and-cost-actions-shape-outlook"
+  },
+  {
+   "label": "sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+  },
+  {
+   "label": "sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.h",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  },
+  {
+   "label": "sequoiacap.com/?p=16103",
+   "url": "https://www.sequoiacap.com/?p=16103"
+  },
+  {
+   "label": "inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-th",
+   "url": "https://www.inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-the-1990s/91065579"
+  },
+  {
+   "label": "finance.yahoo.com/news/nvidia-how-the-chipmaker-evolved-from-a-gaming-",
+   "url": "https://finance.yahoo.com/news/nvidia-how-the-chipmaker-evolved-from-a-gaming-startup-to-an-ai-giant-140140110.html"
+  },
+  {
+   "label": "sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannoun",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+  },
+  {
+   "label": "sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressre",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+  },
+  {
+   "label": "sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-2026120",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm"
+  },
+  {
+   "label": "sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-2026051",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm"
+  },
+  {
+   "label": "nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-terminat",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+  },
+  {
+   "label": "fortune.com/2022/02/07/nvidia-drops-acquisition-arm-chips-softbank/",
+   "url": "https://fortune.com/2022/02/07/nvidia-drops-acquisition-arm-chips-softbank/"
+  },
+  {
+   "label": "finance.yahoo.com/quote/NVDA/history/",
+   "url": "https://finance.yahoo.com/quote/NVDA/history/"
+  },
+  {
+   "label": "computecensus.com/guides/data-center-gpu-market-share/",
+   "url": "https://computecensus.com/guides/data-center-gpu-market-share/"
+  },
+  {
+   "label": "chartsview.co.uk/research/technology/research-nvda",
+   "url": "https://chartsview.co.uk/research/technology/research-nvda"
+  },
+  {
+   "label": "leverageshares.com/us/insights/nvidia-ceo-jensen-huang-return/",
+   "url": "https://leverageshares.com/us/insights/nvidia-ceo-jensen-huang-return/"
+  },
+  {
+   "label": "nst.com.my/business/corporate/2026/12/1604716/sp-downgrades-nvidia-cre",
+   "url": "https://www.nst.com.my/business/corporate/2026/12/1604716/sp-downgrades-nvidia-credit-rating-over-huang-scandal"
+  },
+  {
+   "label": "finance.yahoo.com/quote/%5EVIX/history/",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "label": "spotgamma.com/why-spx-7250-matters-into-year-end/",
+   "url": "https://spotgamma.com/why-spx-7250-matters-into-year-end/"
+  },
+  {
+   "label": "longbridge.com/en/news/309330835",
+   "url": "https://longbridge.com/en/news/309330835"
+  },
+  {
+   "label": "cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+   "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+  },
+  {
+   "label": "youtube.com/watch?v=wvYYIL9mkMs",
+   "url": "https://www.youtube.com/watch?v=wvYYIL9mkMs"
+  },
+  {
+   "label": "investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/",
+   "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+  }
+ ],
+ "notes": "Sources for everything said this week. Prices through 2026-12-24.",
+ "grade": "A",
+ "grade_notes": []
+}
