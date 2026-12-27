@@ -34,7 +34,10 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Sunday, December twenty-seventh, Day 1 of Manager Academy. Interview prep first: star stories, endings and the close. Day 1: 13 questions, all star stories from your real background, plus the close. Anything under 85 comes back first tomorrow."
+   "text": "Good morning. This is the Academy Channel for Sunday, December twenty-seventh, Day 1 of Manager Academy. Interview prep first: star stories, endings and the close. Day 1: 13 questions, all star stories from your real background, plus the close. Anything under 85 comes back first tomorrow.",
+   "audio": "audio/b001.mp3",
+   "hash": "48168d13dd",
+   "sec": 19.1
   },
   {
    "type": "bridge",
@@ -346,7 +349,10 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I'm ready to earn a store of my own here."
+   "text": "I'm ready to earn a store of my own here.",
+   "audio": "audio/b031.mp3",
+   "hash": "136cb5f69a",
+   "sec": 2.2
   },
   {
    "type": "bridge",
@@ -1183,7 +1189,10 @@
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
+   "audio": "audio/b111.mp3",
+   "hash": "34f8f0fe86",
+   "sec": 10.5
   },
   {
    "type": "quiz",
@@ -1469,5 +1478,7 @@
   114,
   115
  ],
- "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
+ "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author.",
+ "rendered": "2026-12-27T04:30:42",
+ "render_failures": 0
 }
