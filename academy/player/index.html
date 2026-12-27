@@ -329,7 +329,7 @@ function showCard(it){
     $('cx').querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(b)answerQuiz(it,+b.dataset.k,'tap')};return}
   $('who').textContent=CFG.show+' · '+(it.speaker||CFG.anchor);if(it.speaker&&it.speaker!==CFG.anchor)$('card').classList.add('q');$('ctxt').textContent=it.text;
 }
-function stopAll(){audio.pause();try{speechSynthesis.cancel()}catch(e){};try{rec&&rec.abort()}catch(e){};if(ytReady)try{yt.pauseVideo()}catch(e){};clearInterval(tick);clearInterval(gapTimer);playing=false;paintPP();hideVerse()}
+function stopAll(){audio.pause();try{speechSynthesis.cancel()}catch(e){};try{rec&&rec.abort()}catch(e){};if(ytReady)try{yt.pauseVideo()}catch(e){};clearInterval(tick);clearInterval(gapTimer);clearTimeout(ytWatch);playing=false;paintPP();hideVerse()}
 function paintPP(){$('pp').textContent=playing?'⏸':'▶';if('mediaSession' in navigator)try{navigator.mediaSession.playbackState=playing?'playing':'paused'}catch(e){}}
 function runGap(from){clearInterval(gapTimer);gapLeft=from;$('ccount').textContent=Math.ceil(gapLeft);
   gapTimer=setInterval(()=>{gapLeft-=0.25;$('ccount').textContent=Math.max(0,Math.ceil(gapLeft));if(gapLeft<=0){clearInterval(gapTimer);advance()}},250)}
@@ -352,14 +352,14 @@ function playItem(offset){
   }else{
     audio.pause();
     if(document.hidden&&MOBILE){waitUnlock=true;playing=false;paintPP();$('tItem').textContent='\ud83d\udcfa Video clip \u2014 it starts as soon as you unlock your phone';mediaSession(it);save(offset||0);return} /* Dec 11 2026: never skipped */
-    if(!ytReady){initYT();setTimeout(()=>playItem(offset),400);return}
+    if(!ytReady){initYT();const me=it;setTimeout(()=>{if(playing&&cur()===me)playItem(offset)},400);return}
     ytSawPlay=false;yt.loadVideoById({videoId:it.video,startSeconds:it.start+(offset||0),endSeconds:it.end});
     {const me=it,off=offset||0;ytWatch=setTimeout(()=>ytNudge(me,off,0),2500);}
   }
   tick=setInterval(onTick,400);mediaSession(it);
 }
 function watchLater(it){const w=LS.get('shows.watchLater')||[];w.push({ch:CFG.channel,day,id:it.id,title:it.headline||it.title,url:`${it.url}&t=${it.start}s`});LS.set('shows.watchLater',w.slice(-40))}
-function speakFallback(it){try{const u=new SpeechSynthesisUtterance(it.text);u.rate=speed;const v=speechSynthesis.getVoices().find(v=>/Andrew/.test(v.name))||speechSynthesis.getVoices().find(v=>/en-US/.test(v.lang));if(v)u.voice=v;u.onend=()=>{if(cur()===it)advance()};speechSynthesis.speak(u)}catch(e){setTimeout(advance,durOf(it)*1000)}}
+function speakFallback(it){try{const u=new SpeechSynthesisUtterance(it.text);u.rate=speed;const v=speechSynthesis.getVoices().find(v=>/Andrew/.test(v.name))||speechSynthesis.getVoices().find(v=>/en-US/.test(v.lang));if(v)u.voice=v;u.onend=()=>{if(playing&&cur()===it)advance()};speechSynthesis.speak(u)}catch(e){setTimeout(advance,durOf(it)*1000)}}
 audio.onended=()=>{const it=cur();if(!it)return;
   if(silentNow){silentNow=false;if(it.type==='quiz'&&quizPhase==='bgwait'){quizPhase='feedback';const s=quizSrc(it,'audio_wrong');if(s){playSrc(s,0,speed);return}quizPhase=null}advance();return}if(it.type==='bridge'||usePod(it))advance();else if(it.type==='quiz'&&quizPhase)quizAudioDone()};
 audio.onerror=()=>{const it=cur();if(!it)return;
