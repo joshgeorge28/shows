@@ -413,16 +413,18 @@ const rNames=x=>{const t=x.team||{};return [t.shortDisplayName,t.name,t.location
 function rAbout(it,head,text){const {cs}=rTeams(it.ev);const inn=(x,t)=>rNames(x).some(n=>rHas(t,n));const all=head+' '+(text||'');return cs.length===2&&cs.every(x=>inn(x,all))&&(cs.some(x=>inn(x,head))||cs.some(x=>rNames(x).some(n=>rHas(String(text||'').slice(0,220),n))));}
 /* every game of the night, before any story: his teams, then league by league (NFL first). A game's own story plays once, right after its highlights. */
 function rGames(items,X,o){const Q=[];const pr=x=>(x.fav?0:1)*10+({nfl:0,mlb:0,cfb:1,nba:2}[x.lg]??3);const endings=((X&&X.garage)||[]).filter(c=>c.group==='ending');
-  const cand=items.map(it=>({it,reel:rReel(it,it.fav?12:o.cap)})).filter(x=>x.reel.length).sort((a,b)=>pr(a.it)-pr(b.it)||rWeight(b.it)-rWeight(a.it));
+  const endOf=it=>{if(it.lg!=='nba')return null;const {w,l,cs}=rTeams(it.ev);return Math.abs((+w.score||0)-(+l.score||0))<=8?endings.find(c=>cs.every(x=>rNames(x).some(n=>rHas(c.title,n))))||null:null;};const endT=it=>{const e=endOf(it);return e?e.end-e.start+1:0;};
+  if(o.auto){o.cap=4;for(const c of [14,12,10,8,7,6,5]){let t=0;items.forEach(it=>{const r=rReel(it,it.fav?Math.max(c,o.favCap||12):c);if(r.length)t+=14+endT(it)+r.reduce((a,h)=>a+(h.duration||60),0);});if(t<=o.budget){o.cap=c;break;}}}
+  const cand=items.map(it=>({it,reel:rReel(it,it.fav?Math.max(o.cap,o.auto&&o.cap<6?8:12):o.cap)})).filter(x=>x.reel.length).sort((a,b)=>pr(a.it)-pr(b.it)||rWeight(b.it)-rWeight(a.it));
   const sec=r=>12+r.reduce((t,h)=>t+(h.duration||60),0);let used=0;const chosen=new Map();
-  for(const x of cand){let t=sec(x.reel);if(used+t>o.budget&&chosen.size>=3){x.reel=rReel(x.it,4);t=sec(x.reel);if(used+t>o.budget*1.15)continue;}chosen.set(x.it,x.reel);used+=t;}
+  for(const x of cand){let t=sec(x.reel)+endT(x.it);if(used+t>o.budget&&chosen.size>=3){x.reel=rReel(x.it,4);t=sec(x.reel)+endT(x.it);if(used+t>o.budget*1.15)continue;}chosen.set(x.it,x.reel);used+=t;}
   const lgOf={nfl:'NFL',nba:'NBA',mlb:'MLB',cfb:'College'};
   const add=it=>{const {w,l,cs}=rTeams(it.ev);const st=((X&&X.desk)||[]).filter(s=>!s._used&&s.lg===lgOf[it.lg]&&!/RUMOR|REPORT/.test(s.kicker||'')&&rAbout(it,s.headline||'',s.script||''));
     const aw=cs.find(x=>x.homeAway==='away')||l,hm=cs.find(x=>x.homeAway==='home')||w;
     Q.push({k:'card',it,pre:st.length>0,say:st.length?rPick([`${rName(aw)} at ${rName(hm)}. Roll the highlights!`,`Up next, ${rName(aw)} and ${rName(hm)}. Let's go to the tape!`,`${rName(aw)}, ${rName(hm)}. Here's how it went down.`]):rSpoken(it)});
     chosen.get(it).forEach(h=>Q.push({k:'clip',it,h}));
-    const m=Math.abs((+w.score||0)-(+l.score||0));if(it.lg==='nba'&&m<=8){const e=endings.find(c=>cs.every(x=>rNames(x).some(n=>rHas(c.title,n))));if(e&&!o.usedYT.has(e.id)){o.usedYT.add(e.id);Q.push({k:'yt',c:e,say:e.title});}}
-    Q.push({k:'final',it});if(st.length)Q.push(...rStoryItems(st,X,o.usedYT));};
+    {const e=endOf(it);if(e&&!o.usedYT.has(e.id)){o.usedYT.add(e.id);Q.push({k:'yt',c:e,say:e.title});}}
+    Q.push({k:'final',it});if(st.length)Q.push(...rStoryItems(st,X,o.usedYT).map(x=>Object.assign(x,{game:true})));};
   const mine=[...chosen.keys()].filter(x=>x.fav&&(x.lg==='cfb'||x.lg==='mlb'));if(mine.length){Q.push({k:'bump',title:'Your teams',sub:'First up',say:'We start with your teams.'});mine.forEach(add);}
   RS.lgs.forEach(lg=>{const all=items.filter(x=>x.lg===lg&&!mine.includes(x));if(!all.length)return;const pick=[...chosen.keys()].filter(x=>x.lg===lg&&!mine.includes(x));
     Q.push({k:'bump',title:RL[lg][2],sub:all.length+' final'+(all.length>1?'s':'')+(pick.length?' · highlights':''),say:rPick([`Now let's head over to ${RL[lg][3]}.`,`Next up: ${RL[lg][3]}.`,`Plenty going on in ${RL[lg][3]}.`,`Let's swing over to ${RL[lg][3]}.`])});
@@ -489,7 +491,8 @@ function rSpoken0(it){const {c,w,l}=rTeams(it.ev);const m=Math.abs((+w.score||0)
 const RTARGET=30*60;
 const RYT=location.protocol==='file:'?'http://127.0.0.1:8725/':'./'; /* YouTube clips play through yt.html on a real web address (YouTube won't play inside file pages) */
 const rWords=t=>String(t||'').split(/\s+/).length;
-const rEst=x=>x.k==='yt'?Math.max(20,(x.c.end||60)-(x.c.start||0)):x.k==='clip'?(x.h.duration||60):x.k==='card'?9:x.k==='final'?4:x.k==='board'?9:x.k==='bump'?4:(x.k==='news'||x.k==='list')?Math.min(70,5+rWords(x.say)/2.6):x.k==='story'?Math.min(90,5+rWords(x.say)/2.5):10;
+const rSayT=(x,w)=>1.2+rWords(x.say)/w*1.08/(RS.rate||1.08);
+const rEst=x=>x.k==='yt'?Math.max(20,(x.c.end||60)-(x.c.start||0))+1:x.k==='clip'?(x.h.duration||60)+.5:x.k==='final'?3.5:x.k==='story'?rSayT(x,2.77)+.7:rSayT(x,2.42)+(x.k==='card'?0:.6);
 const rCut=(t,n)=>{const w=String(t||'').replace(/\s+/g,' ').trim().split(' ');return w.length>n?w.slice(0,n).join(' ').replace(/[,;:]$/,'')+'.':w.join(' ');};
 /* Dec 10 2026 (Josh: "the headlines are vague - it just reads the headline and there's nothing more"):
    pull each story's own text from ESPN and read the first few paragraphs; skip fantasy/betting filler. */
@@ -565,7 +568,8 @@ function rNasSeg(x){const ev=x.ev;const comp=(ev.competitions||[]).find(c=>(c.ty
 function rDeep(items){return RS.mode==='full'||items.filter(x=>x.clips.length||(x.plays||[]).length).length>=10;}
 const RLGK={nfl:'NFL',cfb:'College',nba:'NBA',mlb:'MLB'};
 const RSPORT={mlb:'mlb',bravestoday:'mlb',jomboy:'mlb',newheights:'nfl',nolegameday:'cfb'};
-const RLIGHT=50*60;
+/* Dec 27 2026 (Josh): "it needs to be an hour run time no matter how many highlights. Highlights, stories, shows should fill the time" */
+const RHOUR=60*60,RHLMAX=36*60,RSHOWMIN=8*60;
 function rSlate(lg,X){const s=((X&&X.slate)||{})[lg]||[];if(!s.length)return null;
   const nm=x=>{const r=x.curatedRank&&x.curatedRank.current<26?'#'+x.curatedRank.current+' ':'';return r+((x.team&&(x.team.shortDisplayName||x.team.displayName))||'');};
   const rec=x=>(x.records&&x.records[0]&&x.records[0].summary)||'';const rows=[],says=[];
@@ -584,10 +588,10 @@ const rPodSeg=(X,n)=>{const all=((X&&X.pods)||[]).slice(0,n),nas=p=>/dale jr|doo
   return [...seg(all.filter(p=>!nas(p)),'On the podcasts',"Here's what they're talking about on the podcasts."),...seg(all.filter(nas),'From the garage',"Let's head to the garage and hear from the NASCAR shows.")];};
 const rDeskOf=(X,f)=>((X&&X.desk)||[]).filter(s=>!s._used&&f(s));
 const rBuzzItem=b=>({k:'news',a:{headline:b.title,lg:b.lg,card:b.summary,description:b.summary},tag:b.lg+' \u00b7 '+String(b.source).toUpperCase(),say:`From ${b.source}: ${String(b.title).replace(/\.?$/,'.')} ${rCut(b.text||b.summary,140).replace(/\.\.\.$/,'.')}`});
-function rBuild(items){RSEED=ymd(rDate());((RECAP_EXTRAS&&RECAP_EXTRAS.desk)||[]).forEach(s=>delete s._used);const Q=rOnce(rDeep(items)?rBuildDeep(items):rBuildLight(items));try{rGrade(Q,items);}catch(e){}return Q;}
+function rBuild(items){RSEED=ymd(rDate());((RECAP_EXTRAS&&RECAP_EXTRAS.desk)||[]).forEach(s=>delete s._used);const Q=rOnce(RS.mode==='full'?rBuildDeep(items):rBuildLight(items));try{rGrade(Q,items);}catch(e){}return Q;}
 /* Dec 10 2026: Arena report card (console + desk): 20+ minutes, at least one clip plays, your teams first when they played */
 let RGRADE=null;
-function rGrade(Q,items){const min=Q.reduce((t,x)=>t+rEst(x),0)/60;const fails=[];if(min<20)fails.push(`only ${Math.round(min)} min (need 20+)`);
+function rGrade(Q,items){const min=Q.reduce((t,x)=>t+rEst(x),0)/60;const fails=[];if(RS.mode==='full'?min<20:(min<57||min>63))fails.push(`${Math.round(min)} min (should be an hour)`);
   if(!Q.some(x=>x.k==='clip'||x.k==='yt'))fails.push('no clip plays');
   /* Dec 26 2026 (Josh): highlights first, every game to its finish, NFL games never missing */
   const lastG=Q.map(x=>x.k).lastIndexOf('clip'),gset=new Set(Q.filter(x=>x.k==='clip').map(x=>x.it));if(lastG>=0&&Q.slice(0,lastG).some(x=>(x.k==='story'&&![...gset].some(g=>rAbout(g,x.s.headline||'',x.s.script||'')))||x.k==='news'))fails.push('a story plays before the highlights are done');
@@ -596,10 +600,10 @@ function rGrade(Q,items){const min=Q.reduce((t,x)=>t+rEst(x),0)/60;const fails=[
   RGRADE={grade:'ABCF'[Math.min(fails.length,3)],min:Math.round(min),fails,deep:rDeep(items)};console.log('[Arena] report card',RGRADE.grade,JSON.stringify(RGRADE));return RGRADE;}
 function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDateLab(rDate());
   const when=RS.day===-1?'last night':RS.day===0?'today':'on '+date;
-  Q.push({k:'open',say:`Good evening, and welcome to The Arena! Grab a seat, because it's showtime. A lighter night for highlights ${when}, so it's the highlights first, then we go deep on every sport: the stories, the rumors, the shows and what's coming up next. Let's go!`});
+  Q.push({k:'open',say:`Good evening, and welcome to The Arena! Grab a seat, because it's showtime. We've got one hour: the highlights from ${when} first, then the stories, the rumors, the shows and what's coming up next. Let's go!`});
   const shelf=(X.garage||[]).slice(),usedYT=new Set();const slots=[];
   const slot=(grp,n,title,sub,say)=>{const s={k:'_slot',grp,n,title,sub,say,clips:[]};slots.push(s);return s;};
-  Q.push(...rGames(items,X,{cap:8,budget:40*60,boards:16,usedYT}));
+  Q.push(...rGames(items,X,{auto:true,budget:RHLMAX,boards:16,usedYT}));
   const D=X.desk&&X.desk.length?X.desk:null;
   if(D){const top=rDeskOf(X,s=>s.top).slice(0,6);if(top.length)Q.push({k:'bump',title:'Top stories',sub:'The Arena news desk',say:"Here are tonight's top stories."},...rStoryItems(top,X,usedYT));
     const fsu=rDeskOf(X,s=>s.desk==='FSU');if(fsu.length)Q.push({k:'bump',title:'Seminoles desk',sub:'Florida State',say:"To Tallahassee. Here's the latest on the Seminoles."},...rStoryItems(fsu,X,usedYT));}
@@ -624,9 +628,26 @@ function rBuildLight(items){const X=RECAP_EXTRAS||{};const Q=[];const date=rDate
   Q.push(slot('wrestling',2,'Wrestling talk','Inside The Ropes · Maven',"Wrestling talk. Here's what they're saying around the business."));
   const filler=slot('*',20,'Around the sports world','More from your channels',"Let's go around the sports world.");
   /* fill the shows' clips round by round so every sport and show gets a turn before anyone gets a second clip */
-  const dur=c=>Math.max(20,(c.end||60)-(c.start||0));let left=RLIGHT-Q.filter(x=>x.k!=='_slot').reduce((t,x)=>t+rEst(x),0)-30;
-  const order=[...slots].sort((x,y)=>(x.pri||9)-(y.pri||9));for(let r=0;r<4;r++)for(const s of order){if(s===filler||left<90||s.clips.length>=s.n)continue;const c=rTake(shelf,usedYT,s.grp,1,left);if(c.length){s.clips.push(c[0]);left-=dur(c[0]);}}
-  if(left>150){const c=rTake(shelf,usedYT,'*',20,left-30);filler.clips.push(...c);}
+  const dur=c=>Math.max(20,(c.end||60)-(c.start||0));
+  {const keep=rOnce(Q.filter(x=>x.k!=='_slot').concat({k:'bump',say:'',_x:1},{k:'close',say:'',_x:1}));const ok=new Set(keep);for(let i=Q.length-1;i>=0;i--)if((Q[i].k==='news'||Q[i].k==='story')&&!ok.has(Q[i]))Q.splice(i,1);}
+  const len=()=>Q.filter(x=>x.k!=='_slot').reduce((t,x)=>t+rEst(x),0)+22;   /* 22 s: the sign-off */
+  const shows=()=>Q.filter(x=>x.k==='yt'&&x.c.group!=='ending').reduce((t,x)=>t+rEst(x),0);
+  const avail=shelf.some(c=>!usedYT.has(c.id)&&c.group!=='ending');
+  /* too long: the smallest stories go first (never a game's own story, FSU or a top story before the others) */
+  const rank=x=>x.k==='news'?0:x.s.desk==='FSU'||x.s.desk==='Braves'?5:x.s.top?4:x.s.clip?3:/RUMOR|REPORT/.test(x.s.kicker||'')?1:2;
+  for(let n=0;n<40;n++){const need=avail?Math.max(0,RSHOWMIN+8-shows()):0;if(len()+need<=RHOUR+20)break;
+    /* the shows get about 8 minutes on a full night: extra show clips go before any story does */
+    if(shows()>RSHOWMIN+60){const ys=Q.map((x,i)=>x.k==='yt'&&x.c.group!=='ending'?i:-1).filter(i=>i>=0);if(ys.length>1){const r=i=>Q[i-1]&&Q[i-1].k==='story'?rank(Q[i-1])*1000-dur(Q[i].c):-dur(Q[i].c);const i=ys.reduce((a,b)=>r(b)<r(a)?b:a);usedYT.delete(Q[i].c.id);Q.splice(i,1);continue;}}
+    let w=-1;Q.forEach((x,i)=>{if((x.k==='news'||x.k==='story')&&!x.game&&(w<0||rank(x)<=rank(Q[w])))w=i;});if(w<0)break;const y=Q[w+1];Q.splice(w,Q[w].k==='story'&&y&&y.k==='yt'&&Q[w].s.clip===y.c.id?2:1);}
+  /* time left: the shows, round by round so every sport and show gets a turn */
+  let left=RHOUR-len();const order=[...slots].sort((x,y)=>(x.pri||9)-(y.pri||9));
+  for(let r=0;r<6;r++)for(const s of order){if(s===filler||left<30||(r<4&&s.clips.length>=s.n))continue;const c=rTake(shelf,usedYT,s.grp,1,left-(s.clips.length?0:5));if(c.length){if(!s.clips.length)left-=5;s.clips.push(c[0]);left-=dur(c[0])+1;}}
+  if(left>90){const c=rTake(shelf,usedYT,'*',20,left-5);if(c.length){filler.clips.push(...c);left-=5+c.reduce((t,x)=>t+dur(x)+1,0);}}
+  Q.push(filler);
+  /* still time: more insider news, one full read at a time, until the hour is full */
+  if(left>35){const more=[...(X.buzz||[]).filter(b=>RS.lgs.some(l=>RLGK[l]===b.lg)).map(rBuzzItem),...['NFL','College','MLB','NBA'].flatMap(k=>{const B=(X.byLg||{})[k];return B?[...B.heads,...B.rum].map(a=>({k:'news',a,tag:a.lg,say:rNewsSay(a)})):[];}),...(X.ufcNews||[]).map(a=>({k:'news',a,tag:'UFC',say:rNewsSay(a)}))];
+    const seg=[];left-=6;for(const m of more){if(left<25)break;const t=rEst(m);if(t>left+15||t<8)continue;const at=[...Q.filter(x=>x.k!=='_slot'),...seg,m,{k:'close',say:''}];if(!rOnce(at).includes(m))continue;seg.push(m);left-=t;}
+    if(seg.length)Q.push({k:'bump',title:'Around the wire',sub:'More from the insiders',say:"A few more from around the wire."},...seg);}
   const out=[];Q.forEach(x=>{if(x.k!=='_slot')return out.push(x);if(x.clips.length)out.push({k:'bump',title:x.title,sub:x.sub,say:x.say},...x.clips.map(c=>({k:'yt',c,say:c.title})));});
   const fr=items.filter(x=>x.fav);const wins=fr.filter(x=>{const {w}=rTeams(x.ev);return isFav(RFAVLG[x.lg],w.team&&w.team.id);}).length;
   out.push({k:'close',say:`That's the show.${fr.length?` Your teams went ${wins} and ${fr.length-wins}.`:''} That's your night in sports. Keep your head up and your heart right. Good night, and God bless.`});return out;}
@@ -662,9 +683,9 @@ async function recapDesk(){const [items]=await Promise.all([rLoad(),rExtras().ca
   const fav=items.filter(x=>x.fav);
   return `<div class="card recapHero"><div class="rhTop"><div><div class="rhKick">${rKick()}</div><div class="rhDate">${E(rDateLab(d))}</div></div>
     <div class="row"><button class="btn" data-rday="-1">‹ Day before</button><button class="btn" data-rday="1" ${RS.day>=0?'disabled':''}>Day after ›</button></div></div>
-    <p class="note"><b style="color:#D4AF37">${RGRADE?'Grade '+RGRADE.grade+(RGRADE.fails.length?' ('+E(RGRADE.fails.join('; '))+')':'')+' · ':''}${rDeep(items)?'Big highlight night: highlights lead':'Highlights first, then every sport goes deep: the stories, the shows and the rumors'}</b><br>${items.length} finals · ${withC.length} with highlights · ${clips} clip${clips===1?'':'s'} · about ${Math.max(1,Math.round(secs/60))} minutes${fav.length?' · your teams: '+fav.map(x=>{const {w,l}=rTeams(x.ev);return E(rName(w)+' '+w.score+'–'+l.score+' '+rName(l));}).join(', '):''}</p>
+    <p class="note"><b style="color:#D4AF37">${RGRADE?'Grade '+RGRADE.grade+(RGRADE.fails.length?' ('+E(RGRADE.fails.join('; '))+')':'')+' · ':''}One hour: highlights first, then the stories and the shows</b><br>${items.length} finals · ${withC.length} with highlights · ${clips} clip${clips===1?'':'s'} · about ${Math.max(1,Math.round(secs/60))} minutes${fav.length?' · your teams: '+fav.map(x=>{const {w,l}=rTeams(x.ev);return E(rName(w)+' '+w.score+'–'+l.score+' '+rName(l));}).join(', '):''}</p>
     <div class="subs" style="margin:10px 0">${Object.keys(RL).map(lgBtn).join('')}</div>
-    <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sub" data-rmode="quick" aria-pressed="${RS.mode==='quick'}">SportsCenter (highlights first)</button><button class="sub" data-rmode="full" aria-pressed="${RS.mode==='full'}">Full show (every clip)</button><button class="sub" data-rvoice="1" aria-pressed="${RS.voice}">🎙 Announcer voice ${RS.voice?'on':'off'}</button></div>
+    <div class="row" style="gap:8px;flex-wrap:wrap"><button class="sub" data-rmode="quick" aria-pressed="${RS.mode==='quick'}">SportsCenter (1 hour)</button><button class="sub" data-rmode="full" aria-pressed="${RS.mode==='full'}">Full show (every clip)</button><button class="sub" data-rvoice="1" aria-pressed="${RS.voice}">🎙 Announcer voice ${RS.voice?'on':'off'}</button></div>
     <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center"><label class="note" style="margin:0">Voice <select id="rVoiceSel" style="background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px;max-width:260px">${RNEURAL.map(([k,id,l])=>`<option value="neural:${k}" ${rNeural()===k?'selected':''}>${E(l)}</option>`).join('')}<optgroup label="Browser voices (offline)">${rVoices().map(v=>`<option value="${E(v.name)}" ${!rNeural()&&rVoice()&&rVoice().name===v.name?'selected':''}>${E(v.name)}</option>`).join('')}</optgroup></select></label>
       <label class="note" style="margin:0">Speed <input id="rRate" type="range" min="0.85" max="1.35" step="0.05" value="${RS.rate||1.08}"></label><button class="sub" id="rTest">▶ Test voice</button></div>
     <button class="btn rhGo" id="rGo" ${_q.length>2?'':'disabled'}>▶ Start the show</button>
