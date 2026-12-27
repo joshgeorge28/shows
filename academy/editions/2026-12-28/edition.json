@@ -50,7 +50,10 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Monday, December twenty-eighth, Day 2 of Manager Academy. Interview prep first: Numbers questions and management mock. 17 questions: every numbers question plus the ones you haven't seen. Keep answers to about 90 seconds; aim for 80-plus cold."
+   "text": "Good morning. This is the Academy Channel for Monday, December twenty-eighth, Day 2 of Manager Academy. Interview prep first: Numbers questions and management mock. 17 questions: every numbers question plus the ones you haven't seen. Keep answers to about 90 seconds; aim for 80-plus cold.",
+   "audio": "audio/b002.mp3",
+   "hash": "9e54b38d0e",
+   "sec": 18.2
   },
   {
    "type": "bridge",
@@ -201,7 +204,10 @@
    "chapter": "ip",
    "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Chain for Why do you want to work here?"
+   "text": "Chain for Why do you want to work here?",
+   "audio": "audio/b016.mp3",
+   "hash": "33158041eb",
+   "sec": 1.9
   },
   {
    "type": "gap",
@@ -853,7 +859,10 @@
    "label": "Q14 · Hard question",
    "voice": "interviewer",
    "text": "Your last management job was a while ago. Why should we trust you can step back in?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b080.mp3",
+   "hash": "119c858b0c",
+   "sec": 6.3
   },
   {
    "type": "gap",
@@ -1342,7 +1351,10 @@
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
+   "audio": "audio/b126.mp3",
+   "hash": "34f8f0fe86",
+   "sec": 10.5
   },
   {
    "type": "quiz",
@@ -1366,10 +1378,12 @@
    },
    "tts_hash": {
     "audio_right": "5c36d621d9",
-    "audio_wrong": "bcfe4b53d1"
+    "audio_wrong": "bcfe4b53d1",
+    "audio_q": "971382adc7"
    },
    "audio_right": "audio/q127_audio_right.mp3",
-   "audio_wrong": "audio/q127_audio_wrong.mp3"
+   "audio_wrong": "audio/q127_audio_wrong.mp3",
+   "audio_q": "audio/q127_audio_q.mp3"
   },
   {
    "type": "quiz",
@@ -1393,10 +1407,12 @@
    },
    "tts_hash": {
     "audio_right": "d756cd689a",
-    "audio_wrong": "670217fa73"
+    "audio_wrong": "670217fa73",
+    "audio_q": "bc27afcda3"
    },
    "audio_right": "audio/q128_audio_right.mp3",
-   "audio_wrong": "audio/q128_audio_wrong.mp3"
+   "audio_wrong": "audio/q128_audio_wrong.mp3",
+   "audio_q": "audio/q128_audio_q.mp3"
   },
   {
    "type": "quiz",
@@ -1479,10 +1495,12 @@
    "done_id": "sr-02",
    "tts_hash": {
     "audio_right": "20f2e2c59e",
-    "audio_wrong": "a93dce8b0f"
+    "audio_wrong": "a93dce8b0f",
+    "audio_q": "69dea39eae"
    },
    "audio_right": "audio/q131_audio_right.mp3",
-   "audio_wrong": "audio/q131_audio_wrong.mp3"
+   "audio_wrong": "audio/q131_audio_wrong.mp3",
+   "audio_q": "audio/q131_audio_q.mp3"
   },
   {
    "type": "bridge",
@@ -1624,5 +1642,7 @@
   129,
   130
  ],
- "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
+ "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author.",
+ "rendered": "2026-12-27T04:32:29",
+ "render_failures": 0
 }
