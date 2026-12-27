@@ -50,7 +50,10 @@
    "chapter": "ip",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning. This is the Academy Channel for Wednesday, December thirtieth, Day 4 of Manager Academy. Interview prep first: Full cold run (21) and pay. Full cold run: 21 questions plus pay, as if it's the real thing. If an interview is today, do only the warm-up, endings and close, then go."
+   "text": "Good morning. This is the Academy Channel for Wednesday, December thirtieth, Day 4 of Manager Academy. Interview prep first: Full cold run (21) and pay. Full cold run: 21 questions plus pay, as if it's the real thing. If an interview is today, do only the warm-up, endings and close, then go.",
+   "audio": "audio/b002.mp3",
+   "hash": "6efb2ca3b0",
+   "sec": 20.4
   },
   {
    "type": "bridge",
@@ -172,7 +175,8 @@
    "voice": "anchor",
    "text": "Why leave law enforcement?",
    "audio": "audio/b014.mp3",
-   "sec": 6.4
+   "sec": 1.9,
+   "hash": "936299edae"
   },
   {
    "type": "gap",
@@ -261,7 +265,8 @@
    "voice": "anchor",
    "text": "Nights, weekends, holidays?",
    "audio": "audio/b023.mp3",
-   "sec": 2.6
+   "sec": 2.6,
+   "hash": "795d521dca"
   },
   {
    "type": "gap",
@@ -888,7 +893,10 @@
    "label": "Q19 · Hard question",
    "voice": "interviewer",
    "text": "Your last management job was a while ago. Why should we trust you can step back in?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b084.mp3",
+   "hash": "119c858b0c",
+   "sec": 6.3
   },
   {
    "type": "gap",
@@ -1040,7 +1048,10 @@
    "label": "Q24 · Pay",
    "voice": "interviewer",
    "text": "That's the top of our range for this role. What do you say?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b099.mp3",
+   "hash": "98f03da68d",
+   "sec": 4.9
   },
   {
    "type": "gap",
@@ -1092,7 +1103,8 @@
    "voice": "anchor",
    "text": "Welcome to Day four, the math lab. The last three days gave you the pieces: the scoreboard, the sales equation, margin and the P and L. Today you put them together, the way you will in a real store. We'll work through two full sample stores, number by number. You'll learn two new tools, run rate and basis points. And you'll practice the most important skill of all: turning a page of numbers into a one minute story your district manager can act on. If you're driving, listen for the method and say the answers out loud. When you're home, run both stores through the calculators in the worked examples.",
    "audio": "audio/b104.mp3",
-   "sec": 39.3
+   "sec": 34.1,
+   "hash": "5f22fa2043"
   },
   {
    "type": "bridge",
@@ -1102,7 +1114,8 @@
    "voice": "anchor",
    "text": "Warm-up, ten fast ones, in two sets. Say each answer out loud before I give it. Sales forty thousand on two thousand five hundred transactions. Ticket is sixteen dollars. Eight thousand units on those transactions. Units per transaction is three point two. This year forty thousand, last year thirty eight thousand. Comp is two thousand over thirty eight thousand, plus five point three percent. Plan was forty two thousand. That's two thousand short, minus four point eight percent versus plan. Payroll fifty two hundred. Labor is fifty two hundred over forty thousand, thirteen percent. Five for five? Let's do the next five.",
    "audio": "audio/b105.mp3",
-   "sec": 37.6
+   "sec": 39.0,
+   "hash": "cc3c749e66"
   },
   {
    "type": "bridge",
@@ -1112,7 +1125,8 @@
    "voice": "anchor",
    "text": "Six: shrink of eight hundred dollars on forty thousand of sales. That's two percent. Seven and eight: an item costs seven dollars and sells for ten. Margin is three over ten, thirty percent. Markup is three over seven, forty two point nine percent. Nine: three hundred twenty hours worked on forty thousand of sales. Sales per labor hour is one hundred twenty five dollars. And ten: Monday through Wednesday did eighteen thousand dollars. A simple run rate for the week is eighteen thousand, times seven, divided by three, which is forty two thousand. If you got all ten, outstanding. If you missed some, notice which kind, and redo those on paper tonight.",
    "audio": "audio/b106.mp3",
-   "sec": 34.0
+   "sec": 40.8,
+   "hash": "0fe317bfa8"
   },
   {
    "type": "bridge",
@@ -1122,7 +1136,8 @@
    "voice": "anchor",
    "text": "First new tool: run rate. It's projecting the whole week from part of it. Take sales so far, multiply by seven, and divide by the number of days so far. But adjust for the shape of the week. In most stores, weekends are busier, so a Monday to Wednesday run rate tends to undershoot. If your store's weekend runs about eight percent stronger, multiply by about one point zero eight. Here's why it matters: run rate lets you act in the middle of the week, not after the week is over. If Wednesday's run rate says you'll miss plan by three thousand dollars, you still have four days to set displays, fix out-of-stocks and staff the weekend rush.",
    "audio": "audio/b107.mp3",
-   "sec": 36.2
+   "sec": 36.6,
+   "hash": "5e853bfa07"
   },
   {
    "type": "bridge",
@@ -1132,7 +1147,8 @@
    "voice": "anchor",
    "text": "Let's practice. After three days, sales are seventeen thousand four hundred. Simple run rate: seventeen four times seven divided by three, forty thousand six hundred. With an eight percent weekend lift: forty thousand six hundred times one point zero eight, about forty three thousand eight hundred fifty. Say the plan is forty four thousand. The simple run rate would make you panic, about thirty four hundred short. The adjusted one says you're roughly on track, maybe a hundred and fifty short. Big difference. That's why you learn your store's weekly shape. After a few weeks in a store, you'll know roughly what share of the week each day brings in, and your run rate will get very accurate.",
    "audio": "audio/b108.mp3",
-   "sec": 41.2
+   "sec": 39.9,
+   "hash": "326115884e"
   },
   {
    "type": "bridge",
@@ -1163,7 +1179,8 @@
    "voice": "anchor",
    "text": "Here's the method you'll use on both stores today, and on every real store later. Step one, sales: comp versus last year, and percent versus plan. Step two, drivers: transactions and ticket, and if you have it, units per transaction. Which box moved? Step three, productivity: sales per labor hour, labor percent, and payroll dollars versus budget. Step four: shrink percent. Step five: the one minute story. Headline, why, money, plan. Same five steps, same order, every time. The order matters, because each step explains the one before it.",
    "audio": "audio/b111.mp3",
-   "sec": 36.9
+   "sec": 36.6,
+   "hash": "7c24897ecf"
   },
   {
    "type": "bridge",
@@ -1173,7 +1190,8 @@
    "voice": "anchor",
    "text": "Sample store number zero four one seven. Here are the inputs. Write them down if you can, or just follow along. Sales forty one thousand three hundred. Last year thirty nine thousand eight hundred. Plan forty two thousand five hundred fifty. Transactions two thousand eight hundred sixty. Units six thousand nine hundred. Hours worked three hundred thirty. Payroll five thousand two hundred ninety, against a budget of five thousand four hundred fifty. And this week's share of shrink, eight hundred thirty dollars. Now we'll go step by step.",
    "audio": "audio/b112.mp3",
-   "sec": 36.3
+   "sec": 31.7,
+   "hash": "a33673ed4b"
   },
   {
    "type": "bridge",
@@ -1183,7 +1201,8 @@
    "voice": "anchor",
    "text": "Step one, sales. Comp: forty one three minus thirty nine eight is fifteen hundred dollars. Fifteen hundred divided by thirty nine eight is about plus three point eight percent. Versus plan: forty one three minus forty two five fifty is negative twelve fifty. Twelve fifty divided by forty two five fifty is about minus two point nine percent. So the headline is: up three point eight on last year, but two point nine short of plan. That's a common situation. The store is growing, just not as fast as the plan expected. Now we need to know why.",
    "audio": "audio/b113.mp3",
-   "sec": 34.3
+   "sec": 34.8,
+   "hash": "d5b828a962"
   },
   {
    "type": "bridge",
@@ -1193,7 +1212,8 @@
    "voice": "anchor",
    "text": "Step two, drivers. Average ticket: forty one three divided by twenty eight sixty, fourteen dollars forty four cents. Units per transaction: sixty nine hundred divided by twenty eight sixty, about two point four one. Now, the plan assumed a ticket of about fourteen ninety on similar transactions. So transactions held up, but ticket came in about fifty cents low. That points to the basket, not traffic. In the store, you'd check the high margin categories and the top sellers. In this sample, the cold and flu section was out of stock for part of the week. That alone can easily take fifty cents off the average ticket in winter.",
    "audio": "audio/b114.mp3",
-   "sec": 36.9
+   "sec": 38.5,
+   "hash": "364c0d28f0"
   },
   {
    "type": "bridge",
@@ -1203,7 +1223,8 @@
    "voice": "anchor",
    "text": "Step three, productivity. Sales per labor hour: forty one three divided by three thirty, about one hundred twenty five dollars. Labor percent: fifty two ninety divided by forty one three, about twelve point eight percent. The budget of fifty four fifty would have been about thirteen point two percent of these sales. So labor ran about forty basis points under budget, one hundred sixty dollars under. That's good control. But here's a thought a strong manager has: if we were under budget and short on ticket because cold and flu was empty, maybe some of those hours should have gone into getting that section full. Being under budget isn't automatically a win if the shelves suffered.",
    "audio": "audio/b115.mp3",
-   "sec": 41.3
+   "sec": 38.9,
+   "hash": "3707314a0c"
   },
   {
    "type": "bridge",
@@ -1213,7 +1234,8 @@
    "voice": "anchor",
    "text": "Step four, shrink. Eight thirty divided by forty one three is about two point zero percent. Is that good? It depends on the district average and the trend. If the district runs one point eight, you're twenty basis points worse, and it's worth watching. If you were at two point four last count, it's improving. Shrink is measured over count periods, not single weeks, so treat a weekly number as a signal, not a verdict. For the story, we'll call it two percent, flat, and worth watching.",
    "audio": "audio/b116.mp3",
-   "sec": 44.6
+   "sec": 29.9,
+   "hash": "208367ac5e"
   },
   {
    "type": "bridge",
@@ -1223,7 +1245,8 @@
    "voice": "anchor",
    "text": "Step five, the one minute story. Listen to how it sounds. We did forty one thousand three hundred, up three point eight on last year but two point nine short of plan. Transactions held, but ticket dropped about fifty cents because cold and flu was out of stock. Labor ran twelve point eight, forty basis points under budget, and shrink is flat at two percent. Fix: the cold and flu reset happens tomorrow, I'm correcting the on-hands so it reorders, and I'll check ticket again Monday. That's about thirty seconds. It tells your boss what happened, why, what it cost, and what you're doing. Pause and say it yourself, in your own words.",
    "audio": "audio/b117.mp3",
-   "sec": 40.2
+   "sec": 38.3,
+   "hash": "74ae5dc562"
   },
   {
    "type": "bridge",
@@ -1233,7 +1256,8 @@
    "voice": "anchor",
    "text": "Sometimes your district manager will push back. Say they ask: why didn't you catch the cold and flu outage sooner? Don't get defensive and don't make excuses. Own it, and say what you changed. Something like: you're right, it sat empty for three days before I caught it. The on-hand count was wrong, so it never reordered. I've added cold and flu to our daily walk and to cycle counts through the season, so we'll catch it the same day. Short, honest, and forward looking. District managers aren't looking for perfect store managers. They're looking for managers who catch problems, own them, and fix the system so they don't repeat.",
    "audio": "audio/b118.mp3",
-   "sec": 44.2
+   "sec": 36.6,
+   "hash": "eb281fefed"
   },
   {
    "type": "bridge",
@@ -1243,7 +1267,8 @@
    "voice": "anchor",
    "text": "Now your turn with a second store, number zero five two two. Pause after each step and work it before I give the answer. Sales fifty two thousand eight hundred. Last year fifty four thousand one hundred. Plan fifty five thousand. Transactions three thousand three hundred, and last year they were three thousand five hundred twenty. Units eight thousand two hundred fifty. Hours three hundred ninety eight. Payroll six thousand eight hundred sixty, against a budget of six thousand six hundred. Shrink thirteen hundred twenty. Ready? Step one, sales: comp and plan. Go.",
    "audio": "audio/b119.mp3",
-   "sec": 35.6
+   "sec": 34.8,
+   "hash": "b4aa08a848"
   },
   {
    "type": "bridge",
@@ -1253,7 +1278,8 @@
    "voice": "anchor",
    "text": "Step one. Comp: fifty two eight minus fifty four one is negative thirteen hundred. Divided by fifty four one, about minus two point four percent. Plan: negative twenty two hundred over fifty five thousand, minus four percent. Step two, drivers. Transactions fell from thirty five twenty to thirty three hundred, about minus six point three percent. Ticket this year: fifty two eight over thirty three hundred, sixteen dollars even. Last year: fifty four one over thirty five twenty, about fifteen thirty seven. Ticket is up about four percent. Units per transaction, eight two fifty over thirty three hundred, two and a half. So this is the opposite of the first store. Customers who come are spending more, but fewer are coming. It's a traffic problem.",
    "audio": "audio/b120.mp3",
-   "sec": 37.4
+   "sec": 47.9,
+   "hash": "18f748e9c9"
   },
   {
    "type": "bridge",
@@ -1263,7 +1289,8 @@
    "voice": "anchor",
    "text": "Step three. Sales per labor hour: fifty two eight over three ninety eight, about one hundred thirty three dollars. Labor: sixty eight sixty over fifty two eight, about thirteen percent. The budget of sixty six hundred is twelve and a half percent. So labor is fifty basis points over, two hundred sixty dollars. Step four. Shrink: thirteen twenty over fifty two eight, two and a half percent. That's high for most stores. So this store has three issues: traffic is falling, labor is over, and shrink is high. Now here's the hard part. What connects them? Take a second and think before the next slide.",
    "audio": "audio/b121.mp3",
-   "sec": 42.0
+   "sec": 39.0,
+   "hash": "b1a455373c"
   },
   {
    "type": "bridge",
@@ -1271,7 +1298,10 @@
    "chapter": "sr",
    "label": "#0522: connect the dots",
    "voice": "anchor",
-   "text": "Here's one way to connect them. Labor is over, but traffic is falling and customers are spending more per visit. That pattern often means the hours are in the wrong places. Maybe the store is heavy on staff in the morning and thin at the evening rush, so lines get long when the most customers are there, and some of them stop coming. Thin evening coverage also makes theft easier, which fits the high shrink. So your first check is transactions by hour laid over the schedule. Your second is which categories the shrink is in. You don't know yet, but you have a smart hypothesis to test, and that's exactly what a district manager wants to hear."
+   "text": "Here's one way to connect them. Labor is over, but traffic is falling and customers are spending more per visit. That pattern often means the hours are in the wrong places. Maybe the store is heavy on staff in the morning and thin at the evening rush, so lines get long when the most customers are there, and some of them stop coming. Thin evening coverage also makes theft easier, which fits the high shrink. So your first check is transactions by hour laid over the schedule. Your second is which categories the shrink is in. You don't know yet, but you have a smart hypothesis to test, and that's exactly what a district manager wants to hear.",
+   "audio": "audio/b122.mp3",
+   "hash": "979ffd8548",
+   "sec": 35.1
   },
   {
    "type": "bridge",
@@ -1290,7 +1320,10 @@
    "chapter": "sr",
    "label": "Category view: one level deeper",
    "voice": "anchor",
-   "text": "When you have time, go one level deeper with a category view. Which categories drove the change? List the five categories that grew the most and the five that fell the most, in dollars, not just percent. A small category falling fifty percent may matter less than a big one falling five percent. Watch for seasonal effects, like a holiday that moved weeks, or flu season starting early or late. The category view often turns your hypothesis into a fact. In store zero five two two, if the falling categories are the ones near the registers that customers grab while waiting, that supports the long-line theory. If they're high-theft categories, that supports the shrink theory. Let the data confirm the story."
+   "text": "When you have time, go one level deeper with a category view. Which categories drove the change? List the five categories that grew the most and the five that fell the most, in dollars, not just percent. A small category falling fifty percent may matter less than a big one falling five percent. Watch for seasonal effects, like a holiday that moved weeks, or flu season starting early or late. The category view often turns your hypothesis into a fact. In store zero five two two, if the falling categories are the ones near the registers that customers grab while waiting, that supports the long-line theory. If they're high-theft categories, that supports the shrink theory. Let the data confirm the story.",
+   "audio": "audio/b124.mp3",
+   "hash": "473022346b",
+   "sec": 41.5
   },
   {
    "type": "bridge",
@@ -1298,7 +1331,10 @@
    "chapter": "sr",
    "label": "Coaching with the numbers",
    "voice": "anchor",
-   "text": "Finally, use the lab to coach your team, not just to report up. Give each person one number they can move. Your evening shift lead owns the line standard at the rush and the safe drops. Your lead stocker owns in-stock on the top fifty sellers. A beauty associate owns the beauty aisle being full and faced. Each week, share how their number moved, and praise it specifically when it improves. This connects your math lab to your One Minute Manager habits: clear goals, and praise when people hit them. Numbers become a team sport instead of something only the manager worries about."
+   "text": "Finally, use the lab to coach your team, not just to report up. Give each person one number they can move. Your evening shift lead owns the line standard at the rush and the safe drops. Your lead stocker owns in-stock on the top fifty sellers. A beauty associate owns the beauty aisle being full and faced. Each week, share how their number moved, and praise it specifically when it improves. This connects your math lab to your One Minute Manager habits: clear goals, and praise when people hit them. Numbers become a team sport instead of something only the manager worries about.",
+   "audio": "audio/b125.mp3",
+   "hash": "ce155f8cda",
+   "sec": 32.4
   },
   {
    "type": "bridge",
@@ -1317,7 +1353,10 @@
    "chapter": "sr",
    "label": "Common math traps",
    "voice": "anchor",
-   "text": "A few common traps to avoid. Dividing by the wrong number: comp divides by last year, plan variance divides by plan, labor percent divides by sales. Mixing up margin and markup. Confusing percent with percentage points: labor going from twelve to thirteen percent is up one percentage point, or a hundred basis points, but it's about eight percent more payroll relative to sales. And overreacting to one week instead of the trend, especially for shrink and customer scores. If you catch yourself unsure, slow down and ask: what am I dividing by, and why?"
+   "text": "A few common traps to avoid. Dividing by the wrong number: comp divides by last year, plan variance divides by plan, labor percent divides by sales. Mixing up margin and markup. Confusing percent with percentage points: labor going from twelve to thirteen percent is up one percentage point, or a hundred basis points, but it's about eight percent more payroll relative to sales. And overreacting to one week instead of the trend, especially for shrink and customer scores. If you catch yourself unsure, slow down and ask: what am I dividing by, and why?",
+   "audio": "audio/b127.mp3",
+   "hash": "f3ea4aec76",
+   "sec": 33.9
   },
   {
    "type": "bridge",
@@ -1325,7 +1364,10 @@
    "chapter": "sr",
    "label": "Mental math shortcuts",
    "voice": "anchor",
-   "text": "Some mental math shortcuts that help in meetings. One percent of any number: move the decimal two places left. One percent of fifty two thousand is five hundred twenty. Ten percent: move it one place. Five thousand two hundred. Half a percent: half of one percent, two sixty. So when someone says labor is fifty basis points over on fifty two thousand in sales, you instantly know it's about two hundred sixty dollars. And round first, refine after. Fifty two eight over thirty three hundred? Think fifty three thousand over thirty three hundred, about sixteen. Close enough to talk, and you can refine on paper later."
+   "text": "Some mental math shortcuts that help in meetings. One percent of any number: move the decimal two places left. One percent of fifty two thousand is five hundred twenty. Ten percent: move it one place. Five thousand two hundred. Half a percent: half of one percent, two sixty. So when someone says labor is fifty basis points over on fifty two thousand in sales, you instantly know it's about two hundred sixty dollars. And round first, refine after. Fifty two eight over thirty three hundred? Think fifty three thousand over thirty three hundred, about sixteen. Close enough to talk, and you can refine on paper later.",
+   "audio": "audio/b128.mp3",
+   "hash": "c32916a7ea",
+   "sec": 36.9
   },
   {
    "type": "bridge",
@@ -1426,7 +1468,10 @@
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
+   "audio": "audio/b138.mp3",
+   "hash": "34f8f0fe86",
+   "sec": 10.5
   },
   {
    "type": "quiz",
@@ -1479,10 +1524,12 @@
    },
    "tts_hash": {
     "audio_right": "fab690cbd6",
-    "audio_wrong": "918c137e86"
+    "audio_wrong": "918c137e86",
+    "audio_q": "6c8f59e460"
    },
    "audio_right": "audio/q140_audio_right.mp3",
-   "audio_wrong": "audio/q140_audio_wrong.mp3"
+   "audio_wrong": "audio/q140_audio_wrong.mp3",
+   "audio_q": "audio/q140_audio_q.mp3"
   },
   {
    "type": "quiz",
@@ -1535,10 +1582,12 @@
    },
    "tts_hash": {
     "audio_right": "f29e72f11c",
-    "audio_wrong": "b9db8891d6"
+    "audio_wrong": "b9db8891d6",
+    "audio_q": "85efaf45db"
    },
    "audio_right": "audio/q142_audio_right.mp3",
-   "audio_wrong": "audio/q142_audio_wrong.mp3"
+   "audio_wrong": "audio/q142_audio_wrong.mp3",
+   "audio_q": "audio/q142_audio_q.mp3"
   },
   {
    "type": "quiz",
@@ -1711,5 +1760,7 @@
   141,
   142
  ],
- "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author."
+ "notes": "Books: your own Audible copies (the 📱 step opens them), then a short talk by the author.",
+ "rendered": "2026-12-27T04:47:13",
+ "render_failures": 1
 }
