@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-27T06:30:01",
+ "checked": "2026-12-27T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-26",
-   "title": "Saturday, December 26 · Week in review",
+   "day": "2026-12-27",
+   "title": "Sunday, December 27 · The week ahead",
    "pc": "ok",
    "phone": "ok"
   },
@@ -28,10 +28,12 @@
   "arena": {
    "day": "2026-12-27",
    "pc": "ok",
-   "phone": "ok"
+   "phone": "Arena stories not written last run (25 h old; producer 7:23 PM)"
   }
  },
- "ok": true,
+ "ok": false,
  "fixed": [],
- "problems": {}
+ "problems": {
+  "arena": "PC: ok / phone: Arena stories not written last run (25 h old; producer 7:23 PM)"
+ }
 }
