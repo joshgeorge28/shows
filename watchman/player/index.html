@@ -255,6 +255,7 @@ async function loadDay(d,ch){
   prepQuiz();buildOrder();
   let pos=LS.get(K('pos_'+d));const remote=await fb(`shows/pos/${CFG.channel}/${d}`);
   if(remote&&remote.at&&(!pos||remote.at>pos.at+5000)){pos=remote;LS.set(K('pos_'+d),pos)}
+  if(pos&&pos.at&&ed.built&&pos.at<Date.parse(ed.built)){pos=null;LS.set(K('pos_'+d),null)} /* Dec 29 2026: a show rebuilt after you stopped starts from the top */
   i=pos&&pos.i<ed.items.length?pos.i:order[0];if(!visible(i))i=order[0];
   const mins=Math.round(total()/60),clips=ed.items.filter(x=>x.type==='clip').length,pods=ed.items.filter(x=>x.pod).length;
   $('sub').textContent=`${ed.title||'Daily edition'} · ${mins} min`+(clips?` · ${clips} video${clips>1?'s':''}`:'')+(pods?` · ${pods} with podcast audio`:'')+(pos&&pos.i?` · resume at item ${pos.i+1}`+(remote&&pos===remote?' (from your other device)':''):'');

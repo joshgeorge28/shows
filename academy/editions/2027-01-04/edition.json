@@ -57,7 +57,8 @@
    "voice": "anchor",
    "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, full shelves and great service. The Customer: If a customer is let down, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here.",
    "hash": "82a1b15aab",
-   "audio": "audio/b003.mp3"
+   "audio": "audio/b003.mp3",
+   "sec": 23.5
   },
   {
    "type": "bridge",
@@ -67,7 +68,8 @@
    "voice": "anchor",
    "text": "Memorize: eight cards from your own lines. I'll give the prompt, you say it out loud, then I'll read it back.",
    "hash": "8fad464319",
-   "audio": "audio/b004.mp3"
+   "audio": "audio/b004.mp3",
+   "sec": 6.4
   },
   {
    "type": "bridge",
@@ -267,9 +269,7 @@
    "chapter": "ip",
    "label": "Mock interview",
    "voice": "anchor",
-   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on.",
-   "hash": "c30d4a0466",
-   "audio": "audio/b029.mp3"
+   "text": "Now the mock interview: 14 questions, then pay. The interviewer asks, you get thirty seconds to answer out loud, then I'll give you the keys and the ending to land on."
   },
   {
    "type": "bridge",
@@ -278,7 +278,10 @@
    "label": "Q1 · Scenario",
    "voice": "interviewer",
    "text": "Walk our store and tell me what you'd do.",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b030.mp3",
+   "hash": "ab2d6b3e0c",
+   "sec": 3.1
   },
   {
    "type": "gap",
@@ -294,7 +297,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "audio": "audio/b032.mp3",
+   "hash": "7d35482fed",
+   "sec": 24.0
   },
   {
    "type": "bridge",
@@ -303,7 +309,10 @@
    "label": "Q2 · About you",
    "voice": "interviewer",
    "text": "Why should we hire you?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b033.mp3",
+   "hash": "e8659da502",
+   "sec": 2.2
   },
   {
    "type": "gap",
@@ -319,7 +328,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: I've done this job: store and district. Two: numbers: 9 stores, 35-plus associates, top of the region; 150-plus hired and trained, 20-plus into management; plus 27 percent. Three: I build teams that stay. Four: 7 years post-certified deputy: judgment, loss-prevention eye. Five: goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: One: I've done this job: store and district. Two: numbers: 9 stores, 35-plus associates, top of the region; 150-plus hired and trained, 20-plus into management; plus 27 percent. Three: I build teams that stay. Four: 7 years post-certified deputy: judgment, loss-prevention eye. Five: goal. Land it with: I'm ready to earn a store of my own here.",
+   "audio": "audio/b035.mp3",
+   "hash": "a656941ed9",
+   "sec": 28.0
   },
   {
    "type": "bridge",
@@ -328,7 +340,10 @@
    "label": "Q3 · Numbers",
    "voice": "interviewer",
    "text": "Walk me through a store P&L.",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b036.mp3",
+   "hash": "1986f1bf4a",
+   "sec": 2.6
   },
   {
    "type": "gap",
@@ -344,7 +359,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: sales at the top. Two: minus cost of goods = gross margin. Three: minus payroll (biggest controllable). Four: minus other expenses and shrink. Five: = store profit; name what you control; under a minute. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "audio": "audio/b038.mp3",
+   "hash": "2b84db17ed",
+   "sec": 22.7
   },
   {
    "type": "bridge",
@@ -353,7 +371,10 @@
    "label": "Q4 · Scenario",
    "voice": "interviewer",
    "text": "Two call-outs, a truck coming, and a long checkout line. What do you do?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b039.mp3",
+   "hash": "bfb9d3b75f",
+   "sec": 6.0
   },
   {
    "type": "gap",
@@ -369,7 +390,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again."
+   "text": "The keys: One: safe: nothing blocks aisles or exits. Two: serve: customers and the line first, open a register yourself. Three: staff: backup list, move tasks, work the truck in sections. Four: tell: update the DM. Five: track: fix the cause. Land it with: …and fix the cause so it doesn't happen again.",
+   "audio": "audio/b041.mp3",
+   "hash": "77300f154b",
+   "sec": 23.5
   },
   {
    "type": "bridge",
@@ -378,7 +402,10 @@
    "label": "Q5 · Numbers",
    "voice": "interviewer",
    "text": "What numbers would you watch as a store manager, and why?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b042.mp3",
+   "hash": "abfe8a61a5",
+   "sec": 4.0
   },
   {
    "type": "gap",
@@ -394,7 +421,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "audio": "audio/b044.mp3",
+   "hash": "23a09f3738",
+   "sec": 27.5
   },
   {
    "type": "bridge",
@@ -403,7 +433,10 @@
    "label": "Q6 · Numbers",
    "voice": "interviewer",
    "text": "Shrink doubled in one department this quarter. What do you do?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b045.mp3",
+   "hash": "e476b01313",
+   "sec": 5.0
   },
   {
    "type": "gap",
@@ -419,7 +452,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "audio": "audio/b047.mp3",
+   "hash": "20c41de615",
+   "sec": 25.2
   },
   {
    "type": "bridge",
@@ -428,7 +464,10 @@
    "label": "Q7 · About you",
    "voice": "interviewer",
    "text": "Tell me about yourself.",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b048.mp3",
+   "hash": "59743a0d01",
+   "sec": 2.3
   },
   {
    "type": "gap",
@@ -444,7 +483,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: 60 seconds: 1 opener: back into store leadership close to home. Two: RadioShack store manager: high-traffic, 100-plus customers on peak days. Three: district manager: 9 stores, 35-plus associates, top of the region. Four: career: hired and trained 150-plus, developed 20-plus into management. Five: 7 years post-certified deputy: calm under pressure. Six: businesses: Hilltop COO, Way Out Games plus 27 percent, Refiner's Gold data work. Seven: approach: stabilize first, then one area at a time; ends on the goal. Land it with: I'm ready to earn a store of my own here.",
+   "audio": "audio/b050.mp3",
+   "hash": "f0c14a33fb",
+   "sec": 43.8
   },
   {
    "type": "bridge",
@@ -453,7 +495,10 @@
    "label": "Q8 · Hard question",
    "voice": "interviewer",
    "text": "Tell me about Refiner's Gold. Is it profitable?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b051.mp3",
+   "hash": "b050a4fd5c",
+   "sec": 4.5
   },
   {
    "type": "gap",
@@ -469,7 +514,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short, about 30 seconds: 1 independent research and analytics business since 2020. Two: tracked every business expense, monthly P&L records, data analysis, built dashboards and systems. Three: honest: a self-funded research venture. Four: now put that discipline back into leading a store. Never say 'managed budgets'.. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: short, about 30 seconds: 1 independent research and analytics business since 2020. Two: tracked every business expense, monthly P&L records, data analysis, built dashboards and systems. Three: honest: a self-funded research venture. Four: now put that discipline back into leading a store. Never say 'managed budgets'.. Land it with: I'm ready to earn a store of my own here.",
+   "audio": "audio/b053.mp3",
+   "hash": "cb26d92ec0",
+   "sec": 25.4
   },
   {
    "type": "bridge",
@@ -478,7 +526,10 @@
    "label": "Q9 · Team (STAR)",
    "voice": "interviewer",
    "text": "Tell me about a time you built a team that stayed.",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b054.mp3",
+   "hash": "d91ba484a9",
+   "sec": 3.4
   },
   {
    "type": "gap",
@@ -494,7 +545,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S/T: Way Out Games, people kept leaving; A1 listen: asked leavers and stayers why; A2 FIX: steadier schedules, training before the first solo shift, recognition; A3 measure: tracked monthly; R: retention about 25 percent to 80 percent; tie back to this store. Land it with: Same standard for everyone, and that's how I'd lead here."
+   "text": "The keys: star: S/T: Way Out Games, people kept leaving; A1 listen: asked leavers and stayers why; A2 FIX: steadier schedules, training before the first solo shift, recognition; A3 measure: tracked monthly; R: retention about 25 percent to 80 percent; tie back to this store. Land it with: Same standard for everyone, and that's how I'd lead here.",
+   "audio": "audio/b056.mp3",
+   "hash": "4fcd968725",
+   "sec": 25.5
   },
   {
    "type": "bridge",
@@ -503,7 +557,10 @@
    "label": "Q10 · Team (STAR)",
    "voice": "interviewer",
    "text": "Tell me about a time you developed someone into a leader.",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b057.mp3",
+   "hash": "7aac9c9b51",
+   "sec": 3.7
   },
   {
    "type": "gap",
@@ -519,7 +576,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: star: S: RadioShack store and district; A1 spotted people who wanted more; A2 stretch tasks: train new hires, run the store on my day off; A3 taught pieces of my job (numbers, schedule); R: over my career, 20-plus associates developed into management roles (honest: over the whole career); tie to building a bench here. Land it with: I'm ready to earn a store of my own here.",
+   "audio": "audio/b059.mp3",
+   "hash": "c54fdaa176",
+   "sec": 27.0
   },
   {
    "type": "bridge",
@@ -528,7 +588,10 @@
    "label": "Q11 · Numbers",
    "voice": "interviewer",
    "text": "Transactions are flat but average ticket dropped 6 percent. What's going on, and what do you do?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b060.mp3",
+   "hash": "49a5cfe3c3",
+   "sec": 7.4
   },
   {
    "type": "gap",
@@ -544,7 +607,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "audio": "audio/b062.mp3",
+   "hash": "cf1d3e4aca",
+   "sec": 24.8
   },
   {
    "type": "bridge",
@@ -553,7 +619,10 @@
    "label": "Q12 · Management",
    "voice": "interviewer",
    "text": "How would you work with department leads or partners you don't directly run?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b063.mp3",
+   "hash": "3781946c01",
+   "sec": 4.5
   },
   {
    "type": "gap",
@@ -569,7 +638,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it."
+   "text": "The keys: One: store-within-a-store story: Sprint, trained 4. Two: partners, not people I bark at. Three: shared goals. Four: daily huddle. Five: schedule the front to their rush. Land it with: If a customer is let down, I own it and I fix it.",
+   "audio": "audio/b065.mp3",
+   "hash": "faee205dc6",
+   "sec": 18.4
   },
   {
    "type": "bridge",
@@ -578,7 +650,10 @@
    "label": "Q13 · Company",
    "voice": "interviewer",
    "text": "How are we different from our competitors?",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b066.mp3",
+   "hash": "3a45b92c11",
+   "sec": 3.0
   },
   {
    "type": "gap",
@@ -594,7 +669,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service.",
+   "audio": "audio/b068.mp3",
+   "hash": "e48f4a19f5",
+   "sec": 19.2
   },
   {
    "type": "bridge",
@@ -603,7 +681,10 @@
    "label": "Q14 · About you (STAR)",
    "voice": "interviewer",
    "text": "Tell me about a time you had to do the right thing when it wasn't easy.",
-   "speaker": "Interviewer"
+   "speaker": "Interviewer",
+   "audio": "audio/b069.mp3",
+   "hash": "42e2447a39",
+   "sec": 4.3
   },
   {
    "type": "gap",
@@ -619,7 +700,10 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: a real situation (law enforcement or retail), no confidential details. Two: the pressure to do otherwise. Three: what you did. Four: the result; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here."
+   "text": "The keys: One: a real situation (law enforcement or retail), no confidential details. Two: the pressure to do otherwise. Three: what you did. Four: the result; THE standard. Land it with: Same standard for everyone, and that's how I'd lead here.",
+   "audio": "audio/b071.mp3",
+   "hash": "bbddf15d57",
+   "sec": 17.3
   },
   {
    "type": "bridge",
@@ -630,7 +714,8 @@
    "text": "What are your salary expectations?",
    "speaker": "Interviewer",
    "hash": "86ea4b0960",
-   "audio": "audio/b072.mp3"
+   "audio": "audio/b072.mp3",
+   "sec": 2.9
   },
   {
    "type": "gap",
@@ -648,7 +733,8 @@
    "voice": "anchor",
    "text": "The keys: one sentence: a number inside the posted range (or ask for the range first), tied to store and district experience; then stop. Word for word: Based on my store and district experience, I'm looking for [a number in the posted range; ask 'What's the range for this role?' first if none is posted].",
    "hash": "661c6f0c49",
-   "audio": "audio/b074.mp3"
+   "audio": "audio/b074.mp3",
+   "sec": 20.1
   },
   {
    "type": "bridge",
@@ -659,7 +745,8 @@
    "text": "We'd like to offer you the role. Here's the number. What do you think?",
    "speaker": "Interviewer",
    "hash": "cb9481c1cc",
-   "audio": "audio/b075.mp3"
+   "audio": "audio/b075.mp3",
+   "sec": 6.0
   },
   {
    "type": "gap",
@@ -677,7 +764,8 @@
    "voice": "anchor",
    "text": "The keys: One: thank. Two: writing. Three: package. Four: 'is there room to come in closer to [target]?'. Five: stop. Word for word: Thank you, I'm excited about this. Could I see the offer in writing with the full package? Given my store and district management experience, is there room to come in closer to [your target]?",
    "hash": "d5a226caae",
-   "audio": "audio/b077.mp3"
+   "audio": "audio/b077.mp3",
+   "sec": 21.9
   },
   {
    "type": "bridge",
@@ -688,7 +776,8 @@
    "text": "That's the mock. In Manager Academy, run the full two-hour block: the scored mock and the readiness check. Store-Ready is next at nine.",
    "done_id": "ip-07",
    "hash": "f86238b5f1",
-   "audio": "audio/b078.mp3"
+   "audio": "audio/b078.mp3",
+   "sec": 8.3
   },
   {
    "type": "bridge",
@@ -992,7 +1081,10 @@
    "chapter": "sr",
    "label": "Car quiz",
    "voice": "anchor",
-   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days."
+   "text": "Car quiz: 5 questions on today's lesson. After each one, say A, B, C or D, or say the answer. Questions you miss come back on later days.",
+   "audio": "audio/b116.mp3",
+   "hash": "34f8f0fe86",
+   "sec": 10.5
   },
   {
    "type": "quiz",
