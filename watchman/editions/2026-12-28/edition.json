@@ -1,0 +1,313 @@
+{
+ "built": "2026-12-29T00:52:01+00:00",
+ "date": "2026-12-28",
+ "title": "Monday, December 28",
+ "voice": "en-US-AndrewNeural",
+ "chapters": [
+  {
+   "id": "open",
+   "title": "Cold open"
+  },
+  {
+   "id": "news",
+   "title": "Top stories"
+  },
+  {
+   "id": "local",
+   "title": "Local"
+  },
+  {
+   "id": "close",
+   "title": "Close"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b01",
+   "chapter": "open",
+   "label": "Welcome",
+   "text": "Good evening. This is The Watchman for Monday, December twenty-eighth. Tonight is a shorter, news-first edition: the full show couldn't be put together, so here are the day's top stories straight from the newsrooms. We start with PBS NewsHour.",
+   "audio": "audio/b01.mp3",
+   "hash": "70e7dd4283",
+   "sec": 13.8
+  },
+  {
+   "type": "clip",
+   "id": "c01",
+   "chapter": "news",
+   "video": "6SdqE1ciXy8",
+   "start": 0,
+   "end": 509,
+   "source": "pbs",
+   "channel": "PBS NewsHour",
+   "title": "Cuba experts weigh in on U.S. strikes and island's future",
+   "headline": "PBS NewsHour: Cuba experts weigh in on U.S. strikes and island's future",
+   "url": "https://www.youtube.com/watch?v=6SdqE1ciXy8",
+   "topic": "Cuba experts weigh in on U.S. strikes and island's future",
+   "skip": [],
+   "audio_tried": "no cue words (no transcript and no editor cue)"
+  },
+  {
+   "type": "bridge",
+   "id": "b02",
+   "chapter": "news",
+   "label": "Top stories 3",
+   "text": "From PBS NewsHour: UN chief António Guterres says U.S. attack on Cuba violates international law.",
+   "audio": "audio/b02.mp3",
+   "hash": "532ea889df",
+   "sec": 7.1
+  },
+  {
+   "type": "clip",
+   "id": "c02",
+   "chapter": "news",
+   "video": "Ve4266lje4k",
+   "start": 0,
+   "end": 104,
+   "source": "pbs",
+   "channel": "PBS NewsHour",
+   "title": "WATCH: UN chief António Guterres says U.S. attack on Cuba violates international law",
+   "headline": "PBS NewsHour: UN chief António Guterres says U.S. attack on Cuba violates international la",
+   "url": "https://www.youtube.com/watch?v=Ve4266lje4k",
+   "topic": "UN chief António Guterres says U.S. attack on Cuba violates",
+   "skip": [],
+   "audio_tried": "no cue words (no transcript and no editor cue)"
+  },
+  {
+   "type": "bridge",
+   "id": "b03",
+   "chapter": "news",
+   "label": "Top stories 6",
+   "text": "From CBS News: Breaking down the AI chip export bill set to become law.",
+   "audio": "audio/b03.mp3",
+   "hash": "ac757fd104",
+   "sec": 5.1
+  },
+  {
+   "type": "clip",
+   "id": "c03",
+   "chapter": "news",
+   "video": "mCeGKqC3oyg",
+   "start": 0,
+   "end": 251,
+   "source": "cbsnews",
+   "channel": "CBS News",
+   "title": "Breaking down the AI chip export bill set to become law",
+   "headline": "CBS News: Breaking down the AI chip export bill set to become law",
+   "url": "https://www.youtube.com/watch?v=mCeGKqC3oyg",
+   "topic": "Breaking down the AI chip export bill set to become law",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b04",
+   "chapter": "news",
+   "label": "Top stories 8",
+   "text": "From CBS News: Wall Street reacts to U.S. airstrikes on Cuba.",
+   "audio": "audio/b04.mp3",
+   "hash": "61fb5ddb7f",
+   "sec": 4.4
+  },
+  {
+   "type": "clip",
+   "id": "c04",
+   "chapter": "news",
+   "video": "11qhT2dgppk",
+   "start": 0,
+   "end": 225,
+   "source": "cbsnews",
+   "channel": "CBS News",
+   "title": "Wall Street reacts to U.S. airstrikes on Cuba",
+   "headline": "CBS News: Wall Street reacts to U.S. airstrikes on Cuba",
+   "url": "https://www.youtube.com/watch?v=11qhT2dgppk",
+   "topic": "Wall Street reacts to U.S. airstrikes on Cuba",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b05",
+   "chapter": "news",
+   "label": "Top stories 9",
+   "text": "From Fox News: Cuba ISN'T backing down... but what's next?.",
+   "audio": "audio/b05.mp3",
+   "hash": "e2f83b638f",
+   "sec": 4.1
+  },
+  {
+   "type": "clip",
+   "id": "c05",
+   "chapter": "news",
+   "video": "R3DvrSgD8r4",
+   "start": 0,
+   "end": 213,
+   "source": "foxnews",
+   "channel": "Fox News",
+   "title": "Cuba ISN'T backing down... but what's next?",
+   "headline": "Fox News: Cuba ISN'T backing down... but what's next?",
+   "url": "https://www.youtube.com/watch?v=R3DvrSgD8r4",
+   "topic": "Cuba ISN'T backing down... but what's next?",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b06",
+   "chapter": "local",
+   "label": "Local 1",
+   "text": "Now, closer to home. From WSB-TV: 6-foot pythons found inside Cobb County home after dog fight investigation.",
+   "audio": "audio/b06.mp3",
+   "hash": "a89834899f",
+   "sec": 8.1
+  },
+  {
+   "type": "clip",
+   "id": "c06",
+   "chapter": "local",
+   "video": "eWETF3puEtU",
+   "start": 0,
+   "end": 139,
+   "source": "wsb",
+   "channel": "WSB-TV",
+   "title": "6-foot pythons found inside Cobb County home after dog fight investigation | WSB-TV",
+   "headline": "WSB-TV: 6-foot pythons found inside Cobb County home after dog fight investigation",
+   "url": "https://www.youtube.com/watch?v=eWETF3puEtU",
+   "topic": "6-foot pythons found inside Cobb County home after dog fight",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b07",
+   "chapter": "local",
+   "label": "Local 2",
+   "text": "From WSB-TV: Discount grocer is closing Sweet Auburn District store with celebration.",
+   "audio": "audio/b07.mp3",
+   "hash": "a942d1dee7",
+   "sec": 5.9
+  },
+  {
+   "type": "clip",
+   "id": "c07",
+   "chapter": "local",
+   "video": "_S60wpJdh4I",
+   "start": 0,
+   "end": 137,
+   "source": "wsb",
+   "channel": "WSB-TV",
+   "title": "Discount grocer is closing Sweet Auburn District store with celebration | WSB-TV",
+   "headline": "WSB-TV: Discount grocer is closing Sweet Auburn District store with celebration",
+   "url": "https://www.youtube.com/watch?v=_S60wpJdh4I",
+   "topic": "Discount grocer is closing Sweet Auburn District store with",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b08",
+   "chapter": "local",
+   "label": "Local 3",
+   "text": "From WSB-TV: Atlanta business owner urges driver to turn himself in after crash into shop.",
+   "audio": "audio/b08.mp3",
+   "hash": "3c1528e16d",
+   "sec": 6.2
+  },
+  {
+   "type": "clip",
+   "id": "c08",
+   "chapter": "local",
+   "video": "jttstdkTyUk",
+   "start": 0,
+   "end": 116,
+   "source": "wsb",
+   "channel": "WSB-TV",
+   "title": "Atlanta business owner urges driver to turn himself in after crash into shop | WSB-TV",
+   "headline": "WSB-TV: Atlanta business owner urges driver to turn himself in after crash into shop",
+   "url": "https://www.youtube.com/watch?v=jttstdkTyUk",
+   "topic": "Atlanta business owner urges driver to turn himself in after",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b09",
+   "chapter": "local",
+   "label": "Local 4",
+   "text": "From 11Alive: US strikes Cuba in a major escalation leading to a diplomatic rupture.",
+   "audio": "audio/b09.mp3",
+   "hash": "6cb13fff54",
+   "sec": 6.0
+  },
+  {
+   "type": "clip",
+   "id": "c09",
+   "chapter": "local",
+   "video": "G_M15hfKRKo",
+   "start": 0,
+   "end": 243,
+   "source": "11alive",
+   "channel": "11Alive",
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "headline": "11Alive: US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "url": "https://www.youtube.com/watch?v=G_M15hfKRKo",
+   "topic": "US strikes Cuba in a major escalation leading to a diplomati",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b10",
+   "chapter": "local",
+   "label": "Local 5",
+   "text": "From 11Alive: Make-A-Wish recipient receives surprise free tickets to Peach Bowl at Dunkin'.",
+   "audio": "audio/b10.mp3",
+   "hash": "934a1afa44",
+   "sec": 5.6
+  },
+  {
+   "type": "clip",
+   "id": "c10",
+   "chapter": "local",
+   "video": "P_F7BOCCyd4",
+   "start": 0,
+   "end": 83,
+   "source": "11alive",
+   "channel": "11Alive",
+   "title": "Make-A-Wish recipient receives surprise free tickets to Peach Bowl at Dunkin'",
+   "headline": "11Alive: Make-A-Wish recipient receives surprise free tickets to Peach Bowl at Dunkin'",
+   "url": "https://www.youtube.com/watch?v=P_F7BOCCyd4",
+   "topic": "Make-A-Wish recipient receives surprise free tickets to Peac",
+   "skip": []
+  },
+  {
+   "type": "bridge",
+   "id": "b11",
+   "chapter": "close",
+   "label": "Close",
+   "text": "That's tonight's Watchman. The full show is back tomorrow. Stay watchful, and go with God.",
+   "audio": "audio/b11.mp3",
+   "hash": "7e0a91c1ec",
+   "sec": 5.5
+  }
+ ],
+ "takeaways": [
+  "Cuba experts weigh in on U.S. strikes and island's future",
+  "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+  "UN chief António Guterres says U.S. attack on Cuba violates international law"
+ ],
+ "market_notes": [],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  20
+ ],
+ "grade": "D",
+ "grade_notes": [
+  "length 35 min (target 90, window 85-95)",
+  "PBD has a fresh episode (2 days or newer) but no PBD clip made the show - PBD is the main show",
+  "shows are 0% of the show time (target ~60% shows / 40% news, Dec 22 2026)"
+ ],
+ "rendered": "2026-12-28T19:54:04",
+ "render_failures": 0
+}
