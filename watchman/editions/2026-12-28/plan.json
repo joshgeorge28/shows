@@ -1,11 +1,14 @@
 {
  "date": "2026-12-28",
  "title": "Monday, December 28",
- "fallback": true,
  "chapters": [
   {
    "id": "open",
    "title": "Cold open"
+  },
+  {
+   "id": "shows",
+   "title": "Your shows"
   },
   {
    "id": "news",
@@ -24,142 +27,234 @@
   {
    "bridge": "Welcome",
    "ch": "open",
-   "text": "Good evening. This is The Watchman for Monday, December twenty-eighth. Tonight is a shorter, news-first edition: the full show couldn't be put together, so here are the day's top stories straight from the newsrooms. We start with PBS NewsHour."
+   "text": "Good evening. This is The Watchman for Monday, December twenty-eighth. The big story: early this morning the United States launched airstrikes on military sites in Cuba. We'll hear Patrick Bet-David and his panel, go inside Cuba with Nick Shirley, then get the facts, the critics and the market reaction. We start with P.B.D."
   },
   {
-   "clip": "6SdqE1ciXy8",
+   "clip": "eIWMSIQhe9M",
+   "ch": "shows",
+   "start": 179,
+   "end": 801,
+   "headline": "PBD: Why he backs the Cuba strikes",
+   "topic": "PBD panel on the Cuba strikes",
+   "cue": "But uh while we were there, you know, a lot of people were talking about something's about to happen with Cuba.",
+   "cue_end": "and what happened and they're still there. So, I am fully supportive of getting this thing done.",
+   "update": true
+  },
+  {
+   "bridge": "PBD 2",
+   "ch": "shows",
+   "text": "Not everyone on the right is on board with the president's foreign policy. Bet-David plays an interview Donald Trump Junior gave Turning Point about the Iran war and what it cost politically, and the panel argues over whose side he's really on."
+  },
+  {
+   "clip": "eIWMSIQhe9M",
+   "ch": "shows",
+   "start": 2477,
+   "end": 2934,
+   "headline": "PBD: Don Jr. on the Iran war and the midterms",
+   "topic": "Don Jr. and the Iran war",
+   "cue": "Don Jr. was being interviewed by Andrew Covert uh uh Kovit from Turning Point on Turning Point.",
+   "cue_end": "Don Jr. sides more with J. D. Vance politically, issue-wise, than he does with his father.",
+   "update": true
+  },
+  {
+   "bridge": "PBD 3",
+   "ch": "shows",
+   "text": "Now a change of pace, and a good one for any husband, father or leader. Bet-David asks the table: what are the qualities of a great man?"
+  },
+  {
+   "clip": "eIWMSIQhe9M",
+   "ch": "shows",
+   "start": 3009,
+   "end": 3525,
+   "headline": "PBD: The qualities of a great man",
+   "topic": "Qualities of a great man",
+   "cue": "Qualities of a great man. Can you comment below what you think are qualities of a great man?",
+   "cue_end": "but to me something hits different now when you're responsible for someone else.",
+   "update": true
+  },
+  {
+   "bridge": "PBD 4",
+   "ch": "shows",
+   "text": "One more from P.B.D., and it matters to the chip stocks. The president says he won't sign a bill tightening export controls on advanced computer chips, but he'll let it become law anyway. He says it damages relations with China. The panel takes it from there."
+  },
+  {
+   "clip": "eIWMSIQhe9M",
+   "ch": "shows",
+   "start": 4333,
+   "end": 4768,
+   "headline": "PBD: The chip bill Trump won't sign",
+   "topic": "Trump and the chip export bill",
+   "cue": "Trump says he won't sign the chip export control, but will let it become law.",
+   "cue_end": "that's a little bit more predictable to negotiate with. But that's never going away.",
+   "update": true
+  },
+  {
+   "bridge": "Nick Shirley",
+   "ch": "shows",
+   "text": "Nick Shirley went to Cuba himself. He says his camera gear was seized when he landed and that intelligence officers followed him. Here's what he found on the street: empty roads, blackouts, and people afraid to talk. He also notes that a U.S. blockade is limiting oil and gas getting in."
+  },
+  {
+   "clip": "rEvyo9KjH7A",
+   "ch": "shows",
+   "start": 59,
+   "end": 648,
+   "headline": "Nick Shirley: Inside Cuba, with no gas and no lights",
+   "topic": "Nick Shirley inside Cuba",
+   "cue": "Cuba right now is facing one of the largest humanitarian crisis in the world.",
+   "cue_end": "it's all just has not been maintained whatsoever. Just the vents are all rusting and eroding.",
+   "update": true
+  },
+  {
+   "bridge": "Officer Tatum",
+   "ch": "shows",
+   "text": "To finish your shows, a Christ-centered conversation from Officer Brandon Tatum. His guest, Pedro Adao, says money is the least important thing in the kingdom, but it's also a test. And he explains why he believes socialism can't work: God's principle is stewardship."
+  },
+  {
+   "clip": "FCu_uxqLaPA",
+   "ch": "shows",
+   "start": 2633,
+   "end": 2914,
+   "headline": "Officer Tatum: Money is a test of stewardship",
+   "topic": "Pedro Adao on stewardship",
+   "cue": "That's why the prosperity gospel is a complete nonsense because the prosperity gospel is that money is like the most important thing",
+   "cue_end": "we either end up rich or end up poor. Right. And the government ain't going to change that.",
+   "update": true
+  },
+  {
+   "bridge": "Top stories",
+   "ch": "news",
+   "text": "Now the top stories. First, the facts on Cuba. The president says the Cuban government was stockpiling offensive drones and torpedoes. P.B.S. reports he has offered little evidence of that threat so far. John Yang has the report."
+  },
+  {
+   "clip": "SyVt7IsL9sA",
    "ch": "news",
    "start": "0:00",
-   "end": "8:29",
-   "headline": "PBS NewsHour: Cuba experts weigh in on U.S. strikes and island's future",
-   "topic": "Cuba experts weigh in on U.S. strikes and island's future"
+   "end": "5:23",
+   "headline": "PBS: What was hit in Cuba, and the evidence question",
+   "topic": "Cuba strikes explained",
+   "update": true
   },
   {
-   "bridge": "Top stories 3",
+   "bridge": "For the strikes",
    "ch": "news",
-   "text": "From PBS NewsHour: UN chief António Guterres says U.S. attack on Cuba violates international law."
+   "text": "The case for the strikes. New York Republican Nicole Malliotakis tells N.B.C. this could be a perfect opportunity for the Cuban people to rise up."
   },
   {
-   "clip": "Ve4266lje4k",
-   "ch": "news",
-   "start": "0:00",
-   "end": "1:44",
-   "headline": "PBS NewsHour: UN chief António Guterres says U.S. attack on Cuba violates international la",
-   "topic": "UN chief António Guterres says U.S. attack on Cuba violates "
-  },
-  {
-   "bridge": "Top stories 6",
-   "ch": "news",
-   "text": "From CBS News: Breaking down the AI chip export bill set to become law."
-  },
-  {
-   "clip": "mCeGKqC3oyg",
+   "clip": "tS6Q3mMNkaY",
    "ch": "news",
    "start": "0:00",
-   "end": "4:11",
-   "headline": "CBS News: Breaking down the AI chip export bill set to become law",
-   "topic": "Breaking down the AI chip export bill set to become law"
+   "end": "8:20",
+   "headline": "NBC: Rep. Malliotakis makes the case for the strikes",
+   "topic": "Malliotakis supports strikes",
+   "update": true
   },
   {
-   "bridge": "Top stories 8",
+   "bridge": "Against the strikes",
    "ch": "news",
-   "text": "From CBS News: Wall Street reacts to U.S. airstrikes on Cuba."
+   "text": "And the case against. Virginia Democrat Tim Kaine calls it irresponsible, and says Congress will be more willing to put a check on the president once the new members are sworn in. From C-SPAN."
+  },
+  {
+   "clip": "Gt1TMRergJY",
+   "ch": "news",
+   "start": "0:00",
+   "end": "7:23",
+   "headline": "C-SPAN: Sen. Kaine makes the case against",
+   "topic": "Kaine opposes strikes",
+   "update": true
+  },
+  {
+   "bridge": "Markets",
+   "ch": "news",
+   "text": "What to watch next: January third, when the new Congress is sworn in, and whether Cuba responds. Now to Wall Street. C.B.S. looks at how the strikes hit the stock market today."
   },
   {
    "clip": "11qhT2dgppk",
    "ch": "news",
    "start": "0:00",
    "end": "3:45",
-   "headline": "CBS News: Wall Street reacts to U.S. airstrikes on Cuba",
-   "topic": "Wall Street reacts to U.S. airstrikes on Cuba"
+   "headline": "CBS: Wall Street reacts to the Cuba strikes",
+   "topic": "Markets after the strikes",
+   "update": true
   },
   {
-   "bridge": "Top stories 9",
+   "bridge": "Chip bill",
    "ch": "news",
-   "text": "From Fox News: Cuba ISN'T backing down... but what's next?."
+   "text": "And the chip bill you heard about on P.B.D. Axios business editor Dan Primack breaks down what it does, and what it means for the companies that sell A.I. chips."
   },
   {
-   "clip": "R3DvrSgD8r4",
+   "clip": "mCeGKqC3oyg",
    "ch": "news",
    "start": "0:00",
-   "end": "3:33",
-   "headline": "Fox News: Cuba ISN'T backing down... but what's next?",
-   "topic": "Cuba ISN'T backing down... but what's next?"
+   "end": "4:11",
+   "headline": "CBS: What the AI chip export bill does",
+   "topic": "AI chip bill explained",
+   "update": true
   },
   {
-   "bridge": "Local 1",
+   "bridge": "Local",
    "ch": "local",
-   "text": "Now, closer to home. From WSB-TV: 6-foot pythons found inside Cobb County home after dog fight investigation."
+   "text": "What to watch next there: how the chip makers and Beijing respond. Now, closer to home. In Douglas County, the G.B.I. says deputies shot and killed a fifteen-year-old after he fired at them. One deputy and one police K9 were hurt. From Atlanta News First."
   },
   {
-   "clip": "eWETF3puEtU",
-   "ch": "local",
-   "start": "0:00",
-   "end": "2:19",
-   "headline": "WSB-TV: 6-foot pythons found inside Cobb County home after dog fight investigation",
-   "topic": "6-foot pythons found inside Cobb County home after dog fight"
-  },
-  {
-   "bridge": "Local 2",
-   "ch": "local",
-   "text": "From WSB-TV: Discount grocer is closing Sweet Auburn District store with celebration."
-  },
-  {
-   "clip": "_S60wpJdh4I",
+   "clip": "zNA0XXUSUu8",
    "ch": "local",
    "start": "0:00",
-   "end": "2:17",
-   "headline": "WSB-TV: Discount grocer is closing Sweet Auburn District store with celebration",
-   "topic": "Discount grocer is closing Sweet Auburn District store with "
+   "end": "2:25",
+   "headline": "ANF: Douglas County deputy hurt, teen killed in shootout",
+   "topic": "Douglas County shooting",
+   "update": true
   },
   {
-   "bridge": "Local 3",
+   "bridge": "Newnan",
    "ch": "local",
-   "text": "From WSB-TV: Atlanta business owner urges driver to turn himself in after crash into shop."
+   "text": "In Newnan, police are looking for two people after an intruder opened fire at a teen birthday party. Two teenagers were hurt before a partygoer fired back. FOX 5 has it."
+  },
+  {
+   "clip": "yMy9Gh_Afqw",
+   "ch": "local",
+   "start": "0:00",
+   "end": "1:47",
+   "headline": "FOX 5: Two teens hurt at Newnan birthday party",
+   "topic": "Newnan party shooting",
+   "update": true
+  },
+  {
+   "bridge": "Roads",
+   "ch": "local",
+   "text": "If you're on the road this week, listen up. From Christmas Eve through the twenty-seventh, the state reported one hundred seventy crashes and one hundred fifty D.U.I. arrests. Here's the warning ahead of New Year's Eve."
+  },
+  {
+   "clip": "mY_SWkatdT4",
+   "ch": "local",
+   "start": "0:00",
+   "end": "2:28",
+   "headline": "ANF: State warns drivers ahead of New Year's Eve",
+   "topic": "New Year's Eve driving",
+   "update": true
+  },
+  {
+   "bridge": "Candle shop",
+   "ch": "local",
+   "text": "And in Atlanta, a driver crashed into a small candle and beauty shop on Ponce de Leon and left. The owner has a message for that driver. From W.S.B."
   },
   {
    "clip": "jttstdkTyUk",
    "ch": "local",
    "start": "0:00",
    "end": "1:56",
-   "headline": "WSB-TV: Atlanta business owner urges driver to turn himself in after crash into shop",
-   "topic": "Atlanta business owner urges driver to turn himself in after"
-  },
-  {
-   "bridge": "Local 4",
-   "ch": "local",
-   "text": "From 11Alive: US strikes Cuba in a major escalation leading to a diplomatic rupture."
-  },
-  {
-   "clip": "G_M15hfKRKo",
-   "ch": "local",
-   "start": "0:00",
-   "end": "4:03",
-   "headline": "11Alive: US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "topic": "US strikes Cuba in a major escalation leading to a diplomati"
-  },
-  {
-   "bridge": "Local 5",
-   "ch": "local",
-   "text": "From 11Alive: Make-A-Wish recipient receives surprise free tickets to Peach Bowl at Dunkin'."
-  },
-  {
-   "clip": "P_F7BOCCyd4",
-   "ch": "local",
-   "start": "0:00",
-   "end": "1:23",
-   "headline": "11Alive: Make-A-Wish recipient receives surprise free tickets to Peach Bowl at Dunkin'",
-   "topic": "Make-A-Wish recipient receives surprise free tickets to Peac"
+   "headline": "WSB: Shop owner to hit-and-run driver: turn yourself in",
+   "topic": "Ponce shop crash",
+   "update": true
   },
   {
    "bridge": "Close",
    "ch": "close",
-   "text": "That's tonight's Watchman. The full show is back tomorrow. Stay watchful, and go with God."
+   "text": "That's The Watchman for Monday. The big three: the strikes on Cuba and the fight over them, the chip bill set to become law without the president's signature, and the new Congress on January third. Stay watchful, and go with God."
   }
  ],
  "takeaways": [
-  "Cuba experts weigh in on U.S. strikes and island's future",
-  "Trump defends Cuba strikes, but critics question evidence of weapons threat",
-  "UN chief António Guterres says U.S. attack on Cuba violates international law"
+  "The U.S. struck military sites in Cuba; the White House says drones were a direct threat, critics want the evidence.",
+  "The AI chip export bill is set to become law without Trump's signature.",
+  "The new Congress is sworn in January 3, and Democrats say they will act as a check."
  ]
 }

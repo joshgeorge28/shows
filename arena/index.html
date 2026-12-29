@@ -316,6 +316,12 @@ async function today(){const legs=[['nfl','NFL'],['cfb','College football'],['nb
 /* ---------- highlights + game detail (Dec 7 2026, Josh: "add highlights") ---------- */
 const EVM={};
 const hlOf=ev=>((ev.competitions&&ev.competitions[0]&&ev.competitions[0].highlights)||[]).filter(h=>h.links&&h.links.source&&(h.links.source.HD||h.links.source.href||h.links.source.mezzanine));
+/* Dec 29 2026 (Josh: "some of the highlights become skippy at points"): ESPN's files run 10-11 megabits a second. Its adaptive stream (HLS) tops out near 5
+   and steps down when the signal dips instead of freezing. The file stays as the backup. */
+const HLSOK=(()=>{try{return !!document.createElement('video').canPlayType('application/vnd.apple.mpegurl');}catch(e){return false;}})();
+const vsrcs=h=>{const s=h.links.source,l=s.HLS?((s.HLS.HD&&s.HLS.HD.href)||s.HLS.href||''):'';/* first a fixed 720p stream (540p on a phone): sharp from the first frame at about half the size; then the adaptive one; then the file. After a stall the adaptive one leads for 10 minutes. */
+  let f='';if(HLSOK&&l)try{f=new URL('index-'+(/iPhone|iPad|Android|Mobile/i.test(navigator.userAgent)?'f6':'f7')+'-v1-a1.m3u8',l).href;}catch(e){}
+  const slow=Date.now()-(window._rSlow||0)<6e5;return [slow?'':f,HLSOK?l:'',vsrc(h)].filter((x,i,a)=>x&&a.indexOf(x)===i);};
 const vsrc=h=>{const s=h.links.source;return (s.HD&&s.HD.href)||(s.href)||(s.mezzanine&&s.mezzanine.href)||'';};
 const dur=s=>s?Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0'):'';
 const VID={};
@@ -783,11 +789,17 @@ async function rStep(g){if(g!==RGEN)return;const o=$('rShow');if(!o)return;RYTP=
   else if(it.k==='list'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">${E(it.sub||'')}</div><div class="rNH">${E(it.title||'')}</div>${(it.rows||[]).map(r=>`<div class="rNRow">${E(r)}</div>`).join('')}</div>`;await rSay(it.say,g);await rNap(1000,g);}
   else if(it.k==='board'){body.innerHTML=`<div class="rCard rBoard"><div class="rLg">Around ${E(RL[it.lg][2].toLowerCase())}</div><div class="rRows">${it.list.map(x=>{const {w,l}=rTeams(x.ev);return `<div class="rRow ${x.fav?'isFav':''}"><span>${E(rName(w))}</span><b>${E(w.score)}</b><span>${E(rName(l))}</span><b class="m">${E(l.score)}</b><em>${E(x.ev.status.type.shortDetail||'Final')}</em></div>`;}).join('')}</div></div>`;await rSay(it.say,g);await rNap(1200,g);}
   else if(it.k==='clip'){const {w,l}=rTeams(it.it.ev);const src=vsrc(it.h);if(!src){RI++;return rStep(g);}
-    body.innerHTML=`<video class="rVid" playsinline autoplay preload="auto" poster="${E(it.h.thumbnail||'')}" src="${E(src)}"></video>`;
+    let v=window._rPre&&_rPre._hid===it.h.id&&!_rPre.error?_rPre:null;const srcs=vsrcs(it.h);let si=0;window._rPre=null;
+    if(!v){v=document.createElement('video');v.preload='auto';v.src=srcs[0];}else si=v._si||0;
+    v.className='rVid';v.playsInline=true;v.setAttribute('playsinline','');v.autoplay=true;v.muted=false;v.poster=it.h.thumbnail||'';body.innerHTML='';body.appendChild(v);
     low.innerHTML=`<span class="rLf">HIGHLIGHTS</span><span>${E((w.team&&w.team.abbreviation)||rName(w))}</span><span>${E((l.team&&l.team.abbreviation)||rName(l))}</span><span class="rLh">${E(it.h.headline||'')}</span>`;low.hidden=false;
-    const nx=RQ[RI+1];if(nx&&nx.k==='clip'){try{window._rPre=document.createElement('video');_rPre.preload='auto';_rPre.muted=true;_rPre.src=vsrc(nx.h);}catch(e){}}
-    const v=body.querySelector('video');await new Promise(res=>{let done=false;const fin=()=>{if(!done){done=true;clearInterval(t);res();}};v.addEventListener('ended',fin);v.addEventListener('error',fin);
-      const t=setInterval(()=>{if(g!==RGEN){v.pause();fin();}else if(RPAUSE&&!v.paused)v.pause();else if(!RPAUSE&&v.paused&&!v.ended&&v.readyState>2)v.play().catch(()=>{});},300);v.play().catch(()=>{});});}
+    const nx=RQ[RI+1];const ahead=()=>{   /* the next clip loads only once this one is fully in, so they never fight for the connection */
+      if(!nx||nx.k!=='clip'||window._rPre||!v.duration||!v.buffered.length||v.buffered.end(v.buffered.length-1)<v.duration-.6)return;
+      try{const n=document.createElement('video');n.preload='auto';n.muted=true;n._hid=nx.h.id;n.src=vsrcs(nx.h)[0];window._rPre=n;}catch(e){}};
+    await new Promise(res=>{let done=false;const fin=()=>{if(!done){done=true;clearInterval(t);res();}};v.addEventListener('ended',fin);let at=0,stuck=Date.now();
+      const swap=()=>{if(done)return;const c=v.currentTime||at;if(++si>=srcs.length)return fin();v._si=si;v.src=srcs[si];v.addEventListener('loadedmetadata',()=>{try{if(c>1)v.currentTime=c;}catch(e){}v.play().catch(()=>{});},{once:true});stuck=Date.now();};v.addEventListener('error',swap);
+      const t=setInterval(()=>{if(g===RGEN){ahead();if(rHeld()||v.currentTime!==at){at=v.currentTime;stuck=Date.now();}else if(!v.ended&&Date.now()-stuck>(si<srcs.length-2?(at>.3?2500:7000):20000)){window._rSlow=Date.now();swap();}}
+        if(g!==RGEN){v.pause();fin();}else if(RPAUSE&&!v.paused)v.pause();else if(!RPAUSE&&v.paused&&!v.ended&&v.readyState>2)v.play().catch(()=>{});},300);v.play().catch(()=>{});});}
   if(!(await rWait(g)))return;if(g!==RGEN)return;RI++;rStep(g);}
 function rListHtml(){return RQ.map((x,i)=>{const t=x.k==='card'?(()=>{const {w,l}=rTeams(x.it.ev);return rName(w)+' vs. '+rName(l);})():x.k==='final'?'   ▸ Final score':x.k==='clip'?'   ▸ '+(x.h.headline||'clip'):x.k==='bump'?'— '+x.title+' —':x.k==='board'?'Around '+RL[x.lg][2].toLowerCase():x.k==='news'?'   • '+(x.a.headline||''):x.k==='story'?'   \u25c6 '+(x.s.headline||''):x.k==='yt'?'   ▸ '+(x.c.name||'')+': '+(x.c.title||''):x.k==='list'?'— '+x.title+' —':x.k==='open'?'Opening':'Closing';return `<button class="rLi ${i===RI?'on':''} ${x.k}" data-rgo="${i}">${E(t)}</button>`;}).join('');}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
