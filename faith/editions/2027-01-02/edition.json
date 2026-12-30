@@ -14,7 +14,10 @@
    "chapter": "lamp",
    "label": "Welcome",
    "voice": "anchor",
-   "text": "Good morning, and welcome to the Faith Channel for Saturday, January second. This is Day Three of The Lamp, and our first lesson of the new year. Lesson Three: Nothing Is Impossible With God. We'll study Luke chapter 1, verses 26 through 56, verse by verse, from a quiet house in Nazareth, to a joyful house in the hill country, to the song Mary sang there. Let's begin with prayer."
+   "text": "Good morning, and welcome to the Faith Channel for Saturday, January second. This is Day Three of The Lamp, and our first lesson of the new year. Lesson Three: Nothing Is Impossible With God. We'll study Luke chapter 1, verses 26 through 56, verse by verse, from a quiet house in Nazareth, to a joyful house in the hill country, to the song Mary sang there. Let's begin with prayer.",
+   "audio": "audio/b01.mp3",
+   "hash": "7123b5674b",
+   "sec": 27.9
   },
   {
    "type": "bridge",
@@ -254,7 +257,15 @@
     "audio_q": "What's the difference between Zechariah's and Mary's questions? A. There is none. B. Zechariah asked for proof; Mary asked how it would happen. C. Mary doubted; Zechariah believed. D. Only Mary asked a question.",
     "audio_right": "Right. Mary asked how, not whether.",
     "audio_wrong": "The answer is B, Zechariah asked for proof; Mary asked how it would happen. Mary asked how, not whether."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "9ffb3eab0e",
+    "audio_right": "d89b2a9b16",
+    "audio_wrong": "5147570980"
+   },
+   "audio_q": "audio/q22_audio_q.mp3",
+   "audio_right": "audio/q22_audio_right.mp3",
+   "audio_wrong": "audio/q22_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -274,7 +285,15 @@
     "audio_q": "The promise that Jesus would sit on David's throne forever goes back to… A. Genesis 3. B. 2 Samuel 7. C. Psalm 1. D. Isaiah 40.",
     "audio_right": "Right. God's covenant with David.",
     "audio_wrong": "The answer is B, 2 Samuel 7. God's covenant with David."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "adf701f61f",
+    "audio_right": "12bd2a3a66",
+    "audio_wrong": "ca2c604124"
+   },
+   "audio_q": "audio/q23_audio_q.mp3",
+   "audio_right": "audio/q23_audio_right.mp3",
+   "audio_wrong": "audio/q23_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -294,7 +313,15 @@
     "audio_q": "Mary's song closely echoes the song of… A. Miriam. B. Deborah. C. Hannah. D. Ruth.",
     "audio_right": "Right. 1 Samuel chapter 2, verses 1 through 10.",
     "audio_wrong": "The answer is C, Hannah. 1 Samuel chapter 2, verses 1 through 10."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "d9952dc5b6",
+    "audio_right": "35840e2322",
+    "audio_wrong": "08b7f0b745"
+   },
+   "audio_q": "audio/q24_audio_q.mp3",
+   "audio_right": "audio/q24_audio_right.mp3",
+   "audio_wrong": "audio/q24_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -314,7 +341,15 @@
     "audio_q": "The word 'overshadow' links Mary's conception with… A. the cloud of God's glory over the tabernacle. B. the flood. C. the Tower of Babel. D. the burning bush.",
     "audio_right": "Right. God's presence coming down.",
     "audio_wrong": "The answer is A, the cloud of God's glory over the tabernacle. God's presence coming down."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "69be21a45f",
+    "audio_right": "d20d4b06d4",
+    "audio_wrong": "df60789dbc"
+   },
+   "audio_q": "audio/q25_audio_q.mp3",
+   "audio_right": "audio/q25_audio_right.mp3",
+   "audio_wrong": "audio/q25_audio_wrong.mp3"
   },
   {
    "type": "quiz",
@@ -334,7 +369,15 @@
     "audio_q": "What first-century find was announced in Nazareth in 2009? A. A synagogue. B. A simple house. C. A Roman fort. D. A temple.",
     "audio_right": "Right. Next to the Basilica of the Annunciation.",
     "audio_wrong": "The answer is B, A simple house. Next to the Basilica of the Annunciation."
-   }
+   },
+   "tts_hash": {
+    "audio_q": "5449412781",
+    "audio_right": "3e60e519db",
+    "audio_wrong": "e6d7047828"
+   },
+   "audio_q": "audio/q26_audio_q.mp3",
+   "audio_right": "audio/q26_audio_right.mp3",
+   "audio_wrong": "audio/q26_audio_wrong.mp3"
   },
   {
    "type": "bridge",
@@ -364,7 +407,10 @@
    "chapter": "lamp",
    "label": "Close",
    "voice": "anchor",
-   "text": "That's Lesson 3 of The Lamp. Go with God."
+   "text": "That's Lesson 3 of The Lamp. Go with God.",
+   "audio": "audio/b29.mp3",
+   "hash": "376ce27950",
+   "sec": 3.2
   }
  ],
  "links": [],
@@ -376,5 +422,7 @@
  "prayer": "Lord, write Luke 2:11 on my heart this week: For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
  "takeaways": [
   "Memory verse this week: Luke 2:11."
- ]
+ ],
+ "rendered": "2026-12-30T04:31:13",
+ "render_failures": 0
 }
