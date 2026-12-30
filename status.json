@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-29T06:30:01",
+ "checked": "2026-12-29T20:05:01",
  "shows": {
   "watchman": {
-   "day": "2026-12-28",
-   "title": "Monday, December 28",
+   "day": "2026-12-29",
+   "title": "Tuesday, December 29",
    "pc": "ok",
    "phone": "ok"
   },
   "faith": {
    "day": "2026-12-29",
    "title": "Tue Dec 29 · The Lamp · Lesson 2: A Priest, a Promise, and Silence",
-   "pc": "ok",
-   "phone": "ok"
+   "pc": "not listed in index.json",
+   "phone": "—"
   },
   "academy": {
    "day": "2026-12-29",
-   "title": "Tue Dec 29 · Manager Academy Day 3",
-   "pc": "ok",
-   "phone": "ok"
+   "title": null,
+   "pc": "today's show was not built",
+   "phone": "—"
   },
   "tape": {
    "day": "2026-12-26",
@@ -28,12 +28,15 @@
   "arena": {
    "day": "2026-12-29",
    "pc": "ok",
-   "phone": "Arena stories not written last run (59 h old; producer 7:23 PM)"
+   "phone": "ok"
   }
  },
  "ok": false,
- "fixed": [],
+ "fixed": [
+  "faith render"
+ ],
  "problems": {
-  "arena": "PC: ok / phone: Arena stories not written last run (59 h old; producer 7:23 PM)"
+  "faith": "PC: not listed in index.json / phone: —",
+  "academy": "PC: today's show was not built / phone: —"
  }
 }
