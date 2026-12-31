@@ -1,0 +1,1201 @@
+{
+ "date": "2027-04-09",
+ "title": "Fri Apr 9 · 182/365 Day 85",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 85"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 85"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 85"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 84: Week 12 review and Chapter 5 quiz. Takeaway. Chapter 5 is the store's game plan: who to serve, how, and why they'll keep coming, how to grow, and how to plan and check the work. Next week, Chapter 6 puts dollars on every part of it. Sales and Teaching Sales, Day 84: Week 12 review and Chapter 9 quiz. Takeaway. Serving means the person ends up better off: make it personal, make it purposeful, sell what fits, and let the two questions decide. Evidence-Based Technical Analysis, Day 84: Week 12 review and quiz. Takeaway. Fix the tail and your minimum worthwhile edge in the plan, use the permutation test to ask whether the rule's positions carry information and the bootstrap on detrended net returns to ask whether it pays, and read agreement as strength and disagreement as a clue."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Friday, April ninth, Day 85 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 85: Financial strategy: financial, societal and personal objectives."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 6, Financial Strategy, opening and Objectives and Goals (financial, societal and personal objectives). Read it in your own book, before or after this lesson. As you read, list your edition's examples under each of the three kinds of objectives. Watch for how the chapter defines profitability, and note the measure it says retailers use to judge financial performance. Mark one personal objective you think drives most independent owners."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 85",
+   "voice": "anchor",
+   "text": "Welcome to Day 85 and to Chapter 6, financial strategy. For four weeks we built the game plan: target, format, advantage, growth and the planning loop. Chapter 6 asks the money question: is the plan worth the dollars and the assets it ties up? Today we start where the chapter starts, with objectives."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Chapter 5 ended with a planning loop: mission, situation audit, opportunities scored on two axes, dated objectives, resources by marginal return, and checkpoints. Today we look harder at that word objectives, because a retailer usually wants more than one thing, and the wants can pull against each other."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. An owner of an independent bookstore could add about twenty-two thousand dollars a year by opening Sundays. She has been working six days a week for years and has promised her family she'll stop. Is turning down that money a bad business decision?"
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Three kinds of objectives",
+   "voice": "anchor",
+   "text": "Watch for your edition's three kinds of objectives: financial, societal and personal. Every retailer has all three, written down or not. A large public chain leans on the financial ones because shareholders demand it. A family store often weighs the personal and societal ones just as heavily."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Financial objectives",
+   "voice": "anchor",
+   "text": "Financial objectives come first in the chapter because a store that doesn't earn money can't meet any other goal for long. The core one is profitability, and Chapter 6 measures it in a specific way: return on assets, the profit earned on everything the business has invested in. We build that measure tomorrow."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Why return on assets",
+   "voice": "anchor",
+   "text": "Why not just profit dollars? Because a store earning one hundred thousand dollars on two hundred thousand of assets is doing far better than one earning the same on two million. Profit tells you what you made. Return on assets tells you how well you used what you had to make it."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Name the three kinds of objectives. Financial, societal and personal. Why judge profit against assets? Because the same profit on far more assets means the money could have earned more somewhere else."
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Societal objectives",
+   "voice": "anchor",
+   "text": "Societal objectives are about the retailer's place in the wider community. Watch for examples like providing jobs, offering goods and services a community needs, and acting responsibly: fair treatment of workers and suppliers, environmental care, support for local causes. These goals often shape what a store will and won't do."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Societal goals that pay",
+   "voice": "anchor",
+   "text": "Societal goals aren't charity bolted onto the business. Many pay back. Energy savings cut costs. Local events bring people through the door. A reputation for treating staff well helps hiring. The discipline is the same as anywhere else: write the goal as a number with a date, and know what it costs and returns."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Personal objectives",
+   "voice": "anchor",
+   "text": "Personal objectives belong to the owner or managers. Watch for three in your edition: self-gratification, the satisfaction of doing what you love; status and respect from the community; and power and authority, being your own boss. These drive many people to open a store in the first place."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "The price of a personal goal",
+   "voice": "anchor",
+   "text": "Personal goals are legitimate, but they have a price, and a good owner knows it. Keeping the store closed Sundays, stocking a beloved but slow category, or refusing to hand over the buying are all choices that cost money. The mistake isn't having them; it's not knowing what they cost."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Give one societal objective a retailer might set. Cutting energy use, hosting community events, or local hiring. Name one personal objective. Being your own boss, community respect, or doing work you love. What should every personal goal have attached? A yearly price tag."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "How they fit",
+   "voice": "anchor",
+   "text": "How do the three fit together? Financial goals are the floor: the store must earn enough to stay open, pay its debts and reinvest. Above that floor, societal and personal goals help decide among plans that all clear it. A plan that fails the floor fails, however good it feels."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one follows an invented bookstore, Hollis Books and Games, with about nine hundred thousand dollars in sales. We write its three kinds of goals as numbers, then price the Sunday decision, first with the owner working Sundays and then with a hired weekend lead."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. Sundays would add about twenty-two thousand dollars if the owner worked them herself. Hiring a weekend lead keeps her promise and still adds about sixteen thousand seven hundred. Her personal goal has a clear price: about fifty-six hundred dollars a year. That's a decision, not a sacrifice in the dark."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two takes two societal goals at the same store: switching to LED lighting, and hosting forty school and library events a year. We price both and see what each does to profit."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. The lighting switch pays back in two years and then adds ten thousand dollars a year, more than a full point of net margin. The events earn a small profit each, about fifteen hundred dollars a year in all. Both societal goals clear the financial floor; neither had to be justified as a cost."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, what was the yearly price of the owner's Sundays off? About fifty-six hundred dollars, the weekend lead's wages. In example two, how long did the lighting take to pay back? Two years, after the utility rebate."
+  },
+  {
+   "type": "gap",
+   "id": "g024",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. No, it isn't a bad decision if she knows the price and the store still clears its financial floor. Better still, a weekend lead may let her keep her promise and most of the money. Turning down profit blindly is the mistake; choosing a goal on purpose is strategy."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "When goals collide",
+   "voice": "anchor",
+   "text": "A word on conflicts. Objectives collide. A higher wage serves a societal goal and costs margin. A second store serves a financial goal and may strain the owner's personal one. Write the conflict down, put a number on each side, and decide which goal leads this year."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. Our model store sells four million dollars a year at a thirty-five percent gross margin. Chapter 6 will finish its income statement and add a balance sheet, so we can measure the return on everything the store has invested. Every objective we set this week should land on one of those lines."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Manager habits",
+   "voice": "anchor",
+   "text": "Three habits for a manager. Write every goal as a number and a date. Put a price tag on every personal and societal goal, even the ones you'd never give up. And check each new plan against the financial floor before anything else."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. If asked what a store should aim for, try: 'Profit first, measured against what we've invested, because nothing else lasts without it. Then the community and team goals that make us worth choosing. And I like to know what each of those goals costs, so we choose them on purpose.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating profit dollars as the whole story and ignoring the assets behind them. Calling societal goals pure cost without counting what they return. Keeping a personal goal without knowing its price. And setting goals with no number or date."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Financial objectives: profit and return on assets. Societal objectives: jobs, needed services, social responsibility. Personal objectives: self-gratification, status and respect, power and authority. Tomorrow: the strategic profit model, which breaks return on assets into margin and turnover."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The second-store offer and the owner's goals. You manage the floor at an independent kitchen and gift shop. The owner, who founded it 20 years ago, has been offered a lease on a second shop in a nearby town. A consultant says it could add $45,000 a year of profit by year three. The owner tells you privately that she wants more time with her grandchildren, that the shop's best-known role in town is its free cooking classes for teens, and that she still wants to be the one who picks the merchandise. How would you help her think through the decision using the three kinds of objectives?"
+  },
+  {
+   "type": "gap",
+   "id": "g033",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Financial first: check the $45,000 claim the way Chapter 5 taught: overlap with current customers, the ramp-up years, rent and staff for the new shop, and the extra inventory and fixtures it ties up. Tomorrow's lesson adds the key test: profit against the assets invested, not profit alone. Then personal: a second shop usually means more of the owner's time, at least at first. Price the alternative: a shop manager's salary, and what changes if she keeps the buying (her stated goal) but hands off daily operations. Then societal: would the teen classes run in both towns, or would the move pull staff and attention away from them? Estimate what the classes cost and what they bring in traffic and goodwill. Put it on one page: the second shop's net profit after a manager's salary, the hours it would demand of her, and its effect on the classes. Recommend she accept only if the shop clears the financial floor with a paid manager, so her time goal is met, and only if the classes keep their place. Otherwise the honest answer may be to decline, and that's a sound decision if she knows its price."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q036",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "Two stores each earn $120,000 a year. Store A has $400,000 of assets invested; Store B has $1.5 million. Which statement is right?",
+   "o": [
+    "They performed equally, since profit is the same",
+    "B performed better, since it's the bigger business",
+    "A performed better: it earned 30% on its assets, B only 8%",
+    "You can't compare them without their sales figures"
+   ],
+   "a": 2,
+   "why": "Return on assets: $120,000 ÷ $400,000 = 30% vs $120,000 ÷ $1,500,000 = 8%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Two stores each earn $120,000 a year. Store A has $400,000 of assets invested; Store B has $1.5 million. Which statement is right? A: They performed equally, since profit is the same. B: B performed better, since it's the bigger business. C: A performed better: it earned 30 percent on its assets, B only 8 percent. D: You can't compare them without their sales figures.",
+    "audio_right": "That's right. Return on assets: $120,000 divided by $400,000 = 30 percent vs $120,000 divided by $1,500,000 = 8 percent.",
+    "audio_wrong": "The answer is C, A performed better: it earned 30 percent on its assets, B only 8 percent. Return on assets: $120,000 divided by $400,000 = 30 percent vs $120,000 divided by $1,500,000 = 8 percent."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "An owner refuses to open Sundays for family reasons, and that choice costs about $9,000 a year. The store still earns a healthy profit. How should a manager view this?",
+   "o": [
+    "As a priced personal objective the owner can choose on purpose",
+    "As a mistake, since any lost profit is a failure",
+    "As a societal objective, since it affects the community",
+    "As irrelevant, since only financial objectives count"
+   ],
+   "a": 0,
+   "why": "Personal goals are legitimate; the discipline is knowing their price and clearing the financial floor.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. An owner refuses to open Sundays for family reasons, and that choice costs about $9,000 a year. The store still earns a healthy profit. How should a manager view this? A: As a priced personal objective the owner can choose on purpose. B: As a mistake, since any lost profit is a failure. C: As a societal objective, since it affects the community. D: As irrelevant, since only financial objectives count.",
+    "audio_right": "That's right. Personal goals are legitimate; the discipline is knowing their price and clearing the financial floor.",
+    "audio_wrong": "The answer is A, As a priced personal objective the owner can choose on purpose. Personal goals are legitimate; the discipline is knowing their price and clearing the financial floor."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "A store spends $12,000 to switch to efficient refrigeration and saves $4,000 a year in power. Which description fits best?",
+   "o": [
+    "A pure cost of meeting a societal goal",
+    "A financial objective, since it saves money",
+    "A personal objective of the owner",
+    "A societal goal that also pays back, in three years"
+   ],
+   "a": 3,
+   "why": "$12,000 ÷ $4,000 = 3-year payback; environmental goals often clear the financial floor.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A store spends $12,000 to switch to efficient refrigeration and saves $4,000 a year in power. Which description fits best? A: A pure cost of meeting a societal goal. B: A financial objective, since it saves money. C: A personal objective of the owner. D: A societal goal that also pays back, in three years.",
+    "audio_right": "That's right. $12,000 divided by $4,000 = 3-year payback; environmental goals often clear the financial floor.",
+    "audio_wrong": "The answer is D, A societal goal that also pays back, in three years. $12,000 divided by $4,000 = 3-year payback; environmental goals often clear the financial floor."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A family store's plan meets every personal and societal goal but loses money each year. What does Chapter 6's logic say?",
+   "o": [
+    "It's fine, since the store meets most of its goals",
+    "It fails: financial objectives are the floor, and the store can't keep meeting the others",
+    "It's fine if the owner enjoys the work",
+    "Cut the societal goals first, since they're optional"
+   ],
+   "a": 1,
+   "why": "Without profit the store can't stay open, so no other goal lasts; fix the money first, then choose which goals to keep.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A family store's plan meets every personal and societal goal but loses money each year. What does Chapter 6's logic say? A: It's fine, since the store meets most of its goals. B: It fails: financial objectives are the floor, and the store can't keep meeting the others. C: It's fine if the owner enjoys the work. D: Cut the societal goals first, since they're optional.",
+    "audio_right": "That's right. Without profit the store can't stay open, so no other goal lasts; fix the money first, then choose which goals to keep.",
+    "audio_wrong": "The answer is B, It fails: financial objectives are the floor, and the store can't keep meeting the others. Without profit the store can't stay open, so no other goal lasts; fix the money first, then choose which goals to keep."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Which is a personal objective rather than a societal one?",
+   "o": [
+    "Being your own boss and making the merchandise decisions",
+    "Hiring locally",
+    "Hosting school fundraisers",
+    "Cutting packaging waste"
+   ],
+   "a": 0,
+   "why": "Power and authority, being in charge, is a personal goal; the others serve the community.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Which is a personal objective rather than a societal one? A: Being your own boss and making the merchandise decisions. B: Hiring locally. C: Hosting school fundraisers. D: Cutting packaging waste.",
+    "audio_right": "That's right. Power and authority, being in charge, is a personal goal; the others serve the community.",
+    "audio_wrong": "The answer is A, Being your own boss and making the merchandise decisions. Power and authority, being in charge, is a personal goal; the others serve the community."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write one personal or societal goal you hold for your own work, then estimate what it costs you a year in money or time.",
+   "done_id": "rm-d85"
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 85: Final review 1: Part One and attunement."
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review your notes on the Introduction, Chapters 1-3 (Part One) and Chapter 4 Attunement. No new pages. Before the lesson, from memory, write three lines: Part One's claim, its three forces and what caveat venditor asks of a seller. Then list attunement's three principles. Check your notes and circle what you missed."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 85",
+   "voice": "anchor",
+   "text": "Welcome to week thirteen, the last week of To Sell Is Human. The book is finished. This week you'll pull it together: three review days, a final exam, a playbook for your team and a pitch to your boss. Today, review one: Part One, the big picture, and attunement, the first of the new ABCs."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "The book in one picture",
+   "voice": "anchor",
+   "text": "The whole book in one breath. Part One says why: everyone sells now, because the world changed. Part Two says how to be: attunement, buoyancy and clarity. Part Three says what to do: pitch, improvise and serve. Today covers the why and the first how."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. If customers can look up almost anything on their phones, why would sales skill matter more now than it did thirty years ago, not less? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Review: Chapter 1",
+   "voice": "anchor",
+   "text": "Chapter 1: we're all in sales now. Traditional sales means persuading someone to buy. Non-sales selling means moving people to give up time, attention, effort or agreement. Watch for Pink's survey finding that ordinary workers spend a big share of their day, roughly forty percent, moving others. A manager moves people almost all day."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Review: Chapter 2",
+   "voice": "anchor",
+   "text": "Chapter 2: why it happened. Three forces. Entrepreneurship: more people work for themselves, so they sell their own work. Elasticity: jobs stretched, so the person in receiving or at the desk now explains, persuades and fixes. Ed-med: education and health care grew, and both are about moving people."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Review: Chapter 3",
+   "voice": "anchor",
+   "text": "Chapter 3: from buyer beware to seller beware. When sellers knew more than buyers, tricks could work. Now buyers can check prices, reviews and specs in seconds. Information is closer to even, so honesty and service win. The seller's job shifts from holding information to curating it, clarifying it and finding the real problem."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "The new ABCs",
+   "voice": "anchor",
+   "text": "That shift is why the old ABC, always be closing, gives way to the new one: attunement, buoyancy, clarity. Closing pressure worked when buyers couldn't check you. Now it shows up in a review score."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What's non-sales selling? Moving people without a purchase. Name the three forces. Entrepreneurship, elasticity, ed-med. What does caveat venditor mean for you? Buyers can check, so the seller must be worth trusting."
+  },
+  {
+   "type": "gap",
+   "id": "g052",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Review: attunement 1",
+   "voice": "anchor",
+   "text": "Attunement, part one: increase your power by reducing it. Feeling powerful tends to shrink our ability to see another person's view; watch for the study about drawing a letter on your own forehead. So take the lower seat: ask, listen, and assume you don't know their situation yet."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Review: attunement 2",
+   "voice": "anchor",
+   "text": "Attunement, part two: use your head as much as your heart. Empathy feels with someone; perspective-taking thinks about what they want and why. In negotiation research Pink describes, perspective-taking found more deals that worked for both sides. And mimic strategically: watch, wait, then fade, so it's subtle and never mocking."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Review: attunement 3",
+   "voice": "anchor",
+   "text": "Attunement, part three: ambiverts. Watch for Adam Grant's call-center study: the people in the middle of the introvert-extrovert scale tended to outsell both ends. The skill is dialing up and down: talk enough to engage, listen enough to understand. Most of us are ambiverts, so this is learnable."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Review: the sample case",
+   "voice": "anchor",
+   "text": "The attunement sample case gave you tools: look for uncommon commonalities, not just the obvious ones, map who in a room talks to whom, and practice pausing before you answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Sales skill matters more because the easy part, information, is now free. What's left is the hard part: understanding this person's problem, earning trust and helping them choose. Phones made bad selling obvious and good selling valuable."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. Information parity hit markets too: everyone sees the same quotes and headlines. Any edge now comes from how you read and act on the information, not from having it. Keep it general: an edge is a process, not a secret."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in review: treating non-sales selling as 'not really selling', taking the high seat because of your title, feeling a customer's pain without thinking about their interests, and mimicking so obviously it feels like mockery."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. In an interview, Part One is your frame: 'Every manager sells all day: to customers, to the team and up the line.' Then attunement: ask what the hiring manager's biggest problem is before you pitch yourself as the answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: How fast can six bad visits move a review score? Step 1: Model: a store page shows 200 reviews averaging 4.5 stars. Total stars = 200 times 4.5 = 900. Step 2: Question: how many new 1-star reviews pull the average below 4.4? Set it up: (900 and k) divided by (200 and k) < 4.4, so 900 and k < 880 and 4.4k, so 20 < 3.4k, so k > 5.88. Step 3: Check both sides: 5 one-stars give 905 divided by 205 about 4.41 (still 4.4); 6 give 906 divided by 206 about 4.398 (below 4.4). Six bad visits written up are enough."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Now the climb back to 4.5: (906 and 5m) divided by (206 and m) ≥ 4.5, so 906 and 5m ≥ 927 and 4.5m, so 0.5m ≥ 21, so m ≥ 42 five-star reviews. Step 5: Read it: 6 bad experiences take 42 great ones to undo, 7 to 1. That's caveat venditor in numbers: buyers can check, and every seller's slip is on the record. The point to keep: When buyers can see everything, a few bad visits cost far more than they feel like in the moment; honesty and care are the cheap option. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Head before heart: the school buyer who asks for 15 percent off. Step 1: Model: a school event planner has 40 folding chairs at $30 each in her cart: 40 times $30 = $1,200. She asks for 15 percent off: 15 percent times $1,200 = $180. Step 2: Heart alone says 'I'd love to help' and goes hunting for a discount. Head asks what she's really solving. Two questions find it: the event is Friday at 3 p.m., and she has no truck. Step 3: Her real cost is getting the chairs there: a model van rental of $95 plus a volunteer's afternoon. The store can deliver Friday morning at a model cost of $40."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Compare: the discount costs the store $180 and doesn't solve her timing. Delivery costs $40 and is worth at least $95 to her. The store keeps $180 minus $40 = $140 versus the discount. Step 5: Offer it plainly: 'I can't change the price, but I can have these at your school Friday by noon.' If she still needs a price break, that's a manager's call, not a guess on the floor. The point to keep: Perspective-taking finds what the other side actually needs, which is often cheaper to give and worth more to them than what they asked for. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Non-sales selling, moving others, elasticity, ed-med, information parity, caveat venditor, the new ABCs, perspective-taking, strategic mimicry and ambivert. Say each in one sentence before the quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Help me understand what you're working on.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Buyers can check everything now, so the seller who lowers the seat, thinks from the other side and stays honest wins the long game."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: final review two, buoyancy and clarity."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The trainer who wants an 'Always Be Closing' poster. A regional trainer visits and hangs a poster in the break room: always BE closing. She tells your team to 'ask for the sale three times before you let anyone go.' Two of your associates look uneasy; one says customers already complain about being pushed. The trainer outranks you, and she's well-meaning and energetic. How do you handle this using Part One and attunement, without picking a fight with the trainer?"
+  },
+  {
+   "type": "gap",
+   "id": "g070",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Lower your seat first: ask the trainer what problem she's trying to solve. Maybe add-on numbers are down regionally. That's a fair concern, and starting there keeps it a shared problem, not a turf war. Use your head: what does she need? A result she can report. Offer one: 'What if we track asks and add-ons for two weeks using a question-first approach and send you the numbers?' Bring in Part One honestly: customers can check prices and reviews on the spot, so pressure shows up in complaints and review scores. Three asks can turn a no into a bad review. Respect the goal, change the method: the new ABC still asks, after attunement and clarity have found what fits. With your team: don't mock the poster or the trainer. Explain that you'll ask every time it fits, once, clearly. Don't take the poster down behind her back or tell the team to ignore her. If she disagrees, take it to your manager with the two-week numbers."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "A receiving associate spends part of every shift convincing drivers to unload in a set order. What does Pink call that?",
+   "o": [
+    "Traditional sales, because the drivers work for a vendor that gets paid by the store.",
+    "Non-sales selling: moving someone to give effort or agreement without a purchase.",
+    "Not selling at all, because nothing is bought and no money changes hands.",
+    "Ed-med selling, because it involves teaching drivers a new procedure."
+   ],
+   "a": 1,
+   "why": "Moving people without a sale is still selling; it's most of what managers do.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A receiving associate spends part of every shift convincing drivers to unload in a set order. What does Pink call that? A: Traditional sales, because the drivers work for a vendor that gets paid by the store.. B: Non-sales selling: moving someone to give effort or agreement without a purchase.. C: Not selling at all, because nothing is bought and no money changes hands.. D: Ed-med selling, because it involves teaching drivers a new procedure..",
+    "audio_right": "That's right. Moving people without a sale is still selling; it's most of what managers do.",
+    "audio_wrong": "The answer is B, Non-sales selling: moving someone to give effort or agreement without a purchase.. Moving people without a sale is still selling; it's most of what managers do."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "A cashier at a hardware store now also handles returns, explains rentals and solves app-order problems. Which force from Chapter 2 is that?",
+   "o": [
+    "Ed-med, because she's teaching customers how the rental program works.",
+    "Entrepreneurship, because she's running her own small part of the store.",
+    "Elasticity: jobs stretched, so more people explain, persuade and fix.",
+    "Information parity, because customers already know about the rentals."
+   ],
+   "a": 2,
+   "why": "Elasticity means one job now covers many tasks, and many of them involve moving people.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A cashier at a hardware store now also handles returns, explains rentals and solves app-order problems. Which force from Chapter 2 is that? A: Ed-med, because she's teaching customers how the rental program works.. B: Entrepreneurship, because she's running her own small part of the store.. C: Elasticity: jobs stretched, so more people explain, persuade and fix.. D: Information parity, because customers already know about the rentals..",
+    "audio_right": "That's right. Elasticity means one job now covers many tasks, and many of them involve moving people.",
+    "audio_wrong": "The answer is C, Elasticity: jobs stretched, so more people explain, persuade and fix.. Elasticity means one job now covers many tasks, and many of them involve moving people."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "In the review-score example, why do 6 one-star reviews take 42 five-star reviews to undo?",
+   "o": [
+    "Because review sites weight new 1-star reviews more heavily than older ones.",
+    "Because each 5-star sits only 0.5 above the 4.5 target, so each one lifts the average very little.",
+    "Because 6 × 7 = 42, and the rule on review sites is always seven good reviews for each bad one.",
+    "Because the store had too few reviews, so any change moves the average a lot."
+   ],
+   "a": 1,
+   "why": "Each 5-star lifts the average just a little when it sits only 0.5 above the target; the 7-to-1 is the result here, not a rule.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. In the review-score example, why do 6 one-star reviews take 42 five-star reviews to undo? A: Because review sites weight new 1-star reviews more heavily than older ones.. B: Because each 5-star sits only 0.5 above the 4.5 target, so each one lifts the average very little.. C: Because 6 times 7 = 42, and the rule on review sites is always seven good reviews for each bad one.. D: Because the store had too few reviews, so any change moves the average a lot..",
+    "audio_right": "That's right. Each 5-star lifts the average just a little when it sits only 0.5 above the target; the 7-to-1 is the result here, not a rule.",
+    "audio_wrong": "The answer is B, Because each 5-star sits only 0.5 above the 4.5 target, so each one lifts the average very little.. Each 5-star lifts the average just a little when it sits only 0.5 above the target; the 7-to-1 is the result here, not a rule."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "A new manager feels confident and starts telling customers what they need before asking a question. What does attunement predict?",
+   "o": [
+    "Feeling powerful can shrink perspective-taking, so he's likely to misread them.",
+    "Confidence helps; customers trust a manager who knows the answer.",
+    "It works for experienced customers but not for first-time shoppers.",
+    "It's fine as long as his guesses are right most of the time."
+   ],
+   "a": 0,
+   "why": "Power tends to narrow our view of others; the lower seat corrects it.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A new manager feels confident and starts telling customers what they need before asking a question. What does attunement predict? A: Feeling powerful can shrink perspective-taking, so he's likely to misread them.. B: Confidence helps; customers trust a manager who knows the answer.. C: It works for experienced customers but not for first-time shoppers.. D: It's fine as long as his guesses are right most of the time..",
+    "audio_right": "That's right. Power tends to narrow our view of others; the lower seat corrects it.",
+    "audio_wrong": "The answer is A, Feeling powerful can shrink perspective-taking, so he's likely to misread them.. Power tends to narrow our view of others; the lower seat corrects it."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "In the school-chairs example, what did 'head as much as heart' add?",
+   "o": [
+    "Warmth, so the planner felt cared for and didn't mind paying full price.",
+    "A bigger discount, because the order was large enough to justify one.",
+    "A firm no, because the price is set and feelings shouldn't change it.",
+    "The real interest, Friday timing with no truck, which delivery solved for $40."
+   ],
+   "a": 3,
+   "why": "Perspective-taking found what she needed; delivery was worth more to her and cost the store less.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In the school-chairs example, what did 'head as much as heart' add? A: Warmth, so the planner felt cared for and didn't mind paying full price.. B: A bigger discount, because the order was large enough to justify one.. C: A firm no, because the price is set and feelings shouldn't change it.. D: The real interest, Friday timing with no truck, which delivery solved for $40..",
+    "audio_right": "That's right. Perspective-taking found what she needed; delivery was worth more to her and cost the store less.",
+    "audio_wrong": "The answer is D, The real interest, Friday timing with no truck, which delivery solved for $40.. Perspective-taking found what she needed; delivery was worth more to her and cost the store less."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write one conversation this week where you took the lower seat. What did asking first tell you that you would have missed?",
+   "done_id": "tsih-d85"
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 85: Confidence intervals: a range for the true edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 5, confidence intervals (page numbers not confirmed; watch for how Aronson moves from 'is the edge zero?' to 'how big might it be?', what the confidence level promises, and how an interval relates to the hypothesis tests you already know). Read it in your own book, before or after this lesson. Before reading, write your best single guess for your main rule's average trade. After reading, write why a single number hides how sure you should be."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 85",
+   "voice": "anchor",
+   "text": "Welcome to Day 85. For two weeks you've asked a yes-or-no question: is the edge zero or not? Today you ask a better one: how big might the edge really be? The answer is a range, called a confidence interval, and it tells you more than any p-value."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. A test sets a null, builds a no-edge world, and asks how surprising your result would be there. Statistical significance means probably not zero. Practical significance means big enough to matter. Today's tool shows both at once."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Two rules both pass against zero with p near 2 percent. One has an interval for its average trade of plus $1 to plus $3. The other, plus $1 to plus $40. Are they equally good news? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Point and interval",
+   "voice": "anchor",
+   "text": "A backtest average is a point estimate: one number, your best single guess. But Day 52 showed that a second sample of the same rule would give a different average. A confidence interval wraps the point estimate in a margin that reflects that wobble: the estimate, plus or minus a margin."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "What 95% means",
+   "voice": "anchor",
+   "text": "What does 95 percent confidence mean? It's a promise about the method, not about one interval. If you drew many samples and built an interval from each the same way, about 95 of every 100 would contain the true average. Any one interval either contains it or doesn't. You just don't know which."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "What it isn't",
+   "voice": "anchor",
+   "text": "What it isn't. It isn't a range where 95 percent of your trades will land; single trades spread far wider. It isn't a promise that the future matches the past; it assumes the rule's population stays the same, the stationarity question from Day 60. And it ignores how many rules you tried before this one. Watch for Aronson returning to that in Chapter 6."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What does 95 percent describe, the method or this one interval? The method. Does the interval cover single trades? No, the long-run average. What does it assume about the market? That the population stays the same while you sample it."
+  },
+  {
+   "type": "gap",
+   "id": "g088",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "The width",
+   "voice": "anchor",
+   "text": "Three things set the width. Spread: noisier trades, wider interval. Sample size: more trades, narrower, but only by the square root, so four times the trades halves the width. And the confidence level: ask for 99 percent instead of 95 percent and the interval widens. More sureness costs more room."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Interval and test",
+   "voice": "anchor",
+   "text": "The interval and the test are one tool seen from two sides. If a 95 percent two-sided interval leaves out zero, a two-sided test at 5 percent rejects zero. If zero sits inside, it doesn't. The interval also shows every other null you might care about, like your minimum worthwhile edge, in one picture. Watch for how Aronson links the two."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. An interval runs from plus $2 to plus $9. Does a two-sided test at 5 percent reject zero? Yes, zero is outside. Is the edge shown above a $3 minimum? No, values from $2 to $3 are still inside. What happens to the width with four times the trades? It halves."
+  },
+  {
+   "type": "gap",
+   "id": "g092",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: A thousand intervals: what 95 percent really promises. Step 1: A simulated rule with a known true average of +$5 a trade and a standard deviation of $40 (illustration; with real trades you never get to know the true average). Step 2: Draw 50 trades. One draw averaged +$1.38 with a sample standard deviation of $38.51. Standard error equals 38.51 divided by the square root of 50 about $5.45. Step 3: For 50 trades the 95 percent multiplier is about 2.01 (t, 49 degrees of freedom). Margin about 2.01 times 5.45 about $10.95. Interval about 1.38 plus or minus 10.95 equals minus $9.56 to +$12.33. It contains the true $5, even though the average itself missed by $3.62."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Repeat the whole thing 1,000 times (seeded simulation): 946 of the 1,000 intervals contained +$5. Of the 54 misses, 29 sat entirely above $5 and 25 entirely below. Step 5: 946 divided by 1,000 equals 94.6 percent, close to the promised 95 percent. The 95 percent was the method's hit rate; each single interval was simply in or out. The point to keep: Confidence belongs to the method, not to one interval. Built the same way across many samples, about 95 of every 100 intervals catch the true average. (Example numbers; counts from a seeded simulation.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: One interval, two verdicts. Step 1: A micro Dow (MYM) rule (illustration, $ per contract, net of costs): 225 trades, average +$6.00, standard deviation $45. Step 2: Standard error equals 45 divided by the square root of 225 equals 45 divided by 15 equals $3.00. Step 3: 95 percent interval (large sample, so 1.96) equals 6.00 plus or minus 1.96 times 3.00 equals 6.00 plus or minus 5.88 equals +$0.12 to +$11.88."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Versus $0: zero sits just outside, so a two-sided 5 percent test rejects (t equals 6 divided by 3 equals 2.0; two-sided p about 4.6 percent). Versus a $4 minimum worthwhile edge: values from $0.12 up to $4 are still inside, so the edge isn't shown above the minimum. Step 5: One line says both: 'Average +$6 a trade, 95 percent interval +$0.12 to +$11.88: probably above zero, not shown above our $4 minimum.' The point to keep: An interval answers the test and the practical question in one picture. The p-value said 'significant'; the interval shows how thin that is. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to the two rules. Same p-value, very different news. The first is pinned down: small, but known. The second could be tiny or huge; you know the direction but almost nothing about the size. A p-value can't tell them apart. The interval can, which is why careful testers report it."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, report ranges, not single numbers. 'The new checkout script lifted the average ticket by $1.25' sounds precise. 'Somewhere between forty cents and $2.10, based on six weeks' tells your team how sure you are, and whether it's worth rolling out before more data comes in."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating 95 percent as a guarantee about this one interval instead of the method's track record. Reading the interval as the range for single trades. Reporting only the point estimate. Reading 'zero is inside' as 'no edge'. And forgetting that a narrow interval from a picked-over rule can still mislead."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Point estimate, confidence interval, margin of error, confidence level, coverage, interval and test duality, stationarity."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Don't just ask if it's zero; ask how big it could be.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs chapter three, verse seven warns against being wise in your own eyes. A single number makes you feel certain. An honest range keeps you humble about what you really know, and that humility is part of wisdom."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A confidence interval is the point estimate plus or minus a margin; its confidence level describes how often the method captures the true average, its width grows with spread and shrinks with the square root of the sample size, and leaving out zero matches a test that rejects zero."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: building the interval step by step with the standard error, choosing between 1.96 and a t multiplier for small samples, and seeing how the confidence level changes the width."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The range for next month. A trader (illustration) builds a 95 percent interval for his Swiss franc (6S) rule from 400 trades: average +$7, standard deviation $60, interval +$1.12 to +$12.88. The next month his first trade loses $85, and the month's 20 trades average minus $9. He says: 'Everything landed outside my interval. The interval was wrong, and the rule is dead.' Is he reading the interval correctly? What does this month actually tell him?"
+  },
+  {
+   "type": "gap",
+   "id": "g106",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. He's reading a range for the average as a range for trades. The interval is about the rule's long-run average trade, not about single trades or a single month. Single trades spread with the standard deviation, $60, so a minus $85 trade is about (85 and 7) divided by 60 ≈ 1.5 standard deviations below the average: unpleasant, not unusual. A 20-trade month spreads with 60 divided by √20 ≈ $13.42 around the true average. If the true edge were +$7, a month at minus $9 sits about 16 divided by 13.42 ≈ 1.2 of those units below it, which happens roughly 12 percent of the time. So: one month can't overrule 400 trades. It's not evidence the rule died. Better: write in the plan, before trading, what would count as a breakdown (for example, a rolling 100-trade average below a set level) and judge against that, not against an interval built for a different question."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q109",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "A rule's 95% interval for its average trade is +$1.50 to +$8.50. What does the 95% describe?",
+   "o": [
+    "The share of the backtest's own trades that fell inside the interval",
+    "How often intervals built this way capture the true average across many samples",
+    "The probability that the rule keeps working next year",
+    "The chance that 95% of future trades land between $1.50 and $8.50"
+   ],
+   "a": 1,
+   "why": "Confidence is the method's hit rate over repeated samples; it says nothing about where single trades land.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A rule's 95 percent interval for its average trade is +$1.50 to +$8.50. What does the 95 percent describe? A: The share of the backtest's own trades that fell inside the interval. B: How often intervals built this way capture the true average across many samples. C: The probability that the rule keeps working next year. D: The chance that 95 percent of future trades land between $1.50 and $8.50.",
+    "audio_right": "That's right. Confidence is the method's hit rate over repeated samples; it says nothing about where single trades land.",
+    "audio_wrong": "The answer is B, How often intervals built this way capture the true average across many samples. Confidence is the method's hit rate over repeated samples; it says nothing about where single trades land."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q110",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Your 95% interval for a rule's average trade runs from −$2 to +$10. What does a two-sided test of 'average = $0' at 5% conclude?",
+   "o": [
+    "You can't tell without running the test separately",
+    "Reject, because the point estimate of +$4 is positive",
+    "Reject, because most of the interval is above zero",
+    "Fail to reject, because zero sits inside the interval"
+   ],
+   "a": 3,
+   "why": "A 95% two-sided interval that contains zero matches a two-sided 5% test that doesn't reject zero.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Your 95 percent interval for a rule's average trade runs from minus $2 to +$10. What does a two-sided test of 'average = $0' at 5 percent conclude? A: You can't tell without running the test separately. B: Reject, because the point estimate of +$4 is positive. C: Reject, because most of the interval is above zero. D: Fail to reject, because zero sits inside the interval.",
+    "audio_right": "That's right. A 95 percent two-sided interval that contains zero matches a two-sided 5 percent test that doesn't reject zero.",
+    "audio_wrong": "The answer is D, Fail to reject, because zero sits inside the interval. A 95 percent two-sided interval that contains zero matches a two-sided 5 percent test that doesn't reject zero."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "You grow a rule's sample from 150 to 600 trades, and its spread stays the same. What happens to the interval's width?",
+   "o": [
+    "It shrinks to about a quarter",
+    "It doubles, since there are more trades to cover",
+    "It roughly halves",
+    "It stays the same, since the spread didn't change"
+   ],
+   "a": 2,
+   "why": "Width scales with 1 ÷ √n; four times the trades gives 1 ÷ √4 = half the width, not a quarter.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. You grow a rule's sample from 150 to 600 trades, and its spread stays the same. What happens to the interval's width? A: It shrinks to about a quarter. B: It doubles, since there are more trades to cover. C: It roughly halves. D: It stays the same, since the spread didn't change.",
+    "audio_right": "That's right. Width scales with 1 divided by √n; four times the trades gives 1 divided by √4 = half the width, not a quarter.",
+    "audio_wrong": "The answer is C, It roughly halves. Width scales with 1 divided by √n; four times the trades gives 1 divided by √4 = half the width, not a quarter."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Two rules both reject zero at p ≈ 2%. Rule A's interval is +$1 to +$3; Rule B's is +$1 to +$45. What's the right read?",
+   "o": [
+    "They're equal evidence, since their p-values match",
+    "B is better, because its interval reaches much higher",
+    "Both are probably above zero, but B's size is far less certain",
+    "A is better, because a narrow interval means a bigger edge"
+   ],
+   "a": 2,
+   "why": "Matching p-values say the same about zero; the widths show how well each size is pinned down.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Two rules both reject zero at p ≈ 2 percent. Rule A's interval is +$1 to +$3; Rule B's is +$1 to +$45. What's the right read? A: They're equal evidence, since their p-values match. B: B is better, because its interval reaches much higher. C: Both are probably above zero, but B's size is far less certain. D: A is better, because a narrow interval means a bigger edge.",
+    "audio_right": "That's right. Matching p-values say the same about zero; the widths show how well each size is pinned down.",
+    "audio_wrong": "The answer is C, Both are probably above zero, but B's size is far less certain. Matching p-values say the same about zero; the widths show how well each size is pinned down."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "A 95% interval is +$0.40 to +$7.60 and your minimum worthwhile edge is $2 a trade. What can you say?",
+   "o": [
+    "Not shown above zero, because the interval is wide",
+    "Probably above zero, but not shown above the $2 minimum",
+    "Shown above the minimum, because most of the interval is above $2",
+    "Shown above the minimum, because the average of $4 exceeds $2"
+   ],
+   "a": 1,
+   "why": "Zero is outside, but values from $0.40 to $2 are still inside, so the minimum isn't cleared.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A 95 percent interval is +$0.40 to +$7.60 and your minimum worthwhile edge is $2 a trade. What can you say? A: Not shown above zero, because the interval is wide. B: Probably above zero, but not shown above the $2 minimum. C: Shown above the minimum, because most of the interval is above $2. D: Shown above the minimum, because the average of $4 exceeds $2.",
+    "audio_right": "That's right. Zero is outside, but values from $0.40 to $2 are still inside, so the minimum isn't cleared.",
+    "audio_wrong": "The answer is B, Probably above zero, but not shown above the $2 minimum. Zero is outside, but values from $0.40 to $2 are still inside, so the minimum isn't cleared."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your main rule's average trade as a range instead of a single number, even a rough one, and say what that range makes you less sure about.",
+   "done_id": "aron-d85"
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 85 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 86."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

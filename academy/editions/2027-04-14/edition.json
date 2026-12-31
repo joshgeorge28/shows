@@ -1,0 +1,1204 @@
+{
+ "date": "2027-04-14",
+ "title": "Wed Apr 14 · 182/365 Day 90",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 90"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 90"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 90"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 89: Operating expenses and expense percentages. Sales and Teaching Sales, Day 89: Capstone: your To Sell Is Human playbook for the team. Takeaway. Turn the book into three observable habits, a simple way to teach each, and one honest measure each, all on one page. Evidence-Based Technical Analysis, Day 89: Power: the cost of small samples. Takeaway. Power is the chance a real edge of a given size passes your test; it rises with effect size and sample size and falls with a stricter bar, a quick estimate is the bell-curve area below the effect size times the square root of n, minus 1.645, and low power both hides real edges and inflates the ones that pass."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Wednesday, April fourteenth, Day 90 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 90: Practice: build the model store's income statement."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading. Practice with Chapter 6 so far (Days 85-89): objectives, the strategic profit model, the profit margin path, gross margin and operating expenses. Keep your Day 87 list of income statement lines beside you. Before the lesson, write the income statement lines in order from memory, gross sales to net profit. After the lesson, build the scenario store's statement on paper before reading the answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 90",
+   "voice": "anchor",
+   "text": "Welcome to Day 90, a practice day with no new reading. We've learned the income statement line by line: sales, gross margin, operating expenses, net profit. Today we build one ourselves, the model store's, starting from the raw figures a store actually keeps, and then we use it to plan next year."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Operating expenses are read in dollars and as a percent of sales. Some are fixed, some variable, and the mix decides how much profit swings with sales. Cut hours where sales per labor hour is lowest, and price every fixed-versus-variable choice with a break-even."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. Next year's plan for the model store says sales up four percent. The district manager writes, 'So profit should be up at least four percent too.' Is that a safe assumption? Hold your answer until example two."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "The build order",
+   "voice": "anchor",
+   "text": "Here's the order we'll build in, the same order as the profit margin path. Gross sales, less returns and allowances, gives net sales. Then cost of goods sold, which we'll calculate from inventory and purchases. Then gross margin, operating expenses, operating income, taxes and net profit."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Cost of goods sold",
+   "voice": "anchor",
+   "text": "The new piece today is calculating cost of goods sold. A store doesn't record the cost of every item as it sells. Instead it starts with the inventory it had at the beginning of the year, adds what it bought, including inbound freight, and subtracts what's left at the year-end count."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "The formula",
+   "voice": "anchor",
+   "text": "In one line: beginning inventory plus purchases plus freight-in gives the cost of goods available for sale. Subtract ending inventory, and what remains is the cost of goods sold. Anything that went missing, the shrink, is automatically inside that number, because it isn't in the ending count."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Why not purchases?",
+   "voice": "anchor",
+   "text": "Why not just subtract purchases? Because buying and selling don't line up in time. A store that stocks up in December for January shows huge purchases and little profit; one that lets its stock run down looks richer than it is. The two inventory counts fix the timing."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What's the cost of goods available for sale? Beginning inventory plus purchases plus freight-in. How do you get cost of goods sold from it? Subtract ending inventory. Why is shrink already included? Missing goods aren't in the ending count, so their cost flows into cost of goods sold."
+  },
+  {
+   "type": "gap",
+   "id": "g012",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one builds the model store's whole statement from its raw figures: gross sales and returns, inventory at the start and end of the year, purchases and freight, then each operating expense, overhead and taxes. Keep a pencil handy and work each step before you read the answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. Four million one hundred sixty thousand of gross sales becomes four million of net sales. Cost of goods sold works out to two point six million, leaving a thirty-five percent gross margin. Twenty-eight percent goes to running the store, and after taxes, five point two five percent is left: two hundred ten thousand dollars."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "A bonus number",
+   "voice": "anchor",
+   "text": "A bonus from example one. Average inventory is the beginning and ending counts added and halved: six hundred fifty thousand at cost. Cost of goods sold divided by average inventory gives an inventory turnover of four. We'll come back to that number next week, on the asset turnover path."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What were the model store's net sales? Four million dollars. What gross margin percent did it earn? Thirty-five percent. How much of every sales dollar became net profit? About five and a quarter cents."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Planning a year",
+   "voice": "anchor",
+   "text": "Now the planning half. A plan is just next year's income statement written in advance, one line at a time, each with its own assumption. The mistake is to grow every line by the same percent. Different lines grow for different reasons: wages by raises, rent by the lease, card fees with sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two writes next year's plan for the model store. Sales up four percent. Gross margin rate down half a point, because the buyers expect heavier markdowns. Wages up three percent with hours flat. Rent up two percent under the lease. Other store costs steady at four percent of sales. Overhead flat."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. Sales rise four percent, but net profit rises only about two point four percent, to two hundred fifteen thousand one hundred. The net margin actually slips from five point two five to about five point one seven. Half a point of gross margin did most of the damage."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "What a half point is worth",
+   "voice": "anchor",
+   "text": "Then the useful question: what's the half point worth? If buyers hold the gross margin rate at thirty-five percent, next year's net profit is about two hundred thirty thousand seven hundred, a five point five five percent margin. That half point is worth fifteen thousand six hundred dollars after tax."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example two, why didn't profit grow four percent? Gross margin rate fell half a point, and wages and rent rose. What was holding the margin rate worth after tax? About fifteen thousand six hundred dollars."
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. No. Profit grows at the same rate as sales only if every line moves together, and they almost never do. In our plan, a small margin slip and normal cost increases held profit growth to about two point four percent. Build the plan line by line, then compare."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Write the assumptions",
+   "voice": "anchor",
+   "text": "A practice habit worth keeping: write each line's assumption next to its number. 'Wages plus three percent, hours flat.' 'Rent plus two percent per lease.' When the year unfolds, you can check which assumption broke, instead of staring at a bottom line that missed."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Stress-test it",
+   "voice": "anchor",
+   "text": "Then stress-test the plan. Rerun it with sales flat instead of up four percent, and with the margin rate a full point lower. If either case leaves profit dangerously thin, the plan needs a cushion, such as a hiring pause, a smaller order or a later remodel."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "Using it at work",
+   "voice": "anchor",
+   "text": "How would a store manager use this? To argue for resources with numbers: 'An extra five hundred hours at sixteen fifty costs about eighty-two hundred fifty dollars; at a thirty-five percent margin it needs about twenty-three thousand six hundred of extra sales to pay for itself.' Managers who can build the statement get heard in budget meetings."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. From today the model store has a complete income statement: net sales four million, gross margin thirty-five percent, operating expenses twenty-eight percent, operating income seven percent, net profit five point two five percent. Next week we add the balance sheet behind its two million of assets."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. Try: 'I can build a store's income statement from its raw figures, including cost of goods from inventory counts, and I plan next year line by line, with an assumption beside every number, so I can see which one moved when results come in.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Leaving freight out of cost of goods. Subtracting shrink a second time when it's already in the ending count. Figuring percentages on gross sales instead of net. And growing every line of a plan by the same percent as sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Cost of goods available for sale. Beginning and ending inventory. Freight-in. Average inventory. Line-by-line plan and assumptions. Tomorrow: the week thirteen review, with a case that puts all of Chapter 6 so far to work."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The owner's shoebox of numbers. A friend owns a small independent shoe store and asks for help. She knows her register total for the year was $910,000, and customers returned $26,000 of shoes. At the start of the year she had shoes that cost $210,000; she bought $470,000 of shoes during the year and paid $14,000 in shipping on them. Her year-end count came to $190,000 at cost. Her expenses were wages $150,000, rent $66,000 and other costs $54,000. She says, 'I think I made about $160,000, since that's what's left after expenses.' Build her income statement. Is her $160,000 right?"
+  },
+  {
+   "type": "gap",
+   "id": "g033",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Net sales: $910,000 minus $26,000 = $884,000. Cost of goods sold: $210,000 and $470,000 and $14,000 = $694,000 available, minus the $190,000 ending count = $504,000. Gross margin: $884,000 minus $504,000 = $380,000, or 43.0 percent of net sales. Operating expenses: $150,000 and $66,000 and $54,000 = $270,000 (30.5 percent). Operating income: $380,000 minus $270,000 = $110,000, 12.4 percent of net sales, before her own pay if she takes none, and before taxes. Where her $160,000 went wrong: it looks like a rough subtraction of what she bought and spent from her register total. That skips returns ($26,000) and shipping ($14,000), and it uses the shoes she bought instead of the cost of the shoes she sold; her stock fell $20,000 during the year, so she sold more than she bought. Her real operating income is $110,000. The point to share: profit is net sales minus the cost of the shoes actually sold, not the shoes bought, and minus every expense. Next step: suggest she keep monthly counts or estimates so she sees margin during the year, not only at the count."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q036",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "Beginning inventory $300,000, purchases $900,000, freight-in $30,000, ending inventory $280,000. What is cost of goods sold?",
+   "o": [
+    "$920,000, leaving freight out",
+    "$1,230,000, the goods available",
+    "$950,000: $1,230,000 available − $280,000 ending",
+    "$1,510,000, adding ending inventory"
+   ],
+   "a": 2,
+   "why": "$300,000 + $900,000 + $30,000 = $1,230,000; minus $280,000 = $950,000.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Beginning inventory $300,000, purchases $900,000, freight-in $30,000, ending inventory $280,000. What is cost of goods sold? A: $920,000, leaving freight out. B: $1,230,000, the goods available. C: $950,000: $1,230,000 available minus $280,000 ending. D: $1,510,000, adding ending inventory.",
+    "audio_right": "That's right. $300,000 and $900,000 and $30,000 = $1,230,000; minus $280,000 = $950,000.",
+    "audio_wrong": "The answer is C, $950,000: $1,230,000 available minus $280,000 ending. $300,000 and $900,000 and $30,000 = $1,230,000; minus $280,000 = $950,000."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A store's physical count finds $12,000 less inventory than the records show. When building the income statement from the count, what should you do with the $12,000?",
+   "o": [
+    "Nothing more: it's already inside cost of goods sold, because the ending count is lower",
+    "Subtract it from gross margin again",
+    "Add it to operating expenses",
+    "Subtract it from net sales"
+   ],
+   "a": 0,
+   "why": "Using the physical count puts shrink into cost of goods sold automatically; subtracting it again counts it twice.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A store's physical count finds $12,000 less inventory than the records show. When building the income statement from the count, what should you do with the $12,000? A: Nothing more: it's already inside cost of goods sold, because the ending count is lower. B: Subtract it from gross margin again. C: Add it to operating expenses. D: Subtract it from net sales.",
+    "audio_right": "That's right. Using the physical count puts shrink into cost of goods sold automatically; subtracting it again counts it twice.",
+    "audio_wrong": "The answer is A, Nothing more: it's already inside cost of goods sold, because the ending count is lower. Using the physical count puts shrink into cost of goods sold automatically; subtracting it again counts it twice."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Sales are planned up 5%. Which line is most likely to grow at about the same rate as sales?",
+   "o": [
+    "Base rent under a fixed lease",
+    "Credit card fees",
+    "The store manager's salary",
+    "Insurance"
+   ],
+   "a": 1,
+   "why": "Card fees are charged on each sale; rent, salary and insurance follow their own drivers.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Sales are planned up 5 percent. Which line is most likely to grow at about the same rate as sales? A: Base rent under a fixed lease. B: Credit card fees. C: The store manager's salary. D: Insurance.",
+    "audio_right": "That's right. Card fees are charged on each sale; rent, salary and insurance follow their own drivers.",
+    "audio_wrong": "The answer is B, Credit card fees. Card fees are charged on each sale; rent, salary and insurance follow their own drivers."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A plan raises sales 4% and every expense 4%, with the same gross margin rate. What happens to the net profit margin?",
+   "o": [
+    "It rises, because sales grew",
+    "It falls, because expenses grew",
+    "It rises slightly, because fixed costs spread over more sales",
+    "It stays the same, since every line grew together"
+   ],
+   "a": 3,
+   "why": "If every line scales by the same percent, profit grows by that percent and the margin holds.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A plan raises sales 4 percent and every expense 4 percent, with the same gross margin rate. What happens to the net profit margin? A: It rises, because sales grew. B: It falls, because expenses grew. C: It rises slightly, because fixed costs spread over more sales. D: It stays the same, since every line grew together.",
+    "audio_right": "That's right. If every line scales by the same percent, profit grows by that percent and the margin holds.",
+    "audio_wrong": "The answer is D, It stays the same, since every line grew together. If every line scales by the same percent, profit grows by that percent and the margin holds."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Average inventory is $500,000 at cost and cost of goods sold is $2,250,000. What is inventory turnover?",
+   "o": [
+    "4.5 times",
+    "0.22 times, from $500,000 ÷ $2,250,000",
+    "2.25 times, from $2,250,000 ÷ $1,000,000",
+    "3.5 times, from ($2,250,000 − $500,000) ÷ $500,000"
+   ],
+   "a": 0,
+   "why": "$2,250,000 ÷ $500,000 = 4.5 times a year.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Average inventory is $500,000 at cost and cost of goods sold is $2,250,000. What is inventory turnover? A: 4.5 times. B: 0.22 times, from $500,000 divided by $2,250,000. C: 2.25 times, from $2,250,000 divided by $1,000,000. D: 3.5 times, from ($2,250,000 minus $500,000) divided by $500,000.",
+    "audio_right": "That's right. $2,250,000 divided by $500,000 = 4.5 times a year.",
+    "audio_wrong": "The answer is A, 4.5 times. $2,250,000 divided by $500,000 = 4.5 times a year."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write the cost of goods sold formula from memory, then name one line of next year's plan at your store whose driver is not sales.",
+   "done_id": "rm-d90"
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 90: Capstone presentation: sell your playbook to your boss, and graduation."
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Bring your one-page playbook from Day 89. No new pages. Before the lesson, write the one small yes you want from your boss, then the first objection you expect. Have your playbook beside you; you'll shape a ten-minute pitch from it."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 90",
+   "voice": "anchor",
+   "text": "Welcome to day ninety, the last day of To Sell Is Human. Today you'll sell your playbook to your boss, using every tool in the book at once. Then a look back at ninety days, and graduation."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "The setup",
+   "voice": "anchor",
+   "text": "The setup. You have ten minutes with your store manager or district manager. Your goal isn't a standing ovation. It's a clear yes to a small next step: a four-week pilot of your one-page playbook."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Should you walk in with your whole plan, or with a smaller ask? Think about the last time someone asked you for something big all at once, and how you answered. Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Before: attunement",
+   "voice": "anchor",
+   "text": "Before the meeting: attunement. Take the lower seat and use your head. What's your boss measured on this quarter? What worries her? What has she said no to before, and why? Build the pitch around her problems, not your enthusiasm. If she's worried about labor, lead with time; if she's worried about reviews, lead with customers."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Before: buoyancy",
+   "voice": "anchor",
+   "text": "Before the meeting: buoyancy. Ask yourself questions, not slogans: 'Can I make this clear in two minutes? What will she ask first? What will I do if she says no?' Having answers to those questions is what confidence actually is."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "The opening",
+   "voice": "anchor",
+   "text": "The opening: a pitch. Start with a subject line in spoken form: 'A four-week test to raise add-ons without extra hours.' Then a short Pixar-style story: what happens every day, what you tried, because of that, until finally, a result you can defend."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "The middle",
+   "voice": "anchor",
+   "text": "The middle: clarity. Frame the choice honestly with contrast: doing nothing versus a small pilot. Name one blemish yourself, like about seven person-hours a month of huddle time, before she finds it. A seller who names the cost first gets believed on the benefit."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What do you do before the meeting? Attune to her problems and prepare with questions. How do you open? A subject line, then a short story. What do you name yourself? The cost, as a blemish."
+  },
+  {
+   "type": "gap",
+   "id": "g052",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Pushback",
+   "voice": "anchor",
+   "text": "When she pushes back: improvise. 'We tried training before.' 'Not this quarter.' 'Cut it in half.' Each is an offer. Build on it: 'Yes, and that's why it's three habits and a success line set in advance.' Help her look good to her boss with numbers she can report."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "The close",
+   "voice": "anchor",
+   "text": "The close: serve and an off-ramp. Say who's better off: customers leave with the right thing, associates feel capable, and the store keeps its regulars. Then ask for one specific thing: 'Can I start Monday and bring you the numbers in four weeks?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. The smaller ask. A four-week pilot with a success line is easy to say yes to and safe if it fails. The whole plan comes later, with evidence. That's the off-ramp idea applied to your own career."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. Testing a change on a small size before you trust it is the same move. Keep it general: prove it small, then scale it, and decide the rule for success before you look at results."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Graduation",
+   "voice": "anchor",
+   "text": "Graduation. Ninety days ago, selling might have sounded like a car lot. Now you know it's moving people, honestly, all day: customers, your team and your boss. You've practiced attunement, buoyancy and clarity, and pitching, improvising and serving, out loud, day after day. Look back at your Day 1 notes tonight; you'll see how far you've come."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in the presentation: leading with your passion instead of her problem, asking for everything at once, hiding the cost, arguing with pushback instead of building on it, and ending without a specific next step."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. This presentation is also an interview rehearsal. The same shape works when you pitch yourself for a role: her problem, a short true story, an honest blemish, an offer heard, and a clear next step."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Setting the pilot's success line before you pitch it. Step 1: Model: today, 18 percent of qualifying transactions include an add-on. You'll propose a 4-week pilot of the playbook and expect about 400 qualifying transactions in that time. Step 2: Baseline over 400 transactions: 18 percent times 400 = 72 add-ons. Proposed success line, 22 percent: 22 percent times 400 = 88 add-ons, so 88 minus 72 = 16 more. Step 3: Is 4 points more than luck? A rough standard error for 18 percent on 400 transactions: √(0.18 times 0.82 divided by 400) about 0.019, about 1.9 points. A 4-point gain is about 4 divided by 1.9 about 2 standard errors."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: So a 22 percent result would be hard to get by chance alone, but a 19 percent result (1 point, about half a standard error) wouldn't prove anything either way. Step 5: Write it in the pitch: 'If we reach 22 percent over about 400 transactions, we keep it and expand. If we're under 20 percent, we stop or change it.' Your boss sees the decision rule before she sees a single number. The point to keep: A success line set in advance, with a rough check on noise, makes your pitch honest and makes yes an easy, low-risk decision. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Graduation self-audit: nine skills, Day 1 versus Day 90. Step 1: Model learner's ratings, 1 to 5, on nine skills: lower seat, perspective-taking, interrogative self-talk, explanatory style, problem finding, framing, pitching, hearing offers, serving. Step 2: Day 1: 2, 2, 1, 2, 3, 2, 1, 2, 2. Total 17; average 17 divided by 9 about 1.9. Day 90: 4, 3, 3, 4, 4, 3, 3, 3, 4. Total 31; average 31 divided by 9 about 3.4. Step 3: Gains: five skills rose 2 points (lower seat, self-talk, explanatory style, pitching, serving); four rose 1. Five skills now sit at 3: perspective-taking, self-talk, framing, pitching, hearing offers."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Pick two to keep working on. All five have the same room to grow (5 minus 3 = 2), so use how often the skill comes up. Model uses a week: hearing offers 40, perspective-taking 30, framing 25, self-talk 10, pitching 3. Step 5: Choice: hearing offers and perspective-taking, the two you'll use most. Pitching rose fastest, but at 3 uses a week it can wait. The point to keep: An honest before-and-after shows real growth and picks your next focus by how often a skill matters, not by which one feels most exciting. (Model ratings; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know, one last time. Moving others, attunement, buoyancy, clarity, pitch, offer, serve, off-ramp, success line and pilot. You can now explain every one with a story from your own work."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Can I start Monday and bring you the numbers in four weeks?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Sell your ideas the way you'd sell a customer: start with their problem, tell it short and true, name the cost, build on pushback, and ask for one small next step."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Coming up: The Psychology of Selling by Brian Tracy, the next class, opens tomorrow. It goes inside the seller's head: self-concept, goals and the steps of a sale. Congratulations on finishing To Sell Is Human."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Your boss says: 'Good, but cut it in half'. You've pitched your playbook pilot to your store manager: two six-minute huddles a week for four weeks, three habits, a success line set in advance. She listens, nods and says, 'I like it. But cut it in half. One huddle a week, and only for the cashiers.' How do you respond in the moment, and what do you do with the smaller pilot?"
+  },
+  {
+   "type": "gap",
+   "id": "g069",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Hear the offer: that's a yes, with conditions. She's said the idea is good and the cost is the concern. Don't treat it as a loss. Yes, and: 'Yes, I can do one huddle a week with the cashiers. And to keep the test fair, can we keep the four weeks and the success line?' Use clarity on the trade-off: with fewer people the count will be smaller, so tell her honestly that the result may take longer to read; maybe propose six weeks instead of four. Choose the habits that fit: for cashiers, the bounce-back after a no and a short off-ramp fit a register; save narrowing options for floor staff later. Make her look good: offer a one-paragraph summary she can forward to her boss at the end. Buoyancy: explain the cut accurately: temporary, specific to this quarter's budget, not a verdict on you. Serve and off-ramp: 'I'll start Monday and bring you the numbers on the 28th.' Don't argue for the full version on the spot or quietly run the bigger plan anyway."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q072",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "Before pitching your boss, what does attunement tell you to prepare first?",
+   "o": [
+    "What she's measured on and worried about, so the pitch solves her problems.",
+    "Every detail of the playbook, so you can answer any question at all.",
+    "A strong closing line, so she feels pressure to decide on the spot.",
+    "Your personal story of why you love selling, so she feels your passion."
+   ],
+   "a": 0,
+   "why": "Perspective-taking starts with her goals and concerns, then fits the pitch to them.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Before pitching your boss, what does attunement tell you to prepare first? A: What she's measured on and worried about, so the pitch solves her problems.. B: Every detail of the playbook, so you can answer any question at all.. C: A strong closing line, so she feels pressure to decide on the spot.. D: Your personal story of why you love selling, so she feels your passion..",
+    "audio_right": "That's right. Perspective-taking starts with her goals and concerns, then fits the pitch to them.",
+    "audio_wrong": "The answer is A, What she's measured on and worried about, so the pitch solves her problems.. Perspective-taking starts with her goals and concerns, then fits the pitch to them."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "Why name the playbook's time cost yourself, before your boss asks?",
+   "o": [
+    "Because hiding costs is against store policy.",
+    "Because a small honest negative makes the rest of the pitch more believable.",
+    "Because naming the cost first makes it sound smaller than it is.",
+    "Because a pitch must always list costs before benefits."
+   ],
+   "a": 1,
+   "why": "That's the blemished frame: owning the cost first builds trust in the benefits.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why name the playbook's time cost yourself, before your boss asks? A: Because hiding costs is against store policy.. B: Because a small honest negative makes the rest of the pitch more believable.. C: Because naming the cost first makes it sound smaller than it is.. D: Because a pitch must always list costs before benefits..",
+    "audio_right": "That's right. That's the blemished frame: owning the cost first builds trust in the benefits.",
+    "audio_wrong": "The answer is B, Because a small honest negative makes the rest of the pitch more believable.. That's the blemished frame: owning the cost first builds trust in the benefits."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "In the success-line example, why wouldn't a 19% result prove anything?",
+   "o": [
+    "Because 19% is lower than 22%, so the pilot clearly failed.",
+    "Because 400 transactions is too many to read a result from.",
+    "Because a 1-point gain is about half a standard error, well within noise.",
+    "Because add-on rates can't be fairly compared from one month to the next."
+   ],
+   "a": 2,
+   "why": "With a standard error near 1.9 points, a 1-point change is well within normal noise.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. In the success-line example, why wouldn't a 19 percent result prove anything? A: Because 19 percent is lower than 22 percent, so the pilot clearly failed.. B: Because 400 transactions is too many to read a result from.. C: Because a 1-point gain is about half a standard error, well within noise.. D: Because add-on rates can't be fairly compared from one month to the next..",
+    "audio_right": "That's right. With a standard error near 1.9 points, a 1-point change is well within normal noise.",
+    "audio_wrong": "The answer is C, Because a 1-point gain is about half a standard error, well within noise.. With a standard error near 1.9 points, a 1-point change is well within normal noise."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Your boss says, 'We tried training before and it didn't stick.' Which reply builds on the offer?",
+   "o": [
+    "'This time is different, trust me.'",
+    "'That was a different manager with a different plan, so it doesn't count.'",
+    "'Training always works if people try hard enough.'",
+    "'That's why it's three habits with a success line; we stop if it misses.'"
+   ],
+   "a": 3,
+   "why": "It takes her concern as information and shows how the plan answers it.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Your boss says, 'We tried training before and it didn't stick.' Which reply builds on the offer? A: 'This time is different, trust me.'. B: 'That was a different manager with a different plan, so it doesn't count.'. C: 'Training always works if people try hard enough.'. D: 'That's why it's three habits with a success line; we stop if it misses.'.",
+    "audio_right": "That's right. It takes her concern as information and shows how the plan answers it.",
+    "audio_wrong": "The answer is D, 'That's why it's three habits with a success line; we stop if it misses.'. It takes her concern as information and shows how the plan answers it."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "In the self-audit example, why pick hearing offers over pitching, when both are rated 3?",
+   "o": [
+    "Because pitching gained the most, so it doesn't need more work.",
+    "Because both have the same room to grow, and hearing offers comes up far more often.",
+    "Because hearing offers is harder, so it's more impressive to improve.",
+    "Because the average rating is 3.4, so skills at 3 are below average."
+   ],
+   "a": 1,
+   "why": "With equal room to grow, the skill used 40 times a week pays off more than one used 3 times.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In the self-audit example, why pick hearing offers over pitching, when both are rated 3? A: Because pitching gained the most, so it doesn't need more work.. B: Because both have the same room to grow, and hearing offers comes up far more often.. C: Because hearing offers is harder, so it's more impressive to improve.. D: Because the average rating is 3.4, so skills at 3 are below average..",
+    "audio_right": "That's right. With equal room to grow, the skill used 40 times a week pays off more than one used 3 times.",
+    "audio_wrong": "The answer is B, Because both have the same room to grow, and hearing offers comes up far more often.. With equal room to grow, the skill used 40 times a week pays off more than one used 3 times."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write the one idea from To Sell Is Human you'll still be using a year from now, and one place you'll use it this week.",
+   "done_id": "tsih-d90"
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 90: Lab: a confidence interval for your expectancy."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Reread your notes from Days 85 to 89: what an interval promises, the five-step recipe, the bootstrap interval, the sample-size formulas and power. Have Google Sheets or paper ready. You'll take a 24-trade log through a t interval, a bootstrap interval, a sample-size plan, a power check and a verdict line."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 90",
+   "voice": "anchor",
+   "text": "Welcome to Day 90, a lab day. Today you take one small trade log through everything from this week: a confidence interval by formula, one by bootstrap, a plan for how many trades would sharpen it, the power of the test you ran, and a verdict line you could hand to a partner."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. An interval is the estimate plus or minus a margin, and 95 percent is the method's hit rate. Small samples use t. The bootstrap reads percentiles of unshifted resamples. Sample size grows with the square of spread over margin. And power is the chance a real edge passes."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. After this lab, your log's interval will run from below zero to about plus $20. A partner says, 'So it's worthless.' Is it? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "The setup",
+   "voice": "anchor",
+   "text": "The setup: 24 trades of a micro Nasdaq rule, net of costs, in dollars per contract. Ten winners: plus 42, 60, 35, 48, 25, 70, 38, 55, 30 and 44. Fourteen losers, from minus 15 to minus 30. The total is plus $146. Put them in one column of a sheet."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Step one",
+   "voice": "anchor",
+   "text": "Step one, the five-step interval. Average: 146 divided by 24, about plus $6.08. Spread, with stdev.S: about $34.63. Standard error: 34.63 over the square root of 24, about $7.07. Multiplier, with 23 degrees of freedom: about 2.069. Margin: about $14.62."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Step two",
+   "voice": "anchor",
+   "text": "Step two, the bootstrap. In Sheets, one way: a resample is 24 cells, each picking a random trade with index and randbetween. Average them. Copy that row down a few thousand times, or let a short Apps Script loop collect the averages. Then read percentile at 2.5 percent and 97.5 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What's the 95 percent multiplier for 24 trades? About 2.069, with 23 degrees of freedom. Do you shift the log before the bootstrap interval? No. Which Sheets function reads the ends? percentile, at 2.5 percent and 97.5 percent."
+  },
+  {
+   "type": "gap",
+   "id": "g087",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Step three",
+   "voice": "anchor",
+   "text": "Step three, compare. The t interval runs from about minus $8.54 to plus $20.70. The bootstrap, about minus $6.88 to plus $19.96, a bit narrower, which is the bootstrap's small-sample habit. Both include zero. Both say the same thing: direction not shown, size wide open."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Step four",
+   "voice": "anchor",
+   "text": "Step four, sharpen. To shrink the 95 percent margin from about $14.62 to $5, n equals 1.96 times 34.63 over 5, squared: about 185 trades. At around twenty trades a month, that's about nine months. That's the honest price of an answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Step five",
+   "voice": "anchor",
+   "text": "Step five, power. Suppose the true edge equals the observed $6.08: an effect size of about 0.176. With 24 trades, expected t is about 0.176 times the square root of 24, about 0.86. Power is about 22 percent. Even if the rule is exactly this good, a 24-trade test usually says 'not shown'."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. How many trades for a $5 margin? About 185. What's the power of this 24-trade test for an edge like the one observed? About 22 percent. Does an interval that includes zero mean the rule has no edge? No, it means not shown."
+  },
+  {
+   "type": "gap",
+   "id": "g092",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Lab, part 1: the t interval. Step 1: A micro Nasdaq (MNQ) rule, 24 trades (illustration, $ per contract, net). Winners: plus 42, plus 60, plus 35, plus 48, plus 25, plus 70, plus 38, plus 55, plus 30, plus 44 (sum plus 447). Losers: minus 18, minus 25, minus 20, minus 22, minus 15, minus 30, minus 19, minus 24, minus 16, minus 28, minus 21, minus 17, minus 26, minus 20 (sum minus 301). Step 2: Total equals 447 minus 301 equals plus 146. Average equals 146 divided by 24 about +$6.08. Step 3: Standard deviation (stdev.S) about $34.63. Standard error about 34.63 divided by the square root of 24 about 34.63 divided by 4.899 about $7.07."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: t multiplier, 23 degrees of freedom, 95 percent: about 2.069 (=T.INV.2T(0.05, 23)). Margin about 2.069 times 7.07 about $14.62. Step 5: Interval about 6.08 plus or minus 14.62 equals minus $8.54 to +$20.70. Zero is inside, so a two-sided 5 percent test doesn't reject (t about 6.08 divided by 7.07 about 0.86). The point to keep: Five steps take a raw log to an honest range. Here the range says the direction isn't shown and the size could be anything from a small loss to about $20 a trade. (Example numbers; spread and multiplier checked in Python.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Lab, part 2: bootstrap, sample size, power and the verdict. Step 1: Bootstrap: 5,000 unshifted resamples of the 24 trades (seeded simulation). 2.5th percentile about minus $6.88, 97.5th about +$19.96. A bit narrower than the t interval, as small-sample bootstraps tend to be. Step 2: Sample size for a plus or minus $5 margin: n equals (1.96 times 34.63 divided by 5) squared about (13.57) squared about 184.2, round up to 185 trades. At about 20 trades a month, about 9 months. Step 3: Power of this test, if the true edge equals the observed one: effect size about 6.08 divided by 34.63 about 0.176; expected t about 0.176 times the square root of 24 about 0.86; power about area below (0.86 minus 1.645) about 22 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: For 80 percent power at that edge, one-tailed 5 percent: n equals (2.487 divided by 0.176) squared about 200.3, so 201 trades. Step 5: Verdict line: '24 trades, average +$6.08 net; 95 percent t interval minus $8.54 to +$20.70, bootstrap minus $6.88 to +$19.96. Not shown above zero; this test's power was about 22 percent. Plan: 201 trades in a fresh, dated sample before judging.' The point to keep: A verdict line carries the range, both methods, the power and a plan. 'Not shown yet, here's what it would take' is a stronger position than 'dead' or 'proven'. (Example numbers; bootstrap counts from a seeded simulation.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to the partner. The interval isn't worthless; it's honest. It says the edge could be a little negative or worth about $20 a trade, and a test this size had only about a one-in-five chance of showing an edge even this good. The verdict isn't 'dead' or 'proven'. It's 'not shown yet, and here's what it would take'."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, this is the report you want from a pilot. 'After a month, the lift is somewhere between slightly negative and strong. To narrow it to a useful range, we need about nine more months, or more stores.' Your team gets the truth and a plan, not a verdict built on noise."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in this lab. Using stdev.P. Using 1.96 on 24 trades. Shifting before the bootstrap. Rounding the sample size down. Reading 'includes zero' as 'no edge'. And quietly dropping a big winner or loser before building the interval."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Expectancy, t interval, bootstrap interval, percentile, margin, sample-size plan, power, verdict line."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Range, method, sample, power, plan.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs chapter fourteen, verse twenty-three says that all hard work brings profit, but mere talk leads only to poverty. A lab is hard work with real numbers. Talking about how good a rule feels costs nothing, and earns nothing."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. For a small trade log, build the t interval and a bootstrap interval, compare them, compute the trades needed for a useful margin and the power of the test you ran, and write a verdict line that reports the range, the methods and what it would take to know more."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: the week thirteen review. One rule taken from its interval, through the test it matches and the practical minimum, to a sample-size and power plan."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The exit he called a mistake. Looking at the lab's 24-trade log, your partner points at the minus $30 trade: 'That was a fat-finger exit, not the rule. Drop it and rebuild the interval.' Without it, the 23 trades average about +$7.65 and the 95 percent t interval becomes about minus $7.28 to +$22.58. Should you drop the trade? How should the report handle it?"
+  },
+  {
+   "type": "gap",
+   "id": "g106",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Not after looking, and not one-sidedly. The exclusion was proposed after seeing the results, and it moves the average the friendly way (from +$6.08 to about +$7.65). If execution errors don't count, fairness asks about the other side too: the +$70 trade came on a news spike. Drop both and the average is 106 divided by 22 ≈ +$4.82. Whichever trades you choose to remove, you can steer the answer. And fat-finger exits are a real cost of trading a rule by hand; a live account will pay them too. Report: the full 24-trade interval as the primary result, with a one-line sensitivity note ('without the minus $30 trade: minus $7.28 to +$22.58; zero still inside'). For the future: write exclusion rules (execution errors, news windows) into the plan before the next sample, and apply them to winners and losers alike."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q109",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "A 16-trade log has an average of +$9 and a standard deviation of $40. Which 95% margin is built correctly?",
+   "o": [
+    "About $85.24 (2.131 × $40)",
+    "About $21.31 (2.131 × $10)",
+    "About $19.60 (1.96 × $10)",
+    "About $4.90 (1.96 × $40 ÷ 16)"
+   ],
+   "a": 1,
+   "why": "SE = 40 ÷ √16 = $10, and 16 trades need the t multiplier for 15 degrees of freedom, about 2.131.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A 16-trade log has an average of +$9 and a standard deviation of $40. Which 95 percent margin is built correctly? A: About $85.24 (2.131 times $40). B: About $21.31 (2.131 times $10). C: About $19.60 (1.96 times $10). D: About $4.90 (1.96 times $40 divided by 16).",
+    "audio_right": "That's right. SE = 40 divided by √16 = $10, and 16 trades need the t multiplier for 15 degrees of freedom, about 2.131.",
+    "audio_wrong": "The answer is B, About $21.31 (2.131 times $10). SE = 40 divided by √16 = $10, and 16 trades need the t multiplier for 15 degrees of freedom, about 2.131."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q110",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "On 20 trades, your t interval is −$5 to +$19 and your bootstrap interval is −$3 to +$18. Why might the bootstrap be narrower?",
+   "o": [
+    "Bootstraps on small samples tend to run narrow, since they only remix the trades you have",
+    "The bootstrap is more accurate, so the t interval is wrong",
+    "You forgot to shift the log to zero before resampling",
+    "The t multiplier should have been smaller than 1.96"
+   ],
+   "a": 0,
+   "why": "That's the bootstrap's small-sample habit; shifting would center the cloud on zero, which is wrong for an interval.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. On 20 trades, your t interval is minus $5 to +$19 and your bootstrap interval is minus $3 to +$18. Why might the bootstrap be narrower? A: Bootstraps on small samples tend to run narrow, since they only remix the trades you have. B: The bootstrap is more accurate, so the t interval is wrong. C: You forgot to shift the log to zero before resampling. D: The t multiplier should have been smaller than 1.96.",
+    "audio_right": "That's right. That's the bootstrap's small-sample habit; shifting would center the cloud on zero, which is wrong for an interval.",
+    "audio_wrong": "The answer is A, Bootstraps on small samples tend to run narrow, since they only remix the trades you have. That's the bootstrap's small-sample habit; shifting would center the cloud on zero, which is wrong for an interval."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "A rule's spread is $45 and you want a 95% margin of ±$6. How many trades?",
+   "o": [
+    "217",
+    "216",
+    "57",
+    "15"
+   ],
+   "a": 0,
+   "why": "(1.96 × 45 ÷ 6)² = 14.7² = 216.09, which rounds up to 217; 15 forgets to square, 57 drops the multiplier.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A rule's spread is $45 and you want a 95 percent margin of ±$6. How many trades? A: 217. B: 216. C: 57. D: 15.",
+    "audio_right": "That's right. (1.96 times 45 divided by 6)² = 14.7² = 216.09, which rounds up to 217; 15 forgets to square, 57 drops the multiplier.",
+    "audio_wrong": "The answer is A, 217. (1.96 times 45 divided by 6)² = 14.7² = 216.09, which rounds up to 217; 15 forgets to square, 57 drops the multiplier."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Your interval for a rule's average trade includes zero. Which verdict line is most accurate?",
+   "o": [
+    "Edge confirmed, since the average is positive",
+    "No edge; the rule is dead",
+    "Not shown above zero; the size could be anywhere from slightly negative to clearly positive",
+    "Inconclusive, so report only the average"
+   ],
+   "a": 2,
+   "why": "Zero inside means not shown, not disproven; the range itself is the most useful part of the report.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Your interval for a rule's average trade includes zero. Which verdict line is most accurate? A: Edge confirmed, since the average is positive. B: No edge; the rule is dead. C: Not shown above zero; the size could be anywhere from slightly negative to clearly positive. D: Inconclusive, so report only the average.",
+    "audio_right": "That's right. Zero inside means not shown, not disproven; the range itself is the most useful part of the report.",
+    "audio_wrong": "The answer is C, Not shown above zero; the size could be anywhere from slightly negative to clearly positive. Zero inside means not shown, not disproven; the range itself is the most useful part of the report."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Bootstrap averages sit in B2:B5001. Which Sheets formula reads the lower end of a 95% interval?",
+   "o": [
+    "=PERCENTILE(B2:B5001, 0.05)",
+    "=AVERAGE(B2:B5001)-1.96",
+    "=PERCENTILE(B2:B5001, 0.025)",
+    "=MIN(B2:B5001)"
+   ],
+   "a": 2,
+   "why": "The 2.5th percentile marks the lower end of a 95% interval; 0.05 would give a 90% interval.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Bootstrap averages sit in B2:B5001. Which Sheets formula reads the lower end of a 95 percent interval? A: =percentile(B2:B5001, 0.05). B: =average(B2:B5001)-1.96. C: =percentile(B2:B5001, 0.025). D: =MIN(B2:B5001).",
+    "audio_right": "That's right. The 2.5th percentile marks the lower end of a 95 percent interval; 0.05 would give a 90 percent interval.",
+    "audio_wrong": "The answer is C, =percentile(B2:B5001, 0.025). The 2.5th percentile marks the lower end of a 95 percent interval; 0.05 would give a 90 percent interval."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your own verdict line for the lab's 24-trade log, and name the one number in it that most changed how you feel about the rule.",
+   "done_id": "aron-d90"
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 90 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 91."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  52,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  87,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

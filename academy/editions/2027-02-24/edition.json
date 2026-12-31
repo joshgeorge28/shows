@@ -1,0 +1,1217 @@
+{
+ "date": "2027-02-24",
+ "title": "Wed Feb 24 · 182/365 Day 41",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 41"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 41"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 41"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 40: Purchase and after: abandoned carts, satisfaction and loyalty. Takeaway. A won choice can still be lost at checkout or after, so remove barriers at the peak and set honest expectations, because satisfaction is performance measured against the promise. Sales and Teaching Sales, Day 40: Floor lab: rejection reps and the bounce-back routine. Takeaway. No's come in streaks by nature; bounce back in twenty seconds, count your reps, and judge yourself over many asks, not one run. Evidence-Based Technical Analysis, Day 40: Why we need statistics: descriptive versus inferential. Takeaway. Descriptive statistics tell you what your trades did; inferential statistics tell you what they suggest about the future and how unsure you should be, and most trading errors live in the silent jump between them."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Wednesday, February twenty-fourth, Day 41 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 41: Practice day: multiattribute lab."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading. Have your notes from Days 38-40 handy: the multiattribute model (Day 38), the four levers (Day 39) and purchase barriers (Day 40). Before the lesson, pick one store you know well and one rival, including an online rival if it competes. List four attributes you think its customers care about. You'll build a small model for them in today's scenario and journal."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 41",
+   "voice": "anchor",
+   "text": "Welcome to Day 41, a practice day. No new reading. Today you'll run the multiattribute model from start to finish, the way a manager would before asking for budget: build it, find the gap, rank the fixes and check the winner on the P&L."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Needs start the process. Customers search until more looking isn't worth it. They score options by beliefs times weights. Retailers pull four levers: get on the list, raise beliefs, shift weights, add a benefit. And a won choice can still be lost at checkout or after."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. Your store trails a rival with your best customers, and you have budget for one fix. How do you pick the fix that moves you ahead for the least money, and show your boss why on one page? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "The lab",
+   "voice": "anchor",
+   "text": "The lab has seven steps. One: choose the customer. Two: choose the attributes. Three: get the weights. Four: get the beliefs. Five: score every option. Six: find the gaps. Seven: choose the lever and cost it. We'll walk the steps, then run them on a store."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Step one",
+   "voice": "anchor",
+   "text": "Step one: choose one target customer group. Day 38 showed why: a budget-focused parent and a busy commuter weight the same attributes very differently. Blend them into one model and you'll get an answer that fits neither. Run a separate model for each group that matters. For most stores, two or three groups cover the customers who drive the most sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Step two",
+   "voice": "anchor",
+   "text": "Step two: choose four or five attributes that really drive the choice, in customers' own words. Avoid overlap. If you list both 'price' and 'value for money,' price gets counted twice. Include what the online rival offers too, like convenience and range. If customers keep mentioning something you didn't list, like parking or return policy, add it."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Step three",
+   "voice": "anchor",
+   "text": "Step three: get the importance weights from customers. A short survey or about twenty interviews with people in the target group is enough to start. Use the same one-to-ten scale every time, so the numbers can be compared across groups and across years."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why model one customer group at a time? Groups weight attributes differently. What's wrong with listing price and value for money? They overlap, so price counts twice. Where do weights come from? Customers in the target group, on a consistent scale."
+  },
+  {
+   "type": "gap",
+   "id": "g012",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Step four",
+   "voice": "anchor",
+   "text": "Step four: get beliefs, customers' ratings of you and every rival on each attribute. Not your staff's ratings: people tend to rate their own store high. And include every option in the consideration set, especially an online rival that doesn't look like a store."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Step five",
+   "voice": "anchor",
+   "text": "Step five: score every option. Multiply each belief by its weight and add. Lay it out as a table, attributes down the side, options across the top, so anyone can check the arithmetic. A model nobody can check is a model nobody trusts. Keep a copy, so next year's survey shows whether your fixes moved the beliefs."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Meet Paws Corner",
+   "voice": "anchor",
+   "text": "Example one: Paws Corner, an invented independent pet store. Its target customers buy premium dog food. Weights: price six, expert advice eight, convenience seven, range five. Rivals: a supercenter and an online subscription service. Paws Corner scores one sixty-seven, the supercenter one forty-six, and online one eighty-two."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Whose beliefs go in the model? Customers', not staff's. Which rival is easy to forget? The online one. Why lay the scores out as a table? So anyone can check the math. Who leads for Paws Corner's customers? The online subscription, one eighty-two to one sixty-seven."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Step six",
+   "voice": "anchor",
+   "text": "Step six: find the gaps. For each attribute, multiply the weight by the difference between the leader's belief and yours. That's the gap value: the points you lose to the leader on that attribute. Add up all the gap values, minus any leads, and you get the total gap, a built-in check on your math. The biggest gap value shows where the race is being lost."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Paws Corner's gaps",
+   "voice": "anchor",
+   "text": "Paws Corner's gaps against online: convenience, seven times four, twenty-eight points. Range, five times three, fifteen. Price, six times two, twelve. On advice, Paws Corner leads by forty. It trails by fifteen overall, and convenience is the biggest single gap."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Step seven",
+   "voice": "anchor",
+   "text": "Step seven: list the possible fixes, estimate the points each adds and its yearly cost, then divide. Points per thousand dollars ranks the fixes fairly. Then check the winner on the P&L: does the margin it wins beat what it costs?"
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Paws Corner's options",
+   "voice": "anchor",
+   "text": "Example two runs three fixes. Local delivery with auto-reorder: twenty-one points for twelve thousand dollars a year. A price match on top foods: twelve points for eighteen thousand. A wider range: ten points for nine thousand. Delivery wins on points per dollar, and it's the only one that puts Paws Corner ahead."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What's a gap value? The weight times the belief gap to the leader. What's Paws Corner's biggest gap? Convenience, twenty-eight points. How do you rank fixes? Points per thousand dollars, then a P&L check. Which fix wins? Delivery: most points per dollar, and it takes the lead."
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Protect the strength",
+   "voice": "anchor",
+   "text": "Don't forget the strength. Paws Corner leads on expert advice by forty points. Cutting advisers to fund delivery would throw that away. Better to protect it, and perhaps use lever three, helping new dog owners see honestly why good feeding advice matters."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Sensitivity",
+   "voice": "anchor",
+   "text": "Before you present, run a sensitivity check. Change each weight up and down by one or two points and see whether the winner or the best fix changes. If it flips easily, your answer is fragile: gather more customer data before you spend. If it holds, you can present it with confidence."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Lab traps",
+   "voice": "anchor",
+   "text": "Common lab traps. Staff ratings instead of customers'. Too many attributes. Overlapping attributes. Leaving out the online rival. Choosing the fix with the most points without checking its cost. And presenting a close race as a sure thing. Each one makes the model look precise while pointing you at the wrong fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. Build the model for one customer group, find the biggest gap value, rank fixes by points per thousand dollars, and check the winner's margin against its cost. Your one page is the table, the gap, the ranked fixes and the P&L line."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. Points are a means, margin is the goal. In example two, delivery wins sixty households at seventy dollars a month and thirty-eight percent margin, about nineteen thousand dollars a year, against a twelve-thousand-dollar cost. That's the line that earns the budget."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'When we're losing customers, I build a simple model from customer surveys, find the biggest gap, and rank the fixes by points per dollar before asking for money.' That's a manager who turns opinions into a decision."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Words to know",
+   "voice": "anchor",
+   "text": "Words to know. Gap value: the weight times your belief gap to the leader, the points lost on one attribute. Points per thousand dollars: points gained divided by yearly cost in thousands. Sensitivity check: changing weights slightly to see whether the answer holds."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Build the model from customers, find the biggest gap value, fund the fix with the most points per dollar, and confirm it on the P&L before you ask for money."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is the week six review and a case: a garden center whose customers love it but don't always find it, buy from it or come back."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Your lab: the hardware store and its weekend DIY customers. You manage a neighborhood hardware store. A survey of weekend do-it-yourself customers gives these weights: price 7, helpful advice 9, item in stock 8, speed in and out 5. They rate your store 6, 8, 5, 7 on those attributes, and the big-box store 8, 5, 8, 6. Score both stores, find your biggest gap, and recommend one fix."
+  },
+  {
+   "type": "gap",
+   "id": "g034",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Scores: your store 7 times 6 and 9 times 8 and 8 times 5 and 5 times 7 = 42 and 72 and 40 and 35 = 189. Big-box 7 times 8 and 9 times 5 and 8 times 8 and 5 times 6 = 56 and 45 and 64 and 30 = 195. You trail by 6. Gaps: price 7 times 2 = 14; in stock 8 times 3 = 24; you lead on advice by 9 times 3 = 27 and on speed by 5 times 1 = 5. Check: 14 and 24 minus 27 minus 5 = 6. Biggest gap: in stock, 24 points. Fix: lift the in-stock belief from 5 to 8, adding 24 points (213 against 195), by finding why weekend items run out: cycle-count the top weekend sellers, raise order points before Saturdays, and fix count errors. Protect: your advice lead is why DIY customers choose you; don't cut floor staff to pay for it. Measure: weekend out-of-stocks and the re-surveyed in-stock belief after eight weeks."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "Why should the lab model one target customer group at a time?",
+   "o": [
+    "The math won't work with two groups",
+    "All groups share the same weights",
+    "Only one customer ever matters",
+    "Groups weight attributes differently, so one blended model can fit nobody"
+   ],
+   "a": 3,
+   "why": "Separate models for groups that matter.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Why should the lab model one target customer group at a time? A: The math won't work with two groups. B: All groups share the same weights. C: Only one customer ever matters. D: Groups weight attributes differently, so one blended model can fit nobody.",
+    "audio_right": "That's right. Separate models for groups that matter.",
+    "audio_wrong": "The answer is D, Groups weight attributes differently, so one blended model can fit nobody. Separate models for groups that matter."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A manager lists both 'price' and 'value for money' as attributes. What's the problem?",
+   "o": [
+    "Value can't be rated",
+    "They overlap, so price gets counted twice",
+    "There must be exactly six attributes",
+    "Price must never be included"
+   ],
+   "a": 1,
+   "why": "Overlapping attributes double count.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A manager lists both 'price' and 'value for money' as attributes. What's the problem? A: Value can't be rated. B: They overlap, so price gets counted twice. C: There must be exactly six attributes. D: Price must never be included.",
+    "audio_right": "That's right. Overlapping attributes double count.",
+    "audio_wrong": "The answer is B, They overlap, so price gets counted twice. Overlapping attributes double count."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Paws Corner rates 5 on convenience, the online rival 9, and the weight is 7. What's the gap value?",
+   "o": [
+    "35 points",
+    "4 points",
+    "63 points",
+    "28 points"
+   ],
+   "a": 3,
+   "why": "7 × (9 − 5) = 28.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Paws Corner rates 5 on convenience, the online rival 9, and the weight is 7. What's the gap value? A: 35 points. B: 4 points. C: 63 points. D: 28 points.",
+    "audio_right": "That's right. 7 times (9 minus 5) = 28.",
+    "audio_wrong": "The answer is D, 28 points. 7 times (9 minus 5) = 28."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "Why should beliefs come from customers rather than the store's staff?",
+   "o": [
+    "Staff don't know the products",
+    "It's a legal requirement",
+    "The model runs on customer perceptions, and staff tend to rate their own store high",
+    "Customers always rate lower"
+   ],
+   "a": 2,
+   "why": "The customer's view is the one that decides.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Why should beliefs come from customers rather than the store's staff? A: Staff don't know the products. B: It's a legal requirement. C: The model runs on customer perceptions, and staff tend to rate their own store high. D: Customers always rate lower.",
+    "audio_right": "That's right. The customer's view is the one that decides.",
+    "audio_wrong": "The answer is C, The model runs on customer perceptions, and staff tend to rate their own store high. The customer's view is the one that decides."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Delivery adds 21 points for $12,000 a year; a price match adds 12 points for $18,000. What are their points per $1,000?",
+   "o": [
+    "21 and 12",
+    "1.75 and about 0.67",
+    "0.57 and 1.5",
+    "12 and 18"
+   ],
+   "a": 1,
+   "why": "21 ÷ 12 = 1.75; 12 ÷ 18 ≈ 0.67.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Delivery adds 21 points for $12,000 a year; a price match adds 12 points for $18,000. What are their points per $1,000? A: 21 and 12. B: 1.75 and about 0.67. C: 0.57 and 1.5. D: 12 and 18.",
+    "audio_right": "That's right. 21 divided by 12 = 1.75; 12 divided by 18 ≈ 0.67.",
+    "audio_wrong": "The answer is B, 1.75 and about 0.67. 21 divided by 12 = 1.75; 12 divided by 18 ≈ 0.67."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: run steps one to six on the store you picked before the lesson. In one line, name the customer group, your biggest gap value and the one fix you'd fund first.",
+   "done_id": "rm-d41"
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 41: Trading lab: explanatory style after a losing day."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review To Sell Is Human, Ch 5 Buoyancy, 'After: Explanatory Style' and your trading journal. No new pages. Review the three Ps. Before the lesson, find your last losing trading day (or a sim day) in your journal and copy the first sentence you wrote about it. If you don't journal, write what you remember telling yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 41",
+   "voice": "anchor",
+   "text": "Welcome back. Pink wrote about moving people, but his buoyancy chapter fits trading almost perfectly. Every stop-out is a no from the market, and a trader hears plenty of them. Today you apply explanatory style to a losing day at the desk: how to explain it so you learn from it without sinking or excusing yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. How many no's come with each yes at a one-in-four rate? About three. Are long streaks unusual? No, random results cluster. The bounce-back routine? About me or just a no, one thing going fine, a concrete question for what's next. Rejection reps? Count the input you control."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. After a red day, one trader writes, 'The market is rigged. Algorithms hunt my stops.' Another writes, 'I'm hopeless. I'll never be a trader.' They sound opposite: one blames the world, one blames himself. What do the two stories have in common? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "The three Ps at the desk",
+   "voice": "anchor",
+   "text": "Here are the three Ps in trading language. Permanent: 'I'll never get this.' Pervasive: 'Nothing works anymore, my whole approach is broken.' Personal, in the global sense: 'I'm just not a trader.' The buoyant version is specific: which trades, which rule, which moment. Specific stories are the ones you can fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Process versus outcome",
+   "voice": "anchor",
+   "text": "The most useful split for a trader is process versus outcome. Outcome asks: did I make money today? Process asks: did I follow my plan? A good trade can lose and a bad trade can win. So the after-story starts with process: which trades followed the plan, which didn't, and what each group did."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What does a permanent story sound like at the desk? 'I'll never get this.' A pervasive one? 'My whole approach is broken.' What's the first question after a red day? Did I follow my plan, trade by trade? Why? Because outcome alone can't tell a good loss from a bad one."
+  },
+  {
+   "type": "gap",
+   "id": "g051",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Own the right part",
+   "voice": "anchor",
+   "text": "Eyes-open optimism matters here too. If you broke a rule, that's personal, but it's specific and fixable: 'I entered early twice.' If you followed the plan and lost, that's not personal at all: it's the normal cost of trading, the way three no's come with each yes. Mixing those two up is where traders sink."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Judge the plan over many trades",
+   "voice": "anchor",
+   "text": "Day 40 showed that losing streaks are normal for any success rate. So a plan gets judged over many trades, not one day. If your plan's tested edge is small but positive, a bad week can still sit inside its normal swing. Only a long stretch well outside that swing says the plan itself needs work."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. A rule break is personal but what? Specific and fixable. A loss that followed the plan is what? The normal cost of trading. Over what span do you judge a plan? Many trades, not one day. What would actually question the plan? A long stretch well outside its normal swing."
+  },
+  {
+   "type": "gap",
+   "id": "g055",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "The after routine at the close",
+   "voice": "anchor",
+   "text": "Here's the after routine adapted for the close. Facts: trades, rule followed or broken, result for each. Your first sentence about the day. Three questions: Is this recent or always? What went right today, even a skipped bad trade? Which part was mine, the rule breaks, and which was the market? Then the true version and one change for tomorrow."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Both stories are permanent and pervasive, so both end in the same place: no specific lesson and no reason to keep improving. 'Rigged' makes learning pointless; 'hopeless' makes trying pointless. The buoyant story is narrower than either: 'Two early entries cost me the day; my planned trades were fine.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Explaining it to someone else",
+   "voice": "anchor",
+   "text": "Teaching half. If you study with others or ever explain your results to a mentor or a funding evaluator, use the same structure: process first, the specific rule breaks, the one change, and how the plan is doing over many trades. That's selling yourself honestly: it shows you can separate luck from skill."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Judging the day only by money. Calling every loss a mistake. Calling every mistake bad luck. Changing the whole plan after one red day. Revenge trading to erase a bad story. And writing the journal entry in the heat of the loss instead of after the five-minute routine."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Process versus outcome on a six-trade day. Step 1: Model day on a micro index contract at $5 a point, 2 contracts per trade. Four trades followed the plan: plus 6, minus3, plus 5 and minus3 points. Net: 6 minus 3 and 5 minus 3 = plus 5 points. Step 2: Two trades broke the plan (both early entries before the level): minus4 and minus5 points. Net: minus4 minus 5 = minus9 points. Step 3: Day total: plus 5 minus 9 = minus4 points. In dollars: minus4 times $5 times 2 = minus $40."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Split the result: planned trades plus 5 times $5 times 2 = +$50; rule-break trades minus9 times $5 times 2 = minus $90. The whole loss, and more, came from two specific trades. Step 5: True version: 'My planned trades made $50. Two early entries cost $90. Tomorrow I write the level first and enter only on it.' Not rigged, not hopeless: specific, owned and fixable. The point to keep: Split a red day into planned and rule-break trades before you explain it; the story usually lives in a few specific trades. (Model numbers; illustration only, not trading advice.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Is the plan still sound after a losing twenty-trade stretch?. Step 1: Model plan from testing: 45 percent wins, average win 1.8R, average loss 1R (R = the amount risked). Expected value per trade: 0.45 times 1.8 minus 0.55 times 1 = 0.81 minus 0.55 = plus 0.26R. Step 2: Expected wins in 20 trades: 20 times 0.45 = 9. Normal swing: √(20 times 0.45 times 0.55) about 2.2 wins. Step 3: This stretch: 7 wins, 13 losses. Result: 7 times 1.8 minus 13 times 1 = 12.6 minus 13 = minus0.4R."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: 7 wins is 9 minus 7 = 2 below expected, under one normal swing of 2.2. A losing stretch of this size fits the plan's ordinary noise. Step 5: Decision: keep the plan, keep journaling process, and review again at a larger sample. Act on the plan only if wins sit well below the normal range over many more trades, or the average win shrinks. The point to keep: Judge a plan by its tested numbers and their normal swing, not by how a stretch feels; small losing runs are part of a positive plan. (Model numbers; illustration only, not trading advice.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Process versus outcome: did I follow the plan, versus did I make money. R: the amount risked on a trade, used to compare results. Expected value: average result per trade from a plan's tested numbers. Normal swing: how far a stretch of results can wander by chance."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'After a red day: process first, trade by trade. Rule breaks are mine and fixable. Planned losses are the cost of trading. One change for tomorrow.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Explain a losing day with process first: own the specific rule breaks, accept planned losses as normal, and judge the plan over many trades, not one day."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is the Week 6 review and the Chapter 5 quiz: all three moments of buoyancy, the Sample Case, slumps and rejection reps."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The trader who decides the market is rigged. A newer trader has three red days in a week. His journal on Friday reads: 'Market's rigged this week. Every time I get in, it reverses. Going to switch to a totally different strategy on Monday.' Looking at his trade log, four of his eleven trades that week were taken before his planned entry level, and those four account for most of his losses. His seven planned trades came out roughly flat. Using explanatory style and process versus outcome, what's wrong with his story, what's the honest version, and what should he do on Monday?"
+  },
+  {
+   "type": "gap",
+   "id": "g069",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. 'Rigged' is permanent and pervasive and avoids the personal part completely, so it leads to the wrong fix: throwing out a plan whose planned trades came out about flat on a small sample. Process first: seven planned trades roughly flat; four early entries caused most of the losses . That's personal, but specific and fixable. The honest version: 'My planned trades held up this week. Four early entries cost me most of the week. My job Monday is to wait for my level.' On Monday he should keep the plan, add one rule to fight the specific mistake (for example, write the entry level down before the open and take no trade that isn't at it), run the after routine at each close, and judge the plan again only after many more trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q072",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "A trader writes, 'Nothing works anymore; my whole approach is broken.' Which P is strongest?",
+   "o": [
+    "Personal",
+    "Planned",
+    "Pervasive",
+    "Permanent"
+   ],
+   "a": 2,
+   "why": "'Nothing' and 'whole approach' spread one setback across everything.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A trader writes, 'Nothing works anymore; my whole approach is broken.' Which P is strongest? A: Personal. B: Planned. C: Pervasive. D: Permanent.",
+    "audio_right": "That's right. 'Nothing' and 'whole approach' spread one setback across everything.",
+    "audio_wrong": "The answer is C, Pervasive. 'Nothing' and 'whole approach' spread one setback across everything."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "After a red day, which question should come first?",
+   "o": [
+    "How much did I lose?",
+    "Who moved the market against me?",
+    "Did I follow my plan, trade by trade?",
+    "Should I switch strategies?"
+   ],
+   "a": 2,
+   "why": "Process first separates good losses from bad trades.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. After a red day, which question should come first? A: How much did I lose?. B: Who moved the market against me?. C: Did I follow my plan, trade by trade?. D: Should I switch strategies?.",
+    "audio_right": "That's right. Process first separates good losses from bad trades.",
+    "audio_wrong": "The answer is C, Did I follow my plan, trade by trade?. Process first separates good losses from bad trades."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "Planned trades net +5 points; two early entries net −9 points (model). The most accurate story is:",
+   "o": [
+    "The loss came from two specific rule breaks; the plan's trades were positive",
+    "The market was rigged",
+    "The plan failed today",
+    "It was all bad luck"
+   ],
+   "a": 0,
+   "why": "Splitting the day shows where the story lives.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Planned trades net plus 5 points; two early entries net minus 9 points (model). The most accurate story is: A: The loss came from two specific rule breaks; the plan's trades were positive. B: The market was rigged. C: The plan failed today. D: It was all bad luck.",
+    "audio_right": "That's right. Splitting the day shows where the story lives.",
+    "audio_wrong": "The answer is A, The loss came from two specific rule breaks; the plan's trades were positive. Splitting the day shows where the story lives."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "At $5 a point with 2 contracts (model), a −9 point result on the rule-break trades costs:",
+   "o": [
+    "$90",
+    "$9",
+    "$18",
+    "$45"
+   ],
+   "a": 0,
+   "why": "−9 × $5 × 2 = −$90.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. At $5 a point with 2 contracts (model), a minus 9 point result on the rule-break trades costs: A: $90. B: $9. C: $18. D: $45.",
+    "audio_right": "That's right. minus 9 times $5 times 2 = minus $90.",
+    "audio_wrong": "The answer is A, $90. minus 9 times $5 times 2 = minus $90."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "A plan with 45% wins, 1.8R average win and 1R average loss has an expected value per trade of about (model):",
+   "o": [
+    "+1.8R",
+    "+0.26R",
+    "+0.45R",
+    "−0.26R"
+   ],
+   "a": 1,
+   "why": "0.45 × 1.8 − 0.55 × 1 = 0.26.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A plan with 45 percent wins, 1.8R average win and 1R average loss has an expected value per trade of about (model): A: plus 1.8R. B: plus 0.26R. C: plus 0.45R. D: minus 0.26R.",
+    "audio_right": "That's right. 0.45 times 1.8 minus 0.55 times 1 = 0.26.",
+    "audio_wrong": "The answer is B, plus 0.26R. 0.45 times 1.8 minus 0.55 times 1 = 0.26."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: rewrite the first sentence from your last losing day with process first. Which trades followed the plan, which didn't, and what's your one change?",
+   "done_id": "tsih-d41"
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 41: Populations and samples: what a backtest can and can't see."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 4, the section on populations and samples (page numbers not confirmed; about 4 pages; watch for how Aronson describes the population a rule's backtest is drawn from, including trades that haven't happened yet, and what makes a sample a fair one). Read it in your own book, before or after this lesson. Before reading, write what you think your last backtest was a sample of. After reading, rewrite it to name the population, including the future."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 41",
+   "voice": "anchor",
+   "text": "Welcome back. Yesterday you saw that inference reasons from data you have to something you can't see. Today names those two things precisely: the sample and the population. Every backtest you'll ever run is a sample, and knowing what it's a sample of changes how you read it."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Descriptive statistics summarize the data you have and are true by construction. Inferential statistics reason to what you can't see, with a range attached. Most trading errors live in the silent jump from 'did' to 'does.' A wide range isn't failure; it shows how much you don't know yet."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. You backtest a rule over ten years of data, thousands of bars. That feels like everything there is to know about the rule. What important trades is your backtest still missing? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Population",
+   "voice": "anchor",
+   "text": "A population is the full set of cases you want to know about. For a trading rule, it's every trade the rule would ever produce under the conditions you'll actually trade, including all the trades it hasn't produced yet. You can never observe a population like that completely."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Sample",
+   "voice": "anchor",
+   "text": "A sample is the part of the population you actually observe. Your backtest, your paper trades and your live log are all samples. The sample's numbers, like the average and the win rate, are used to estimate the population's true numbers. Statisticians call the true ones parameters and the sample ones statistics."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What's the population for a trading rule? Every trade it would ever make in the conditions you'll trade, including future ones. What's a sample? The part you observe, like a backtest. What's the difference between a parameter and a statistic? The true population value versus the sample's estimate of it."
+  },
+  {
+   "type": "gap",
+   "id": "g086",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "The future is in it",
+   "voice": "anchor",
+   "text": "Here's the twist that makes trading hard. The part of the population you care about most is the future, and no backtest can sample it directly. You're assuming the past trades are a fair stand-in for future ones. That's Hume's problem again, now in statistical clothing. Watch for how Aronson frames this."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Fair samples",
+   "voice": "anchor",
+   "text": "A sample supports inference only if it's representative: it looks like the population in the ways that matter. For a trading rule, that means a mix of conditions you'll face, such as trending and choppy markets, calm and volatile stretches, and realistic costs and fills. A sample from one kind of market speaks mainly about that kind of market."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Why can't a backtest sample the future directly? Because it hasn't happened; we assume the past is a fair stand-in. What makes a sample representative? It resembles the population in the ways that matter, across conditions, costs and fills."
+  },
+  {
+   "type": "gap",
+   "id": "g090",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Survivorship in data",
+   "voice": "anchor",
+   "text": "One way samples go wrong is survivorship in the data itself. If you test a stock rule only on companies in today's index, you've quietly removed every company that shrank, merged or failed along the way. The sample is tilted toward winners, and the backtest inherits that tilt."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Ten years of data still miss the future, any conditions that didn't occur in those years, and any cases your data quietly dropped. And thousands of bars may hold far fewer independent decisions than they seem to. The sample is big in rows and smaller in what it can actually tell you."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Counting the sample",
+   "voice": "anchor",
+   "text": "That last point matters a lot. The sample size for a rule is the number of independent trading decisions, not the number of price bars. A swing rule that holds trades for weeks might cover two thousand daily bars but only a few dozen separate trades. Statistics should count the trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. How does survivorship enter data? By leaving out cases that dropped away, like failed companies. What should the sample size count? Independent trading decisions, not bars. Why does that matter? Counting bars makes a small sample look large and its results look surer than they are."
+  },
+  {
+   "type": "gap",
+   "id": "g095",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, a customer survey handed out only at the checkout samples people who bought something. The shoppers who left empty-handed, often the ones with the most useful complaints, aren't in it. Teach your team to ask who's missing from any sample before trusting what it says about all customers."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating the backtest as the whole truth about a rule. Testing on today's survivors only. Counting bars or days instead of trades. Testing in one kind of market and assuming it speaks for all. And forgetting that the population includes the future, which no sample can visit."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Testing on today's survivors. Step 1: A dip-buying rule is tested on stocks (illustration). Today's index has 420 survivors that were also members 10 years ago; 80 former members were dropped along the way. Step 2: Survivors' trades average plus 0.6 percent each; the dropped stocks' trades would have averaged minus 1.5 percent (illustration; assume similar trade counts per stock). Step 3: Survivor-only test: plus 0.6 percent a trade."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Full original group: (420 times 0.6 percent and 80 times minus 1.5 percent) divided by 500 equals (252 percent minus 120 percent) divided by 500 equals 132 percent divided by 500, about plus 0.26 percent a trade. Step 5: The survivor-only sample overstated the edge by 0.6 divided by 0.264, about 2.3 times, and costs could erase the rest. The point to keep: A sample with missing cases tilts the result. Test on the universe as it was at each date, not as it is today. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: 600 bars or 24 trades? Step 1: A swing rule (illustration) holds trades for weeks. Over the test it was in the market on 600 days but made only 24 separate trades, winning 15. Step 2: Win rate by trades equals 15 divided by 24 equals 62.5 percent. If the true win rate were a coin flip (50 percent), how surprising is that? Step 3: Standard error of a win rate with 24 trades equals the square root of (0.5 times 0.5 divided by 24), about the square root of 0.0104, about 0.102, about 10.2 points. Gap equals 62.5 percent minus 50 percent equals 12.5 points, which gives 12.5 divided by 10.2, about 1.2 standard errors: not surprising."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Wrongly counting 600 days as 600 cases: the square root of (0.5 times 0.5 divided by 600), about 0.0204, about 2.04 points, which gives 12.5 divided by 2.04, about 6.1 standard errors, which would look like overwhelming proof. Step 5: The honest sample size is 24 independent decisions. The result is interesting, nowhere near proven. The point to keep: Count independent trades, not bars or days. Inflating the sample size makes luck look like proof. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Population: every case you want to know about, including future trades. Sample: the cases you observe. Parameter: a true population value. Statistic: a sample's estimate of it. Representative sample: one that resembles the population where it matters. Survivorship bias in data: missing cases that dropped away."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'My backtest is a sample, not the population. I count trades, not bars, and I ask who's missing before I trust it.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "In Numbers thirteen, twelve men scout the promised land and bring back the same evidence, yet ten report that it can't be taken and only two, Joshua and Caleb, trust God's promise. The sample was the same; the reading differed. Evidence still has to be read with faith and sound judgment, not fear."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A backtest is a sample from a population that includes the future; trust it only as far as it's representative, free of missing cases, and sized by independent trades rather than bars."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is the midterm review: Weeks one to six in one sitting, from objective rules and biases through the scientific method to today's first steps in statistics."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The stock screen. A trader tests a 'buy the 52-week-low bounce' rule on the stocks in today's major index over the past 15 years. He reports 8,000 daily bars of holdings, a 64 percent win rate across 70 trades, and calls it 'a huge sample covering every market condition.' The 15 years include two major selloffs, but his data vendor only lists current index members. Using today's lesson, what's the population, what's wrong with the sample, and how should he fix it?"
+  },
+  {
+   "type": "gap",
+   "id": "g108",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. The population is every trade the rule would make on the stocks he'll actually be able to trade, including future trades. His sample has survivorship bias : testing only today's members drops every stock that fell out of the index, and a 52-week-low rule is exactly the kind that would have bought many of those losers. The '8,000 bars' inflates the size; the honest count is 70 independent trades , which is modest. Covering two selloffs helps representativeness , but not if the stocks that failed in them are missing. He should use point-in-time index membership, count trades, compare with random-entry twins, and report the result with its uncertainty."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "For a trading rule, what's the population a backtest is drawn from?",
+   "o": [
+    "The bars in the backtest",
+    "Every trade the rule would make in the conditions you'll trade, including future trades",
+    "Only last year's trades",
+    "All traders' results"
+   ],
+   "a": 1,
+   "why": "The population includes trades that haven't happened yet.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. For a trading rule, what's the population a backtest is drawn from? A: The bars in the backtest. B: Every trade the rule would make in the conditions you'll trade, including future trades. C: Only last year's trades. D: All traders' results.",
+    "audio_right": "That's right. The population includes trades that haven't happened yet.",
+    "audio_wrong": "The answer is B, Every trade the rule would make in the conditions you'll trade, including future trades. The population includes trades that haven't happened yet."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Your backtest's average trade is +$9. In statistical terms, that +$9 is:",
+   "o": [
+    "A statistic estimating the rule's true average",
+    "The parameter itself",
+    "A population",
+    "Proof of the edge"
+   ],
+   "a": 0,
+   "why": "Sample values estimate population parameters.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Your backtest's average trade is +$9. In statistical terms, that +$9 is: A: A statistic estimating the rule's true average. B: The parameter itself. C: A population. D: Proof of the edge.",
+    "audio_right": "That's right. Sample values estimate population parameters.",
+    "audio_wrong": "The answer is A, A statistic estimating the rule's true average. Sample values estimate population parameters."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Why can't even a long backtest settle how a rule will do next year?",
+   "o": [
+    "Backtests are always coded wrong",
+    "Brokers change their data",
+    "The future is part of the population but can't be sampled directly",
+    "Long backtests are too large to read"
+   ],
+   "a": 2,
+   "why": "We assume the past is a fair stand-in, which is Hume's problem again.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why can't even a long backtest settle how a rule will do next year? A: Backtests are always coded wrong. B: Brokers change their data. C: The future is part of the population but can't be sampled directly. D: Long backtests are too large to read.",
+    "audio_right": "That's right. We assume the past is a fair stand-in, which is Hume's problem again.",
+    "audio_wrong": "The answer is C, The future is part of the population but can't be sampled directly. We assume the past is a fair stand-in, which is Hume's problem again."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "A stock rule tested only on today's index members will most likely:",
+   "o": [
+    "Understate the edge",
+    "Be perfectly fair",
+    "Have too few trades",
+    "Overstate the edge, because failed stocks are missing"
+   ],
+   "a": 3,
+   "why": "Survivorship tilts the sample toward winners.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A stock rule tested only on today's index members will most likely: A: Understate the edge. B: Be perfectly fair. C: Have too few trades. D: Overstate the edge, because failed stocks are missing.",
+    "audio_right": "That's right. Survivorship tilts the sample toward winners.",
+    "audio_wrong": "The answer is D, Overstate the edge, because failed stocks are missing. Survivorship tilts the sample toward winners."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Survivors average +0.6% a trade (420 stocks); dropped stocks −1.5% (80 stocks). The full-group average is about:",
+   "o": [
+    "+0.6%",
+    "+0.26%",
+    "−0.45%",
+    "+1.2%"
+   ],
+   "a": 1,
+   "why": "(252 − 120) ÷ 500 ≈ 0.26%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Survivors average plus 0.6 percent a trade (420 stocks); dropped stocks minus 1.5 percent (80 stocks). The full-group average is about: A: plus 0.6 percent. B: plus 0.26 percent. C: minus 0.45 percent. D: plus 1.2 percent.",
+    "audio_right": "That's right. (252 minus 120) divided by 500 ≈ 0.26 percent.",
+    "audio_wrong": "The answer is B, plus 0.26 percent. (252 minus 120) divided by 500 ≈ 0.26 percent."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b116",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: for your most recent backtest or trade log, write its population in one sentence and one way the sample might not represent it.",
+   "done_id": "aron-d41"
+  },
+  {
+   "type": "bridge",
+   "id": "b117",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 41 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 42."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  51,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  86,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

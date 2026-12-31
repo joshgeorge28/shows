@@ -1,0 +1,1201 @@
+{
+ "date": "2027-04-13",
+ "title": "Tue Apr 13 · 182/365 Day 89",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 89"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 89"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 89"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 88: Gross margin up close: markdowns, shrink and mix. Sales and Teaching Sales, Day 88: Final exam: applied questions on the whole book. Takeaway. On every question, name the tool, predict, spot the warning and check the math, and pick the answer that helps the person. Evidence-Based Technical Analysis, Day 88: How many trades? Sample size to detect an edge. Takeaway. Plan the sample before testing: n equals the multiplier times the spread over the target margin, squared, or 1.645 over the effect size, squared, to reach the bar on average; small effect sizes need large samples, so turn the count into calendar time and write it in the plan."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Tuesday, April thirteenth, Day 89 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 89: Operating expenses and expense percentages."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 6, profit margin management path, operating expenses (selling, general and administrative) and net operating income. Read it in your own book, before or after this lesson. As you read, list the operating expense groups your edition names and an example of each. Watch for how the chapter suggests a retailer can raise its net profit margin through expenses, and note any productivity measures it mentions for labor or space."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 89",
+   "voice": "anchor",
+   "text": "Welcome to Day 89. We've walked the income statement down to gross margin and looked closely at what pulls margin below plan. Today we take the next step down the path: operating expenses, the cost of running the store, and the ratios managers use to judge them."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Initial markup is the plan; markdowns, shrink and mix decide the gross margin the store actually keeps. A margin bridge splits every miss into those parts. Whatever gross margin survives is the pool that operating expenses and profit are paid from."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. A craft store's payroll is nineteen and a half percent of sales, and the owner's target is seventeen. Her assistant says, 'Easy, cut about sixty-four hours a week.' The owner isn't so sure. What would you check before cutting a single hour?"
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "What they are",
+   "voice": "anchor",
+   "text": "Operating expenses are the costs of running the business that aren't the merchandise itself. Watch for your edition's grouping. A common split is selling expenses, such as sales wages, commissions and advertising, and general and administrative expenses, such as office staff, insurance and accounting. Rent and utilities are often shown on their own."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "The big lines",
+   "voice": "anchor",
+   "text": "For most stores, the biggest operating expense by far is people: wages, payroll taxes and benefits. Next usually comes occupancy: rent, common area charges, property costs and utilities. After those come a long tail of smaller lines: supplies, card fees, repairs, insurance, marketing."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Expense percentages",
+   "voice": "anchor",
+   "text": "Each expense is read two ways: in dollars, and as a percent of net sales. The percent is how you compare with last year, with plan and with similar stores. But remember a percent can improve because sales rose, not because the store spent better. Read both."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Name the two biggest operating expenses in most stores. Payroll, then occupancy. Why read expenses as a percent of sales? To compare with plan, last year and peers. Why read the dollars too? Because a percent can look better just because sales grew."
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Fixed and variable",
+   "voice": "anchor",
+   "text": "Now a key idea: fixed versus variable. Fixed expenses stay about the same whatever sales do in the short run: rent, salaried managers, insurance. Variable expenses move with sales: card fees, commissions, bags, delivery charged per order. Many costs are in between, like hourly labor, which a manager can schedule up or down."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Why the mix matters",
+   "voice": "anchor",
+   "text": "Why it matters. A store heavy in fixed costs gains a lot when sales rise and loses a lot when they fall. A store with more variable costs is steadier but keeps less of each extra sale. Choosing between a fixed and a variable way of doing the same job is a real strategic choice."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Productivity ratios",
+   "voice": "anchor",
+   "text": "Managers also use productivity ratios to judge expenses against what they produce. Sales per labor hour divides sales by hours worked. Sales per square foot divides sales by selling space. Payroll percent divides payroll by sales. Watch for the measures your edition lists when it discusses setting and measuring performance later in the chapter."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Benchmarks",
+   "voice": "anchor",
+   "text": "Benchmarks give the ratios meaning. Compare a store with its own history, its plan and similar stores in the chain or industry. A payroll percent that's normal for a full-service furniture store would be far too high for a self-service discount store, so always compare like with like."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Give one fixed and one variable expense. Rent is fixed; card fees are variable. What does sales per labor hour tell you? How much each hour of staff time produces. Why does the fixed-variable mix matter? It sets how much profit swings when sales swing."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one is the craft store from our question, an invented store called Hartwell Craft and Hobby. We'll measure its payroll percent and sales per labor hour, then compare a flat cut in hours with a targeted cut aimed at the slowest hours."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. The flat answer, sixty-four hours a week, ignores where the hours are. Weekday mornings produce only forty-five dollars a labor hour against a store average of about eighty-five. Trimming two thousand of those hours saves thirty-three thousand dollars at a small cost in sales, and gets payroll to about eighteen point one percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "The other half",
+   "voice": "anchor",
+   "text": "The rest of the gap is a sales question, not a scheduling one. With the trimmed payroll, the store reaches seventeen percent when sales grow about six percent. That points the owner toward events, classes and weekend selling, where her staff hours earn the most. Growth also lowers every fixed expense percent at once, which makes it the most powerful expense fix of all."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two looks at a fixed versus variable choice at the same store: pay a delivery service nine dollars an order, or lease its own van for fourteen thousand dollars a year plus about two dollars an order in fuel. We'll find the break-even number of orders."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. The van wins only above two thousand orders a year. At twelve hundred orders the service is far cheaper; at three thousand the van saves seven thousand dollars. Below the break-even, the variable cost is the safer choice, because it shrinks if orders fall."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, why weren't the hours cut evenly? Weekday mornings produced far fewer sales per hour than the rest of the week. In example two, how did we find the break-even? Fixed cost divided by the savings per order: fourteen thousand over seven dollars."
+  },
+  {
+   "type": "gap",
+   "id": "g024",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. Before cutting, I'd look at sales per labor hour by day and hour, trim the weakest hours first while keeping enough people for service and safety, and treat the rest of the gap as a sales target. A flat cut risks taking hours from the times that actually earn money."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "A caution",
+   "voice": "anchor",
+   "text": "A word of caution on expense cuts. Some expenses protect sales. Cut the staff who help customers find things, and sales may fall more than wages do. Cut store cleaning or lighting, and the shopping trip gets worse. Judge every cut by what it does to sales and margin, not only to the expense line. Ask what the customer will notice first."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. The model store's operating expenses are labor at thirteen percent, occupancy at eight and other store costs at four, plus a three percent share of head office overhead: twenty-eight percent of four million. Tomorrow we build its full statement from raw figures and see how those lines leave a five point two five percent net margin."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. Try: 'I read every expense in dollars and as a percent of sales, and I know which ones are fixed. Before cutting hours, I look at sales per labor hour by day and hour, because the right cut is the one that saves money without costing sales.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Cutting hours evenly instead of where productivity is lowest. Celebrating a lower expense percent that came only from higher sales. Choosing a fixed-cost option without checking the break-even volume. And cutting an expense that was quietly protecting sales and margin."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Operating expenses: selling, general and administrative. Fixed and variable costs. Payroll percent. Sales per labor hour. Sales per square foot. Break-even volume. Tomorrow: practice day, building the model store's income statement from the ground up."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The landlord's percentage-rent offer. You manage a gift shop with $1.2 million in sales. Your lease renews next month. The landlord offers two choices: keep fixed rent at $96,000 a year (8 percent of today's sales), or switch to a lower base rent of $60,000 plus 4 percent of all sales. The owner expects sales growth of about 5 percent a year, but the mall lost a large anchor store last year and traffic has been soft. How would you compare the two options, and what would you recommend?"
+  },
+  {
+   "type": "gap",
+   "id": "g032",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Price both at today's sales: fixed $96,000; percentage option $60,000 and 4 percent times $1,200,000 = $108,000. The fixed lease is $12,000 cheaper today. Find the break-even: the options are equal when $60,000 and 0.04 times sales = $96,000, so sales = $36,000 divided by 0.04 = $900,000. Above $900,000 the fixed rent is cheaper; below it, the percentage option is. Test the scenarios: at plus 5 percent ($1,260,000) the percentage option costs $110,400, $14,400 more. At minus 20 percent ($960,000) it costs $98,400, still $2,400 more. Only a fall of more than 25 percent, below $900,000, makes it cheaper. Weigh the risk: the percentage option is insurance against a big drop, and you pay for it every year you stay above $900,000. Recommend: with sales well above break-even and growth expected, take the fixed rent, but use the anchor loss to negotiate: a lower fixed rate, a cap on increases, or a clause that lowers rent if a replacement anchor isn't signed within a set time. Write the break-even into the recommendation so the owner sees exactly where the choice would flip."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q035",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A store's payroll percent fell from 14% to 13% this year. Payroll dollars rose 4%. What most likely happened?",
+   "o": [
+    "The store cut staff hours",
+    "Payroll dollars fell, since the percent fell",
+    "Sales grew faster than payroll, about 12%, so the percent fell even as payroll rose",
+    "Wages went down"
+   ],
+   "a": 2,
+   "why": "Payroll 1.04 ÷ 0.13 vs 1.00 ÷ 0.14 means sales rose about 12%. A falling percent doesn't mean lower spending.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A store's payroll percent fell from 14 percent to 13 percent this year. Payroll dollars rose 4 percent. What most likely happened? A: The store cut staff hours. B: Payroll dollars fell, since the percent fell. C: Sales grew faster than payroll, about 12 percent, so the percent fell even as payroll rose. D: Wages went down.",
+    "audio_right": "That's right. Payroll 1.04 divided by 0.13 vs 1.00 divided by 0.14 means sales rose about 12 percent. A falling percent doesn't mean lower spending.",
+    "audio_wrong": "The answer is C, Sales grew faster than payroll, about 12 percent, so the percent fell even as payroll rose. Payroll 1.04 divided by 0.13 vs 1.00 divided by 0.14 means sales rose about 12 percent. A falling percent doesn't mean lower spending."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q036",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "Which expense is most clearly variable with sales?",
+   "o": [
+    "Store manager's salary",
+    "Credit card processing fees",
+    "Yearly insurance premium",
+    "Base rent"
+   ],
+   "a": 1,
+   "why": "Card fees are charged on each sale, so they rise and fall with sales; the others stay put in the short run.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which expense is most clearly variable with sales? A: Store manager's salary. B: Credit card processing fees. C: Yearly insurance premium. D: Base rent.",
+    "audio_right": "That's right. Card fees are charged on each sale, so they rise and fall with sales; the others stay put in the short run.",
+    "audio_wrong": "The answer is B, Credit card processing fees. Card fees are charged on each sale, so they rise and fall with sales; the others stay put in the short run."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "A store must cut $20,000 of payroll. Saturday afternoons produce $140 a labor hour; Tuesday evenings produce $50. Where should the first cuts come from?",
+   "o": [
+    "Tuesday evenings, the least productive hours, while keeping safe coverage",
+    "Saturday afternoons, since that's where most hours are scheduled",
+    "Evenly across all hours, so no one shift suffers",
+    "Whichever shifts the newest staff work, to protect experienced staff"
+   ],
+   "a": 0,
+   "why": "Cut where each hour produces least, so the saving costs the fewest sales.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A store must cut $20,000 of payroll. Saturday afternoons produce $140 a labor hour; Tuesday evenings produce $50. Where should the first cuts come from? A: Tuesday evenings, the least productive hours, while keeping safe coverage. B: Saturday afternoons, since that's where most hours are scheduled. C: Evenly across all hours, so no one shift suffers. D: Whichever shifts the newest staff work, to protect experienced staff.",
+    "audio_right": "That's right. Cut where each hour produces least, so the saving costs the fewest sales.",
+    "audio_wrong": "The answer is A, Tuesday evenings, the least productive hours, while keeping safe coverage. Cut where each hour produces least, so the saving costs the fewest sales."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A store has fixed costs of $500,000 and a 40% gross margin, with no other variable costs. What happens to profit if sales rise from $1.5 million to $1.65 million?",
+   "o": [
+    "It rises 10%, the same as sales",
+    "It rises $150,000, the full sales gain",
+    "It rises 4%, the margin on the gain",
+    "It rises from $100,000 to $160,000, a 60% jump"
+   ],
+   "a": 3,
+   "why": "Profit: 0.40 × $1,500,000 − $500,000 = $100,000; 0.40 × $1,650,000 − $500,000 = $160,000. Fixed costs magnify the swing.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A store has fixed costs of $500,000 and a 40 percent gross margin, with no other variable costs. What happens to profit if sales rise from $1.5 million to $1.65 million? A: It rises 10 percent, the same as sales. B: It rises $150,000, the full sales gain. C: It rises 4 percent, the margin on the gain. D: It rises from $100,000 to $160,000, a 60 percent jump.",
+    "audio_right": "That's right. Profit: 0.40 times $1,500,000 minus $500,000 = $100,000; 0.40 times $1,650,000 minus $500,000 = $160,000. Fixed costs magnify the swing.",
+    "audio_wrong": "The answer is D, It rises from $100,000 to $160,000, a 60 percent jump. Profit: 0.40 times $1,500,000 minus $500,000 = $100,000; 0.40 times $1,650,000 minus $500,000 = $160,000. Fixed costs magnify the swing."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Option A: a $9,000-a-year machine plus $1 per use. Option B: $4 per use with no fixed cost. At what yearly volume do they cost the same?",
+   "o": [
+    "3,000 uses: $9,000 ÷ ($4 − $1)",
+    "2,250 uses, from $9,000 ÷ $4",
+    "9,000 uses, from $9,000 ÷ $1",
+    "1,800 uses, from $9,000 ÷ ($4 + $1)"
+   ],
+   "a": 0,
+   "why": "Break-even = fixed cost ÷ savings per use = $9,000 ÷ $3 = 3,000.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Option A: a $9,000-a-year machine plus $1 per use. Option B: $4 per use with no fixed cost. At what yearly volume do they cost the same? A: 3,000 uses: $9,000 divided by ($4 minus $1). B: 2,250 uses, from $9,000 divided by $4. C: 9,000 uses, from $9,000 divided by $1. D: 1,800 uses, from $9,000 divided by ($4 and $1).",
+    "audio_right": "That's right. Break-even = fixed cost divided by savings per use = $9,000 divided by $3 = 3,000.",
+    "audio_wrong": "The answer is A, 3,000 uses: $9,000 divided by ($4 minus $1). Break-even = fixed cost divided by savings per use = $9,000 divided by $3 = 3,000."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b040",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: name one expense at a store you know that you'd cut first and one you'd never cut, and say what each does to sales.",
+   "done_id": "rm-d89"
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 89: Capstone: your To Sell Is Human playbook for the team."
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Bring your training plans from Days 14, 27 and 47, your final exam misses and your notes on all nine chapters. No new pages. Before the lesson, look through your earlier training plans and circle the two or three habits that actually stuck with your team, or with you. Bring your exam misses too; a habit that targets a common miss is a strong pick."
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 89",
+   "voice": "anchor",
+   "text": "Welcome to day eighty-nine, the capstone. You've finished the book and the final. Today you turn ninety days of learning into one page your team can use: your To Sell Is Human playbook. Tomorrow you'll pitch it to your boss."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Why a playbook",
+   "voice": "anchor",
+   "text": "Why a playbook. Knowing the book doesn't change a team; habits do. A playbook picks the few habits that matter most, says how you'll teach each one, and how you'll know it's working. It's a training plan you can hand to anyone, including the person who covers for you on your day off."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Should your playbook cover all nine chapters, so nothing gets left out? Think about the last training binder you were handed, and how much of it you used. Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "The one-page shape",
+   "voice": "anchor",
+   "text": "The shape: one page, four parts. Part one, the purpose: one sentence on why the team sells this way, built on serve. Part two, three habits. Part three, how you'll teach them. Part four, how you'll measure them. That's the whole page."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Part one: purpose",
+   "voice": "anchor",
+   "text": "Writing the purpose. Use the two questions. Something like: 'We help every customer leave with the right thing for their job, and better off than they came in.' Short enough to say in a huddle, and specific enough that someone could tell whether today lived up to it. True enough that no one rolls their eyes."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Part two: three habits",
+   "voice": "anchor",
+   "text": "Choosing three habits. Each habit should be one observable behavior, not a value. 'Be attuned' isn't a habit. 'Ask one question before the first suggestion' is. Aim for balance across the ABCs and Part Three, and pick where your team's gap is biggest."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Part three: teaching",
+   "voice": "anchor",
+   "text": "Teaching each habit. Use what you built in this class: a short huddle with one line to practice, a role-play with a clear score, a story from the floor, and a model you show yourself first. Plan the first four weeks in detail and the rest in outline."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "A sample rollout",
+   "voice": "anchor",
+   "text": "A sample rollout. Week one: the bounce-back, taught in two huddles and practiced in pairs. Week two: the off-ramp, with a one-line model for the three most common jobs. Week three: narrowing to two options. Week four: all three in a short role-play circuit, scored. After that, one habit gets a refresher each week while the counts keep running."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What are the four parts of the page? Purpose, three habits, teaching, measures. What makes a habit good? It's one behavior you can see. Where do you pick habits from? Where the team's gap is biggest."
+  },
+  {
+   "type": "gap",
+   "id": "g052",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Part four: measures",
+   "voice": "anchor",
+   "text": "Measuring. For each habit, one count a person can take in seconds: questions before the first suggestion, customers skipped after a no, off-ramps given. A clipboard by the register is enough. Read them as rates, because traffic changes. And decide in advance what 'working' looks like, so you don't move the goalposts."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "When numbers dip",
+   "voice": "anchor",
+   "text": "Build in buoyancy for the plan itself. Some weeks the numbers will dip. Expect it, explain it accurately, and adjust one thing at a time. A playbook is a draft you improve, not a rulebook you defend."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Ownership",
+   "voice": "anchor",
+   "text": "Make your team look good. Use their names in the stories, credit the habits they invented, and let a strong associate lead a huddle. People keep habits they helped build, and they defend them when you're not on the floor."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. No. A playbook that covers everything gets used for nothing. Three habits practiced for thirteen weeks will change more than nine chapters skimmed in a binder. You can add a habit once the first three are automatic."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. The same idea applies to a trading plan: a few rules you follow every time beat a long list you can't hold in your head. Keep it general: simple enough to follow under pressure."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes: habits that are really values, too many habits, no measure, measuring counts instead of rates, deciding what success looks like after you see the numbers, and writing it alone without the team."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. A one-page playbook is a strong interview exhibit. It shows you can turn ideas into a plan with numbers, and that you train people instead of just telling them."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Choosing the playbook's three habits with an impact-and-effort score. Step 1: Model: six candidate habits, each rated 1 to 5 for impact on customers and 1 to 5 for effort to build. Score = impact divided by effort. Step 2: A, question-first greeting: 4 divided by 2 = 2.0. B, ten-second bounce-back after a no: 4 divided by 1 = 4.0. C, narrow to two options that fit: 5 divided by 2 = 2.5. Step 3: D, a daily pitch contest: 2 divided by 4 = 0.5. E, an off-ramp on every recommendation: 3 divided by 1 = 3.0. F, a weekly service story: 3 divided by 3 = 1.0."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Rank: B 4.0, E 3.0, C 2.5, A 2.0, F 1.0, D 0.5. The top three are B, E and C: one buoyancy habit and two clarity habits. Step 5: Sanity check: every pick has impact of at least 3, so the score didn't just reward easy, low-value habits. A sits close behind at 2.0; if your team's weak spot is attunement, swap it in for C and say why. The point to keep: A simple score keeps the playbook short and balanced, but your judgment about the team's real gap gets the final word. (Model ratings; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Pricing the playbook's first 13 weeks, and its break-even. Step 1: Model: 8 associates, two 6-minute huddles a week, for 13 weeks: 8 times 2 times 6 times 13 = 1,248 person-minutes = 20.8 hours. Step 2: At a model $16 an hour: 20.8 times $16 = $332.80. Your own prep, 15 minutes a week: 15 times 13 = 195 minutes = 3.25 hours; at a model $24 an hour: 3.25 times $24 = $78. Step 3: Total: $332.80 and $78 = $410.80 for the quarter."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Break-even: at a model $3.50 margin per extra add-on, $410.80 divided by $3.50 about 117.4, so 118 extra add-ons over 13 weeks. That's 118 divided by 13 about 9 a week, one or two a day. Step 5: Read it honestly: the playbook also aims at things that don't show up as add-ons, like fewer complaints and better follow-through, so don't promise it pays only through add-ons. Track the rate, not just the count. The point to keep: Pricing a training plan in real minutes and dollars, with a modest break-even, turns 'training' into a proposal a boss can judge. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Playbook, purpose line, observable habit, impact and effort, measure, rate, break-even, success line set in advance, and ownership. Say each in one sentence before the quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Three habits, one page, thirteen weeks.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Turn the book into three observable habits, a simple way to teach each, and one honest measure each, all on one page."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: the capstone presentation, selling your playbook to your boss, and graduation."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The teammate who says the playbook is just more paperwork. You share a draft of your one-page playbook at a huddle. Marcus, a solid eight-year associate, folds his arms: 'Every new manager brings a binder. We fill out tally sheets for a month, then nobody looks at them again. Why is this different?' A couple of others nod. How do you respond in the huddle, using ideas from across the book?"
+  },
+  {
+   "type": "gap",
+   "id": "g069",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Hear the offer: Marcus isn't against selling well; he's against wasted effort. That's a fair point and a useful one. Yes, and: 'You're right that most tally sheets die. And that's why this one is a single page with three habits.' Make him look good: ask him which of the three habits he already does well, and invite him to lead the first huddle on it. Veterans keep what they own. Clarity: show how small the measure is, a few tick marks for one week, read as a rate, and that you'll stop counting anything that doesn't help. Buoyancy: don't take the pushback personally; explain it accurately as experience with past programs, not a rejection of you. Serve: connect the habits to customers and to making their shifts easier, like fewer repeat questions. Off-ramp: 'Can we try it for four weeks and look at it together on the 28th? If it's busywork, we'll cut it.' Don't argue in front of the team or pull rank."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q072",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "Which of these is written as a good playbook habit?",
+   "o": [
+    "'Be more customer-focused on every shift.'",
+    "'Ask about the job before the first suggestion.'",
+    "'Have a positive attitude, even when the store gets busy.'",
+    "'Live our purpose of serving every customer.'"
+   ],
+   "a": 1,
+   "why": "A habit is one behavior someone could see you do; the others are values.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Which of these is written as a good playbook habit? A: 'Be more customer-focused on every shift.'. B: 'Ask about the job before the first suggestion.'. C: 'Have a positive attitude, even when the store gets busy.'. D: 'Live our purpose of serving every customer.'.",
+    "audio_right": "That's right. A habit is one behavior someone could see you do; the others are values.",
+    "audio_wrong": "The answer is B, 'Ask about the job before the first suggestion.'. A habit is one behavior someone could see you do; the others are values."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "In the scoring example, why check that every pick has impact of at least 3?",
+   "o": [
+    "Because the impact-to-effort score can rank an easy, low-value habit near the top.",
+    "Because habits with impact below 3 are against store policy.",
+    "Because effort scores are always less reliable than impact scores.",
+    "Because the team will reject any habit rated below 3 on impact."
+   ],
+   "a": 0,
+   "why": "Dividing by effort rewards easy habits; the floor keeps the playbook worth doing.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. In the scoring example, why check that every pick has impact of at least 3? A: Because the impact-to-effort score can rank an easy, low-value habit near the top.. B: Because habits with impact below 3 are against store policy.. C: Because effort scores are always less reliable than impact scores.. D: Because the team will reject any habit rated below 3 on impact..",
+    "audio_right": "That's right. Dividing by effort rewards easy habits; the floor keeps the playbook worth doing.",
+    "audio_wrong": "The answer is A, Because the impact-to-effort score can rank an easy, low-value habit near the top.. Dividing by effort rewards easy habits; the floor keeps the playbook worth doing."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "A manager's playbook lists eleven habits, one or more from every chapter. What's the main risk?",
+   "o": [
+    "The team might learn the habits too fast and get bored.",
+    "It will take too long to print and post in the break room.",
+    "Nothing gets practiced long enough to stick, so little actually changes.",
+    "Habits from different chapters will contradict each other on the floor."
+   ],
+   "a": 2,
+   "why": "A few habits practiced for weeks beat many habits skimmed.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A manager's playbook lists eleven habits, one or more from every chapter. What's the main risk? A: The team might learn the habits too fast and get bored.. B: It will take too long to print and post in the break room.. C: Nothing gets practiced long enough to stick, so little actually changes.. D: Habits from different chapters will contradict each other on the floor..",
+    "audio_right": "That's right. A few habits practiced for weeks beat many habits skimmed.",
+    "audio_wrong": "The answer is C, Nothing gets practiced long enough to stick, so little actually changes.. A few habits practiced for weeks beat many habits skimmed."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Which measure best fits the habit 'an off-ramp on every recommendation'?",
+   "o": [
+    "Total sales for the week, since off-ramps should raise sales.",
+    "How many huddles covered off-ramps this month.",
+    "How many customers complimented the team this week.",
+    "Share of recommendations that end with a specific next step."
+   ],
+   "a": 3,
+   "why": "Measure the behavior itself, as a rate; sales and compliments have too many other causes.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Which measure best fits the habit 'an off-ramp on every recommendation'? A: Total sales for the week, since off-ramps should raise sales.. B: How many huddles covered off-ramps this month.. C: How many customers complimented the team this week.. D: Share of recommendations that end with a specific next step..",
+    "audio_right": "That's right. Measure the behavior itself, as a rate; sales and compliments have too many other causes.",
+    "audio_wrong": "The answer is D, Share of recommendations that end with a specific next step.. Measure the behavior itself, as a rate; sales and compliments have too many other causes."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "In the budget example, the playbook costs $410.80 for 13 weeks at a $3.50 margin per add-on. How many extra add-ons a week does it need to break even?",
+   "o": [
+    "About 7: $332.80 ÷ $3.50 ≈ 95, then 95 ÷ 13 weeks.",
+    "About 15: $410.80 ÷ $3.50 ≈ 118, then 118 ÷ 8 associates.",
+    "About 118, because the break-even has to be reached every week.",
+    "About 9: $410.80 ÷ $3.50 ≈ 118, then 118 ÷ 13 weeks."
+   ],
+   "a": 3,
+   "why": "Total cost (prep included) ÷ margin gives 118 for the quarter; spread over 13 weeks, about 9 a week.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In the budget example, the playbook costs $410.80 for 13 weeks at a $3.50 margin per add-on. How many extra add-ons a week does it need to break even? A: About 7: $332.80 divided by $3.50 ≈ 95, then 95 divided by 13 weeks.. B: About 15: $410.80 divided by $3.50 ≈ 118, then 118 divided by 8 associates.. C: About 118, because the break-even has to be reached every week.. D: About 9: $410.80 divided by $3.50 ≈ 118, then 118 divided by 13 weeks..",
+    "audio_right": "That's right. Total cost (prep included) divided by margin gives 118 for the quarter; spread over 13 weeks, about 9 a week.",
+    "audio_wrong": "The answer is D, About 9: $410.80 divided by $3.50 ≈ 118, then 118 divided by 13 weeks.. Total cost (prep included) divided by margin gives 118 for the quarter; spread over 13 weeks, about 9 a week."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your playbook's purpose line and its three habits, each as one behavior someone could see you do.",
+   "done_id": "tsih-d89"
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 89: Power: the cost of small samples."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 5, power and the cost of small samples (page numbers not confirmed; watch for whether Aronson names power directly or makes the point through Type II errors and sample size; today builds on Day 75). Read it in your own book, before or after this lesson. Before reading, write down a rule or idea you dropped after a short test. After reading, estimate what chance that test ever had of showing a real edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 89",
+   "voice": "anchor",
+   "text": "Welcome to Day 89. Yesterday you counted trades. Today you learn what those trades buy you: power, the chance that a real edge actually shows up as a pass. It's the quiet number behind every 'it didn't work', and on small samples it's usually low."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Type I: calling a dud an edge. Type II: missing a real edge. The count 1.645 over the effect size, squared, is where a real edge reaches the bar on average. You saw that's only about a coin flip."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. A trader tested a rule for 40 trades, got a t of 0.72, and dropped it. If the rule truly had an edge of about a seventh of its spread, what chance did his test have to show it? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Power",
+   "voice": "anchor",
+   "text": "Power is the chance your test rejects the null when a real edge of a given size is there. It's one minus the Type II error rate from Day 75. A power of 30 percent means that seven times in ten, a real edge of that size gets the verdict 'not shown'. Power always belongs to a specific edge size."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Three dials",
+   "voice": "anchor",
+   "text": "Three dials set power. The effect size: bigger edges are easier to see. The sample size: more trades, more power. And the bar: a stricter significance level, like 1 percent instead of 5 percent, costs power. Turn one dial against you and another must make up for it."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "A quick formula",
+   "voice": "anchor",
+   "text": "A quick formula for a one-tailed 5 percent test. Expected t equals the effect size times the square root of n. Power is about the bell-curve area below expected t minus 1.645. If expected t equals 1.645, power is 50 percent. Each extra unit of expected t above the bar raises power a lot."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What is power? The chance a real edge of a given size passes. What's power when expected t sits right at the bar? About 50 percent. Which three dials set it? Effect size, sample size and the significance level."
+  },
+  {
+   "type": "gap",
+   "id": "g087",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Eighty percent",
+   "voice": "anchor",
+   "text": "A common planning standard is 80 percent power. For a one-tailed 5 percent test, that means an expected t of 1.645 plus 0.842, about 2.49. So n equals 2.49 over the effect size, squared. For an effect size of 0.1, that's about 619 trades instead of 271. Watch for whether Aronson sets a standard of his own."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Not significant",
+   "voice": "anchor",
+   "text": "Here's the first cost of low power. When a small test says 'not significant', it often means the test couldn't see, not that nothing was there. Not proven isn't disproven, the courtroom idea from Day 71. Before calling a rule dead, ask what power the test had for the edge you cared about."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "The winner's curse",
+   "voice": "anchor",
+   "text": "The second cost is sneakier. In a low-power test, the real edges that do pass are mostly the lucky draws. So among passes, the measured average runs above the truth. Small samples don't just miss edges; they exaggerate the ones they catch. Watch for the same pattern in data mining, Chapter 6."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. A small test says 'not significant'. Is the rule disproven? No, the test may simply lack power. Why do passing results from small tests look too good? Only the lucky draws clear the bar. What's the usual planning standard? 80 percent power."
+  },
+  {
+   "type": "gap",
+   "id": "g092",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: A power table for one rule. Step 1: A micro gold (MGC) rule (illustration, $ per contract, net): suppose its true edge is +$2 a trade with a standard deviation of $25. Effect size equals 2 divided by 25 equals 0.08. Step 2: Power, one-tailed 5 percent: expected t equals 0.08 times the square root of n, and power about the bell-curve area below (expected t minus 1.645). At 200 trades: 0.08 times 14.14 about 1.13; 1.13 minus 1.645 about minus 0.51; power about 30 percent. Step 3: At 423 trades: 0.08 times 20.57 about 1.645, so power about 50 percent. That's yesterday's count, (1.645 divided by 0.08) squared about 422.8."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: For 80 percent: n equals ((1.645 and 0.842) divided by 0.08) squared equals (31.09) squared about 966.1, so 967 trades. At 1,500 trades, power about 93 percent. Step 5: At 30 trades a month: 200 trades about 7 months with 30 percent power; 967 trades about 32 months with 80 percent. The point to keep: Power climbs slowly with the square root of the sample. A small, real edge needs years of trades to be found reliably, so know your power before you test. (Example numbers; areas from scipy.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Two thousand small tests: misses and the winner's curse. Step 1: Simulate a rule with a real edge (illustration): true average +$6 a trade, standard deviation $40, effect size 0.15. Run 2,000 separate backtests of 100 trades each (seeded simulation). Step 2: Expected t equals 0.15 times the square root of 100 equals 1.5, just under the bar. Formula power about area below (1.5 minus 1.645) about 44 percent. Step 3: Simulation: 891 of the 2,000 backtests passed a one-tailed 5 percent t-test, 44.6 percent. The other 1,109 called a real edge 'not shown'."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Among the 891 passes, the average measured edge was about +$9.56, against a true +$6. The smallest passing average was about +$5.95. Step 5: So a pass from this test overstated the edge by about 59 percent on average (9.56 divided by 6 about 1.59). Low power missed more than half the real edges and exaggerated the ones it found. The point to keep: With power under 50 percent, most real edges go unseen, and the ones that pass come in inflated. Expect a small-sample edge that passed to shrink when you trade it. (Example numbers; counts from a seeded simulation.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to the dropped rule. Effect size about 0.14 and 40 trades: expected t is about 0.14 times the square root of 40, roughly 0.90. Power is the area below 0.90 minus 1.645, about 23 percent. His test would have missed that edge more than three times in four. His 'it doesn't work' was really 'I didn't look long enough'."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, a new end-cap display gets one week in three stores and shows no clear lift. Before writing it off, ask whether that test could have seen the lift you hoped for. If its power was 20 percent, the honest note is 'test too small', not 'display doesn't work', and a bigger test goes on the calendar."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating 'not significant' as 'no edge'. Planning to the coin-flip count instead of 80 percent. Tightening the bar without adding trades. Trusting the size of an edge that barely passed a small test. And computing power for a hopeful edge instead of the smallest one worth having."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Power, Type II error, effect size, expected t, the 80 percent standard, underpowered test, winner's curse."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Before I call it dead, I ask what my test could see.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs chapter eleven, verse fourteen says that without guidance a people falls, but in many counselors there is safety. Ten trades are a few voices. Hundreds of trades are many counselors, and their combined word is far safer to follow."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Power is the chance a real edge of a given size passes your test; it rises with effect size and sample size and falls with a stricter bar, a quick estimate is the bell-curve area below the effect size times the square root of n, minus 1.645, and low power both hides real edges and inflates the ones that pass."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: a lab day. You'll build a confidence interval for a small trade log, by formula and by bootstrap, and plan the sample that would sharpen it."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The stricter bar. An investor (illustration) will back a trader's micro Nasdaq (MNQ) rule if a test passes, but insists on a 1 percent one-tailed bar instead of 5 percent. The trader has 300 trades in his plan and believes the edge is about 0.12 of the spread. He says: 'Fine. A stricter bar just means more proof.' What does the stricter bar cost him, and what should the plan do about it?"
+  },
+  {
+   "type": "gap",
+   "id": "g106",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. It costs power. Expected t = 0.12 times √300 ≈ 2.08. At the 5 percent bar (1.645), power ≈ area below 2.08 minus 1.645 = 0.43, about 67 percent. At the 1 percent bar (2.326), power ≈ area below 2.08 minus 2.326 ≈ minus 0.25, about 40 percent. So if his edge is real and that size, the stricter test fails it about 6 times in 10. The trade-off is fair: a 1 percent bar lets through fewer duds, which is exactly what an investor wants. But it has to be paid for in trades. For 80 percent power at 1 percent: n = ((2.326 and 0.842) divided by 0.12)² ≈ 696.9, so 697 trades. The plan: agree on the bar and the trade count together, in writing, before the test, so a fail at 300 trades isn't read as 'no edge' when the test never had a fair chance."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q109",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "A test has 35% power for an edge of +$3 a trade. What does that mean?",
+   "o": [
+    "If the true edge is +$3, the test passes about 35% of the time",
+    "About 35% of the test's passes are false alarms",
+    "The rule wins about 35% of its trades",
+    "There's a 35% chance the rule has an edge"
+   ],
+   "a": 0,
+   "why": "Power is the pass rate for a real edge of that size; it isn't the chance the edge exists.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A test has 35 percent power for an edge of +$3 a trade. What does that mean? A: If the true edge is +$3, the test passes about 35 percent of the time. B: About 35 percent of the test's passes are false alarms. C: The rule wins about 35 percent of its trades. D: There's a 35 percent chance the rule has an edge.",
+    "audio_right": "That's right. Power is the pass rate for a real edge of that size; it isn't the chance the edge exists.",
+    "audio_wrong": "The answer is A, If the true edge is +$3, the test passes about 35 percent of the time. Power is the pass rate for a real edge of that size; it isn't the chance the edge exists."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q110",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "In a one-tailed 5% test, the expected t for a real edge is about 2.49. Roughly what's the power?",
+   "o": [
+    "About 95%",
+    "About 99%",
+    "About 80%",
+    "About 50%"
+   ],
+   "a": 2,
+   "why": "2.49 − 1.645 ≈ 0.84, and the bell-curve area below 0.84 is about 80%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. In a one-tailed 5 percent test, the expected t for a real edge is about 2.49. Roughly what's the power? A: About 95 percent. B: About 99 percent. C: About 80 percent. D: About 50 percent.",
+    "audio_right": "That's right. 2.49 minus 1.645 ≈ 0.84, and the bell-curve area below 0.84 is about 80 percent.",
+    "audio_wrong": "The answer is C, About 80 percent. 2.49 minus 1.645 ≈ 0.84, and the bell-curve area below 0.84 is about 80 percent."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Which change raises power without adding trades?",
+   "o": [
+    "Switching from a one-tailed to a two-tailed test",
+    "Loosening the bar from 1% to 5%",
+    "Tightening the bar from 5% to 1%",
+    "Reporting a 99% interval instead of 95%"
+   ],
+   "a": 1,
+   "why": "A looser bar is easier to clear, at the price of more false alarms; the others all raise the bar and cost power.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Which change raises power without adding trades? A: Switching from a one-tailed to a two-tailed test. B: Loosening the bar from 1 percent to 5 percent. C: Tightening the bar from 5 percent to 1 percent. D: Reporting a 99 percent interval instead of 95 percent.",
+    "audio_right": "That's right. A looser bar is easier to clear, at the price of more false alarms; the others all raise the bar and cost power.",
+    "audio_wrong": "The answer is B, Loosening the bar from 1 percent to 5 percent. A looser bar is easier to clear, at the price of more false alarms; the others all raise the bar and cost power."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "A 30-trade test of a rule you expected to have an effect size of 0.1 comes back 'not significant'. What's the soundest conclusion?",
+   "o": [
+    "The rule has an edge, since it wasn't proven bad",
+    "Rerun the same 30 trades with other tests until one passes",
+    "The test had very low power, so the edge is neither shown nor ruled out",
+    "The rule has no edge"
+   ],
+   "a": 2,
+   "why": "Expected t = 0.1 × √30 ≈ 0.55, so power is only about 14%; not proven isn't disproven.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A 30-trade test of a rule you expected to have an effect size of 0.1 comes back 'not significant'. What's the soundest conclusion? A: The rule has an edge, since it wasn't proven bad. B: Rerun the same 30 trades with other tests until one passes. C: The test had very low power, so the edge is neither shown nor ruled out. D: The rule has no edge.",
+    "audio_right": "That's right. Expected t = 0.1 times √30 ≈ 0.55, so power is only about 14 percent; not proven isn't disproven.",
+    "audio_wrong": "The answer is C, The test had very low power, so the edge is neither shown nor ruled out. Expected t = 0.1 times √30 ≈ 0.55, so power is only about 14 percent; not proven isn't disproven."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Why do edges that pass small, low-power tests tend to look bigger than they are?",
+   "o": [
+    "The t multiplier inflates small-sample averages",
+    "Small tests leave the costs out of the average",
+    "Small samples tend to contain the rule's best trades",
+    "Only the luckier samples clear the bar, so the passing averages run high"
+   ],
+   "a": 3,
+   "why": "Passing selects the samples that drew above the truth: the winner's curse.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why do edges that pass small, low-power tests tend to look bigger than they are? A: The t multiplier inflates small-sample averages. B: Small tests leave the costs out of the average. C: Small samples tend to contain the rule's best trades. D: Only the luckier samples clear the bar, so the passing averages run high.",
+    "audio_right": "That's right. Passing selects the samples that drew above the truth: the winner's curse.",
+    "audio_wrong": "The answer is D, Only the luckier samples clear the bar, so the passing averages run high. Passing selects the samples that drew above the truth: the winner's curse."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: name a rule or idea you dropped after a short test, and estimate the power that test had for the edge you hoped for.",
+   "done_id": "aron-d89"
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 89 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 90."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

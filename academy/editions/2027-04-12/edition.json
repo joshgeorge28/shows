@@ -1,0 +1,1218 @@
+{
+ "date": "2027-04-12",
+ "title": "Mon Apr 12 · 182/365 Day 88",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 88"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 88"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 88"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 87: The profit margin path: reading the income statement. Sales and Teaching Sales, Day 87: Final review 3: pitch, improvise, serve. Takeaway. Open with a short honest pitch, build on whatever comes back, and let the two questions decide what you ask for. Evidence-Based Technical Analysis, Day 87: Bootstrap confidence intervals. Takeaway. A bootstrap confidence interval resamples the unshifted trade log thousands of times and reads the 2.5th and 97.5th percentiles of the averages; it can lean toward a lopsided log's long side, but it only knows the trades you have and runs too narrow on tiny samples."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Monday, April twelfth, Day 88 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 88: Gross margin up close: markdowns, shrink and mix."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 6, profit margin management path, gross margin (and cost of goods sold). Read it in your own book, before or after this lesson. As you read, note how your edition defines gross margin and what it says drives it. Watch for any mention of markdowns, shrink or merchandise mix in this part of the chapter, and mark terms the book says it covers in more depth in its later merchandise and pricing chapters."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 88",
+   "voice": "anchor",
+   "text": "Welcome to Day 88. Yesterday we walked the income statement from gross sales to net profit. Today we stop at the line that matters most to a store's daily work: gross margin. We'll look at the three things that most often pull it below plan: markdowns, shrink and mix."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Net sales minus cost of goods sold is gross margin. Gross margin pays for every operating cost and all the profit. And a change at the top of the statement has to survive every line below it before it counts."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. An electronics store's buyers hit their margin targets in every single category this year, yet the store's overall gross margin percent fell almost two points. The owner suspects the buyers fudged their numbers. Is there an honest explanation?"
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Initial markup",
+   "voice": "anchor",
+   "text": "Start with how margin is planned. A buyer prices goods with an initial markup: the difference between the first retail price and the cost, as a percent of that retail price. If a dress costs forty-six dollars and is priced at one hundred, the initial markup is fifty-four percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Markdowns",
+   "voice": "anchor",
+   "text": "But not everything sells at the first price. Markdowns, price reductions to move slow or seasonal goods, lower what the store actually collects. The margin the store really keeps after markdowns and other reductions is often called maintained margin. Watch for how your edition defines it; pricing chapters later in the book go deeper."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Planned and unplanned",
+   "voice": "anchor",
+   "text": "Markdowns aren't a failure in themselves. Some are planned: end-of-season clearance makes room for new goods and turns old stock into cash. The problem is unplanned markdowns, the ones that come from buying too much, buying the wrong things, or keeping them too long."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Markdowns by reason",
+   "voice": "anchor",
+   "text": "A useful habit: track markdowns as a percent of sales by category and by reason: clearance, damage, price match, promotion. When one reason grows, you know which fix to reach for. A single markdown total tells you something went wrong, but not what."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What is initial markup? First retail price minus cost, divided by that retail price. Why does the store keep less than the initial markup? Markdowns and other reductions lower what it collects. Which markdowns signal a problem? The unplanned ones."
+  },
+  {
+   "type": "gap",
+   "id": "g012",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Shrink",
+   "voice": "anchor",
+   "text": "Next, shrink: inventory that's on the books but not on the shelves. It comes from shoplifting, employee theft, paperwork and receiving errors, and damage. It's found when a physical count comes in below the book inventory. Lost goods still have to be paid for, so shrink lands in cost of goods sold."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Why shrink matters",
+   "voice": "anchor",
+   "text": "Shrink is often called a cost that goes straight to the bottom line. A dollar of shrink saved is a full dollar of gross margin, with no extra cost of goods behind it. That's why loss prevention, careful receiving and accurate counts get so much attention in good stores."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Reading shrink",
+   "voice": "anchor",
+   "text": "Watch where shrink concentrates. Small, valuable, easy-to-pocket items are shoplifting targets. Large losses in one product line often point to receiving or paperwork errors. Fragile goods show up as damage. The pattern tells you which control to tighten first."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one follows an invented women's boutique, Linden and Lace, through one season: an initial markup, markdowns, and shrink. Then it reruns the season with fewer markdowns to show what each markdown point is worth."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. The boutique planned a fifty-four percent markup but kept about forty-five percent gross margin after fourteen percent markdowns and some shrink. Cutting markdowns to ten percent would have kept about forty-eight percent and over ten thousand dollars more. Each markdown point of original retail was worth twenty-six hundred dollars here."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, why did the boutique keep forty-five percent instead of fifty-four? Markdowns and shrink reduced what it collected while the cost stayed the same. Where does shrink land on the income statement? In cost of goods sold, lowering gross margin."
+  },
+  {
+   "type": "gap",
+   "id": "g019",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Mix",
+   "voice": "anchor",
+   "text": "Now the third force: mix. Mix is the share of sales each category makes up. Categories carry very different margins. When sales shift toward low-margin categories, the store's blended gross margin falls even if every category holds its own margin rate. Nobody did anything wrong; the customers simply bought a different mix."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two follows an invented phone and gadget store, Lumen. Phones and electronics earn about twenty-five percent; cases, chargers and other accessories earn about sixty. We'll shift the mix by five points and see what happens, then price a shrink improvement."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. Moving five points of sales from accessories to electronics cut the blended margin from thirty-five and a half to about thirty-three point eight percent: thirty-five thousand dollars on two million of sales, with every category on plan. Cutting shrink from one point eight to one point two percent got twelve thousand of that back."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example two, what did the five-point mix shift cost? Thirty-five thousand dollars of gross margin. How much did the shrink fix recover? Twelve thousand, every dollar of it margin."
+  },
+  {
+   "type": "gap",
+   "id": "g024",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. Yes, mix is the honest explanation. If customers bought more low-margin electronics and fewer high-margin accessories, the store's margin falls while each buyer hits target. The fix isn't blame; it's attaching accessories to every electronics sale and watching the mix weekly."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Protecting margin",
+   "voice": "anchor",
+   "text": "How do managers protect gross margin on the floor? Keep sizes and colors in stock so fewer items end up in clearance. Move slow sellers early, while a small markdown still works. Train staff to suggest the accessory or service that completes a purchase. Receive carefully and count accurately. And treat shrink as everyone's job."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "A caution",
+   "voice": "anchor",
+   "text": "One caution. Margin percent isn't everything. A low-margin item that brings customers in, or sells in large numbers, can earn more gross margin dollars than a high-margin item that rarely sells. The goal is gross margin dollars that the store can pay its bills with, judged against the inventory it takes."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "The margin bridge",
+   "voice": "anchor",
+   "text": "Put the three together and you have a margin bridge: planned margin, minus extra markdowns, minus extra shrink, plus or minus mix, equals actual. Building that bridge every month turns a vague miss into three causes, each with an owner and a fix."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. The model store runs a thirty-five percent gross margin on four million dollars: one point four million to pay its costs. One point of gross margin is forty thousand dollars before tax, about a seventh of its two hundred eighty thousand of pretax profit. Markdowns, shrink and mix are where that point is won or lost."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. Try: 'When gross margin misses, I split it into markdowns, shrink and mix before I react. Each has a different fix: buying and stock levels for markdowns, loss prevention and receiving for shrink, and selling the add-on for mix.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating initial markup as the margin you'll keep. Calling every markdown a failure. Assuming a falling store margin means buyers missed their targets, when mix shifted. Forgetting that shrink comes straight out of gross margin. And reading the total without building the bridge."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Initial markup. Markdown. Maintained margin. Shrink and book versus physical inventory. Merchandise mix and blended margin. Tomorrow: operating expenses and how to read expense percentages."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The gross margin miss at quarter end. You manage a home and garden store. The quarter's gross margin came in at 36.2 percent against a 38.0 percent plan on $1.5 million of sales. Your notes: the spring patio furniture arrived three weeks late and had to be marked down to sell before summer; the last inventory count showed shrink up in small power tools; and a big promotion on low-margin bagged soil drove record traffic. How would you break down the miss and what would you do about each part?"
+  },
+  {
+   "type": "gap",
+   "id": "g034",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Size the miss first: 1.8 points times $1,500,000 = $27,000 of gross margin. Split it into three parts, using the store's reports: markdown dollars against plan (the late patio furniture), shrink at the last count against plan (small power tools), and the mix effect (the share of sales in low-margin soil vs plan, times the margin gap). Say so if the three don't add up, and look for a fourth cause, such as damages or price errors. Markdowns: the late delivery is a vendor and timing problem. Ask the buyer about delivery terms or vendor support for markdowns caused by late shipments, and plan the next season's order dates earlier. Shrink: move small power tools to a secured or high-visibility display, check receiving paperwork for that category, and recount in 30 days. Mix: the soil promotion may still have been worth it if it brought new customers who bought other things. Check basket size and repeat visits from those shoppers before judging it; next time, place higher-margin items such as planters and tools beside the soil. Report it as three causes with three owners and a date to check each."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A jacket costs $33 and is first priced at $75. Later it's marked down to $55 and sells. Which pair of figures is right?",
+   "o": [
+    "Initial markup 56%; margin kept on the sale 40%",
+    "Initial markup 127%; margin kept 67%",
+    "Initial markup 44%; margin kept 60%",
+    "Initial markup 56%; margin kept 56%, since cost didn't change"
+   ],
+   "a": 0,
+   "why": "($75 − $33) ÷ $75 = 56%; at $55, ($55 − $33) ÷ $55 = 40%. Markup is figured on retail, not cost.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A jacket costs $33 and is first priced at $75. Later it's marked down to $55 and sells. Which pair of figures is right? A: Initial markup 56 percent; margin kept on the sale 40 percent. B: Initial markup 127 percent; margin kept 67 percent. C: Initial markup 44 percent; margin kept 60 percent. D: Initial markup 56 percent; margin kept 56 percent, since cost didn't change.",
+    "audio_right": "That's right. ($75 minus $33) divided by $75 = 56 percent; at $55, ($55 minus $33) divided by $55 = 40 percent. Markup is figured on retail, not cost.",
+    "audio_wrong": "The answer is A, Initial markup 56 percent; margin kept on the sale 40 percent. ($75 minus $33) divided by $75 = 56 percent; at $55, ($55 minus $33) divided by $55 = 40 percent. Markup is figured on retail, not cost."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A store's physical count comes in $8,000 below its book inventory at retail. What does that mean?",
+   "o": [
+    "Sales were $8,000 higher than recorded",
+    "There's $8,000 of shrink at retail, from theft, errors or damage",
+    "The store has $8,000 more stock than it thought",
+    "Markdowns were $8,000 higher than planned"
+   ],
+   "a": 1,
+   "why": "Book minus physical is shrink; the cost of those goods ends up in cost of goods sold.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A store's physical count comes in $8,000 below its book inventory at retail. What does that mean? A: Sales were $8,000 higher than recorded. B: There's $8,000 of shrink at retail, from theft, errors or damage. C: The store has $8,000 more stock than it thought. D: Markdowns were $8,000 higher than planned.",
+    "audio_right": "That's right. Book minus physical is shrink; the cost of those goods ends up in cost of goods sold.",
+    "audio_wrong": "The answer is B, There's $8,000 of shrink at retail, from theft, errors or damage. Book minus physical is shrink; the cost of those goods ends up in cost of goods sold."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "A clothing store marks down its leftover winter coats 40% in late February to make room for spring goods. How should a manager view this?",
+   "o": [
+    "As a failure of the buyer",
+    "As shrink",
+    "As a planned clearance markdown that turns old stock into cash and space",
+    "As a reason to keep the coats until next winter"
+   ],
+   "a": 2,
+   "why": "Planned clearance is normal; the warning sign is markdowns beyond plan from overbuying.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A clothing store marks down its leftover winter coats 40 percent in late February to make room for spring goods. How should a manager view this? A: As a failure of the buyer. B: As shrink. C: As a planned clearance markdown that turns old stock into cash and space. D: As a reason to keep the coats until next winter.",
+    "audio_right": "That's right. Planned clearance is normal; the warning sign is markdowns beyond plan from overbuying.",
+    "audio_wrong": "The answer is C, As a planned clearance markdown that turns old stock into cash and space. Planned clearance is normal; the warning sign is markdowns beyond plan from overbuying."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "Every department hit its margin target, but the store's gross margin percent fell. What's the most likely cause?",
+   "o": [
+    "A shift in mix toward lower-margin departments",
+    "Higher operating expenses",
+    "Lower markdowns",
+    "Higher interest costs"
+   ],
+   "a": 0,
+   "why": "With every rate on plan, only the weights changed: sales moved toward low-margin departments.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Every department hit its margin target, but the store's gross margin percent fell. What's the most likely cause? A: A shift in mix toward lower-margin departments. B: Higher operating expenses. C: Lower markdowns. D: Higher interest costs.",
+    "audio_right": "That's right. With every rate on plan, only the weights changed: sales moved toward low-margin departments.",
+    "audio_wrong": "The answer is A, A shift in mix toward lower-margin departments. With every rate on plan, only the weights changed: sales moved toward low-margin departments."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "A store has $3 million in sales. It cuts shrink, valued at cost, from 2.0% to 1.5% of sales. What does that add to gross margin?",
+   "o": [
+    "$5,000",
+    "$15,000, after paying for the goods",
+    "$4,950, the 0.5 points times its 33% margin",
+    "$15,000: 0.5% of $3 million, all of it margin"
+   ],
+   "a": 3,
+   "why": "Saved shrink needs no new merchandise, so all $15,000 goes to gross margin.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A store has $3 million in sales. It cuts shrink, valued at cost, from 2.0 percent to 1.5 percent of sales. What does that add to gross margin? A: $5,000. B: $15,000, after paying for the goods. C: $4,950, the 0.5 points times its 33 percent margin. D: $15,000: 0.5 percent of $3 million, all of it margin.",
+    "audio_right": "That's right. Saved shrink needs no new merchandise, so all $15,000 goes to gross margin.",
+    "audio_wrong": "The answer is D, $15,000: 0.5 percent of $3 million, all of it margin. Saved shrink needs no new merchandise, so all $15,000 goes to gross margin."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: in a store you know, which of markdowns, shrink or mix do you think costs the most margin? Name one thing you'd watch on the floor to find out.",
+   "done_id": "rm-d88"
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 88: Final exam: applied questions on the whole book."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Final exam: To Sell Is Human, Introduction through Chapter 9. No new pages and no notes during the exam. Before the lesson, spend five minutes reading the card of missed items you made on Day 87 and saying your Day 85-87 summaries out loud. Then put your notes away. The quiz at the end is your final: one sitting, first answer counts."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 88",
+   "voice": "anchor",
+   "text": "Welcome to day eighty-eight: the final exam. Today's lesson is short on new material and long on how to think through applied questions. Then two exam-style problems, an exam scenario and the final itself."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "How the final works",
+   "voice": "anchor",
+   "text": "How the final works. One sitting. Notes away. Your first answer counts. Every question gives you a situation from the floor, the team or your own career and asks what the book would have you do or why. None of them asks you to recite a chapter title or a page; they ask you to use the ideas."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. On an applied question, two answers often look right. What separates the best answer from a decent one? Keep it in mind while we go."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Exam method 1",
+   "voice": "anchor",
+   "text": "Method step one: name the tool. Before you read the options, ask which idea the situation is testing. Is it attunement, buoyancy, clarity, a pitch, improvising or serving? Or is it Part One, why selling changed?"
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Exam method 2",
+   "voice": "anchor",
+   "text": "Method step two: predict, then compare. Say your own answer in your head first. Then find the option closest to it. That keeps a well-written distractor from pulling you off course."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Exam method 3",
+   "voice": "anchor",
+   "text": "Method step three: spot the common mistake. Many wrong options are the book's warnings dressed up: pushing harder, pleasing instead of serving, positivity without honesty, 'yes, but' in disguise, a frame that isn't true. If an option sounds like a mistake from this week's reviews, be suspicious. The wrong answers are written to tempt you, so they'll sound reasonable."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Exam method 4",
+   "voice": "anchor",
+   "text": "Method step four: check numbers with the right denominator. If a question has numbers, write the fraction out. Rates beat raw counts when traffic changes. And watch for 'was' prices or averages that hide the real comparison."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Method demo",
+   "voice": "anchor",
+   "text": "Let's try the method on a sample. A customer says, 'I'll think about it,' and starts to walk away. Name the tool: clarity's off-ramp, and improvise too, since 'I'll think about it' is an offer. Predict: find out what she's weighing and give one clear next step. Spot the warning: pressure to close right now is the old ABC. The best answer almost picks itself."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Time and nerves",
+   "voice": "anchor",
+   "text": "Time and nerves. There's no clock, but don't linger. If you're stuck, run the method once, pick and move on. If you blank, ask yourself a question: 'What would I tell a new hire here?' That's interrogative self-talk working for you on test day."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What are the four steps? Name the tool, predict then compare, spot the common mistake, check the numbers. Good. Use them on every question."
+  },
+  {
+   "type": "gap",
+   "id": "g055",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "One last lap, part 1",
+   "voice": "anchor",
+   "text": "A sixty-second lap of the book. Part One: everyone sells, three forces, caveat venditor. Attunement: lower seat, head and heart, mimic strategically, the ambivert. The old ABC, always be closing, gave way to these new ones. Buoyancy: questions before, honest positives during, accurate explanations after."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "One last lap, part 2",
+   "voice": "anchor",
+   "text": "Clarity: find the right problem, frame it truthfully, give an off-ramp. Pitch: six ways to open a conversation, know-feel-do. Improvise: hear offers, yes and, make your partner look good. Serve: personal, purposeful, and the two questions."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. The best answer usually does two things at once: it uses the right tool and it keeps the person's interest at the center. A decent answer gets the tool right but forgets the person, or the reverse."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. A good process on test day looks like a good process at the screen: a checklist you trust, the same steps every time, and no changing the plan because one question, or one trade, feels hard."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common exam mistakes: changing a correct answer without a reason, reading only the first half of an option, picking the answer that sounds most aggressive or most generous, and skipping the math check."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. Treat the final like an interview question: calm, one idea at a time, and a clear reason for every choice. Explaining your reasoning is a skill managers use daily. And afterward, look at your misses without beating yourself up; tomorrow's capstone puts them to work."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Exam problem: is this 'was' price an honest contrast? Step 1: Model: a shelf tag reads 'Was $199, now $129' on a cordless leaf blower. The price history for the last 90 days: $199 on 2 days, $139 to $149 on 60 days, $129 on 28 days. Check: 2 and 60 and 28 = 90. Step 2: The tag's claim: $199 minus $129 = $70 off, which is $70 divided by $199 about 35 percent off. Step 3: How often was $199 the real price? 2 divided by 90 about 2.2 percent of days. The usual price was $139 to $149."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: An honest contrast uses the usual price: $149 minus $129 = $20, which is $20 divided by $149 about 13 percent off. Still a fair deal, but not the deal the tag implies. Step 5: Exam answer: under caveat venditor, buyers with price-tracking apps can see the history, so the inflated 'was' costs trust. Use a true contrast, the usual price or the next-best model, and say it plainly. The point to keep: Contrast is powerful only when both sides of it are true; an inflated anchor is the old buyer-beware game in a world where buyers can check. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Exam problem: the two questions on a store-card discount. Step 1: Model: a customer's $400 cart qualifies for 10 percent off if she opens the store card today: 10 percent times $400 = $40 saved, so she charges $360. Model card rate: 30 percent a year, which is 2.5 percent a month. Step 2: Case 1, she pays it in full on the first statement: no interest. She's $40 ahead. Step 3: Case 2, she pays $60 of the balance each month plus that month's interest: interest = 2.5 percent times ($360 and $300 and $240 and $180 and $120 and $60) = 2.5 percent times $1,260 = $31.50. She's $40 minus $31.50 = $8.50 ahead."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Case 3, she carries the whole $360 for a year and pays only the interest: 2.5 percent times $360 = $9 a month; 12 times $9 = $108. She's $40 minus $108 = minus$68, behind. Step 5: Exam answer: the two questions depend on her habits. Ask how she usually handles a card balance. If she pays fast, the offer serves her; if she carries balances, say honestly that the interest can cost more than the discount. The point to keep: Serving means checking whether an offer makes this person's life better, and the honest answer can be 'only if you pay it off quickly.' (Model numbers; real card terms vary; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know, last check. Moving others, caveat venditor, attunement, buoyancy, clarity, frame, off-ramp, offer, servant selling and the two questions. If any feels shaky, reread its card before you start."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Which tool is this, and who does it serve?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. On every question, name the tool, predict, spot the warning and check the math, and pick the answer that helps the person."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: the capstone, your To Sell Is Human playbook for the team."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The district manager asks: 'Why fund sales training at all?'. On a store visit, your district manager says: 'Customers check prices on their phones and buy what they want. Why should I give you payroll hours for sales training? Convince me in two minutes.' She's skeptical but fair, and she's asked a real question. Answer her in two minutes using ideas from across the whole book. What do you say, and how do you end?"
+  },
+  {
+   "type": "gap",
+   "id": "g071",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Lower your seat and use your head: start with her concern: 'That's a fair question; payroll is tight.' Part One: phones made information free, so what customers need from us now is help finding the right problem and choosing well. That's a skill, and it's the part a phone can't do. Caveat venditor: bad conversations now show up in reviews and lost regulars, so the skill protects the store. The ABCs in one line each: attunement to understand the customer, buoyancy to keep asking after a no, clarity to narrow choices honestly. A short pitch with evidence: 'Two seven-minute huddles a week, and I'll track asks and add-ons by rate for four weeks.' Hear her offers: if she says 'not this quarter' or 'too many hours', build on it: 'Yes, and we could start with one huddle a week on our slowest day.' Serve: say who wins: customers who leave with the right thing, a team that feels capable and a store that keeps its regulars. Off-ramp: end with a specific ask and date: 'Can I start Monday and send you the numbers on the 30th?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "A pharmacist who never handles a sale spends her day persuading patients to finish their medications. A new manager says she 'isn't in sales.' What would Pink say?",
+   "o": [
+    "He's right; selling requires a product and a price.",
+    "She's in non-sales selling: moving people to act is selling.",
+    "She's in traditional sales, because the pharmacy earns money from refills.",
+    "She'd only be selling if she recommended a specific brand."
+   ],
+   "a": 1,
+   "why": "Moving others to change behavior is the non-sales selling Pink says fills most jobs.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A pharmacist who never handles a sale spends her day persuading patients to finish their medications. A new manager says she 'isn't in sales.' What would Pink say? A: He's right; selling requires a product and a price.. B: She's in non-sales selling: moving people to act is selling.. C: She's in traditional sales, because the pharmacy earns money from refills.. D: She'd only be selling if she recommended a specific brand..",
+    "audio_right": "That's right. Moving others to change behavior is the non-sales selling Pink says fills most jobs.",
+    "audio_wrong": "The answer is B, She's in non-sales selling: moving people to act is selling.. Moving others to change behavior is the non-sales selling Pink says fills most jobs."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "A customer arrives with a printout comparing three generators and knows the specs better than you. What does the book say your job is now?",
+   "o": [
+    "Find the problem behind the choice and help her sort what matters for her use.",
+    "Read her the specs again, since repeating them shows expertise.",
+    "Push the model with the highest margin, since she's done the research.",
+    "Let her decide without talking, because information parity makes sellers unneeded."
+   ],
+   "a": 0,
+   "why": "With information near even, value comes from curating and finding the real problem.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A customer arrives with a printout comparing three generators and knows the specs better than you. What does the book say your job is now? A: Find the problem behind the choice and help her sort what matters for her use.. B: Read her the specs again, since repeating them shows expertise.. C: Push the model with the highest margin, since she's done the research.. D: Let her decide without talking, because information parity makes sellers unneeded..",
+    "audio_right": "That's right. With information near even, value comes from curating and finding the real problem.",
+    "audio_wrong": "The answer is A, Find the problem behind the choice and help her sort what matters for her use.. With information near even, value comes from curating and finding the real problem."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "An associate hears 'no thanks' on four offers in a row and says, 'This shift is cursed.' Which response best fits buoyancy?",
+   "o": [
+    "'Four in a row happens. What's one thing to adjust next time?'",
+    "'Take a break from offering until the mood changes.'",
+    "'Smile bigger. Positive energy always turns a bad streak around.'",
+    "'Customers are cheap today. Don't take it personally.'"
+   ],
+   "a": 0,
+   "why": "It makes the streak temporary and specific and keeps the asking going.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. An associate hears 'no thanks' on four offers in a row and says, 'This shift is cursed.' Which response best fits buoyancy? A: 'Four in a row happens. What's one thing to adjust next time?'. B: 'Take a break from offering until the mood changes.'. C: 'Smile bigger. Positive energy always turns a bad streak around.'. D: 'Customers are cheap today. Don't take it personally.'.",
+    "audio_right": "That's right. It makes the streak temporary and specific and keeps the asking going.",
+    "audio_wrong": "The answer is A, 'Four in a row happens. What's one thing to adjust next time?'. It makes the streak temporary and specific and keeps the asking going."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "In the 'was price' exam problem, which line is the honest contrast?",
+   "o": [
+    "'Was $199, now $129, so you save 35% today only.'",
+    "'Most days it's $149; today it's $129, so $20 off.'",
+    "'It's a great deal; I wouldn't wait.'",
+    "'Was $199 at one point, so technically you save $70.'"
+   ],
+   "a": 1,
+   "why": "Usual price to sale price is the true comparison: $149 − $129 = $20, about 13%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. In the 'was price' exam problem, which line is the honest contrast? A: 'Was $199, now $129, so you save 35 percent today only.'. B: 'Most days it's $149; today it's $129, so $20 off.'. C: 'It's a great deal; I wouldn't wait.'. D: 'Was $199 at one point, so technically you save $70.'.",
+    "audio_right": "That's right. Usual price to sale price is the true comparison: $149 minus $129 = $20, about 13 percent.",
+    "audio_wrong": "The answer is B, 'Most days it's $149; today it's $129, so $20 off.'. Usual price to sale price is the true comparison: $149 minus $129 = $20, about 13 percent."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "A customer can't decide between five ceiling fans. Which move uses clarity best?",
+   "o": [
+    "Show her all twenty fans on the wall so she sees the full range.",
+    "Recommend the most popular fan, since popularity proves it's best.",
+    "Ask room size and ceiling height, then show the two that fit side by side.",
+    "Tell her to go home and think about it, then come back."
+   ],
+   "a": 2,
+   "why": "Find the problem, then narrow to a clear contrast between fitting options.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A customer can't decide between five ceiling fans. Which move uses clarity best? A: Show her all twenty fans on the wall so she sees the full range.. B: Recommend the most popular fan, since popularity proves it's best.. C: Ask room size and ceiling height, then show the two that fit side by side.. D: Tell her to go home and think about it, then come back..",
+    "audio_right": "That's right. Find the problem, then narrow to a clear contrast between fitting options.",
+    "audio_wrong": "The answer is C, Ask room size and ceiling height, then show the two that fit side by side.. Find the problem, then narrow to a clear contrast between fitting options."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: right after the final, before you check answers, write the question you're least sure of and which tool you used to answer it.",
+   "done_id": "tsih-d88"
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 88: How many trades? Sample size to detect an edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 5, sample size (page numbers not confirmed; watch for how Aronson ties the number of observations to the standard error, and why small edges need large samples). Read it in your own book, before or after this lesson. Before reading, guess how many trades it takes to show an edge one tenth the size of your trades' spread. After reading, check your guess against today's formula."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 88",
+   "voice": "anchor",
+   "text": "Welcome to Day 88. Every interval and test so far started with data in hand. Today you run the math backward: before you test a rule, how many trades will it take to learn anything? It's the question most traders never ask, and the answer is often humbling."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. The standard error is the spread over the square root of the trade count. The margin is the multiplier times that. Bootstrap intervals resample your own unshifted trades. And every one of these narrows only by the square root."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. A scalper says he'll test a new rule for two weeks, about ten trades. He expects an edge of fifteen percent of his trades' spread. Can ten trades show it? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Turn it around",
+   "voice": "anchor",
+   "text": "Turn the margin formula around. The margin equals the multiplier times the spread over the square root of n. Solve for n: n equals the multiplier times the spread, divided by the margin you want, all squared. For a 95 percent margin the multiplier is 1.96. Round up, always."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Reaching the bar",
+   "voice": "anchor",
+   "text": "Second formula: how many trades before a real edge would, on average, reach the bar? The t you expect is the edge over the standard error, which is the effect size times the square root of n. Set that equal to 1.645, the one-tailed 5 percent bar, and n equals 1.645 divided by the effect size, squared."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Effect size",
+   "voice": "anchor",
+   "text": "Effect size, from Day 79, is the average edge divided by the standard deviation. It's the input that matters most. Halve it and the trades you need multiply by four. Many trading edges are small next to their noise. Watch for Aronson's point that weak signals need large samples to stand out."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What's n for a target margin? The multiplier times the spread over the margin, squared. What's n for an expected t at the bar? 1.645 over the effect size, squared. If the effect size halves, what happens to n? It goes up four times."
+  },
+  {
+   "type": "gap",
+   "id": "g089",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "A coin flip",
+   "voice": "anchor",
+   "text": "Fine print on the second formula. If you collect exactly that many trades, the average t lands at the bar, so a real edge passes only about half the time. A plan you'd want to rely on needs more trades than that. That's the idea of power, tomorrow's lesson."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Trades into time",
+   "voice": "anchor",
+   "text": "Now turn trades into time. Divide the trades you need by the trades the rule makes each month. A rule that trades once a day makes about twenty-one trades a month. If you need 271 trades, that's about thirteen months. Knowing this up front stops you from quitting, or celebrating, after three weeks."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "The inputs",
+   "voice": "anchor",
+   "text": "Where do the inputs come from before you have data? The spread of similar rules you've run, a pilot sample you'll set aside, or a cautious guess on the high side. Write the guesses in the plan. If the pilot shows a bigger spread, the plan says how many more trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. You need 271 trades and the rule trades once a day. About how long? Around thirteen months. Does reaching that count guarantee a pass for a real edge? No, about half the time. Where do the inputs come from before testing? Similar rules or a set-aside pilot."
+  },
+  {
+   "type": "gap",
+   "id": "g094",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Trades for a target margin. Step 1: A silver (SI) rule (illustration, $ per contract, net): expected edge about +$10 a trade, standard deviation about $90, taken from similar rules. Step 2: Goal: a 95 percent margin of plus or minus $5, so the interval would run roughly +$5 to +$15 if the edge is real. Step 3: n equals (1.96 times 90 divided by 5) squared equals (35.28) squared about 1,244.7, round up to 1,245 trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Settle for plus or minus $10 and n equals (1.96 times 90 divided by 10) squared equals (17.64) squared about 311.2, round up to 312 trades: double the margin, a quarter of the trades. Step 5: At about 15 trades a month, 312 trades take about 21 months and 1,245 take about 83 months, almost seven years. The plan has to pick a margin it can afford. The point to keep: Sample size grows with the square of spread over margin. Decide how precise you need to be, then let the formula tell you what that costs in trades and months. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Effect size sets the bill. Step 1: A five-year note (ZF) rule (illustration, $ per contract, net): expected edge +$3 a trade, standard deviation $30. Effect size equals 3 divided by 30 equals 0.10. Step 2: Trades for an expected t at the one-tailed 5 percent bar: n equals (1.645 divided by 0.10) squared equals 16.45 squared about 270.6, round up to 271. Step 3: If the true effect size is half that, 0.05: n equals (1.645 divided by 0.05) squared equals 32.9 squared about 1,082.4, so 1,083 trades. If it's double, 0.20: n equals 8.225 squared about 67.7, so 68."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Calendar: trading once a day, about 21 trades a month, 271 trades about 12.9 months. Step 5: And remember: at 271 trades a real 0.10 edge reaches the bar only about half the time. This count is a floor, not a plan. The point to keep: Halving the effect size quadruples the trades. Small, real edges need long tests, so estimate the effect size honestly before you start. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to the scalper. With an effect size of 0.15, ten trades give an expected t of 0.15 times the square root of ten, about 0.47, nowhere near 1.645. Even reaching the bar on average takes about 121 trades. Two weeks can't answer his question. It can only fool him, in either direction."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, before a customer survey or a display test, ask how many shoppers or days it takes to see the difference you care about. If the honest answer is three months of data, you can plan for it, or decide the question isn't worth asking. Either beats deciding on a week of noise."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Picking the sample size by gut or by calendar. Forgetting to square. Rounding down. Using a hopeful, too-small spread. Believing the bar's count makes a pass likely. And never writing the planned count down, so the test stops whenever it looks good."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Sample size, target margin, effect size, expected t, pilot sample, trades per month, stopping rule."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Count the trades before you count the money.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "In Luke chapter fourteen, verse thirty-one, Jesus describes a king who first sits down to consider whether ten thousand can meet twenty thousand. He counts before he marches. A sample-size plan is that sitting down: count what the test needs before you commit to it."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Plan the sample before testing: n equals the multiplier times the spread over the target margin, squared, or 1.645 over the effect size, squared, to reach the bar on average; small effect sizes need large samples, so turn the count into calendar time and write it in the plan."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: power, the chance a real edge actually passes your test, and the hidden cost of testing on small samples."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Three months to go live. A swing trader (illustration) has a crude oil (CL) rule that trades about 4 times a month. He hopes for an edge of +$80 a trade, and similar rules have shown a standard deviation of about $400. He gives himself three months of testing before putting real money behind it. Can three months answer his question? What should his plan say?"
+  },
+  {
+   "type": "gap",
+   "id": "g108",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. No. Three months is about 12 trades. Effect size = 80 divided by 400 = 0.20. With 12 trades the expected t is 0.20 times √12 ≈ 0.69, far below 1.645, so even a real edge of that size would usually look like nothing. To reach the bar on average takes n = (1.645 divided by 0.20)² ≈ 67.7, so 68 trades: 68 divided by 4 = 17 months, and that's only a coin flip of passing. His plan should say: the expected effect size and where it came from, the planned trade count (more than 68, since 68 is a floor), the calendar that implies, and a stopping rule fixed in advance. If 17-plus months is too long, his honest options are to accept a weaker answer and size small meanwhile, or to look for a different rule that trades more often, which would need its own test. Three months can't settle it either way."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "A rule's trades have a spread of $50. About how many trades give a 95% margin of ±$5?",
+   "o": [
+    "385",
+    "20",
+    "1,537",
+    "100"
+   ],
+   "a": 0,
+   "why": "(1.96 × 50 ÷ 5)² = 19.6² ≈ 384.2, rounded up to 385. 20 forgets to square, 100 drops the multiplier, 1,537 doubles the multiplier.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A rule's trades have a spread of $50. About how many trades give a 95 percent margin of ±$5? A: 385. B: 20. C: 1,537. D: 100.",
+    "audio_right": "That's right. (1.96 times 50 divided by 5)² = 19.6² ≈ 384.2, rounded up to 385. 20 forgets to square, 100 drops the multiplier, 1,537 doubles the multiplier.",
+    "audio_wrong": "The answer is A, 385. (1.96 times 50 divided by 5)² = 19.6² ≈ 384.2, rounded up to 385. 20 forgets to square, 100 drops the multiplier, 1,537 doubles the multiplier."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Your expected effect size falls from 0.12 to 0.06. What happens to the trades needed to reach the bar on average?",
+   "o": [
+    "They stay the same, since the bar didn't change",
+    "They quadruple",
+    "They halve",
+    "They double"
+   ],
+   "a": 1,
+   "why": "n = (1.645 ÷ effect size)², so halving the effect size multiplies n by 2² = 4.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Your expected effect size falls from 0.12 to 0.06. What happens to the trades needed to reach the bar on average? A: They stay the same, since the bar didn't change. B: They quadruple. C: They halve. D: They double.",
+    "audio_right": "That's right. n = (1.645 divided by effect size)², so halving the effect size multiplies n by 2² = 4.",
+    "audio_wrong": "The answer is B, They quadruple. n = (1.645 divided by effect size)², so halving the effect size multiplies n by 2² = 4."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "You collect exactly (1.645 ÷ effect size)² trades on a rule whose true edge has that effect size. What's the chance it passes a one-tailed 5% test?",
+   "o": [
+    "About 50%",
+    "About 5%",
+    "Certain, since the count was planned for it",
+    "About 95%"
+   ],
+   "a": 0,
+   "why": "That count puts the average t right at the bar, so a real edge lands above it about half the time.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. You collect exactly (1.645 divided by effect size)² trades on a rule whose true edge has that effect size. What's the chance it passes a one-tailed 5 percent test? A: About 50 percent. B: About 5 percent. C: Certain, since the count was planned for it. D: About 95 percent.",
+    "audio_right": "That's right. That count puts the average t right at the bar, so a real edge lands above it about half the time.",
+    "audio_wrong": "The answer is A, About 50 percent. That count puts the average t right at the bar, so a real edge lands above it about half the time."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "A plan needs 420 trades. A trader proposes running four related versions of the rule at once to 'get to 420 four times faster.' What's the catch?",
+   "o": [
+    "The only catch is the extra commissions",
+    "It's fine as long as he reports whichever version does best",
+    "Four versions are four tests on related trades, not one rule's 420 independent trades",
+    "No catch; trades are trades, so it really is four times faster"
+   ],
+   "a": 2,
+   "why": "The plan's count is for one rule; four related versions overlap and add multiple-testing risk, and reporting the best one is shopping.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A plan needs 420 trades. A trader proposes running four related versions of the rule at once to 'get to 420 four times faster.' What's the catch? A: The only catch is the extra commissions. B: It's fine as long as he reports whichever version does best. C: Four versions are four tests on related trades, not one rule's 420 independent trades. D: No catch; trades are trades, so it really is four times faster.",
+    "audio_right": "That's right. The plan's count is for one rule; four related versions overlap and add multiple-testing risk, and reporting the best one is shopping.",
+    "audio_wrong": "The answer is C, Four versions are four tests on related trades, not one rule's 420 independent trades. The plan's count is for one rule; four related versions overlap and add multiple-testing risk, and reporting the best one is shopping."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Before any data, where's the most defensible source for the spread in a sample-size plan?",
+   "o": [
+    "The smallest spread you've seen, to keep the test short",
+    "The spread of similar rules or a set-aside pilot, leaning cautious",
+    "None; spread doesn't affect sample size",
+    "The spread from the same backtest you'll later use to judge the rule"
+   ],
+   "a": 1,
+   "why": "Use outside or set-aside data and lean high; a hopeful small spread understates the trades needed.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Before any data, where's the most defensible source for the spread in a sample-size plan? A: The smallest spread you've seen, to keep the test short. B: The spread of similar rules or a set-aside pilot, leaning cautious. C: None; spread doesn't affect sample size. D: The spread from the same backtest you'll later use to judge the rule.",
+    "audio_right": "That's right. Use outside or set-aside data and lean high; a hopeful small spread understates the trades needed.",
+    "audio_wrong": "The answer is B, The spread of similar rules or a set-aside pilot, leaning cautious. Use outside or set-aside data and lean high; a hopeful small spread understates the trades needed."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b116",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: estimate the effect size of your main rule, compute the trades it would need to reach the bar on average, and turn that into months.",
+   "done_id": "aron-d88"
+  },
+  {
+   "type": "bridge",
+   "id": "b117",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 88 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 89."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

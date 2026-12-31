@@ -1,0 +1,1240 @@
+{
+ "date": "2027-02-08",
+ "title": "Mon Feb 8 · 182/365 Day 25",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 25"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 25"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 25"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 24: Pickup, curbside and the store as a fulfillment point: the customer's side. Takeaway. Customers choose pickup and curbside for speed, savings and certainty, so a store keeps them by getting all four moments right, from the promise to the handoff, and treats each pickup as a chance for a store visit. Sales and Teaching Sales, Day 24: Teaching it: staffing and coaching across personality types. Takeaway. Build a team with range on purpose: test for listening and questions in the interview, mix styles on every shift, and coach the leak instead of the label. Evidence-Based Technical Analysis, Day 24: Valid arguments: affirming versus denying the consequent. Takeaway. A result that fits your idea can't prove it, because rivals fit too; a result that contradicts a firm prediction carries real logical weight."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Monday, February eighth, Day 25 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 25: One view of the customer and one view of the inventory."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 3, the section on making omnichannel retailing work: integrated information and supply chain systems. Read it in your own book, before or after this lesson. Note what the book says a retailer needs to connect behind the scenes so customers see one company. List what it says about customer data across channels and about inventory visibility. Watch for any example of a retailer whose systems weren't connected and what it cost."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 25",
+   "voice": "anchor",
+   "text": "Welcome back. Yesterday you saw pickup from the customer's car. Today we go behind the curtain to the two systems that make every omnichannel promise possible: one view of each customer, and one view of each item in stock. When either breaks, the customer feels it in seconds."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Customers choose pickup for speed, savings and certainty. The four moments are confirmation, ready message, arrival and handoff. Substitutions are the riskiest part, and every pickup is a chance for a store visit."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. A customer spends heavily with your company, half online and half in your store. Yet your store's loyalty screen shows her as an average shopper, and she gets no thank-you offers. How can a company's best customer look ordinary? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Why integration",
+   "voice": "anchor",
+   "text": "Here's the core idea. Customers don't see channels; they see one company. They expect the store to know their online order, the website to know their store purchases, and both to know what's in stock. Watch for how the book describes the need to integrate systems across channels."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "One view of the customer",
+   "voice": "anchor",
+   "text": "One view of the customer means one record that holds every purchase, return, question and preference, whatever channel it came through. It's usually tied together by a loyalty number, an account login, an email or a phone number. Without it, the same person shows up as several strangers."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "What it makes possible",
+   "voice": "anchor",
+   "text": "With one customer view, a store associate can find an online order for a return, see that a customer usually buys a certain size, or recognize a top customer. Marketing can send offers based on everything she buys, not half of it. Customer service doesn't ask her to repeat her story."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What is one view of the customer? One record of every purchase and contact across channels. What ties it together? A loyalty number, login, email or phone number. Name one thing it makes possible: finding online orders in store, fitting offers or recognizing top customers."
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "One view of the inventory",
+   "voice": "anchor",
+   "text": "One view of the inventory means every channel sees the same, accurate count of each item in every location: warehouses, stores and units in transit. The website can then say 'three in stock at your store' and be right, and the store can see what the warehouse holds for an endless-aisle order."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "What it makes possible",
+   "voice": "anchor",
+   "text": "With one inventory view, the company can promise pickup in two hours, ship from the store nearest the customer, and send clearance items to wherever they'll sell. Without it, the website promises items that aren't there and cancels orders, or hides items that are."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What is one view of the inventory? One accurate count of each item, in every location, seen by every channel. Name one thing it makes possible: accurate in-stock messages, ship-from-store or moving stock where it sells. What happens without it? Broken promises and cancelled orders."
+  },
+  {
+   "type": "gap",
+   "id": "g015",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Accuracy is the weak link",
+   "voice": "anchor",
+   "text": "The weak link is accuracy. A system can say four units while the shelf has one, because of theft, damage, a mis-scan or an item put in the wrong place. Chapter 10 covers how counts go wrong. Today's point: an integrated system is only as good as the counts the store feeds it."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
+   "label": "Safety buffers",
+   "voice": "anchor",
+   "text": "Retailers protect promises with a safety buffer: the website won't offer pickup unless the system shows more than a set number of units. If the buffer is two, a store showing two or fewer units shows 'limited stock' or 'not available for pickup'. Buffers trade some lost online sales for fewer broken promises."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why can the system be wrong? Theft, damage, mis-scans and misplaced items. What is a safety buffer? A minimum count below which pickup isn't offered. What does it trade? Some lost online sales for fewer cancelled orders and broken promises."
+  },
+  {
+   "type": "gap",
+   "id": "g019",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. The company's best customer looks ordinary because her online and store purchases sit in two records, so each channel sees only half of her. One customer view adds them together, and she becomes the top customer she really is. Example two shows the math."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "The privacy side",
+   "voice": "anchor",
+   "text": "One view of the customer carries a responsibility. Customers share data to get better service, and they expect it to be protected and used to help them, not to surprise or pressure them. We'll come back to privacy and trust later in this chapter."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "The store's role",
+   "voice": "anchor",
+   "text": "The store's role is bigger than it looks. Associates ask for the loyalty number or phone at checkout, so purchases land on the right record. They scan every item correctly, receive deliveries carefully and fix shelf counts when they find errors. Every one of those habits makes the company's promises true."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why does asking for the loyalty number matter? It puts the purchase on the customer's single record. Name two store habits that keep inventory data honest: careful scanning, careful receiving, fixing counts when errors are found. Why does it matter? Online promises depend on store data."
+  },
+  {
+   "type": "gap",
+   "id": "g024",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "When it isn't integrated",
+   "voice": "anchor",
+   "text": "When systems aren't integrated, customers feel it. 'We can't see website orders here.' 'Our system says you have it; I don't know why it's not here.' 'That's a different department.' Every one of those lines tells the customer the company is several businesses pretending to be one."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "Now the P&L thread. For the model store, inventory errors cost twice: a cancelled pickup order loses the sale and wastes the labor spent looking for the item, which lands on the labor line. Accurate counts protect both sales and paid hours."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "When it works",
+   "voice": "anchor",
+   "text": "Picture it working. A customer checks the app at lunch, sees two lamps at your store, orders for pickup, and gets a ready message an hour later. At the counter, the associate finds her by name and confirms last month's online return went through. One record, one count, one company."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Who creates the data",
+   "voice": "anchor",
+   "text": "Who creates this data? Everyone in the store. Cashiers create sales records, receivers create inventory records, and the service desk creates return records. Headquarters builds the systems, but the store makes most of the entries that feed them every single day, which is why store habits decide whether they work."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'Our online promises are only as good as our store counts, so my team scans carefully, fixes counts when they find errors, and always asks for the loyalty number so every customer's purchases land in one place.' That shows you understand the system behind the shelf."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Saying 'the system is wrong' and leaving the count unfixed. Skipping the loyalty number to speed up the line. Receiving trucks without checking what arrived. And treating data entry as clerical work, when it's what makes the store's promises true."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Integrated systems: connected records shared by all channels. Single customer view: one record of each customer across channels. Inventory visibility: every channel seeing the same, accurate stock counts. Safety buffer: the minimum count below which an item isn't promised online. Order cancellation: an order the retailer can't fill."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Omnichannel promises rest on one record of each customer and one accurate count of each item, and the store keeps both honest with clean scans, careful receiving, fixed counts and a loyalty number on every sale."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: keeping brand, price and assortment consistent across channels, and what happens when they don't match."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The customer the system doesn't know. A customer brings an online order to your service desk to return. The associate can't find the order in the store system and asks for a printed receipt, which she doesn't have. The customer says she has bought from the company for years, online and in this store, and is frustrated that 'nobody here knows who I am.' A line is forming behind her. Using today's lesson, what would you do?"
+  },
+  {
+   "type": "gap",
+   "id": "g035",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Diagnosis: the customer expects one company with one record of her; the store either can't see online orders or the associate doesn't know how to look them up. Actions: (1) solve today's problem: look up the order by her email, phone or order number, or use the company's process for online returns without a printed receipt; (2) apologize once, simply, and thank her for her loyalty; (3) find out whether the store system can find online orders, and if it can, train every desk associate on how; if it can't, document the gap and send it to your district manager with how often it happens; (4) make asking for the loyalty number or phone at checkout a team habit so her store purchases land on her record too. Why it matters: customers see one company; each 'we can't see that here' tells a loyal customer she's a stranger."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A loyal customer's online and store purchases sit in separate records. What is the most likely result?",
+   "o": [
+    "Nothing changes",
+    "Her purchases are counted twice",
+    "Each channel sees only part of her, so she may look like an ordinary customer",
+    "She gets double rewards"
+   ],
+   "a": 2,
+   "why": "Split records hide her true value.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A loyal customer's online and store purchases sit in separate records. What is the most likely result? A: Nothing changes. B: Her purchases are counted twice. C: Each channel sees only part of her, so she may look like an ordinary customer. D: She gets double rewards.",
+    "audio_right": "That's right. Split records hide her true value.",
+    "audio_wrong": "The answer is C, Each channel sees only part of her, so she may look like an ordinary customer. Split records hide her true value."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "Why does asking for a loyalty number or phone at checkout matter for omnichannel?",
+   "o": [
+    "It slows the line on purpose",
+    "It puts the purchase on the customer's single record",
+    "It sets the item's price",
+    "It replaces the receipt"
+   ],
+   "a": 1,
+   "why": "That's how store purchases join the one customer view.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why does asking for a loyalty number or phone at checkout matter for omnichannel? A: It slows the line on purpose. B: It puts the purchase on the customer's single record. C: It sets the item's price. D: It replaces the receipt.",
+    "audio_right": "That's right. That's how store purchases join the one customer view.",
+    "audio_wrong": "The answer is B, It puts the purchase on the customer's single record. That's how store purchases join the one customer view."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "The website says three units are at your store, but the shelf has none. Which store habit would most likely prevent this?",
+   "o": [
+    "Closing the pickup counter",
+    "Raising the price",
+    "Adding more signs",
+    "Fixing counts when errors are found and scanning and receiving carefully"
+   ],
+   "a": 3,
+   "why": "Online promises rest on store count accuracy.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. The website says three units are at your store, but the shelf has none. Which store habit would most likely prevent this? A: Closing the pickup counter. B: Raising the price. C: Adding more signs. D: Fixing counts when errors are found and scanning and receiving carefully.",
+    "audio_right": "That's right. Online promises rest on store count accuracy.",
+    "audio_wrong": "The answer is D, Fixing counts when errors are found and scanning and receiving carefully. Online promises rest on store count accuracy."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "What does a safety buffer of two units do?",
+   "o": [
+    "Doubles the price",
+    "Makes the store order two more units",
+    "Adds two units to every order",
+    "Stops pickup from being offered when the system shows two or fewer units"
+   ],
+   "a": 3,
+   "why": "Below the buffer, the item isn't promised online.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. What does a safety buffer of two units do? A: Doubles the price. B: Makes the store order two more units. C: Adds two units to every order. D: Stops pickup from being offered when the system shows two or fewer units.",
+    "audio_right": "That's right. Below the buffer, the item isn't promised online.",
+    "audio_wrong": "The answer is D, Stops pickup from being offered when the system shows two or fewer units. Below the buffer, the item isn't promised online."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "In the buffer model, no buffer nets $3,100 and a buffer of 2 nets $1,800 a month. What's the best conclusion?",
+   "o": [
+    "Improving count accuracy pays more than hiding low-count items",
+    "Pickup should be stopped",
+    "The store should raise the buffer to five",
+    "Buffers always pay"
+   ],
+   "a": 0,
+   "why": "When most low-count orders can be filled, accuracy beats a buffer.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In the buffer model, no buffer nets $3,100 and a buffer of 2 nets $1,800 a month. What's the best conclusion? A: Improving count accuracy pays more than hiding low-count items. B: Pickup should be stopped. C: The store should raise the buffer to five. D: Buffers always pay.",
+    "audio_right": "That's right. When most low-count orders can be filled, accuracy beats a buffer.",
+    "audio_wrong": "The answer is A, Improving count accuracy pays more than hiding low-count items. When most low-count orders can be filled, accuracy beats a buffer."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: name one store habit, from checkout to receiving, that quietly decides whether your company's online promises come true, and how you'd make it automatic for your team.",
+   "done_id": "rm-d25"
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 25: Attunement sample case: practical exercises."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: To Sell Is Human, Ch 4 Attunement, the Sample Case at the end of the chapter. Read it in your own book, before or after this lesson. Read the Sample Case, Pink's set of short exercises for building attunement. As you read, sort each exercise into one of two piles: 'do on myself' and 'do with a team.' Watch for a self-assessment of where you sit on the introvert-extravert scale, the empty-chair idea, mapping who talks in a conversation, and looking for unusual things in common. Exercise titles vary by edition; get the idea of each."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 25",
+   "voice": "anchor",
+   "text": "Welcome back. Today is a reading day, the end of Pink's attunement chapter. Each of his chapters on the new ABCs closes with a sample case: a toolkit of short exercises rather than more argument. Today you'll work through three of them. Tomorrow's floor lab takes two more out onto the floor."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. The ambivert finding? The middle of the scale moved others best in the research Pink describes. The two leaks? Volume for quiet people, rate for talkers. The interview tool? Weights decided in advance, a hidden-need role play, and the same scale for everyone."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Most store decisions, a new layout, a return policy, a schedule change, get made in a back room by people who won't be on the floor when the change hits. Who is missing from that room, and how do you bring their perspective in? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "What a sample case is for",
+   "voice": "anchor",
+   "text": "Pink's sample cases turn ideas into reps. Reading about attunement doesn't make you attuned, any more than reading about squats makes you strong. Each exercise is small enough to try this week. Your job today isn't to do them all. It's to pick the few that fit your real situation and schedule them."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Exercise one",
+   "voice": "anchor",
+   "text": "First, watch for a self-assessment. Pink points readers to a short questionnaire to see where they sit between introvert and extravert. The point isn't the score itself; it's knowing your default, so you know which way you're likely to leak. Worked example two uses our own quick ten-item check, not Pink's, to show how to read a result."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Reading the result",
+   "voice": "anchor",
+   "text": "Treat any result as a starting point. A score near the middle says you have range to use. A score near one end says which dial you'll need to practice most. And people score differently in different settings: someone quiet at a party may be chatty at work. Write down your default for the floor specifically."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "What is the self-assessment for? Knowing your default so you know your likely leak. Is the score a fixed label? No. It's a starting point, and it can shift by setting. If you score near the quiet end, which dial needs practice? Dialing up: approach and initiative."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Exercise two",
+   "voice": "anchor",
+   "text": "Second, watch for the empty chair. Pink describes a company founder who kept an empty chair in meetings to stand for the customer, the most important person, who's never in the room. It's a simple, physical reminder to ask, before any decision: how will this land for the person in that chair?"
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Using it in a store",
+   "voice": "anchor",
+   "text": "In a store, the chair can stand for the customer, but also for whoever is absent: the closing shift that inherits a messy floor, or the associates who'll live with a schedule change. Before a decision, someone asks out loud, 'What would the person in the chair say?' Everyone has to answer it, not just the manager."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "What does the empty chair stand for? The person affected by a decision who isn't in the room, usually the customer. In a store, who else could sit in it? The closing shift, or associates affected by a change. What question goes with it? 'What would the person in the chair say?'"
+  },
+  {
+   "type": "gap",
+   "id": "g057",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Exercise three",
+   "voice": "anchor",
+   "text": "Third, mimicry practice. You learned watch, wait, fade on Day 18. The sample case pushes you to practice it deliberately in low-stakes settings before using it with customers. Pick one conversation a day, maybe with a friend or a cashier, and practice one thing only: matching their pace, or using their exact words once."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "A practice plan",
+   "voice": "anchor",
+   "text": "Make the plan tiny. Week one: pace only. Week two: words only. Week three: both, in real customer conversations. After each, one line in your journal: what you matched, and whether it felt natural or forced. If it felt forced, fade it more. The goal is matching they'd never notice."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. The customer and the people on the floor are usually missing from the room where decisions get made. The empty chair brings them back. It costs nothing, takes ten seconds per decision, and turns perspective-taking from a nice idea into a habit the whole meeting practices."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Teaching it",
+   "voice": "anchor",
+   "text": "Teaching half. Try the chair in your next team meeting. Put an actual chair at the table, say who it stands for, and appoint a different associate each week to speak for it. That associate's job is to ask the question before every decision. Rotating the role means everyone practices perspective-taking, not just you."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Reading the sample case and doing none of it. Trying every exercise in one week. Treating a questionnaire score as who you are. Leaving the chair in the room but never asking its question. And practicing mimicry on customers before it's natural, so it comes across as copying."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Does the empty chair change a meeting? An agenda count. Step 1: Model count: in a weekly managers' meeting, count agenda decisions where someone explicitly discussed how the customer or the floor team would be affected. Step 2: Before the chair: 2 of 9 decisions (2 divided by 9 is about 22 percent). Step 3: After four weeks with the chair and a rotating 'chair speaker': 7 of 10 decisions (7 divided by 10 = 70 percent)."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Change: 70 percent minus 22 percent is about 48 percentage points. Step 5: Caution: counting it may itself make people more careful. That's fine; the goal is the habit. Recheck after two more months to see whether it lasts. The point to keep: A ten-second ritual can change how often a meeting considers the people who aren't in it; count it to be sure. (Model numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Reading a quick ten-item self-check. Step 1: Our own ten-item check, not Pink's and not a validated test: rate each statement from 1 (not like me) to 5 (very like me), for example 'I start conversations with strangers easily.' Step 2: Answers: 4, 2, 3, 5, 3, 2, 4, 3, 3, 4. Total: 4 and 2 and 3 and 5 and 3 and 2 and 4 and 3 and 3 and 4 = 33. Step 3: Range: the lowest possible total is 10 (all 1s) and the highest is 50 (all 5s); the midpoint is (10 and 50) divided by 2 = 30."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: 33 is 3 points above the midpoint, slightly toward the outgoing side, well inside the middle band we'll use for practice (24 to 36). Step 5: Reading: lots of range, with a slight lean toward talking. Likely leak: rate. First habit: one question before any recommendation. The point to keep: A self-check is useful only for what it suggests you practice; read it as a lean and a likely leak, not a label. (Our own model, not a validated test.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Sample case: Pink's end-of-chapter toolkit of short exercises. Self-assessment: a check of where you sit between introvert and extravert. Empty chair: a seat that stands for the person affected but absent. Chair speaker: the team member who voices that person's view. Deliberate practice: one small skill, repeated on purpose, with feedback."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'I know my default and my likely leak. Before a decision, I ask what the person in the chair would say. And I practice one small skill at a time until it's natural.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Attunement grows through small exercises you actually do: know your default, give the absent person a chair, and practice mimicry in low-stakes reps first."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow's floor lab takes two more sample-case ideas onto the floor: finding unusual things in common with customers, and mapping who really talks in a conversation."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The return policy decided in the back room. Your managers' meeting is about to approve a new rule: returns without a receipt get store credit only, effective Monday. Everyone agrees it will cut return fraud. The meeting is five minutes from ending, and nobody has mentioned how it will play out at the service desk on Monday morning. Use the empty chair. Who should be in it, what would they say, and what would you add before approving the rule?"
+  },
+  {
+   "type": "gap",
+   "id": "g072",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Put two people in the chair: the honest customer without a receipt and the service-desk associate who has to explain the rule. The customer would say: 'I've shopped here for years and lost the receipt; why am I treated like a thief?' The associate would say: 'I'll get the anger with no warning and no script.' Before approving, add: a clear sign at the desk and on receipts starting a week early, a short, respectful script the associate can use ('I can do store credit today, and if you paid by card I can look it up'), a way to find card purchases, and a check-in after two weeks counting complaints and fraud cases. The rule may still be right; the chair makes sure it lands well for the people who weren't in the room."
+  },
+  {
+   "type": "bridge",
+   "id": "b074",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "What is the main purpose of the exercises in Pink's sample case?",
+   "o": [
+    "To summarize the chapter's research",
+    "To turn the chapter's ideas into small reps you can practice this week",
+    "To test your memory of the chapter",
+    "To replace on-the-job practice"
+   ],
+   "a": 1,
+   "why": "Ideas become skills through practice.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. What is the main purpose of the exercises in Pink's sample case? A: To summarize the chapter's research. B: To turn the chapter's ideas into small reps you can practice this week. C: To test your memory of the chapter. D: To replace on-the-job practice.",
+    "audio_right": "That's right. Ideas become skills through practice.",
+    "audio_wrong": "The answer is B, To turn the chapter's ideas into small reps you can practice this week. Ideas become skills through practice."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "Why take a self-assessment of where you sit between introvert and extravert?",
+   "o": [
+    "To know your default and so your likely leak",
+    "To find out whether you can sell at all",
+    "To label yourself permanently",
+    "To decide which job to apply for"
+   ],
+   "a": 0,
+   "why": "Knowing your lean tells you which dial to practice.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why take a self-assessment of where you sit between introvert and extravert? A: To know your default and so your likely leak. B: To find out whether you can sell at all. C: To label yourself permanently. D: To decide which job to apply for.",
+    "audio_right": "That's right. Knowing your lean tells you which dial to practice.",
+    "audio_wrong": "The answer is A, To know your default and so your likely leak. Knowing your lean tells you which dial to practice."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "On our ten-item check (range 10 to 50), a total of 33 is best read as:",
+   "o": [
+    "Strongly introverted",
+    "Strongly extraverted",
+    "Unusable",
+    "Near the middle, with a slight lean toward outgoing"
+   ],
+   "a": 3,
+   "why": "The midpoint is 30; 33 is a slight lean with lots of range.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. On our ten-item check (range 10 to 50), a total of 33 is best read as: A: Strongly introverted. B: Strongly extraverted. C: Unusable. D: Near the middle, with a slight lean toward outgoing.",
+    "audio_right": "That's right. The midpoint is 30; 33 is a slight lean with lots of range.",
+    "audio_wrong": "The answer is D, Near the middle, with a slight lean toward outgoing. The midpoint is 30; 33 is a slight lean with lots of range."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "In a store meeting, the empty chair is most useful when someone asks:",
+   "o": [
+    "'Who sat there last week?'",
+    "'Can we finish early?'",
+    "'What would the person in the chair say about this decision?'",
+    "'Who's in charge here?'"
+   ],
+   "a": 2,
+   "why": "The ritual works only if its question gets asked.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. In a store meeting, the empty chair is most useful when someone asks: A: 'Who sat there last week?'. B: 'Can we finish early?'. C: 'What would the person in the chair say about this decision?'. D: 'Who's in charge here?'.",
+    "audio_right": "That's right. The ritual works only if its question gets asked.",
+    "audio_wrong": "The answer is C, 'What would the person in the chair say about this decision?'. The ritual works only if its question gets asked."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q079",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "Why rotate who speaks for the empty chair each week?",
+   "o": [
+    "So everyone practices perspective-taking, not just the manager",
+    "So the manager can skip meetings",
+    "To keep meetings shorter",
+    "Because one person would get bored"
+   ],
+   "a": 0,
+   "why": "Rotating the role spreads the habit.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why rotate who speaks for the empty chair each week? A: So everyone practices perspective-taking, not just the manager. B: So the manager can skip meetings. C: To keep meetings shorter. D: Because one person would get bored.",
+    "audio_right": "That's right. Rotating the role spreads the habit.",
+    "audio_wrong": "The answer is A, So everyone practices perspective-taking, not just the manager. Rotating the role spreads the habit."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: who belongs in the empty chair in the meetings or decisions you're part of, and what would they say about the next one?",
+   "done_id": "sales-d25"
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 25: Hume's problem: why past patterns can't be proven to continue."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 3, the section on the problem of induction (page numbers not confirmed; about 4 pages; watch for how Aronson presents David Hume and what he says science does in response). Read it in your own book, before or after this lesson. Before reading, write down the longest-working trading pattern you know of. After reading, write what would have to stay the same for it to keep working."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 25",
+   "voice": "anchor",
+   "text": "Welcome back. Yesterday you saw that evidence fitting a claim can't prove it, because rival explanations fit too. Today goes deeper. Even with no rivals at all, can past cases ever prove what happens next? The Scottish philosopher David Hume, writing in the seventeen hundreds, said no, and nobody has fully answered him since."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. An if-then has an antecedent and a consequent. Affirming the antecedent and denying the consequent are valid; affirming the consequent and denying the antecedent are traps. A profitable backtest is consistent with an edge, never proof of one."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. If nobody can prove that past patterns will continue, why should anyone backtest at all? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Hume's question",
+   "voice": "anchor",
+   "text": "Hume noticed that all our reasoning about the future rests on an assumption: that the future will resemble the past. The sun has risen every day, so we expect it tomorrow. But what justifies that expectation? Not deduction: there's no contradiction in imagining tomorrow being different. And not induction either, as you'll see in a moment."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "The circle",
+   "voice": "anchor",
+   "text": "Why not induction? Because the only evidence that the future resembles the past is that, in the past, the future resembled the past. Using induction to justify induction is circular. That's the problem of induction: no non-circular argument shows that past regularities must continue. Hume's own view was that we rely on habit, not proof."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What assumption sits under all reasoning about the future? That it will resemble the past. Why can't deduction justify it? A different tomorrow isn't a contradiction. Why can't induction? That would be circular."
+  },
+  {
+   "type": "gap",
+   "id": "g089",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "The turkey",
+   "voice": "anchor",
+   "text": "Bertrand Russell told a version with a chicken, and Nassim Taleb later told it with a turkey. A turkey is fed every day, and each feeding raises its confidence that people are kind to turkeys. The day before Thanksgiving, its confidence is at its highest, and it's about to be badly wrong. Hundreds of days of evidence said nothing about the one day that mattered."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Markets make it worse",
+   "voice": "anchor",
+   "text": "In physics, we have good reasons to think the laws don't change. Markets are different. They're made of people, rules, technology and money flows that keep changing. A pattern can be real for years, then fade as conditions shift or as more traders exploit it. So for a trader, the problem of induction isn't just philosophy; it's a working risk."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What's the turkey's mistake? Treating many past cases as a guarantee. Why is induction riskier in markets than in physics? Markets are made of people and conditions that change. What can happen to a real pattern? It can fade as conditions shift or traders exploit it."
+  },
+  {
+   "type": "gap",
+   "id": "g093",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "What Hume is not saying",
+   "voice": "anchor",
+   "text": "Be careful not to overstate Hume. He isn't saying patterns usually break, or that the past is useless. He's saying that no logical argument can guarantee a pattern continues. Plenty of patterns do continue, and expecting that is reasonable. The point is that the expectation is a bet, never a proof, so it should be sized and watched like one."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Why backtest if nothing can be proven? Because the alternative isn't certainty; it's guessing. A careful test doesn't guarantee the future, but it beats belief, authority and memory at estimating what's likely. Science's response to Hume is to accept uncertainty, use evidence anyway, and keep checking."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Living with Hume",
+   "voice": "anchor",
+   "text": "Three working habits follow. Hold every edge provisionally: it's your best current estimate, not a law. Prefer edges with a reason that might keep them alive, such as a lasting human behavior, over unexplained quirks. And monitor live results against the test, with a written rule for what decline would mean the pattern has changed. Watch for how Aronson frames science's answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Name the three habits. Hold edges provisionally, prefer edges with a lasting reason, and monitor with a written decline rule. Does a lasting reason prove an edge will continue? No. It just makes continuation more plausible than an unexplained quirk."
+  },
+  {
+   "type": "gap",
+   "id": "g098",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs twenty-seven, verse one: do not boast about tomorrow, for you do not know what a day may bring. Hume reached a similar humility by a very different road. A trader can plan carefully and work hard, and still hold every forecast with an open hand."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, last year's holiday sales are the starting point for this year's orders. That's induction, and it's sensible. A good manager still watches the first weeks closely, because a new competitor, a change in traffic or a shift in what customers want can break the pattern. Plan from the past; check against the present."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating a long track record as a guarantee. Giving up on testing because the future is uncertain. Trusting an edge more simply because it's old. And having no written rule for when live results mean a pattern has changed, so you only notice after the damage."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: When the future doesn't match the past. Step 1: A rule is built on five years of data: 400 trades, average +$12 a trade after costs. Step 2: The same rule, untouched, runs on the next two years, data not used to build it: 150 trades, average +$4 a trade after costs. Step 3: Share of the edge retained equals $4 divided by $12 about 33 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Out-of-sample total equals 150 times $4 equals +$600, versus 150 times $12 equals +$1,800 if the past had repeated exactly. Step 5: Shortfall equals $1,800 minus $600 equals $1,200. The rule still made money, but much less than its past promised. The point to keep: Expect some decay when a rule meets new data. A rule worth keeping still clears zero and its benchmark out of sample. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: A decline rule written before going live. Step 1: Test result: 500 trades, average +$10 a trade after costs, worst peak-to-trough drawdown $1,200 (illustration). Step 2: Decline rule 1: a live drawdown deeper than 1.5 times $1,200 equals $1,800 means stop and review. Step 3: Decline rule 2: after 100 live trades, an average below $0 after costs means stop and review."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Live check at trade 60: down $1,350 from the peak. $1,350 is less than $1,800, so the plan continues. Step 5: At trade 100 the average is +$3: below the test's +$10 but above $0, so the plan continues, with a note that the edge looks smaller. The point to keep: Hume says patterns can break; a rule written in advance decides what counts as broken before emotion does. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Problem of induction: no non-circular argument shows past patterns must continue. Uniformity assumption: the belief that the future will resemble the past. Provisional: held as a best current estimate. Regime change: a shift in market conditions that changes how a pattern behaves. Decline rule: a preset line for deciding a pattern has changed."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'The past informs; it doesn't promise. I trade my best estimate and keep checking whether the world still matches it.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. No amount of past data can logically guarantee the future, so hold every edge provisionally, prefer edges with lasting reasons, and monitor with a written decline rule."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow, Karl Popper's answer to Hume: since confirmations can't prove a theory, science advances by trying hard to refute it."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Ten Decembers. A newsletter advertises a seasonal pattern: 'Our index trade has worked ten Decembers in a row. It can't miss.' A friend wants to put a large share of his account on it this December. Using today's lesson, what would you point out to him?"
+  },
+  {
+   "type": "gap",
+   "id": "g111",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Ten Decembers is ten cases: thin inductive evidence, and the problem of induction means even a long record can't guarantee the next one. Like the turkey, confidence can be highest right before a pattern breaks. Ask how many seasonal patterns the newsletter scanned before advertising this one, whether there's a lasting reason it should work, and how it compares with simply holding the index in December. If he trades it, it's provisional : size it so one failure is survivable, and write in advance what result would mean it has stopped working."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Hume's problem of induction says that:",
+   "o": [
+    "Induction is always wrong",
+    "Deduction can prove the future",
+    "No non-circular argument shows past patterns must continue",
+    "Patterns never continue"
+   ],
+   "a": 2,
+   "why": "The issue is justification, not that patterns always fail.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Hume's problem of induction says that: A: Induction is always wrong. B: Deduction can prove the future. C: No non-circular argument shows past patterns must continue. D: Patterns never continue.",
+    "audio_right": "That's right. The issue is justification, not that patterns always fail.",
+    "audio_wrong": "The answer is C, No non-circular argument shows past patterns must continue. The issue is justification, not that patterns always fail."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Why can't induction justify itself?",
+   "o": [
+    "Using induction's past success to justify it is circular",
+    "It uses too few cases",
+    "It's really deduction",
+    "It ignores costs"
+   ],
+   "a": 0,
+   "why": "That's the circle Hume pointed out.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why can't induction justify itself? A: Using induction's past success to justify it is circular. B: It uses too few cases. C: It's really deduction. D: It ignores costs.",
+    "audio_right": "That's right. That's the circle Hume pointed out.",
+    "audio_wrong": "The answer is A, Using induction's past success to justify it is circular. That's the circle Hume pointed out."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "The turkey's mistake was:",
+   "o": [
+    "Trusting authority",
+    "Having too little data",
+    "Using deduction",
+    "Treating many past days as a guarantee about the next one"
+   ],
+   "a": 3,
+   "why": "Hundreds of cases said nothing about the day that mattered.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. The turkey's mistake was: A: Trusting authority. B: Having too little data. C: Using deduction. D: Treating many past days as a guarantee about the next one.",
+    "audio_right": "That's right. Hundreds of cases said nothing about the day that mattered.",
+    "audio_wrong": "The answer is D, Treating many past days as a guarantee about the next one. Hundreds of cases said nothing about the day that mattered."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Why is the problem sharper in markets than in physics?",
+   "o": [
+    "Markets have less data",
+    "Market conditions and participants keep changing",
+    "Physics has no patterns",
+    "Markets are random by law"
+   ],
+   "a": 1,
+   "why": "Patterns can fade as conditions shift or get exploited.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Why is the problem sharper in markets than in physics? A: Markets have less data. B: Market conditions and participants keep changing. C: Physics has no patterns. D: Markets are random by law.",
+    "audio_right": "That's right. Patterns can fade as conditions shift or get exploited.",
+    "audio_wrong": "The answer is B, Market conditions and participants keep changing. Patterns can fade as conditions shift or get exploited."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q118",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "A rule averaged +$12 in its building data and +$4 on new data. What share of the edge was retained?",
+   "o": [
+    "12%",
+    "25%",
+    "About 33%",
+    "300%"
+   ],
+   "a": 2,
+   "why": "4 ÷ 12 ≈ 33%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A rule averaged +$12 in its building data and +$4 on new data. What share of the edge was retained? A: 12 percent. B: 25 percent. C: About 33 percent. D: 300 percent.",
+    "audio_right": "That's right. 4 divided by 12 ≈ 33 percent.",
+    "audio_wrong": "The answer is C, About 33 percent. 4 divided by 12 ≈ 33 percent."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b119",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write the decline rule you'd use to decide that a pattern you trade has stopped working.",
+   "done_id": "aron-d25"
+  },
+  {
+   "type": "bridge",
+   "id": "b120",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 25 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 26."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  89,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

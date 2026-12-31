@@ -1,0 +1,1224 @@
+{
+ "date": "2027-02-25",
+ "title": "Thu Feb 25 · 182/365 Day 42",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 42"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 42"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 42"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 41: Practice day: multiattribute lab. Takeaway. Build the model from customers, find the biggest gap value, fund the fix with the most points per dollar, and confirm it on the P&L before you ask for money. Sales and Teaching Sales, Day 41: Trading lab: explanatory style after a losing day. Takeaway. Explain a losing day with process first: own the specific rule breaks, accept planned losses as normal, and judge the plan over many trades, not one day. Evidence-Based Technical Analysis, Day 41: Populations and samples: what a backtest can and can't see. Takeaway. A backtest is a sample from a population that includes the future; trust it only as far as it's representative, free of missing cases, and sized by independent trades rather than bars."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Thursday, February twenty-fifth, Day 42 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 42: Week 6 review and case: the garden center customers love but don't always find."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Review Chapter 4 from Days 36-41 (need recognition, information search, the multiattribute model and its uses, purchase and post-purchase). No new reading. Today's case, Greenway Garden Center, is an original composite written for this course, not a book case. If your edition pairs a case with Chapter 4, read it too and answer the same five questions. Read it in your own book, before or after this lesson. Before the lesson, write one line for each day this week: the idea you'd most want to remember. Then read the case facts in the lesson and draft your five case answers: target market, format, advantage, challenge, recommendation. Add a sixth: which buying stage is losing the most customers?"
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 42",
+   "voice": "anchor",
+   "text": "Welcome to the week six review. This week followed one customer through the whole buying process, from the first flicker of a need to the moment she decides whether to come back. Today we review it fast, then use all of it on a case."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "How today works",
+   "voice": "anchor",
+   "text": "Here's how today works. A quick pass through each day, with pause-checks. Then a case: a garden center that wins customers' comparisons but loses them at other stages. Then two worked examples, a scenario and a quiz across the week."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Day 36 review",
+   "voice": "anchor",
+   "text": "Day 36: every purchase starts with need recognition. Utilitarian needs are jobs to get done, judged by performance; hedonic needs are feelings, like fun or reward. Most trips mix both. Retailers spark needs with ads and displays, and count only the sales a reminder truly adds."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Day 37 review",
+   "voice": "anchor",
+   "text": "Day 37: customers search in memory first, then outside it: retailer, independent and personal sources. They search while the benefit beats the cost; price, risk and inexperience raise search, while time pressure and trust lower it. The store's job is to be found, then end the search in its favor."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. How do you serve a utilitarian trip compared with a hedonic one? Fast and certain, versus worth the visit. What decides how long a customer searches? Expected benefit against cost. Name two tools that end the search in your favor. Clear information, honest associates, enough choice or fair price policies."
+  },
+  {
+   "type": "gap",
+   "id": "g009",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Day 38 review",
+   "voice": "anchor",
+   "text": "Day 38: the multiattribute model. Each option is a bundle of attributes. Multiply the customer's belief about each option's performance by the weight she gives each attribute, then add. It's compensatory, beliefs are perceptions, and different customers carry different weights, so the same stores rank differently."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Day 39 review",
+   "voice": "anchor",
+   "text": "Day 39: four levers. Get into the consideration set. Raise beliefs, by improving or by correcting a wrong perception. Shift weights toward attributes you win, honestly. Add a new benefit rivals can't copy quickly. Choose the lever with the most points per dollar, and prove it small first."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. How do you score an option? Beliefs times weights, added up. Why can a store with higher prices win? Strength on heavily weighted attributes compensates. Which lever comes first, and why? Getting on the list, because a store that isn't considered never gets scored."
+  },
+  {
+   "type": "gap",
+   "id": "g013",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Day 40 review",
+   "voice": "anchor",
+   "text": "Day 40: a choice can still be lost at checkout, through surprise costs, lines and empty shelves, or after the sale, when performance falls short of expectations. Satisfaction is performance against the promise. Satisfied isn't loyal, and many unhappy customers leave without a word."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Day 41 review",
+   "voice": "anchor",
+   "text": "Day 41: the lab. Model one customer group, get weights and beliefs from customers, score every option, find the biggest gap value, rank fixes by points per thousand dollars, and confirm the winner on the P&L. Run a sensitivity check before you present."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Name one online and one store purchase barrier. Surprise shipping and a long peak line, for example. How is satisfaction judged? Performance against expectations. What's a gap value? Weight times the belief gap to the leader. How do you rank fixes? Points per dollar, then a P&L check."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "The case: Greenway",
+   "voice": "anchor",
+   "text": "Now the case. Greenway Garden Center is an invented composite: an independent garden center with two locations, about three million dollars in yearly sales at a forty-five percent gross margin. About sixty percent of sales come from March through June. Its rival is a home improvement chain's seasonal garden department."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "The case: the survey",
+   "voice": "anchor",
+   "text": "A survey of new homeowners, Greenway's target group, gives these weights: price seven, plant quality eight, advice eight, convenience six. Greenway scores two hundred three; the chain, one ninety. Greenway leads on plant quality and advice and trails on price and convenience. These are model figures."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "The case: the friction",
+   "voice": "anchor",
+   "text": "Yet many new homeowners never visit. Greenway sits on a side road, and its website shows no inventory, so people researching plants online never see it. On spring Saturdays, checkout lines run about twenty minutes and some shoppers leave carts. And some new gardeners lose plants in the first month and quietly don't return; few know about Greenway's one-year plant guarantee."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "The case: the options",
+   "voice": "anchor",
+   "text": "The owner has budget for one major move. A: cut prices ten percent to match the chain. B: fix the buying journey: online inventory and plant pages, mobile checkout at the spring peak, and plant-care texts that also explain the guarantee. C: open a third location on the highway."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Who is Greenway's target customer? New homeowners. Does Greenway win their evaluation? Yes, two hundred three to one ninety. Then where is it losing them? At search, where it's not found online; at purchase, in spring lines; and after the sale, when plants fail and the guarantee is unknown."
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Questions one and two",
+   "voice": "anchor",
+   "text": "Question one: target market. New homeowners who want healthy plants and good advice, many of them inexperienced gardeners. Question two: format. A specialty garden retailer: a narrower assortment than the chain, but deeper in plants, with expert staff and a seasonal rhythm."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Questions three and four",
+   "voice": "anchor",
+   "text": "Question three: advantage. Plant quality and advice, the two attributes its target customers weight most. Question four: challenge. Greenway wins the comparison but loses customers before it, by not being found, and after it, through spring lines and first-month plant failures."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Option A",
+   "voice": "anchor",
+   "text": "Option A, the ten percent price cut. Example one shows Greenway would need about twenty-nine percent more unit volume just to keep its gross margin. And it doesn't touch the real problems: people can't find Greenway, lines are long, and new gardeners lose plants. It spends margin to win a comparison Greenway already wins."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "Option B",
+   "voice": "anchor",
+   "text": "Option B attacks each stage that's leaking. Online inventory puts Greenway into the consideration set. Mobile checkout cuts spring walkouts. Plant-care texts reduce first-month failures and tell customers about the guarantee, which raises satisfaction and repeat visits. Example two prices the texts alone."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Option C",
+   "voice": "anchor",
+   "text": "Option C, the highway store, helps visibility but costs far more, takes a year or more to open, and carries the same website, line and plant-care problems into a third location. It might make sense later, once the journey works in the stores Greenway already has."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why is the price cut weak? Greenway already leads its target group, and the cut needs about twenty-nine percent more volume to break even. Why does Option B fit? It fixes search, purchase and post-purchase, the stages actually losing customers. Why wait on Option C? It's costly and copies the problems."
+  },
+  {
+   "type": "gap",
+   "id": "g030",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Question five",
+   "voice": "anchor",
+   "text": "Question five: recommendation. One defensible answer: choose B. Put inventory online first, add mobile checkout for spring weekends, and send plant-care texts to customers who opt in. Measure new-customer visits, spring walkouts and repeat purchases against last year. Your answer can differ if you defend it with the facts."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "The book's case",
+   "voice": "anchor",
+   "text": "If your edition pairs a case with Chapter 4, work it the same way after this lesson: the five questions, plus which buying stage is losing customers. Then compare its challenge with Greenway's. Watch for whether its problem sits in the evaluation itself or in the stages around it."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Winning the customer's comparison isn't enough; find the stage where customers are really lost, before, during or after the purchase, and fix that stage first."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week continues Chapter 4: types of buying decisions, social influences, the store environment as an influence, and the start of market segmentation."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Your one-page recommendation to Greenway's owner. You manage Greenway's larger location. The owner asks you for one page before deciding between the three options. Her instinct is the price cut, because the chain's ads always lead with price. What goes on your page?"
+  },
+  {
+   "type": "gap",
+   "id": "g036",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Headline: fix the buying journey (Option B); don't cut prices. Facts: new homeowners already rate Greenway higher than the chain, 203 to 190, because they weight plant quality and advice most. We lose them elsewhere: they can't find our inventory online, spring lines run about 20 minutes, and new gardeners lose plants without knowing our guarantee. Why not A: a 10 percent cut needs about 29 percent more units to keep gross margin, about $300,000 at today's volume, and fixes none of those problems. Why not C yet: costly, slow, and it copies today's problems. Plan: online inventory before spring; mobile checkout on peak Saturdays; opt-in plant-care texts that explain the guarantee (example two: about $15,500 net in year one in the model). Measures: new-customer visits from online, spring walkouts and repeat purchases, compared with last year. Ask: fund B now; revisit a third store next year."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "Greenway's spring shoppers come both to get a job done and for the pleasure of planning a garden. What does that mean for the store?",
+   "o": [
+    "Treat every shopper as a browser",
+    "Make the practical trip fast and the browsing worth the visit",
+    "Remove displays to speed every trip",
+    "Ignore hedonic needs in garden retail"
+   ],
+   "a": 1,
+   "why": "Most trips mix utilitarian and hedonic needs.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Greenway's spring shoppers come both to get a job done and for the pleasure of planning a garden. What does that mean for the store? A: Treat every shopper as a browser. B: Make the practical trip fast and the browsing worth the visit. C: Remove displays to speed every trip. D: Ignore hedonic needs in garden retail.",
+    "audio_right": "That's right. Most trips mix utilitarian and hedonic needs.",
+    "audio_wrong": "The answer is B, Make the practical trip fast and the browsing worth the visit. Most trips mix utilitarian and hedonic needs."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "New homeowners research plants online, but Greenway's site shows no inventory. Which stage is Greenway losing?",
+   "o": [
+    "Need recognition",
+    "Checkout at the register",
+    "Information search: customers can't find it while they look",
+    "Post-purchase evaluation"
+   ],
+   "a": 2,
+   "why": "Be found, then end the search in your favor.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. New homeowners research plants online, but Greenway's site shows no inventory. Which stage is Greenway losing? A: Need recognition. B: Checkout at the register. C: Information search: customers can't find it while they look. D: Post-purchase evaluation.",
+    "audio_right": "That's right. Be found, then end the search in your favor.",
+    "audio_wrong": "The answer is C, Information search: customers can't find it while they look. Be found, then end the search in your favor."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "New homeowners score Greenway 203 and the chain 190, yet many never visit. Which lever matters most?",
+   "o": [
+    "A 10% price cut",
+    "Adding a new attribute",
+    "Getting into the consideration set",
+    "Shifting importance weights"
+   ],
+   "a": 2,
+   "why": "Scores don't count if you're never considered.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. New homeowners score Greenway 203 and the chain 190, yet many never visit. Which lever matters most? A: A 10 percent price cut. B: Adding a new attribute. C: Getting into the consideration set. D: Shifting importance weights.",
+    "audio_right": "That's right. Scores don't count if you're never considered.",
+    "audio_wrong": "The answer is C, Getting into the consideration set. Scores don't count if you're never considered."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A 10% price cut at a 45% gross margin needs about how much more unit volume to keep the same gross margin?",
+   "o": [
+    "About 29%",
+    "45%",
+    "10%",
+    "About 11%"
+   ],
+   "a": 0,
+   "why": "$0.45 ÷ $0.35 ≈ 1.286.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A 10 percent price cut at a 45 percent gross margin needs about how much more unit volume to keep the same gross margin? A: About 29 percent. B: 45 percent. C: 10 percent. D: About 11 percent.",
+    "audio_right": "That's right. $0.45 divided by $0.35 ≈ 1.286.",
+    "audio_wrong": "The answer is A, About 29 percent. $0.45 divided by $0.35 ≈ 1.286."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q043",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Why is the price cut a weak move for Greenway with new homeowners?",
+   "o": [
+    "Price cuts raise the cost of goods",
+    "It already leads them in the model, and the cut gives up margin on every sale",
+    "Customers dislike lower prices",
+    "Price carries no weight for them"
+   ],
+   "a": 1,
+   "why": "Don't pay to win a comparison you already win.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why is the price cut a weak move for Greenway with new homeowners? A: Price cuts raise the cost of goods. B: It already leads them in the model, and the cut gives up margin on every sale. C: Customers dislike lower prices. D: Price carries no weight for them.",
+    "audio_right": "That's right. Don't pay to win a comparison you already win.",
+    "audio_wrong": "The answer is B, It already leads them in the model, and the cut gives up margin on every sale. Don't pay to win a comparison you already win."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your five case answers for Greenway in one line each, plus the buying stage you think loses the most customers. If you have the book's Chapter 4 case, add one line comparing its challenge with Greenway's.",
+   "done_id": "rm-d42"
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 42: Week 6 review and Chapter 5 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading. No new reading today. Before the lesson, write buoyancy's three moments (before, during, after) down the left side of an index card. Next to each, write its main tool and one time you used it in the last two weeks. Any blank is today's review focus."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 42",
+   "voice": "anchor",
+   "text": "Welcome to the end of week six, and the end of Pink's buoyancy chapter. No new reading today. You'll pull the whole chapter into one picture, review this week's tools, work two examples on planning and measuring buoyancy, and then take the Chapter 5 quiz, applied questions on all three moments."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "The chapter in one picture",
+   "voice": "anchor",
+   "text": "Here's Chapter 5 in one picture. Buoyancy is staying afloat in an ocean of rejection. Before: ask yourself concrete questions and answer them with a method. During: keep positive emotions clearly ahead of negative ones, honestly, keeping useful feedback. After: explain what happened specifically and temporarily where the facts allow, own your part, and name one change."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. If you could only master one of the three moments, before, during or after, which would do the most for someone who hears no for a living? There's a case for each. Keep it in mind as we review."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Review: after",
+   "voice": "anchor",
+   "text": "Review after. Explanatory style is your habitual way of explaining bad events. The three Ps, permanent, pervasive and personal, sink you. The after routine: facts, the sentence you told yourself, three questions, the true version and one change. Always or recent? What went fine? Which part was mine?"
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Review: slumps",
+   "voice": "anchor",
+   "text": "Review the slump conversation. A slump is a drop plus a story. Listen for the Ps in his exact words. Ask rather than reassure. Check whether the drop is noise or real, and where it lives. Then a small-wins ladder on one input he controls, in steps of about a fifth. Check the input first each week, because results follow habits with a lag and swing with noise."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. The three Ps? Permanent, pervasive, personal. The three questions? Always or recent, what went fine, which part was mine. Is one bad week a slump? Usually not; it's often noise. What goes on the ladder? An input he controls."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Review: the Sample Case",
+   "voice": "anchor",
+   "text": "Review the Sample Case. Its exercises turn the chapter into reps: a question before, a positivity check during, learning your explanatory style after, and the rejection letter, every reason they might say no, ranked by likely and fixable. Our addition: tally the reasons behind real no's."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Review: rejection reps and the desk",
+   "voice": "anchor",
+   "text": "Review the floor and the desk. No's are volume: at one yes in four, about three no's come with each yes, and streaks are normal. The bounce-back takes twenty seconds. Count no's as reps. At the desk, process comes before outcome, rule breaks are specific and fixable, and a plan is judged over many trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What's the rejection letter for? Turning fear into a ranked prep list. A repeated reason in your no's? A specific fix. A not-now? Temporary, so follow up. Five no's in a row? Normal clustering. A red day at the desk? Process first, trade by trade."
+  },
+  {
+   "type": "gap",
+   "id": "g057",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Many people would pick after, because the story you tell after each no decides whether there's a next attempt, and in Pink's account that's where the research on persistence points. But the honest answer is that the three feed each other: a good after-story makes the next before easier, and before-questions make during calmer."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. Buoyancy is easy to claim and hard to prove. In an interview, don't say 'I'm resilient.' Tell a short story: the setback, the specific explanation, the one change, the result. That's explanatory style, out loud, and it's far more convincing than an adjective. Collect two or three of these stories now, while the details are fresh, and practice each out loud in about ninety seconds."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Teaching it",
+   "voice": "anchor",
+   "text": "Teaching half. For your team, keep it to one habit per moment. Before: one question card in the huddle. During: specific acknowledgments in the rush. After: two questions at shift change, what went fine and one thing we'd change. Three small habits beat a long talk about resilience, and they're easy to check on any shift."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in review. Rereading instead of answering out loud. Remembering the terms but not the tests behind them. Confusing optimism with blaming others. Forgetting that the ratio is a rough guide. And reading any good result as proof without asking what else might explain it."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: A buoyancy week priced in minutes. Step 1: Model week: 6 shifts of 8 hours = 6 times 8 times 60 = 2,880 minutes on the clock. Step 2: Before: a one-minute question card before each shift: 6 times 1 = 6 minutes. During: a two-minute ratio tally check at break: 6 times 2 = 12 minutes. Step 3: After: the five-minute after routine at the end of each shift: 6 times 5 = 30 minutes. Total: 6 and 12 and 30 = 48 minutes."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Share of the week: 48 divided by 2,880 about 1.7 percent of your time, about 8 minutes a shift. Step 5: If you have to trim, keep the after routine (30 of the 48 minutes) and cut the tally to every other shift: 3 times 2 = 6 minutes, total 42. Don't trim the one-minute question; it's the cheapest habit on the list. The point to keep: Buoyancy takes minutes, not hours; price it, protect the after routine and keep the cheap habits. (Model numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Did the slump coaching work? Reading a team before-and-after honestly. Step 1: Model: three associates coached with ladders. Before: 24 add-ons in 120 conversations = 20 percent. After four weeks: 31 in 110 = about 28.2 percent. Step 2: Raw change: 28.2 percent minus 20 percent = about 8.2 points, which looks like a big win. Step 3: Noise check: the standard error of the difference is √(0.20 times 0.80 divided by 120 and 0.282 times 0.718 divided by 110) about √(0.00133 and 0.00184) about 0.056, about 5.6 points."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: 8.2 divided by 5.6 about 1.5 standard errors. That's encouraging but not conclusive; differences that size show up by chance more often than people expect. Also check other explanations: did traffic, season or the product mix change? Step 5: Honest report: 'Add-on rate rose from 20 percent to about 28 percent after coaching. Promising, not yet proven. Keeping the ladders four more weeks, and checking the input counts, which rose for all three.' The point to keep: A good before-and-after still gets a noise check and a look for other causes; report it as promising until the sample is big enough. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Buoyancy: staying afloat through rejection, before, during and after. Explanatory style: your habitual way of explaining bad events. Rejection rep: a no counted as effort. Standard error: a measure of how much a result could move by chance alone."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Before, I ask and answer. During, I stay honestly positive. After, I tell a specific, true story and name one change.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Buoyancy is three small habits, a question before, honest positivity during and a specific story after, practiced as reps on the floor, with your team and at the desk."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week is midterm week: reviews of Part One and of attunement and buoyancy together, a role-play circuit, the midterm exam and a debrief."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: A Saturday that tests all three moments. A department supervisor has a hard Saturday. At 8 AM she has to ask her manager for an extra associate for a big weekend sale. At noon a rush hits, two associates are short with each other, and a regular complains about a price. At 4 PM she learns the extra associate was denied and her department missed its add-on goal for the week. Driving home, she thinks, 'Every Saturday's a disaster. I can't get anything right.' Walk through all three moments of buoyancy for her day: what she could have done before the 8 AM ask, during the noon rush and after the 4 PM news."
+  },
+  {
+   "type": "gap",
+   "id": "g071",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Before : interrogative self-talk and a quick rejection letter. 'Can I make the case in two minutes with numbers? Why might he say no?' Labor cost is the likeliest reason, so she brings expected sales for the extra hours. During : honest positivity and the rush tools, a plan for coverage, specific acknowledgments, one calm word to separate the two associates, and an honest, positive line to the regular ('Let me check that price for you right now'). Keep the useful feedback; cut the venting. After : her drive-home story is permanent ('every Saturday') and pervasive ('anything'). The after routine: facts first; what went fine (the rush got covered, the regular was helped); which part was hers. True version: 'The ask was denied and we missed the add-on goal by a margin I'll check. Next time I bring a labor-versus-sales number to the ask and track add-on asks hourly on sale days.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "A new associate prepares for his first big-ticket sale by repeating 'I'm a closer.' What's the most useful coaching?",
+   "o": [
+    "Have him ask 'Can I open with a question about the project?' and answer it with his first line",
+    "Tell him to say it louder",
+    "Have him memorize the price list",
+    "Tell him not to think about it at all"
+   ],
+   "a": 0,
+   "why": "A question plus a specific answer prepares; a slogan doesn't.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A new associate prepares for his first big-ticket sale by repeating 'I'm a closer.' What's the most useful coaching? A: Have him ask 'Can I open with a question about the project?' and answer it with his first line. B: Tell him to say it louder. C: Have him memorize the price list. D: Tell him not to think about it at all.",
+    "audio_right": "That's right. A question plus a specific answer prepares; a slogan doesn't.",
+    "audio_wrong": "The answer is A, Have him ask 'Can I open with a question about the project?' and answer it with his first line. A question plus a specific answer prepares; a slogan doesn't."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "During a rough afternoon, which remark keeps positivity honest and still carries feedback?",
+   "o": [
+    "Saying nothing until the shift ends",
+    "'This is the worst afternoon ever.'",
+    "'Everything's great, guys!'",
+    "'Good catch on that return, Dana. One fix: count the drawer before you hand it off.'"
+   ],
+   "a": 3,
+   "why": "Specific praise plus a useful correction.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. During a rough afternoon, which remark keeps positivity honest and still carries feedback? A: Saying nothing until the shift ends. B: 'This is the worst afternoon ever.'. C: 'Everything's great, guys!'. D: 'Good catch on that return, Dana. One fix: count the drawer before you hand it off.'.",
+    "audio_right": "That's right. Specific praise plus a useful correction.",
+    "audio_wrong": "The answer is D, 'Good catch on that return, Dana. One fix: count the drawer before you hand it off.'. Specific praise plus a useful correction."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "An associate says after a lost sale, 'I always choke on the big ones.' Which question best tests that story?",
+   "o": [
+    "'Who else chokes?'",
+    "'Why do you always choke?'",
+    "'How many big-ticket sales have you closed in the last two months?'",
+    "'Do you want to switch departments?'"
+   ],
+   "a": 2,
+   "why": "Evidence tests 'always', the permanent P.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. An associate says after a lost sale, 'I always choke on the big ones.' Which question best tests that story? A: 'Who else chokes?'. B: 'Why do you always choke?'. C: 'How many big-ticket sales have you closed in the last two months?'. D: 'Do you want to switch departments?'.",
+    "audio_right": "That's right. Evidence tests 'always', the permanent P.",
+    "audio_wrong": "The answer is C, 'How many big-ticket sales have you closed in the last two months?'. Evidence tests 'always', the permanent P."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Which after-story is buoyant and honest?",
+   "o": [
+    "'It was nothing; who cares.'",
+    "'I mentioned the price before I knew what he needed. Next time I ask about the project first.'",
+    "'Customers are just cheap now.'",
+    "'I'm terrible at sales.'"
+   ],
+   "a": 1,
+   "why": "Specific, owned, temporary and tied to a change.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Which after-story is buoyant and honest? A: 'It was nothing; who cares.'. B: 'I mentioned the price before I knew what he needed. Next time I ask about the project first.'. C: 'Customers are just cheap now.'. D: 'I'm terrible at sales.'.",
+    "audio_right": "That's right. Specific, owned, temporary and tied to a change.",
+    "audio_wrong": "The answer is B, 'I mentioned the price before I knew what he needed. Next time I ask about the project first.'. Specific, owned, temporary and tied to a change."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "Three of seven no's give the same reason (model). The best response is:",
+   "o": [
+    "Change your opening to answer that reason and measure the next few asks",
+    "Stop asking that group",
+    "Ignore it; no's are random",
+    "Ask the same way more often"
+   ],
+   "a": 0,
+   "why": "A repeated reason is a specific, fixable message.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Three of seven no's give the same reason (model). The best response is: A: Change your opening to answer that reason and measure the next few asks. B: Stop asking that group. C: Ignore it; no's are random. D: Ask the same way more often.",
+    "audio_right": "That's right. A repeated reason is a specific, fixable message.",
+    "audio_wrong": "The answer is A, Change your opening to answer that reason and measure the next few asks. A repeated reason is a specific, fixable message."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: which moment of buoyancy, before, during or after, is your weakest right now, and what's the one habit you'll practice for it during midterm week?",
+   "done_id": "tsih-d42"
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 42: Midterm review: Weeks 1 to 6."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Reread your margin notes from the Introduction and Chapters 1 to 3, your Day 21 scored checklist, your Day 35 five-stage plan, and your notes from Days 40 and 41. Pick one rule you actually trade or want to trade. In the midterm lab you'll run it through six checkpoints, one for each week so far, and grade where it stands."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 42",
+   "voice": "anchor",
+   "text": "Welcome to the midterm. Six weeks ago you started with a simple promise from Aronson: technical analysis can be judged the way science judges any claim. Since then you've learned what a rule is, why our minds mislead us, how science tests claims, and why statistics comes next. Today ties all of it together."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Six weeks in one picture",
+   "voice": "anchor",
+   "text": "Six weeks in one picture. Week one: only objective rules can be tested, and every rule must beat a benchmark. Weeks two and three: the mind finds patterns in noise and trusts itself too much. Weeks four to six: science answers with falsifiable claims, fixed tests, the null and provisional conclusions. And statistics measures how much is luck."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Rapid recall. Objective rule? One that gives the same signal every time, with no judgment. Benchmark? What a rule must beat to show an edge. Confirmation bias? Noticing what agrees with us. Falsifiable? A claim some result could prove wrong. Null hypothesis? No edge: chance, drift and costs. Sample? The part of the population you see."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and match. 'I know a good setup when I see it': subjective, so untestable. 'I remember it working at that level all the time': availability and confirmation bias. 'It's in every book': authority. 'Forty trades averaged plus fifteen, so it averages plus fifteen': did turned into does."
+  },
+  {
+   "type": "gap",
+   "id": "g086",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "How it fits together",
+   "voice": "anchor",
+   "text": "Here's the one argument running through the six weeks. Our judgment is unreliable, so we need objective rules. Rules make claims, so we test them scientifically. Tests produce noisy numbers, so we need statistics. Each week answered a problem the previous week exposed."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "The first half in one sentence",
+   "voice": "anchor",
+   "text": "The first half in one sentence: turn the idea into an exact rule, distrust your own impressions, state a claim that could fail, fix the test in advance, beat the null and random twins on unseen data, count independent trades, and hold every verdict provisionally."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Say the one argument in four links, without notes. Judgment is unreliable, so objective rules. Rules make claims, so scientific tests. Tests are noisy, so statistics. Now say the first half in one sentence. If you can, you've got the backbone of the book so far."
+  },
+  {
+   "type": "gap",
+   "id": "g090",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Lab checkpoint one",
+   "voice": "anchor",
+   "text": "Now the midterm lab. Take your chosen rule. Checkpoint one, week one: write it as an objective rule. Exact entry, exact exit, exact size, so that two people coding it would get identical trades. Then name its benchmark. If any part needs judgment, the rule isn't ready."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Checkpoints two and three",
+   "voice": "anchor",
+   "text": "Checkpoints two and three, the mind. Where did your belief in this rule come from? Memorable trades, a teacher, a few vivid wins? Write which biases could have shaped it: confirmation, availability, hindsight, self-attribution, overconfidence. Then ask whether a scored checklist or formula would judge it more consistently than you do."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Checkpoints four and five",
+   "voice": "anchor",
+   "text": "Checkpoints four and five, the method. Write the rule's claim as a falsifiable hypothesis, with the result that would refute it. Then write the dated test plan: research data, sealed holdout, costs, sample size, the null and random twins, and the outcome rules for pass, fail and in between."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Checkpoint six",
+   "voice": "anchor",
+   "text": "Checkpoint six, the evidence. If you have results, read them against zero and against random twins. Name the population, and ask whether your sample represents it. Count independent trades. Finally, label your conclusion: untested, inconclusive, provisionally supported or refuted. Be honest; most rules start at untested."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Name the six checkpoints. Objective rule, sources of belief, bias check, hypothesis, test plan and evidence. Which label do most rules honestly earn at first? Untested. That's not a failure; it's the starting line."
+  },
+  {
+   "type": "gap",
+   "id": "g096",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Hebrews five, verse fourteen: solid food is for the mature, who because of practice have their powers of discernment trained to distinguish good from evil. Discernment grows by practice. Six weeks of checking claims is training of the same kind: the more you do it, the faster you'll tell real evidence from a good story."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Week seven preview",
+   "voice": "anchor",
+   "text": "Next week, chapter four goes hands-on: frequency distributions, the shape of your trade results; mean, median and mode; range and average deviation; standard deviation step by step; a lab describing your own log in numbers; and the basics of probability."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes at the midterm. Reviewing only the weeks you liked. Grading your favorite rule gently. Skipping the bias checkpoint because it feels personal. And labeling a rule 'supported' when the honest label is 'untested' or 'inconclusive.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: One rule through the midterm: the research numbers. Step 1: Objective rule (illustration): ES, stop 8 points ($400), target 12 points ($600), costs $30 a round trip; benchmark equals random-entry twins with the same stop, target and costs. Step 2: Breakeven win rate equals ($400 and $30) divided by ($400 and $600) equals $430 divided by $1,000 equals 43 percent. Step 3: Research data: 180 trades, 84 wins, which gives 84 divided by 180, about 46.7 percent wins."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Net equals 84 times $600 minus 96 times $400 minus 180 times $30 equals $50,400 minus $38,400 minus $5,400 equals $6,600, which gives $6,600 divided by 180, about +$36.67 a trade versus $0. Step 5: Random twins averaged minus $28 a trade, which gives margin over twins, about $36.67 minus (minus $28) equals +$64.67. But this is the data the rule was built on, so it's discovery, not justification. Next: the sealed holdout. The point to keep: Research results describe the data that shaped the rule. They earn a holdout test, not belief. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: One rule through the midterm: the holdout verdict. Step 1: Sealed holdout (illustration): 70 trades, 31 wins, which gives 31 divided by 70, about 44.3 percent, against a 43 percent breakeven. Step 2: Net equals 31 times $600 minus 39 times $400 minus 70 times $30 equals $18,600 minus $15,600 minus $2,100 equals $900, which gives $900 divided by 70, about +$12.86 a trade versus $0. Step 3: Random twins on the holdout averaged minus $28, which gives margin, about $12.86 and $28 equals +$40.86 a trade."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Luck check: standard error of the win rate, about the square root of (0.43 times 0.57 divided by 70), about the square root of 0.0035, about 0.059, about 5.9 points. 44.3 percent minus 43 percent equals 1.3 points, which gives 1.3 divided by 5.9, about 0.2 standard errors above breakeven. Step 5: Verdict by preset rules: positive versus $0 and versus twins, but far too close to breakeven for 70 trades to tell. Inconclusive: more holdout trades on paper, no live size. The point to keep: A rule that shrinks from research to holdout and sits near breakeven is unproven, not refuted. The honest label is inconclusive. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know, the first half's set. Objective rule. Benchmark. Confirmation bias. Representativeness. Clinical versus statistical prediction. Falsifiable hypothesis. Sealed holdout. Null hypothesis. Random twin. Provisional conclusion. Descriptive and inferential statistics. Population and sample."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Exact rule, honest mind, a claim that can fail, a test fixed in advance, and a verdict against the twins, held loosely.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. The first half of the course is one argument: judgment misleads, so rules must be objective; rules make claims, so they're tested scientifically; tests are noisy, so statistics must measure how much is luck."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week opens with frequency distributions: the shape of your trade results and what it reveals that an average hides."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The midterm self-grade. A trader runs his favorite rule through the six checkpoints and grades it: 'Objective: mostly, I adjust entries when the chart looks off. Bias check: skipped, I know I'm objective. Hypothesis: it works. Test plan: I backtested it on the same two years I learned it on. Evidence: up $4,000 last year. Label: provisionally supported.' Using the first six weeks, regrade each checkpoint and give the honest label."
+  },
+  {
+   "type": "gap",
+   "id": "g109",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Objective : no; adjusting entries by feel makes it partly subjective , so first write the adjustment as an exact condition. Bias check : skipping it because 'I know I'm objective' is overconfidence itself; list the biases that could have shaped his belief. Hypothesis : 'it works' isn't falsifiable ; name the effect, benchmark and refutation line. Test plan : testing on the data he learned it on is discovery , not justification; he needs a dated plan and a sealed holdout . Evidence : +$4,000 is a descriptive number with no comparison to random twins or drift and no trade count. The honest label is untested , the starting line, not a failure."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Why did the course start with objective rules before any testing?",
+   "o": [
+    "Objective rules always make money",
+    "Only a rule that gives the same signal every time can be tested",
+    "Subjective methods are illegal",
+    "Objective rules need no benchmark"
+   ],
+   "a": 1,
+   "why": "No exact rule, no repeatable test.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Why did the course start with objective rules before any testing? A: Objective rules always make money. B: Only a rule that gives the same signal every time can be tested. C: Subjective methods are illegal. D: Objective rules need no benchmark.",
+    "audio_right": "That's right. No exact rule, no repeatable test.",
+    "audio_wrong": "The answer is B, Only a rule that gives the same signal every time can be tested. No exact rule, no repeatable test."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "A trader says, 'I remember this level working again and again.' Which first-half idea applies most?",
+   "o": [
+    "Memory favors vivid, agreeing cases, so count every case instead",
+    "Deduction",
+    "The law of large numbers",
+    "Stationarity"
+   ],
+   "a": 0,
+   "why": "Availability and confirmation bias shape what we remember.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A trader says, 'I remember this level working again and again.' Which first-half idea applies most? A: Memory favors vivid, agreeing cases, so count every case instead. B: Deduction. C: The law of large numbers. D: Stationarity.",
+    "audio_right": "That's right. Availability and confirmation bias shape what we remember.",
+    "audio_wrong": "The answer is A, Memory favors vivid, agreeing cases, so count every case instead. Availability and confirmation bias shape what we remember."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Why did weeks four to six follow the bias weeks?",
+   "o": [
+    "Science is easier than psychology",
+    "Biases only affect beginners",
+    "Because unreliable judgment needs an outside check: falsifiable claims and fixed tests",
+    "To replace the benchmark idea"
+   ],
+   "a": 2,
+   "why": "Each week answers the problem the last one exposed.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why did weeks four to six follow the bias weeks? A: Science is easier than psychology. B: Biases only affect beginners. C: Because unreliable judgment needs an outside check: falsifiable claims and fixed tests. D: To replace the benchmark idea.",
+    "audio_right": "That's right. Each week answers the problem the last one exposed.",
+    "audio_wrong": "The answer is C, Because unreliable judgment needs an outside check: falsifiable claims and fixed tests. Each week answers the problem the last one exposed."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Stop $400, target $600, costs $30 a round trip. The breakeven win rate is:",
+   "o": [
+    "40%",
+    "60%",
+    "37%",
+    "43%"
+   ],
+   "a": 3,
+   "why": "($400 + $30) ÷ $1,000 = 43%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Stop $400, target $600, costs $30 a round trip. The breakeven win rate is: A: 40 percent. B: 60 percent. C: 37 percent. D: 43 percent.",
+    "audio_right": "That's right. ($400 and $30) divided by $1,000 = 43 percent.",
+    "audio_wrong": "The answer is D, 43 percent. ($400 and $30) divided by $1,000 = 43 percent."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Holdout: 31 wins and 39 losses at +$600 and −$400, $30 costs each, 70 trades. The average per trade is about:",
+   "o": [
+    "+$36.67",
+    "+$12.86",
+    "−$28",
+    "+$40.86"
+   ],
+   "a": 1,
+   "why": "($18,600 − $15,600 − $2,100) ÷ 70 ≈ +$12.86.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Holdout: 31 wins and 39 losses at +$600 and minus $400, $30 costs each, 70 trades. The average per trade is about: A: +$36.67. B: +$12.86. C: minus $28. D: +$40.86.",
+    "audio_right": "That's right. ($18,600 minus $15,600 minus $2,100) divided by 70 ≈ +$12.86.",
+    "audio_wrong": "The answer is B, +$12.86. ($18,600 minus $15,600 minus $2,100) divided by 70 ≈ +$12.86."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b117",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: what honest label did your rule earn in the midterm lab, and which checkpoint will you fix first?",
+   "done_id": "aron-d42"
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 42 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 43."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  53,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  86,
+  87,
+  88,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

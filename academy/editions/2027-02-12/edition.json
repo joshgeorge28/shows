@@ -1,0 +1,1239 @@
+{
+ "date": "2027-02-12",
+ "title": "Fri Feb 12 · 182/365 Day 29",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 29"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 29"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 29"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 28: Week 4 review and case: the home goods chain whose channels don't connect. Takeaway. When channels compete instead of connecting, fix the connection first, systems, pickup and scorecards, because that turns stores from a cost into the engine that makes online sales cheaper and more loyal. Sales and Teaching Sales, Day 28: Week 4 review and Chapter 4 quiz. Takeaway. Every attunement tool serves one habit, seeing it from their side before you act, and honest counts by topic tell you which tool to sharpen next. Evidence-Based Technical Analysis, Day 28: Week 4 review and quiz. Takeaway. Week four's ideas form one chain: evidence over authority, induction never proves, refutation beats confirmation, and every edge stays provisional, so build severe tests and let them speak."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Friday, February twelfth, Day 29 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 29: Channel economics: a store sale vs an online order on the P&L."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading. Review your Chapter 3 notes on the costs of the internet channel (Day 22) and the benefits of omnichannel retailing (Days 23-25), and have the model store P&L from Day 15 handy. Before the lesson, list every cost you think a retailer pays to get an online order to a customer's door. Mark each one F if it stays the same when orders grow, or V if it grows with every order. Check your list against Example 1."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 29",
+   "voice": "anchor",
+   "text": "Welcome to Day 29, the start of week five. No new reading today. We're putting the channels you studied last week side by side on one P&L. By the end you'll be able to say, with numbers, why a dollar of sales isn't worth the same in every channel."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Online sales move picking, packing, delivery and returns costs onto the retailer. Omnichannel shoppers cross channels freely. Pickup has four moments. One customer view and one inventory view make promises possible. And a journey map shows where customers leak out."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. Your district asks every store to push customers toward home delivery to hit an online growth target. If a loyal customer who shops your aisles every week switches to delivery, did the company win, lose, or break even? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Same top line, different paths",
+   "voice": "anchor",
+   "text": "Start with the big idea. A store sale and an online sale can have the same price and the same cost of goods, yet leave very different amounts behind. The difference is who does the work. In the store the customer picks, carries and drives. Online the retailer pays for all of it."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Store channel costs",
+   "voice": "anchor",
+   "text": "Look at how the store's costs behave. Rent, utilities and the base schedule are mostly fixed: they're there whether you sell a lot or a little. That's why extra sales through a store you already pay for are so profitable. The building is paid for; each extra basket mostly adds gross margin."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Online channel costs",
+   "voice": "anchor",
+   "text": "Online costs behave differently. Picking, packing, boxes, delivery, payment fees and returns grow with every order. More orders mean more cost, almost one for one. So online contribution as a percent of sales tends to stay thin even as sales grow, unless the order-level work gets cheaper."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Which channel's costs are mostly fixed? The store's: rent, utilities and base labor. Which channel's costs grow with each order? Online: picking, packing, delivery, payment fees and returns. Why does that matter? Extra store sales add mostly margin; extra online orders add cost too."
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Reading a channel P&L",
+   "voice": "anchor",
+   "text": "To compare channels, lay them out in the same format: sales, gross margin, then the costs of serving the customer, then contribution. For the store, those costs are labor, occupancy and other. For online, they're pick-and-pack labor, shipping, returns, and payment and marketing costs."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "The model store again",
+   "voice": "anchor",
+   "text": "Our model store, carried from Day 15, has four million dollars in sales, a thirty-five percent gross margin, labor at thirteen percent, occupancy at eight and other at four. That leaves ten percent, four hundred thousand dollars, as store contribution. Example one sets an online channel beside it."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "The online column",
+   "voice": "anchor",
+   "text": "Picture one million dollars of online orders from the same trade area. Gross margin is a bit lower, thirty-three percent, because online prices and promotions run tighter. Then pick and pack, shipping, returns, and payment and marketing take another twenty-six points. Online contribution: seven percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What is the model store's contribution? Ten percent, four hundred thousand dollars. Why is the online gross margin lower? Tighter online prices and promotions. What eats most of the online margin? Order-level costs: picking, shipping, returns, payment and marketing."
+  },
+  {
+   "type": "gap",
+   "id": "g016",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
+   "label": "Shifted sales vs new sales",
+   "voice": "anchor",
+   "text": "Now the most important idea of the day. An online sale can be new, a customer you'd never have reached, or shifted, a customer who would have bought in your store anyway. New sales add the online contribution. Shifted sales trade the store's richer margin for the thinner online one."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "What a shift really costs",
+   "voice": "anchor",
+   "text": "Why does a shift hurt? When a store customer moves to delivery, the store loses her gross margin, but its rent and most of its schedule stay. Only the truly variable part of labor goes away. Example two walks through moving two hundred thousand dollars from the store to delivery."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What is a new online sale? One you wouldn't have made otherwise. What is a shifted sale? One that moved from your store to online. Why does a shift often lower total contribution? The store loses its margin but keeps most of its costs, and online earns less per dollar."
+  },
+  {
+   "type": "gap",
+   "id": "g020",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Where pickup fits",
+   "voice": "anchor",
+   "text": "Where does pickup fit? It sits between the two. The retailer picks the order, but the customer drives, so there's no delivery cost. And pickup customers often walk in and add items. Many retailers steer online demand toward pickup for exactly that reason. Watch for how the book describes this balance."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. If a loyal store customer switches to delivery, the company usually loses money on her. Her sales didn't grow; they moved to a costlier path. The online target was hit, but total contribution fell. Growth that matters is new customers and more spending, not relabeled sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Why retailers still invest",
+   "voice": "anchor",
+   "text": "That doesn't mean online is bad. Customers want the choice, and a retailer without it loses them to one that has it. Online also reaches people far from a store. The lesson is to know which sales are new, steer customers to the cheapest path they're happy with, and keep cutting order costs."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Making online cheaper",
+   "voice": "anchor",
+   "text": "Online percentages aren't fixed. They improve when baskets get bigger, because one trip carries more sales; when pickup replaces delivery; when returns fall because product pages and sizing help are better; and when orders are picked from a nearby store instead of shipped across the country. Each of those moves online contribution closer to the store's."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why do retailers keep growing online if it earns less per dollar? Customers expect the choice, and online reaches new customers. What should a manager do with that? Know new from shifted, steer toward pickup where customers like it, and help cut order costs."
+  },
+  {
+   "type": "gap",
+   "id": "g026",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. From today, our model store P&L has two columns: store and online. Every later topic, pricing, assortment, staffing, will show up in one or both. When you hear about a new program, ask which column it touches, and whether it creates sales or only moves them."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "At store level",
+   "voice": "anchor",
+   "text": "What can a store manager do? Make pickup fast and pleasant, so customers choose it over delivery. Put add-on items near the pickup counter. Keep counts accurate so online orders aren't cancelled. And report pickup and ship-from-store work, so the store gets credit for the online sales it fills."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'I look at whether a sale is new or just moved between channels, because a shifted sale can cost us margin. I'd push pickup first, since customers save time and we save delivery cost.' That shows you think like an owner, not a cashier."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Counting every online sale as growth. Comparing channels on sales alone instead of contribution. Forgetting that store costs stay when sales leave. And assuming online percentages can't change; they improve as order costs fall and baskets grow."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Channel P&L: sales, margin, costs and contribution for one channel. Fixed cost: one that doesn't change with sales, like rent. Variable cost: one that grows with each order. Shifted sale: one moved from another channel. Incremental, or new, sale: one you wouldn't otherwise have made."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A dollar of sales is worth what it leaves behind, so compare channels on contribution, separate new sales from shifted ones, and steer customers to the path that serves them well at the lowest cost."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: mobile in the aisle. Store apps, scan-and-go checkout, and the digital tools customers carry into your store."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The district's delivery push. Your district manager sets a goal: every store should raise home-delivery orders 20 percent this quarter. Associates are asked to tell customers at the register, 'Next time, skip the trip and have it delivered.' Most of your shoppers are regulars who live within ten minutes of the store and buy a few items several times a week. Your assistant manager asks whether you should push the script hard. What do you do, and what do you say to your district manager?"
+  },
+  {
+   "type": "gap",
+   "id": "g035",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Think about who you're shifting: regulars who already walk your aisles are mostly shifted sales. Moving them to delivery keeps the same spending but adds picking, delivery and returns costs while the store keeps its rent and most of its schedule (Example 2 shows how that can cut total contribution). What to do: follow the program, but aim it: offer delivery to customers who can't easily come in (large or heavy orders, customers who mention they're stuck at home), and offer pickup to regulars who want to save time, since pickup avoids delivery cost and often brings add-on items. What to tell your district manager: 'I'm behind the online goal. I want to grow it in a way that adds profit, so I'm pointing delivery at new and hard-to-reach customers and steering regulars to pickup. Can we track how many delivery orders come from customers who already shop the store weekly?' Why it works: you support the goal, protect contribution, and bring a measure instead of a complaint."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A store and its website sell the same blender at the same price and cost. Why can the store sale leave more profit behind?",
+   "o": [
+    "Online customers always pay less tax",
+    "In the store the customer does the picking, carrying and travel; online the retailer pays for that work",
+    "Online sales don't count on the P&L",
+    "Store blenders cost less from the vendor"
+   ],
+   "a": 1,
+   "why": "Same price and cost; the difference is who does the work.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A store and its website sell the same blender at the same price and cost. Why can the store sale leave more profit behind? A: Online customers always pay less tax. B: In the store the customer does the picking, carrying and travel; online the retailer pays for that work. C: Online sales don't count on the P&L. D: Store blenders cost less from the vendor.",
+    "audio_right": "That's right. Same price and cost; the difference is who does the work.",
+    "audio_wrong": "The answer is B, In the store the customer does the picking, carrying and travel; online the retailer pays for that work. Same price and cost; the difference is who does the work."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "Why do extra sales through an existing store tend to be very profitable?",
+   "o": [
+    "Rent and much of the schedule are already paid, so each extra basket adds mostly gross margin",
+    "Extra sales lower the rent",
+    "Store sales have no cost of goods",
+    "Store customers always buy full-price items"
+   ],
+   "a": 0,
+   "why": "Fixed costs don't grow with the extra sales.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why do extra sales through an existing store tend to be very profitable? A: Rent and much of the schedule are already paid, so each extra basket adds mostly gross margin. B: Extra sales lower the rent. C: Store sales have no cost of goods. D: Store customers always buy full-price items.",
+    "audio_right": "That's right. Fixed costs don't grow with the extra sales.",
+    "audio_wrong": "The answer is A, Rent and much of the schedule are already paid, so each extra basket adds mostly gross margin. Fixed costs don't grow with the extra sales."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "In the model, online sales are $1,000,000 at a 33% gross margin with $260,000 in serving costs. What is online contribution?",
+   "o": [
+    "$100,000, or 10% of sales",
+    "$330,000, or 33% of sales",
+    "$70,000, or 7% of sales",
+    "$260,000, or 26% of sales"
+   ],
+   "a": 2,
+   "why": "$330,000 − $260,000 = $70,000.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. In the model, online sales are $1,000,000 at a 33 percent gross margin with $260,000 in serving costs. What is online contribution? A: $100,000, or 10 percent of sales. B: $330,000, or 33 percent of sales. C: $70,000, or 7 percent of sales. D: $260,000, or 26 percent of sales.",
+    "audio_right": "That's right. $330,000 minus $260,000 = $70,000.",
+    "audio_wrong": "The answer is C, $70,000, or 7 percent of sales. $330,000 minus $260,000 = $70,000."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A weekly shopper who lives near the store starts ordering delivery instead. Which kind of online sale is this?",
+   "o": [
+    "A shifted sale: her spending moved channels but didn't grow",
+    "A lost sale",
+    "A new sale, because it came through the website",
+    "An incremental sale, because delivery costs more"
+   ],
+   "a": 0,
+   "why": "Same customer, same spending, new path.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A weekly shopper who lives near the store starts ordering delivery instead. Which kind of online sale is this? A: A shifted sale: her spending moved channels but didn't grow. B: A lost sale. C: A new sale, because it came through the website. D: An incremental sale, because delivery costs more.",
+    "audio_right": "That's right. Same customer, same spending, new path.",
+    "audio_wrong": "The answer is A, A shifted sale: her spending moved channels but didn't grow. Same customer, same spending, new path."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Why can shifting $200,000 from the store to delivery cut total contribution by $43,000 in the model?",
+   "o": [
+    "The store loses $70,000 of margin but saves only $13,000 of labor, while online adds back just $14,000",
+    "The store's rent rises when sales leave",
+    "Delivery customers return everything",
+    "Online gross margin is zero"
+   ],
+   "a": 0,
+   "why": "−$70,000 + $13,000 + $14,000 = −$43,000.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why can shifting $200,000 from the store to delivery cut total contribution by $43,000 in the model? A: The store loses $70,000 of margin but saves only $13,000 of labor, while online adds back just $14,000. B: The store's rent rises when sales leave. C: Delivery customers return everything. D: Online gross margin is zero.",
+    "audio_right": "That's right. minus $70,000 and $13,000 and $14,000 = minus $43,000.",
+    "audio_wrong": "The answer is A, The store loses $70,000 of margin but saves only $13,000 of labor, while online adds back just $14,000. minus $70,000 and $13,000 and $14,000 = minus $43,000."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: think of one purchase you moved online this year. Was it a new sale for that retailer or a shifted one, and which column of its P&L did it help or hurt?",
+   "done_id": "rm-d29"
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 29: Buoyancy, part 1: before, interrogative self-talk."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: To Sell Is Human, Ch 5 Buoyancy, the opening and 'Before: Interrogative Self-Talk'. Read it in your own book, before or after this lesson. Read the chapter opening and the first section. As you read, write down one hard conversation you have coming this week. Before the lesson, write one concrete question about it, starting with 'Can I...', and leave space under it for the answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 29",
+   "voice": "anchor",
+   "text": "Welcome to week five. You finished Pink's chapter on attunement; today you start his second quality, buoyancy. Pink's picture is an ocean of rejection: anyone who moves people hears no constantly, and buoyancy is how you stay afloat. He splits it into three moments, before, during and after. Today is before: the questions you ask yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Attunement in one line? See it from their side before you act. The three principles? Lower seat, head as well as heart, strategic mimicry. The ambivert's edge? Range. Today you add a second quality, one that keeps you going after the no's."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Two associates are about to ask a long-time regular to join the loyalty program, a regular who has said no twice. One tells herself, 'I've got this, I'm great at this.' The other asks herself, 'Can I do this? What will I say first?' Who walks in better prepared? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "An ocean of rejection",
+   "voice": "anchor",
+   "text": "Pink opens the chapter by riding along with a door-to-door salesman who hears no all day and keeps knocking; watch for who he is and the city he works. The point isn't the brushes he sells. It's that rejection is the normal weather of moving people, so the skill isn't avoiding it. It's staying afloat in it."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Interrogative self-talk",
+   "voice": "anchor",
+   "text": "Pink's first tool is interrogative self-talk: talking to yourself in questions, not statements. He describes research in which people who asked themselves whether they would solve a set of word puzzles solved more than people who told themselves they would. Watch for the researchers and the details; the pattern is what we'll use."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Why questions work",
+   "voice": "anchor",
+   "text": "Why would a question beat a pep talk? Pink gives two reasons. A question invites an answer, and the answer pulls up reasons and strategies: what you did last time, what you'll try first. And it tends to build motivation that comes from inside you, which lasts longer than a slogan you repeat at yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What's buoyancy? Staying afloat in an ocean of rejection. Its three moments? Before, during and after. What's interrogative self-talk? Asking yourself questions instead of making statements. Why does it help? The answer surfaces reasons and strategies, and the motivation feels like your own."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "A mascot for the idea",
+   "voice": "anchor",
+   "text": "Watch for the children's cartoon character Pink uses as a mascot for this idea: a builder who asks his crew whether they can fix it, and the crew answers that yes, they can. The structure matters. The question comes first, and the answer is specific and spoken out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "How to do it",
+   "voice": "anchor",
+   "text": "Here's how to do it. Make the question concrete: not 'Can I sell?' but 'Can I get this customer to tell me what the project is in the first minute?' Then answer it with specifics: 'Yes. Last week I opened with what's it for, and it worked. I'll start there.' The question is the prompt; the answer is the preparation."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Not a worry spiral",
+   "voice": "anchor",
+   "text": "A question isn't permission to spiral. 'What if they say no? What if I look stupid?' is worry. Interrogative self-talk always ends in an answer. And if the honest answer is 'not yet', that's useful: it tells you exactly what to prepare. The question turns nerves into a checklist."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. A good self-question is concrete. A good answer names a method or a past success. If the honest answer is 'not yet', you've found what to prepare. And worry questions with no answer aren't the tool."
+  },
+  {
+   "type": "gap",
+   "id": "g058",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. The one who asked 'Can I do this? What will I say first?' walks in better prepared, because answering forced her to plan an opening and remember why the regular said no before. The pep talk felt good but left her empty-handed when the objection came."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Teaching it",
+   "voice": "anchor",
+   "text": "Teaching half. Give each associate one question card before a hard task: 'Can I ask every basket over twenty dollars? What's my first sentence?' Ask them to answer it out loud to you in ten seconds. You'll hear right away who has a plan and who needs one more rep."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Selling yourself, and the desk",
+   "voice": "anchor",
+   "text": "Selling yourself and trading. Before a call with your district manager, ask, 'Can I make this case in two minutes? What's my first number?' Before the open, swap 'I'll trade well today' for 'Can I wait for my level? What will I do if price breaks first?' Write both answers down. The habit is the same: question, then a specific answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Asking vague questions like 'Can I be great today?' Asking and never answering. Letting the question turn into a worry loop. Using questions only when you're already confident. And treating the research as a magic trick instead of a nudge toward preparing."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Normalizing a question-prep test for traffic. Step 1: Model test: an associate counts how often she approaches shoppers who look lost. Week A, three shifts after a statement pep talk ('I'm great at this'): 18 approaches. Week B, three shifts after question prep ('Can I approach every lost-looking shopper? What will I say first?'): 27 approaches. Step 2: Raw change: 27 minus 18 = 9 more, and 9 divided by 18 = 50 percent more. Tempting to call it a 50 percent win. Step 3: But traffic differed. Door counts: Week A 300 shoppers, Week B 360. Per 100 shoppers: Week A 18 divided by 300 times 100 = 6.0; Week B 27 divided by 360 times 100 = 7.5."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Fair change: 7.5 minus 6.0 = 1.5 more approaches per 100 shoppers, and 1.5 divided by 6.0 = 25 percent more. Still a gain, half the size the raw count suggested. Step 5: Decision: three shifts each is a small sample. Swap back to statement prep for three shifts, then questions again (A, B, A, B), and judge on the per-100 rate across all twelve shifts. The point to keep: Compare rates, not raw counts, and test a self-talk change more than once before you trust it. (Model numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Answering 'Can I hit 15 sign-ups today?' with a plan. Step 1: The question: 'Can I get 15 loyalty-program sign-ups on my register shift today?' Model shift: 6 hours at about 25 customers an hour = 6 times 25 = 150 customers. Step 2: Model yes-rate when the ask is made: about 30 percent. Asks needed: 15 divided by 0.30 = 50 asks. Step 3: Share of customers to ask: 50 divided by 150 about 33 percent, so about one customer in three."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Specific strategy: ask every customer buying more than $20, the shoppers who gain most from points. Model share of baskets over $20: 40 percent, so 0.40 times 150 = 60 asks. Step 5: Expected sign-ups: 60 times 0.30 = 18, a cushion of 3 over the goal of 15. The answer to 'Can I?' becomes: 'Yes, if I ask every basket over $20, about 60 asks.' The point to keep: A good 'Can I?' gets answered with numbers and a method, which is a plan you can actually follow. (Model numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Buoyancy: staying afloat through rejection. Interrogative self-talk: preparing with questions you answer, not statements. Concrete question: one tied to a specific task and moment. Per-100 rate: a count divided by traffic, times 100, so different weeks compare fairly."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Before a hard ask, I ask myself, Can I do this? Then I answer with my first sentence and one reason I know it works.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Before a hard conversation, ask yourself a concrete question and answer it with a method; the answer, not the cheer, is what keeps you afloat."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is a floor lab: replacing the pre-shift pep talk with pre-shift questions your team answers out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The shift-change talk that went sideways. An assistant manager has to ask a long-time associate to move from weekday mornings to two evening shifts a week. In the car she tells herself, 'I'm the manager. This will be fine. Just be confident.' She opens with the change. The associate says evenings are when she cares for her grandson, and asks why the newest hire isn't moving instead. The assistant manager has no answer, says 'Let me think about it,' and leaves the conversation worse than she found it. How would interrogative self-talk have changed her preparation, and what might she have walked in with?"
+  },
+  {
+   "type": "gap",
+   "id": "g072",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Her pep talk gave her a feeling, not a plan. Interrogative self-talk would have started with concrete questions: 'Can I explain why this change is needed in two sentences? What will she most likely object to? Why her and not someone else?' Answering them in the car would have surfaced the fairness question and the possibility of a family conflict before she walked in. She might have arrived with the real reason (evening coverage numbers), the rule for who moves (for example a rotation everyone shares), and one flexible option such as one evening instead of two, or a trial for two weeks. If an honest answer was 'not yet', say she couldn't explain why this associate, the question tells her to finish the plan first. Now she can go back, own the stumble, and open with a question: 'What would make evenings workable for you?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b074",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "An associate prepares for a tough customer ask by repeating 'I'm amazing at this.' Based on the research Pink describes, a better preparation is:",
+   "o": [
+    "Thinking about what could go wrong",
+    "Skipping preparation so it feels natural",
+    "Repeating it louder",
+    "Asking 'Can I do this?' and answering with a specific opening line"
+   ],
+   "a": 3,
+   "why": "A question invites an answer, and the answer is the preparation.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. An associate prepares for a tough customer ask by repeating 'I'm amazing at this.' Based on the research Pink describes, a better preparation is: A: Thinking about what could go wrong. B: Skipping preparation so it feels natural. C: Repeating it louder. D: Asking 'Can I do this?' and answering with a specific opening line.",
+    "audio_right": "That's right. A question invites an answer, and the answer is the preparation.",
+    "audio_wrong": "The answer is D, Asking 'Can I do this?' and answering with a specific opening line. A question invites an answer, and the answer is the preparation."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "Which self-question is most useful before approaching a customer?",
+   "o": [
+    "Why is this so hard?",
+    "What if they ignore me?",
+    "Can I be great today?",
+    "Can I get them to tell me what the project is in the first minute?"
+   ],
+   "a": 3,
+   "why": "Concrete and tied to one task, so it can be answered with a method.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which self-question is most useful before approaching a customer? A: Why is this so hard?. B: What if they ignore me?. C: Can I be great today?. D: Can I get them to tell me what the project is in the first minute?.",
+    "audio_right": "That's right. Concrete and tied to one task, so it can be answered with a method.",
+    "audio_wrong": "The answer is D, Can I get them to tell me what the project is in the first minute?. Concrete and tied to one task, so it can be answered with a method."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "You ask yourself 'Can I handle the price objection?' and the honest answer is 'not yet.' The best move is:",
+   "o": [
+    "Switch to a pep talk",
+    "Ignore it and go in anyway",
+    "Prepare one answer to the price objection before the conversation",
+    "Avoid the customer"
+   ],
+   "a": 2,
+   "why": "'Not yet' tells you exactly what to prepare.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. You ask yourself 'Can I handle the price objection?' and the honest answer is 'not yet.' The best move is: A: Switch to a pep talk. B: Ignore it and go in anyway. C: Prepare one answer to the price objection before the conversation. D: Avoid the customer.",
+    "audio_right": "That's right. 'Not yet' tells you exactly what to prepare.",
+    "audio_wrong": "The answer is C, Prepare one answer to the price objection before the conversation. 'Not yet' tells you exactly what to prepare."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Week A: 18 approaches with 300 shoppers. Week B: 27 approaches with 360 shoppers (model numbers). The fair increase in the approach rate is:",
+   "o": [
+    "9 approaches",
+    "Impossible to tell",
+    "25%",
+    "50%"
+   ],
+   "a": 2,
+   "why": "6.0 to 7.5 per 100 shoppers is a 25% increase.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Week A: 18 approaches with 300 shoppers. Week B: 27 approaches with 360 shoppers (model numbers). The fair increase in the approach rate is: A: 9 approaches. B: Impossible to tell. C: 25 percent. D: 50 percent.",
+    "audio_right": "That's right. 6.0 to 7.5 per 100 shoppers is a 25 percent increase.",
+    "audio_wrong": "The answer is C, 25 percent. 6.0 to 7.5 per 100 shoppers is a 25 percent increase."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q079",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "Why does Pink think question-style self-talk can outlast a pep talk?",
+   "o": [
+    "Answering builds reasons that feel like your own, which motivate longer",
+    "Questions are shorter",
+    "Pep talks are banned in stores",
+    "Questions make you less nervous by distracting you"
+   ],
+   "a": 0,
+   "why": "Self-generated reasons drive motivation from inside.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why does Pink think question-style self-talk can outlast a pep talk? A: Answering builds reasons that feel like your own, which motivate longer. B: Questions are shorter. C: Pep talks are banned in stores. D: Questions make you less nervous by distracting you.",
+    "audio_right": "That's right. Self-generated reasons drive motivation from inside.",
+    "audio_wrong": "The answer is A, Answering builds reasons that feel like your own, which motivate longer. Self-generated reasons drive motivation from inside."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your 'Can I...' question for this week's hard conversation and its answer. What's your first sentence?",
+   "done_id": "tsih-d29"
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 29: The hypothetico-deductive method: five stages."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 3, the section on the hypothetico-deductive method and its stages (page numbers not confirmed; about 5 pages; watch for Aronson's own names for the five stages and how he applies them to a TA rule). Read it in your own book, before or after this lesson. Before reading, write the order in which you usually test a trading idea. After reading, mark which of the five stages your usual order skips."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 29",
+   "voice": "anchor",
+   "text": "Welcome to week five. Last week gave you the pieces: evidence over authority, deduction and induction, valid and invalid arguments, Hume and Popper. This week puts the pieces together into a working method, the hypothetico-deductive method. Today you get the whole method in one view; the rest of the week zooms into each stage."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Confirmations can't prove a general claim. A failed firm prediction is a valid argument against it. Corroboration means surviving a real chance to fail. A severe test is one a false claim would probably fail. Hold those four; today each one gets a place in a process."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Many traders test ideas in this order: scroll through charts, find something that worked, then decide that was the rule, and call the charts the proof. What's wrong with that order? Keep it in mind; we'll answer it halfway through."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "The name",
+   "voice": "anchor",
+   "text": "The name sounds heavy, but it describes itself. Hypothetico: you start with a hypothesis, a guess about how something works. Deductive: you deduce what must be observed if the guess is true. Then you go and look. Induction suggests the guess, deduction turns it into a prediction, and observation judges it."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "The five stages",
+   "voice": "anchor",
+   "text": "The method has five stages: observation, hypothesis, prediction, verification and conclusion. Observation notices a pattern. Hypothesis states a general claim that would explain it. Prediction deduces a specific, checkable consequence. Verification checks it against evidence. Conclusion decides what the result means for the claim. Watch for Aronson's exact labels."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Name the five stages in order. Observation, hypothesis, prediction, verification, conclusion. Which stage uses deduction? Prediction. Which stage needs evidence the idea has never seen? Verification."
+  },
+  {
+   "type": "gap",
+   "id": "g089",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Stage one",
+   "voice": "anchor",
+   "text": "Stage one, observation. Something catches your eye: price seems to stall at the overnight high. Observation is allowed to be informal, even biased. It's where ideas come from, not where they're proven. The mistake is stopping here and calling a noticed pattern a finding."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Stage two",
+   "voice": "anchor",
+   "text": "Stage two, hypothesis. You turn the noticing into a general, exact claim: long entries defined this way, with this stop and target, beat random entries after costs. A good hypothesis reaches beyond the cases you saw. If it only describes the charts you already looked at, it predicts nothing."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Stage three",
+   "voice": "anchor",
+   "text": "Stage three, prediction. Deduce a consequence you can check: if the hypothesis is true, then on data I haven't examined, at least three hundred trades will beat random entries by a margin I set now. This is where the refutation line lives, and it's fixed before you look."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Stage four",
+   "voice": "anchor",
+   "text": "Stage four, verification. Run the test exactly as written, on evidence that played no part in creating the hypothesis. The word sounds like 'prove true,' but it really means 'check.' The outcome must be free to go either way."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Stage five",
+   "voice": "anchor",
+   "text": "Stage five, conclusion. If the prediction failed, the hypothesis as stated is refuted, after an honest audit of the assumptions. If it held, the hypothesis is corroborated, not proven. Either way the conclusion feeds back into new observations, a sharper hypothesis and another test. The method is a loop, not a line."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What does a passed prediction earn? Corroboration, not proof. What does a failed one mean? The claim as stated is refuted, after an assumption audit. Why call it a loop? Every conclusion becomes the starting point for the next round."
+  },
+  {
+   "type": "gap",
+   "id": "g096",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Scroll charts, find what worked, call it the rule: that order uses the same data for observation and verification. The 'test' was finished before the hypothesis was even written, so it couldn't fail. A test that can't fail isn't a test. Verification must use evidence the hypothesis never saw."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Why it matters for TA",
+   "voice": "anchor",
+   "text": "Here's the uncomfortable part. Much popular TA stops at stage one or two: a noticed pattern, maybe a stated rule, but never a fixed prediction checked on fresh data. Aronson's case is that TA earns the name science only when its claims go through all five stages. Watch for how he frames that."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, the same loop runs a pilot. A manager notices weekend shrink seems higher. Hypothesis: shrink rises when the floor is short-staffed. Prediction: one extra floor associate on Saturdays cuts Saturday shrink by a set amount over eight weeks. Verify on those weeks, conclude, refine. Teach your team the five words and pilots stay honest."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Skipping the prediction stage and testing 'to see what happens.' Writing the hypothesis after the results are in. Calling a passed test proof. And treating a conclusion as the end instead of the next observation."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: One idea through the five stages. Step 1: Observation (from your notes): NQ often reverses part of its first 15-minute move after the 9:30 open. Step 2: Hypothesis: fading the first 15-minute move at 9:45 (20-point stop, 20-point target, NQ at $20 a point) beats random 9:45 entries with the same exits, after costs. Step 3: Prediction, fixed before looking: on 2 years of unseen data (about 500 trades), the fade's average net per trade beats the random entries' average by at least $8; otherwise the hypothesis as stated is refuted."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Verification (illustration): fade average equals +$6 a trade; random 9:45 entries average equals minus $4 a trade (mostly costs), which gives difference equals $6 minus (minus $4) equals $10. Step 5: Conclusion: $10 is at least $8, so the hypothesis is corroborated as stated, not proven. Next loop: test it once more on a third untouched year before any live use. The point to keep: Each stage has one job, and the prediction stage is the one that makes failure possible. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Same data twice: a test that couldn't fail. Step 1: Observation: scrolling through last year's charts, you mark 30 cases of a reversal pattern; 22 hit a 1:1 target first, which gives 22 divided by 30 about 73 percent. Step 2: 'Test' on the same year: 22 of 30 again, about 73 percent. It had to match, because these are the charts that suggested the idea. Step 3: Breakeven at 1:1 with a $100 stop, a $100 target and $5 costs: win rate p where 100p minus 100(1 minus p) minus 5 equals 0, which gives 200p equals 105, which gives p equals 52.5 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Verification on the next year, untouched: 40 cases, 21 winners, which gives 21 divided by 40 equals 52.5 percent, exactly breakeven after costs. Step 5: Conclusion: the 73 percent was an observation, not a verification. On fresh data the pattern showed no edge, and 40 cases is still a small sample, so the claim is unsupported. The point to keep: Evidence that helped create an idea can't also verify it. Only the untouched year could have failed, and it did. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Hypothetico-deductive method: guess, deduce a consequence, check it. Observation: where ideas come from. Hypothesis: a general, exact claim. Prediction: a checkable consequence fixed in advance. Verification: the check on unseen evidence. Conclusion: refuted or corroborated, then loop."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Notice, state, predict, check, conclude. A test that can't fail isn't a test.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs eighteen, verse seventeen: the one who states his case first seems right, until another comes and examines him. A hypothesis always sounds right while it's the only voice in the room. Verification is the second voice. Let it examine."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. The scientific method is a loop of five stages, observation, hypothesis, prediction, verification and conclusion, and its power comes from fixing the prediction before checking it on evidence the idea never saw."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow we zoom into stages one and two: where good trading ideas come from, and how a hunch becomes a hypothesis with every ingredient a test needs."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The live pilot with no prediction. A trader starts trading a new setup live 'just to see how it goes.' He never wrote the exact entry, a sample size or what result would count as failure. After three weeks and 14 trades he's up $1,100 and tells his group the setup is proven. Which of the five stages did he skip or blur, and what should he do now?"
+  },
+  {
+   "type": "gap",
+   "id": "g111",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. He jumped from observation to a conclusion . There was no exact hypothesis (no written trigger, exits or benchmark), no prediction fixed in advance (no sample size, no refutation line), and the 'verification' is 14 trades, which luck alone can easily make profitable. His three weeks are a useful observation , nothing more. He should write the hypothesis exactly, fix a prediction (for example, at least 300 trades beating random entries by a set margin after costs), run it on historical data he hasn't looked at, or keep trading it at minimum size until the fixed sample is complete, and accept whatever that test says."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "A trader notices ES often stalls at the overnight high. Which stage is that, and what is its limit?",
+   "o": [
+    "Verification; it settles the question",
+    "Observation; it can suggest an idea but proves nothing",
+    "Conclusion; the pattern is now established",
+    "Prediction; it is a checkable consequence"
+   ],
+   "a": 1,
+   "why": "Noticing starts the method; it doesn't finish it.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A trader notices ES often stalls at the overnight high. Which stage is that, and what is its limit? A: Verification; it settles the question. B: Observation; it can suggest an idea but proves nothing. C: Conclusion; the pattern is now established. D: Prediction; it is a checkable consequence.",
+    "audio_right": "That's right. Noticing starts the method; it doesn't finish it.",
+    "audio_wrong": "The answer is B, Observation; it can suggest an idea but proves nothing. Noticing starts the method; it doesn't finish it."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Which statement is a prediction in the method's sense?",
+   "o": [
+    "'Price respects the overnight high'",
+    "'I have a good feeling about this level'",
+    "'On unseen data, 300+ trades will beat random entries by $8 a trade after costs, or the claim fails'",
+    "'This level worked many times last month'"
+   ],
+   "a": 2,
+   "why": "A prediction is specific, checkable and fixed before the data.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which statement is a prediction in the method's sense? A: 'Price respects the overnight high'. B: 'I have a good feeling about this level'. C: 'On unseen data, 300-plus trades will beat random entries by $8 a trade after costs, or the claim fails'. D: 'This level worked many times last month'.",
+    "audio_right": "That's right. A prediction is specific, checkable and fixed before the data.",
+    "audio_wrong": "The answer is C, 'On unseen data, 300-plus trades will beat random entries by $8 a trade after costs, or the claim fails'. A prediction is specific, checkable and fixed before the data."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Why must verification use data the hypothesis never saw?",
+   "o": [
+    "Because data that suggested the idea will agree with it, so that test can't fail",
+    "Because new data is always cleaner",
+    "Because old data is always wrong",
+    "Because regulators require it"
+   ],
+   "a": 0,
+   "why": "A test that can't fail carries no information.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why must verification use data the hypothesis never saw? A: Because data that suggested the idea will agree with it, so that test can't fail. B: Because new data is always cleaner. C: Because old data is always wrong. D: Because regulators require it.",
+    "audio_right": "That's right. A test that can't fail carries no information.",
+    "audio_wrong": "The answer is A, Because data that suggested the idea will agree with it, so that test can't fail. A test that can't fail carries no information."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "A hypothesis passes a fixed, fresh-data prediction. The right conclusion is:",
+   "o": [
+    "It is proven and can't fail",
+    "It was lucky and means nothing",
+    "It should be traded at full size immediately",
+    "It is corroborated as stated and stays open to further tests"
+   ],
+   "a": 3,
+   "why": "Passing earns corroboration, not proof.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A hypothesis passes a fixed, fresh-data prediction. The right conclusion is: A: It is proven and can't fail. B: It was lucky and means nothing. C: It should be traded at full size immediately. D: It is corroborated as stated and stays open to further tests.",
+    "audio_right": "That's right. Passing earns corroboration, not proof.",
+    "audio_wrong": "The answer is D, It is corroborated as stated and stays open to further tests. Passing earns corroboration, not proof."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q118",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "In example one, the fade averaged +$6 a trade and random entries −$4. The margin over the benchmark is:",
+   "o": [
+    "$2",
+    "$10",
+    "$6",
+    "$4"
+   ],
+   "a": 1,
+   "why": "$6 − (−$4) = $10.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In example one, the fade averaged +$6 a trade and random entries minus $4. The margin over the benchmark is: A: $2. B: $10. C: $6. D: $4.",
+    "audio_right": "That's right. $6 minus (minus $4) = $10.",
+    "audio_wrong": "The answer is B, $10. $6 minus (minus $4) = $10."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b119",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your current setup through the five stages, and mark the stage you have never actually done.",
+   "done_id": "aron-d29"
+  },
+  {
+   "type": "bridge",
+   "id": "b120",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 29 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 30."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  89,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

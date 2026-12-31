@@ -1,0 +1,1202 @@
+{
+ "date": "2027-04-01",
+ "title": "Thu Apr 1 · 182/365 Day 77",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 77"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 77"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 77"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 76: Allocating resources, implementing, evaluating and adjusting. Takeaway. Put each next hour or dollar where it adds the most, carry the plan out with a consistent retail mix, and split every variance before you adjust. Tomorrow is the week eleven review and a planning case. Sales and Teaching Sales, Day 76: Serve, part 1: make it personal. Takeaway. Make service personal: connect every task to the real person it helps, and recommend only what you'd give your own family. Evidence-Based Technical Analysis, Day 76: Lab: a t-test on trade results by hand. Takeaway. A one-sample t-test runs from a written plan through the average, the sample standard deviation, the standard error and t, uses the t curve's higher bar for small samples, and ends with a decision and a one-line verdict that names the next step."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Thursday, April first, Day 77 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 77: Week 11 review and case: the kitchenware chain's strategic plan."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Review Chapter 5 from Days 71-76 (the strategic retail planning process: mission statement; situation audit of market, competitive and environmental factors; strengths and weaknesses; identifying and evaluating opportunities; objectives; allocating resources, implementing, evaluating and adjusting). No new reading. Today's case, Larkspur Kitchen & Table, is an original composite written for this course, not a book case; the book's own case for Chapter 5 is optional practice with the same steps. Read it in your own book, before or after this lesson. Before the lesson, write one line for each day this week: the idea you'd most want to remember. Then read the case facts in the lesson and draft your answers: a one-sentence mission, two strengths and one weakness with evidence, where each opportunity lands on the attractiveness/position matrix, and one objective with a target, a date and a measure."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 77",
+   "voice": "anchor",
+   "text": "Welcome to the week eleven review. This week we walked the strategic retail planning process from mission to adjustment. Today we review each step, then run the whole process on one invented chain, start to finish."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "How today works",
+   "voice": "anchor",
+   "text": "Here's how today works. A quick pass through each day with pause-checks. Then the case facts. Then two worked examples, a scenario that asks for your recommendation, and a quiz across the week. Keep your case notes beside you, and add to them as we go."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Day 71 review",
+   "voice": "anchor",
+   "text": "Day 71: the planning process runs from mission, through the situation audit, opportunities, evaluation, objectives and resources, to implementation and evaluation, then loops back. A useful mission names the customer, the need and the scope, and it earns its place by deciding real proposals."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Day 72 review",
+   "voice": "anchor",
+   "text": "Day 72: the situation audit starts with market factors. Size is households times spend. Growth is measured with a compound rate. Seasonality shows when money comes, and business cycles show how much it shrinks; fixed costs make profit swing far more than sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Day 73 review",
+   "voice": "anchor",
+   "text": "Day 73: competitive factors are barriers to entry, vendor power and rivalry; price the barriers before setting a share target. Environmental factors are technological, economic, regulatory and social. Price a rule change line by line, then combine modest responses."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Which mission test do most missions fail? Scope: saying what the business won't do. Why can a fifteen percent sales drop cut profit far more? Fixed costs stay put. Name three barriers to entry. Scale economies, customer loyalty and scarce good locations."
+  },
+  {
+   "type": "gap",
+   "id": "g010",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Day 74 review",
+   "voice": "anchor",
+   "text": "Day 74: a strength counts only if it beats rivals, with evidence. Set the threshold before looking. swot puts inside strengths and weaknesses beside outside opportunities and threats; strength meeting opportunity is where to invest, weakness meeting threat is where to defend."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Day 75 review",
+   "voice": "anchor",
+   "text": "Day 75: list opportunities from the audit, then score each on market attractiveness and competitive position. High on both: invest. Low on either: avoid or fix first. Objectives need a target, a time frame and a measure, and they cascade down to departments."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Day 76 review",
+   "voice": "anchor",
+   "text": "Day 76: allocate resources by marginal return, not evenly. Implement through a consistent retail mix. Evaluate at set checkpoints, split each variance into volume and rate before acting, and fix, change or stop accordingly. Planning is a loop."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What makes something parity? About as good as rivals. Which audit feeds the position axis? The inside audit. What are the two parts of a gross-margin variance? Volume and rate."
+  },
+  {
+   "type": "gap",
+   "id": "g015",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "The case",
+   "voice": "anchor",
+   "text": "Now the case. Larkspur Kitchen and Table is an invented composite: four kitchenware and tabletop stores in one region, about nine million dollars in sales at a forty percent gross margin. Its staff are home cooks themselves, and customers rate its advice highly."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
+   "label": "The facts",
+   "voice": "anchor",
+   "text": "The audit found more. A big-box home store nearby added a kitchen aisle with lower prices. Online sellers win on basic tools. Larkspur's customers keep asking for hands-on cooking help. Each store has unused space in the back. And an exurb thirty miles away is growing fast."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "The choice",
+   "voice": "anchor",
+   "text": "The owner has two opportunities on her short list. One: cooking classes in a demo kitchen at every store. Two: a fifth store in the fast-growing exurb. She also wants a mission she can use, and an objective for whatever she chooses."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Try it first",
+   "voice": "anchor",
+   "text": "Before reading on, try your own answers. Write a one-sentence mission. Name two strengths and one weakness, with evidence. Place both opportunities on the matrix. And write one objective with a target, a date and a measure."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "A mission",
+   "voice": "anchor",
+   "text": "Here's one version of the mission. 'We help home cooks in our region cook and host with confidence, through tested tools, honest advice and hands-on teaching; we don't compete on the cheapest basics.' It names the customer, the need and the scope, and it already leans toward classes. Test it on the two options: does each serve home cooks, and does each fit the scope?"
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "The SWOT",
+   "voice": "anchor",
+   "text": "The swot in short. Strengths: advice from cooks, high customer ratings, space in every store. Weakness: price on basic tools. Opportunities: demand for hands-on help, a growing exurb. Threats: the big-box aisle and online sellers on basics. Classes match a strength to an opportunity, and they answer a threat, since rivals selling basics can't easily copy teaching."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one sizes the exurb's market, then scores both opportunities on market attractiveness and competitive position. Watch where each lands, and why a big, growing market still doesn't top the list."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. Both markets score three point five on attractiveness. But classes score over four on position, because they use Larkspur's best strength in stores it already runs. The exurb store scores lower on position: a new market with no staff or customer base yet. Classes are invest; the store is selective. Note that no score here is a fact; each is judgment written down with its evidence."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two reads the classes' first ninety days against plan. Contribution came in about seven thousand dollars short. We split it into seats, class count and what attendees bought. Watch which part is the real problem."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. The miss comes from empty seats: ten per class instead of twelve. Attendees actually bought more than planned. So the fix is filling classes, through scheduling and promotion to current customers, not cutting prices or ending the program."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, why did classes beat the exurb store? Equal attractiveness, but a much stronger position. In example two, which part of the variance was positive? Attendee purchases: they spent fifty-eight dollars each against a forty-five dollar plan."
+  },
+  {
+   "type": "gap",
+   "id": "g027",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Judgment",
+   "voice": "anchor",
+   "text": "Now judgment. Classes also defend against the big-box aisle and online sellers, because they bring customers in for something rivals can't copy easily. The exurb store isn't dead: keep it on the list, and revisit once classes are filling and a manager is ready to lead a new store."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "The recommendation",
+   "voice": "anchor",
+   "text": "Here's the recommendation in short. Adopt the sharper mission. Launch classes in all four stores, with a written objective and a ninety-day checkpoint. Fix seat fill first. Hold the exurb store for next year's audit, with a market study and a manager in training."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. On our model store, four million dollars at thirty-five percent gross margin and about four hundred thousand dollars of contribution, a class program works the same way: it uses space and staff the store already pays for, so most of its margin falls to contribution, as long as the seats fill."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'I'd run the full planning loop: sharpen the mission, audit outside and inside, score options on attractiveness and position, set a dated objective, and split every variance at the checkpoint.' It shows the whole week in one breath."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes on a case like this. Choosing the bigger market without scoring position. Writing a mission that fits any idea. Setting an objective with no date. Ending a program at its first miss without splitting the variance. And forgetting the threats the plan should answer."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Planning is a loop: a mission that decides, an honest audit, options scored on two axes, dated objectives and checkpoints that split every miss. Tomorrow is a practice day: write a strategy statement for a store."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Your one-page plan for Larkspur's owner. Larkspur's owner asks for one page before her planning meeting. Her accountant prefers the fifth store, because 'a store is a real asset and the exurb is booming.' Her longest-serving store manager loves classes but worries the back rooms aren't ready and that weekday-evening classes would pull staff off the sales floor. The first quarter of a small class test ran about $7,000 short of plan. What goes on your page?"
+  },
+  {
+   "type": "gap",
+   "id": "g035",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Headline: adopt the sharper mission, launch classes in all four stores with a fill plan and a 90-day checkpoint, and hold the fifth store for next year. Mission: 'We help home cooks in our region cook and host with confidence, through tested tools, honest advice and hands-on teaching; we don't compete on the cheapest basics.' Why classes first: both markets score 3.5 on attractiveness, but classes score 4.33 on position against the store's 2.67; they use advice-giving staff and space Larkspur already has, and they defend against the big-box aisle and online sellers. Answer the accountant: the exurb is attractive, but Larkspur would enter without a manager, staff or customers there; keep it on the list with a market study and a manager in training. The test's miss: split it: empty seats (10 of 12) cost about $7,200, while attendees spent $58 vs $45 planned. Fill seats before changing anything else. Answer the manager: fix the back rooms before launch, and staff evening classes with a dedicated instructor so the floor isn't stripped; move register hours to class nights where they add the most. Objective: classes in four stores within six months, 90 percent seat fill and a set quarterly class contribution by month nine, measured on each store P&L. Measures: seat fill, attendee purchases, repeat attendees."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A kitchen store's mission says it doesn't compete on the cheapest basics. A vendor offers a low-price tool line to fight the big-box aisle. What does a useful mission do here?",
+   "o": [
+    "Approve it, since meeting rivals' prices always protects sales",
+    "Approve it as a test without discussion",
+    "Signal a no, unless the owner decides on purpose to change the scope",
+    "Nothing; missions shouldn't affect vendor decisions"
+   ],
+   "a": 2,
+   "why": "The scope line decides; changing it should be deliberate.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A kitchen store's mission says it doesn't compete on the cheapest basics. A vendor offers a low-price tool line to fight the big-box aisle. What does a useful mission do here? A: Approve it, since meeting rivals' prices always protects sales. B: Approve it as a test without discussion. C: Signal a no, unless the owner decides on purpose to change the scope. D: Nothing; missions shouldn't affect vendor decisions.",
+    "audio_right": "That's right. The scope line decides; changing it should be deliberate.",
+    "audio_wrong": "The answer is C, Signal a no, unless the owner decides on purpose to change the scope. The scope line decides; changing it should be deliberate."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "Larkspur's exurb market is $3.52M today. Households grow about 6% a year and spending per household stays flat. About how big is the market in three years?",
+   "o": [
+    "About $4.19M, since $3.52M × 1.06³",
+    "About $4.15M, since $3.52M × 1.18",
+    "About $3.73M, since $3.52M × 1.06",
+    "$3.52M, since flat spending per household means a flat market"
+   ],
+   "a": 0,
+   "why": "Growth compounds: 1.06 × 1.06 × 1.06 = 1.191; $3.52M × 1.191 = $4.19M.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Larkspur's exurb market is $3.52M today. Households grow about 6 percent a year and spending per household stays flat. About how big is the market in three years? A: About $4.19M, since $3.52M times 1.06³. B: About $4.15M, since $3.52M times 1.18. C: About $3.73M, since $3.52M times 1.06. D: $3.52M, since flat spending per household means a flat market.",
+    "audio_right": "That's right. Growth compounds: 1.06 times 1.06 times 1.06 = 1.191; $3.52M times 1.191 = $4.19M.",
+    "audio_wrong": "The answer is A, About $4.19M, since $3.52M times 1.06³. Growth compounds: 1.06 times 1.06 times 1.06 = 1.191; $3.52M times 1.191 = $4.19M."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "A store's normal sales are $3M at a 38% gross margin, with fixed costs of $1,000,000. Sales fall 12% in a slowdown. What happens to contribution?",
+   "o": [
+    "It falls 12%, to $123,200",
+    "It falls from $140,000 to $3,200, about 98%",
+    "It falls from $1,140,000 to $1,003,200",
+    "It stays the same, since fixed costs don't change"
+   ],
+   "a": 1,
+   "why": "$1,140,000 − $1M = $140,000; $2.64M × 0.38 = $1,003,200 − $1M = $3,200.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A store's normal sales are $3M at a 38 percent gross margin, with fixed costs of $1,000,000. Sales fall 12 percent in a slowdown. What happens to contribution? A: It falls 12 percent, to $123,200. B: It falls from $140,000 to $3,200, about 98 percent. C: It falls from $1,140,000 to $1,003,200. D: It stays the same, since fixed costs don't change.",
+    "audio_right": "That's right. $1,140,000 minus $1M = $140,000; $2.64M times 0.38 = $1,003,200 minus $1M = $3,200.",
+    "audio_wrong": "The answer is B, It falls from $140,000 to $3,200, about 98 percent. $1,140,000 minus $1M = $140,000; $2.64M times 0.38 = $1,003,200 minus $1M = $3,200."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A store's repair service is rated highly, and the two nearest rivals offer no repairs. A new apartment complex opens nearby. Which SWOT match does this show?",
+   "o": [
+    "Weakness meeting threat: defend first",
+    "Strength with no opportunity",
+    "Parity meeting opportunity",
+    "Strength meeting opportunity: a place to invest"
+   ],
+   "a": 3,
+   "why": "A rival-beating strength plus an outside opening.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A store's repair service is rated highly, and the two nearest rivals offer no repairs. A new apartment complex opens nearby. Which swot match does this show? A: Weakness meeting threat: defend first. B: Strength with no opportunity. C: Parity meeting opportunity. D: Strength meeting opportunity: a place to invest.",
+    "audio_right": "That's right. A rival-beating strength plus an outside opening.",
+    "audio_wrong": "The answer is D, Strength meeting opportunity: a place to invest. A rival-beating strength plus an outside opening."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "An option scores 3.8 on market attractiveness and 2.2 on competitive position. Using this week's grid, what's the call?",
+   "o": [
+    "Invest, since the market is attractive",
+    "Selective, since one axis is high",
+    "Avoid for now, or build the position first",
+    "Harvest, since it's already a mature business"
+   ],
+   "a": 2,
+   "why": "Low on either axis means avoid or fix that axis first.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. An option scores 3.8 on market attractiveness and 2.2 on competitive position. Using this week's grid, what's the call? A: Invest, since the market is attractive. B: Selective, since one axis is high. C: Avoid for now, or build the position first. D: Harvest, since it's already a mature business.",
+    "audio_right": "That's right. Low on either axis means avoid or fix that axis first.",
+    "audio_wrong": "The answer is C, Avoid for now, or build the position first. Low on either axis means avoid or fix that axis first."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your recommendation to Larkspur's owner in two sentences. Then name the one fact from the case that most shaped your answer.",
+   "done_id": "rm-d77"
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 77: Week 11 review and Chapter 8 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review your Chapter 8 notes: hear offers, 'yes, and', make your partner look good, the Sample Case, and your Chapter 9 opening notes. No new pages. Before the lesson, without notes, write Pink's three improv lessons and one example of each from your own floor this week. Then check your notes."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 77",
+   "voice": "anchor",
+   "text": "Welcome to the end of week eleven. This week you learned Chapter 8: hearing offers, 'yes, and', and making your partner look good. You ran a floor lab on objections, practiced the swap, worked the Sample Case, learned to teach improv drills and began Chapter 9 with make it personal. Today: review, a lab and the Chapter 8 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Chapter 8 in one picture",
+   "voice": "anchor",
+   "text": "Chapter 8 in one picture. A pitch opens the conversation; improvising carries it. Hear what the other person offers, accept it and add something true, and aim for an ending where both of you come out looking good."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. If a new associate could learn only one of the three improv lessons this month, which should come first, and why? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Review: hear offers",
+   "voice": "anchor",
+   "text": "Hear offers. Anything a customer says or does is an offer, including objections and silent signals. Blocking ignores, denies or steers back to the script. Listen to be changed, pause one beat, and use catch, ask, build to sort an objection into its family."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Review: 'yes, and'",
+   "voice": "anchor",
+   "text": "'Yes, and.' 'But' erases the 'yes.' 'Yes, and' accepts the offer as real and adds something that moves it forward. The honest version says yes to the experience or idea, not to false claims, and the 'and' can be a small test."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Review: make your partner look good",
+   "voice": "anchor",
+   "text": "Make your partner look good. The goal is a deal where both sides gain. Find the customer's audience and help them look good honestly. Credit coworkers by name in front of customers, and correct mistakes in a way that keeps everyone's dignity."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What are the five objection families? Price, time, someone else, need, trust. What does 'but' do? Erases the 'yes.' What's the honest 'yes, and'? Accept the offer, add the truth."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Review: teaching it",
+   "voice": "anchor",
+   "text": "Teaching it. Ten minutes on the clock: the why, two drills, a debrief and one commitment each. Offer spotting, last word first, the 'yes, and' chain, partner spotlight. Make it safe with pairs and observer roles, and judge it by the floor's question-first rate, not by the fun."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Review: make it personal",
+   "voice": "anchor",
+   "text": "Make it personal. Chapter 9 says moving others works best when it serves them. Faces and names turn tasks into care. Remember what customers share, apply the family test to recommendations, and show your team the people their work helps."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Hearing offers comes first, because the other two depend on it. You can't say a real 'yes, and' to an offer you didn't hear, and you can't make a partner look good if you don't know who they're trying to impress."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Today's lab",
+   "voice": "anchor",
+   "text": "Today's lab. For one shift, tally every reply that starts with 'but' or 'no', and note the hour. Look for when blocking rises. Most people block more when tired or rushed. Knowing your hours tells you when to slow down and pause."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. Good improvisers have structure: rules of the scene they never break. Trading is similar. Hear what the market offers, accept what price is actually doing, and respond with the moves your written plan already allows. Improvising inside rules is skill; improvising the rules is gambling."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Review: the floor lab",
+   "voice": "anchor",
+   "text": "Review the floor lab. Five families, each with its offer. Catch the feeling without conceding the claim, ask one sorting question, then build on what they actually told you. Tally by family and by reply to find the biggest, weakest spot, and read any gap between replies as a lead to test."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Review: the Sample Case",
+   "voice": "anchor",
+   "text": "Review the Sample Case drills. Listen to the last word before planning your reply. Spend a 'yes, and' day counting your buts. Practice with real people, in a class or with a partner. Each one turns a lesson you read into a habit you use."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in review: treating 'yes, and' as agreeing with everything, using improv phrases as scripts without hearing the offer first, and making people look good with claims that aren't true."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. Prepare one interview story where you heard an unexpected offer and built on it: a customer's off-hand remark that changed the sale, or a coworker's idea you helped test. It shows you can think on your feet and make others look good."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Scoring a role-play on the three improv rules, round by round. Step 1: Model: three rounds of a customer role-play. Two observers score each rule from 0 to 2: hear offers, 'yes, and', partner looks good. Top score per observer per round: 6. Step 2: Round 1: observer A gives 1, 0, 1 = 2; B gives 1, 1, 0 = 2. Average (2 and 2) divided by 2 = 2.0. Round 2: A 2, 1, 1 = 4; B 1, 1, 1 = 3. Average 3.5. Step 3: Round 3: A 2, 2, 1 = 5; B 2, 1, 1 = 4. Average 4.5. Clear progress from 2.0 to 4.5 out of 6."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: By rule, across all six scores (top 12): hear offers 1 and 1 and 2 and 1 and 2 and 2 = 9 (75 percent); 'yes, and' 0 and 1 and 1 and 1 and 2 and 1 = 6 (50 percent); partner looks good 1 and 0 and 1 and 1 and 1 and 1 = 5 (about 41.7 percent). Step 5: Next practice target: making the partner look good, the weakest rule. Two observers also help: they disagreed in rounds 2 and 3, so one person's score alone would mislead. The point to keep: Score by round to see progress and by rule to pick the next skill; use two observers so one view doesn't decide. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: When do the 'buts' happen? A shift tally read by hour. Step 1: Model: in one shift you tallied 40 replies to customers and coworkers; 14 started with 'but' or 'no'. Overall rate: 14 divided by 40 = 35 percent. Step 2: Split by time: in the first six hours, 5 of 25 replies (5 divided by 25 = 20 percent); in the last two hours, 9 of 15 (9 divided by 15 = 60 percent). Step 3: Check: 5 and 9 = 14 blocks and 25 and 15 = 40 replies, so the split adds up."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Reading: blocking tripled late in the shift. Tired and rushed hours are when you most need the one-beat pause. Step 5: Plan: a quiet reminder for the last two hours (a note on your badge or a check at break) and a repeat tally next week. One shift is a clue, not a pattern. The point to keep: Track when you block, not just how often; the late, tired hours are where the habit needs help. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Offer, blocking, catch-ask-build, 'yes, and', make your partner look good, the customer's audience, make it personal and the family test."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Hear it, build on it, help them shine.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Hear every offer, accept it and add something true, and leave the other person looking good; then make the service personal."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week: more of Chapter 9: personal service at scale, make it purposeful, servant selling, and the two questions Pink ends the book with."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The district visit that goes off-script. Your district manager is walking the store with your store manager. At the pickup counter, she stops and asks you, 'Why does pickup take so long here on Saturdays?' Your store manager looks tense. You know waits are long, and you also know Andre's idea from the huddle led to timing the waits last Saturday, which showed most delays came from one jammed staging shelf. How would you use all three improv lessons in your answer?"
+  },
+  {
+   "type": "gap",
+   "id": "g072",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Hear the offer: she's not attacking; she's asking about a known problem, and she wants to know whether the store understands it. Say 'yes, and' honestly: 'Yes, Saturday waits are our longest, and last week we timed them to find out why.' Add something true and useful: 'Most of the delay came from one staging shelf that fills up by mid-morning. We're testing a second shelf this Saturday.' Make your partners look good: credit Andre for the idea to time it and your store manager for approving the test: 'Our manager okayed the test right away.' Don't defend with 'but we're short-staffed' or overpromise results you haven't measured. Offer to send the timing numbers after Saturday. You've turned an awkward question into a conversation where everyone looks good, including the district manager, who now has an idea to share."
+  },
+  {
+   "type": "bridge",
+   "id": "b074",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "What does Chapter 8 add to Chapter 7's pitches?",
+   "o": [
+    "Better opening lines that make conversations easier to start.",
+    "A way to handle what happens after the pitch, when talk goes off-script.",
+    "Scripts for the most common objections, so you're never surprised.",
+    "A method for closing faster once the customer shows interest."
+   ],
+   "a": 1,
+   "why": "A pitch starts the conversation; improvising carries it wherever it goes.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. What does Chapter 8 add to Chapter 7's pitches? A: Better opening lines that make conversations easier to start.. B: A way to handle what happens after the pitch, when talk goes off-script.. C: Scripts for the most common objections, so you're never surprised.. D: A method for closing faster once the customer shows interest..",
+    "audio_right": "That's right. A pitch starts the conversation; improvising carries it wherever it goes.",
+    "audio_wrong": "The answer is B, A way to handle what happens after the pitch, when talk goes off-script.. A pitch starts the conversation; improvising carries it wherever it goes."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "Why does hearing offers come before the other two improv lessons?",
+   "o": [
+    "'Yes, and' and making a partner look good both depend on hearing first.",
+    "It's the easiest of the three, so new associates should start there.",
+    "Pink lists it first, so the order matters for memorizing them.",
+    "It's the only lesson that works with customers, not coworkers."
+   ],
+   "a": 0,
+   "why": "You can't build on or serve an offer you didn't hear.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why does hearing offers come before the other two improv lessons? A: 'Yes, and' and making a partner look good both depend on hearing first.. B: It's the easiest of the three, so new associates should start there.. C: Pink lists it first, so the order matters for memorizing them.. D: It's the only lesson that works with customers, not coworkers..",
+    "audio_right": "That's right. You can't build on or serve an offer you didn't hear.",
+    "audio_wrong": "The answer is A, 'Yes, and' and making a partner look good both depend on hearing first.. You can't build on or serve an offer you didn't hear."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "A customer says, 'I'm not sure my husband will like it.' Which family is it, and what's a good build?",
+   "o": [
+    "Trust; explain the warranty so he can't object.",
+    "Need; ask whether she really needs it before going further.",
+    "Price; offer a cheaper option that he's more likely to accept.",
+    "Someone else; ask what he'll care about and give her details to share."
+   ],
+   "a": 3,
+   "why": "A decision partner is the offer; help her make the case honestly.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A customer says, 'I'm not sure my husband will like it.' Which family is it, and what's a good build? A: Trust; explain the warranty so he can't object.. B: Need; ask whether she really needs it before going further.. C: Price; offer a cheaper option that he's more likely to accept.. D: Someone else; ask what he'll care about and give her details to share..",
+    "audio_right": "That's right. A decision partner is the offer; help her make the case honestly.",
+    "audio_wrong": "The answer is D, Someone else; ask what he'll care about and give her details to share.. A decision partner is the offer; help her make the case honestly."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "A coworker says, 'Yes, and that's exactly why it won't work here.' What's wrong?",
+   "o": [
+    "Nothing; it starts with 'yes, and', so it builds on the idea.",
+    "It should start with 'no' to be honest about the doubt.",
+    "It's a 'yes, but' in disguise: the 'and' carries a block.",
+    "It's fine as long as the coworker explains the reasons."
+   ],
+   "a": 2,
+   "why": "The words changed, but the reply still blocks the offer.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A coworker says, 'Yes, and that's exactly why it won't work here.' What's wrong? A: Nothing; it starts with 'yes, and', so it builds on the idea.. B: It should start with 'no' to be honest about the doubt.. C: It's a 'yes, but' in disguise: the 'and' carries a block.. D: It's fine as long as the coworker explains the reasons..",
+    "audio_right": "That's right. The words changed, but the reply still blocks the offer.",
+    "audio_wrong": "The answer is C, It's a 'yes, but' in disguise: the 'and' carries a block.. The words changed, but the reply still blocks the offer."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q079",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "A customer insists a cheaper ladder is rated for more weight than it is. What's an honest 'yes, and'?",
+   "o": [
+    "'Yes, and it'll hold you just fine, so go right ahead.'",
+    "'Yes, but you're wrong about the rating on that one.'",
+    "'Yes, price matters, and let's check the label for your weight.'",
+    "'Yes, and most customers tell me the same thing.'"
+   ],
+   "a": 2,
+   "why": "Accept what's real (price matters), then add the truth from the label.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A customer insists a cheaper ladder is rated for more weight than it is. What's an honest 'yes, and'? A: 'Yes, and it'll hold you just fine, so go right ahead.'. B: 'Yes, but you're wrong about the rating on that one.'. C: 'Yes, price matters, and let's check the label for your weight.'. D: 'Yes, and most customers tell me the same thing.'.",
+    "audio_right": "That's right. Accept what's real (price matters), then add the truth from the label.",
+    "audio_wrong": "The answer is C, 'Yes, price matters, and let's check the label for your weight.'. Accept what's real (price matters), then add the truth from the label."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: of the three improv lessons, which one did you use least this week, and where on your next shift will you try it on purpose?",
+   "done_id": "tsih-d77"
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 77: Week 11 review and quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Reread your notes and lab verdict from Days 71 to 76: courtroom logic, the null and alternative, the test statistic and p-value, significance levels, Type I and Type II errors, and the t-test lab. In today's review lab you'll take one rule through three planned nulls, from the plan to the verdict line, and name the error each verdict risks."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 77",
+   "voice": "anchor",
+   "text": "Welcome to the week eleven review. This week Chapter 5 turned your Chapter 4 tools into a courtroom. Today you'll pull the week into one picture, run rapid recall on each piece, and take one rule through the whole trial, start to finish."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Week eleven in one picture",
+   "voice": "anchor",
+   "text": "Week eleven in one picture. Presume no edge. Write the charges: a null and an alternative, with the benchmark named. Weigh the evidence: a test statistic and its p-value. Apply the bar you set in advance: alpha. Deliver the verdict. And know the two ways it can be wrong."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Rapid recall. Who carries the burden of proof? Whoever claims the edge. What does failing to reject mean? Not proven, not innocent. Why is a rejection provisional? Because rare flukes still happen. What kind of proof is a test? Indirect: assume no edge, find a contradiction."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. Name four things a precise null specifies. The quantity, the units, the cost treatment and the benchmark. Name the three benchmarks. Zero after costs, random twins, detrended zero. Breakeven for a bracket risking forty to make eighty, no costs? One third. When are the hypotheses written? Before the data."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. What does t count? Standard errors from the null value. Define the p-value. The share of no-edge samples at least as extreme as yours. Name three ways to get it. Formula, bootstrap, random twins. Is a p of 2 percent a 98 percent chance the rule works? No."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Last recall. What's alpha? The false-alarm rate you accept on no-edge rules, fixed in the plan. What's optional stopping? Retesting until it passes, which inflates false alarms. Type I? Backing a dud. Type II? Missing a real edge. What lowers both? More trades or less noise."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "How the pieces fit",
+   "voice": "anchor",
+   "text": "Notice how they fit. The null decides the question. The statistic and p-value measure the surprise. Alpha turns surprise into a decision. And the error types tell you what the decision risks. Change any link after seeing the data, and the whole chain stops meaning what it says."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Which link decides the question? The null and its benchmark. Which turns the p-value into a decision? Alpha. What breaks the chain? Changing any link after seeing the data."
+  },
+  {
+   "type": "gap",
+   "id": "g091",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Review lab",
+   "voice": "anchor",
+   "text": "Here's the review lab, five steps. One: write the plan with three nulls. Two: test against zero dollars after costs. Three: count the random twins. Four: detrend and test what's left after costs. Five: the verdict line, with the error each verdict risks and the next step."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Review lab, part 1: the plan and the test against $0. Step 1: A micro Dow (MYM) rule (illustration, $ per contract): 121 trades, gross average +$15, costs $4 a trade, so net +$11; standard deviation $66. Plan, dated first: H0: true net average at most $0; H1: > $0; one-sided; α equals 5 percent; statistic: t. Second nulls in the plan: random twins, and detrended net at most $0. Step 2: Standard error equals 66 divided by the square root of 121 equals 66 divided by 11 equals $6. Step 3: t equals 11 divided by 6 about 1.83, with 120 degrees of freedom. One-sided 5 percent bar about 1.658; 1 percent bar about 2.358. p about 3.5 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Decision at the planned 5 percent: 1.83 > 1.658, so reject the null against $0. (It would not clear a 1 percent bar.) Step 5: Error check: if the rule truly has no edge, this is a Type I error, a risk we accepted at 5 percent. That's why the other planned nulls come next. The point to keep: Plan first, then average, spread, standard error, t, p and decision. Passing against $0 answers 'does it make money after costs?' and nothing more. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Review lab, part 2: twins, the tide and the verdict line. Step 1: Random twins (simulation, illustration): 3,000 twins with the rule's long, short and flat counts; 54 scored at or above its gross result. p about 54 divided by 3,000 equals 1.8 percent. Timing beats random positions at this exposure. Step 2: Detrending: the market's drift accounts for about $2.50 a trade at this rule's exposure. Detrended gross equals 15 minus 2.50 equals +$12.50; t equals 12.50 divided by 6 about 2.08, p about 2 percent, in line with the twins. Step 3: Detrended net equals 12.50 minus 4 equals +$8.50; t equals 8.50 divided by 6 about 1.42, p about 8 percent. Not shown at 5 percent: after costs and the tide, the edge is too thin for 121 trades to prove."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Verdict line: 'Vs $0 after costs: +$11, t 1.83, p about 3.5 percent, passes 5 percent. Vs random twins: 1.8 percent kept up. Detrended net: +$8.50, p about 8 percent, not shown. Timing looks real; the net edge beyond the tide needs more trades.' Step 5: Next step and error risk: the detrended net test may be a Type II miss. If the true detrended net edge were about $8.50, a 121-trade test would catch it only about 40 percent of the time. Plan a larger fixed sample before sizing up. The point to keep: One rule, three planned nulls, three answers. Lead with vs $0 and vs random twins, then show what's left after the tide, and say which error each verdict risks. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Your self-grade",
+   "voice": "anchor",
+   "text": "Before the quiz, grade yourself. Can you write a null with all four parts? Put a breakeven into a null? Compute t and read its p-value? State alpha's meaning? Spot optional stopping? Name the error a verdict risks? Any 'no' goes on tomorrow's review card."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, this week gives you a script for any claim in a meeting. What's the claim, and what would no effect look like? How big is the result against normal swings? What bar did we agree on? And if we're wrong, which way, and what does that cost? Four questions, and the loudest voice no longer wins by default."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes from this week. Reversing the burden of proof. Using a coin-flip null for an uneven bracket. Shopping for a statistic. Reading the p-value as the chance the rule works. Moving alpha or stopping early. And treating a failed small test as proof of no edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know, all week. Hypothesis test, null, alternative, burden of proof, indirect proof, benchmark, breakeven win rate, test statistic, t, degrees of freedom, p-value, alpha, critical value, optional stopping, Type I, Type II, power."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Presume no edge, write the charges, weigh the surprise, hold the bar, name the risk.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs chapter two, verses three to five say that if you call out for insight and search for it as for hidden treasure, you will find understanding. A hypothesis test is a disciplined search. It digs past the first shiny result to find out whether the treasure is real."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A hypothesis test presumes no edge, states a precise null with its benchmark before the data, measures surprise with a test statistic and p-value, decides with an alpha fixed in advance, and names the Type I or Type II error the verdict risks."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week: one-tailed versus two-tailed tests, statistical versus practical significance, and the bootstrap and Monte Carlo permutation tests step by step."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The appeal. A trader's dated plan tested a 6J (yen) rule on 60 trades at α = 5 percent (illustration). Result: net +$9 a trade, p ≈ 9 percent. He posts: 'Failed. The rule is dead and I'm deleting it.' A friend replies: '9 percent is close. Just trade it live with full size; the market will tell you.' What's wrong with each reaction, and what's the sound path?"
+  },
+  {
+   "type": "gap",
+   "id": "g106",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. The trader reads a failed test as proof of no edge. With only 60 trades, power is low, so a real edge could easily miss the bar: this may be a Type II error. Not shown is not disproven. The friend wants to treat 9 percent as a pass, which moves the bar after the result, and to risk full size on an unproven rule, which exposes real money to a possible Type I error with costs on every trade. Sound path: keep the rule on file as 'not shown, p ≈ 9 percent'; write a new dated plan with a larger fixed sample on fresh data (sim or minimum size), add random twins and a detrended null, and test once at the end. Size up only after it passes that planned test."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q109",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "A trader says his rule 'hasn't been disproven, so it works.' Which week-eleven idea does that break?",
+   "o": [
+    "The significance level",
+    "The burden of proof, which sits with whoever claims the edge",
+    "The degrees of freedom",
+    "Detrending"
+   ],
+   "a": 1,
+   "why": "The null presumes no edge; the backer must supply the evidence.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A trader says his rule 'hasn't been disproven, so it works.' Which week-eleven idea does that break? A: The significance level. B: The burden of proof, which sits with whoever claims the edge. C: The degrees of freedom. D: Detrending.",
+    "audio_right": "That's right. The null presumes no edge; the backer must supply the evidence.",
+    "audio_wrong": "The answer is B, The burden of proof, which sits with whoever claims the edge. The null presumes no edge; the backer must supply the evidence."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q110",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "A bracket risks $30 to make $60 with $3 of costs a trade. What breakeven win rate belongs in the null?",
+   "o": [
+    "33.3%",
+    "36.7%",
+    "50%",
+    "30%"
+   ],
+   "a": 1,
+   "why": "Win = +$57, loss = −$33: 57p = 33(1 − p) → 90p = 33 → p ≈ 36.7%. 33.3% forgets costs.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A bracket risks $30 to make $60 with $3 of costs a trade. What breakeven win rate belongs in the null? A: 33.3 percent. B: 36.7 percent. C: 50 percent. D: 30 percent.",
+    "audio_right": "That's right. Win = +$57, loss = minus $33: 57p = 33(1 minus p) , then 90p = 33 , then p ≈ 36.7 percent. 33.3 percent forgets costs.",
+    "audio_wrong": "The answer is B, 36.7 percent. Win = +$57, loss = minus $33: 57p = 33(1 minus p) , then 90p = 33 , then p ≈ 36.7 percent. 33.3 percent forgets costs."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "A rule's 144 net trades average +$7 with a standard deviation of $60. What are t and the decision at a one-sided 5% bar of about 1.656?",
+   "o": [
+    "t = 0.12; fail to reject",
+    "t = 1.40; fail to reject",
+    "t = 1.40; reject",
+    "t = 14; reject"
+   ],
+   "a": 1,
+   "why": "SE = 60 ÷ 12 = $5; t = 7 ÷ 5 = 1.40 < 1.656.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A rule's 144 net trades average +$7 with a standard deviation of $60. What are t and the decision at a one-sided 5 percent bar of about 1.656? A: t = 0.12; fail to reject. B: t = 1.40; fail to reject. C: t = 1.40; reject. D: t = 14; reject.",
+    "audio_right": "That's right. SE = 60 divided by 12 = $5; t = 7 divided by 5 = 1.40 < 1.656.",
+    "audio_wrong": "The answer is B, t = 1.40; fail to reject. SE = 60 divided by 12 = $5; t = 7 divided by 5 = 1.40 < 1.656."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Your test gives p = 0.8%. Which reading is correct?",
+   "o": [
+    "There's a 99.2% chance the rule works",
+    "There's a 0.8% chance the rule has no edge",
+    "If the rule had no edge, a result at least this extreme would occur about 0.8% of the time",
+    "The rule's edge is 0.8% per trade"
+   ],
+   "a": 2,
+   "why": "The p-value assumes the null and describes the data.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Your test gives p = 0.8 percent. Which reading is correct? A: There's a 99.2 percent chance the rule works. B: There's a 0.8 percent chance the rule has no edge. C: If the rule had no edge, a result at least this extreme would occur about 0.8 percent of the time. D: The rule's edge is 0.8 percent per trade.",
+    "audio_right": "That's right. The p-value assumes the null and describes the data.",
+    "audio_wrong": "The answer is C, If the rule had no edge, a result at least this extreme would occur about 0.8 percent of the time. The p-value assumes the null and describes the data."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "A rule passes against $0 after costs, but 65% of its random twins kept up with it. What's the best reading?",
+   "o": [
+    "Strong timing skill",
+    "It makes money, but its timing is no better than random positions at the same exposure: most of the result is the tide",
+    "The twins test is broken",
+    "The rule should be sized up"
+   ],
+   "a": 1,
+   "why": "Passing vs $0 while most twins keep up points to exposure, not timing.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A rule passes against $0 after costs, but 65 percent of its random twins kept up with it. What's the best reading? A: Strong timing skill. B: It makes money, but its timing is no better than random positions at the same exposure: most of the result is the tide. C: The twins test is broken. D: The rule should be sized up.",
+    "audio_right": "That's right. Passing vs $0 while most twins keep up points to exposure, not timing.",
+    "audio_wrong": "The answer is B, It makes money, but its timing is no better than random positions at the same exposure: most of the result is the tide. Passing vs $0 while most twins keep up points to exposure, not timing."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write a three-null test plan (vs $0 after costs, vs random twins, detrended net) for one of your rules, with alpha and sample size, and date it.",
+   "done_id": "aron-d77"
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 77 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 78."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  53,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

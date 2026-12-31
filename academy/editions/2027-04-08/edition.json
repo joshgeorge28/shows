@@ -1,0 +1,1177 @@
+{
+ "date": "2027-04-08",
+ "title": "Thu Apr 8 · 182/365 Day 84",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 84"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 84"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 84"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 83: Chapter 5 integrated mini-case. Takeaway. A strategy that knows its route picks growth that uses its advantage, measures the assumption that matters most, and builds position before entering markets where it has none. Tomorrow: the week twelve review and the Chapter 5 quiz. Sales and Teaching Sales, Day 83: Persuasion lab: the whole toolkit on one hard conversation. Takeaway. In a hard conversation, steady yourself and listen first, then find the real problem, frame a few honest options, pitch one line, serve, and end with a clear next step. Evidence-Based Technical Analysis, Day 83: Lab: a permutation test on a small rule. Takeaway. A permutation test on a small rule scores the real pairing, shuffles the same positions against the same returns, and counts the orderings that score at least as well; with few days you can count every ordering for an exact p-value, but a small sample still lacks the power to show a modest edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Thursday, April eighth, Day 84 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 84: Week 12 review and Chapter 5 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Review Chapter 5 from Days 57-83, with this week's practice (Days 78-83): the strategy statement, a sized swot, strategy on the store P&L, value vs experience, test prep and the Juniper case. No new reading. Today's practice store, Petal & Vine, is invented for this course. Read it in your own book, before or after this lesson. Before the lesson, write one line for each day this week: the idea you'd most want to remember. Then, without notes, rebuild your Day 82 one-page Chapter 5 summary. Check it against the lesson's chapter sweep before taking the quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 84",
+   "voice": "anchor",
+   "text": "Welcome to the week twelve review and the Chapter 5 quiz. This week we practiced the chapter instead of reading it: a strategy statement, a sized swot, strategy on the P&L, value versus experience, test prep and an integrated case. Today we review each, then test the whole chapter."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "How today works",
+   "voice": "anchor",
+   "text": "Here's how today works. A quick pass through each day with pause-checks. A one-minute sweep of the whole chapter. Two worked examples on a new invented store. A scenario. Then an eight-question quiz across Chapter 5. Keep your one-page summary from Day 82 beside you."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Day 78 review",
+   "voice": "anchor",
+   "text": "Day 78: a strategy statement names the target, the format as specific choices, and an advantage rivals can't copy fast. Pick the target by contribution after share, margin and serving cost, not by market size. Then price every promise in hours and dollars."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Day 79 review",
+   "voice": "anchor",
+   "text": "Day 79: a swot that ranks itself. Sort outside from inside. Demand evidence for every strength, with the line set in advance. Size each opportunity and threat in yearly gross margin. Match the boxes, then rank the moves by net value."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Day 80 review",
+   "voice": "anchor",
+   "text": "Day 80: every Chapter 5 choice lands on a P&L line. Location on sales and rent, people on labor and conversion, vendors on the margin rate. A P&L's percentages are a strategy fingerprint. And a service investment's break-even lift is its cost divided by the margin rate."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What picks the target segment? The contribution it leaves, not its size. What makes 'friendly staff' a real strength? Evidence that it beats a named rival. A service plan costs thirty-five thousand dollars at a thirty-five percent margin; what sales lift pays for it? A hundred thousand dollars."
+  },
+  {
+   "type": "gap",
+   "id": "g010",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Day 81 review",
+   "voice": "anchor",
+   "text": "Day 81: value or experience. Value means low prices run on a real cost edge; experience means more benefits worth a premium. After a price cut, units must rise by the old margin over the new. Doing both at once stacks the costs of each route."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Day 82 review",
+   "voice": "anchor",
+   "text": "Day 82: test prep. Five parts of the chapter, six confusable pairs, five calculations. Compound growth, not simple averages. Net out overlap before counting a new store. Read the matrix one axis at a time. And close every case answer with an objective and a checkpoint."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Day 83 review",
+   "voice": "anchor",
+   "text": "Day 83: the Juniper case. An experience retailer chose the growth option that used its advantage, online ordering with advice at pickup, and measured cannibalization with loyalty data. It built position before entering a market where it had none, and held off on a factory."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. A five percent cut at a thirty-five percent margin needs how much unit growth? About sixteen point seven percent. Attractiveness four, position two: what's the call? Avoid for now, or build position first. Why measure cannibalization? Only truly new sales add margin."
+  },
+  {
+   "type": "gap",
+   "id": "g015",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Chapter sweep",
+   "voice": "anchor",
+   "text": "Now the one-minute chapter sweep. Strategy is target, format and lasting advantage. Advantage comes from loyalty, location, people, systems, vendors, unique merchandise and service. Growth runs through penetration, expansion, format development and diversification, at home or abroad."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
+   "label": "Chapter sweep",
+   "voice": "anchor",
+   "text": "Global entry trades control against risk: direct investment, joint venture, alliance, franchising. And the planning loop runs from mission, through the situation audit and swot, to opportunities scored on two axes, dated objectives, resources by marginal return, a consistent retail mix and checkpoints that split every variance."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Three habits",
+   "voice": "anchor",
+   "text": "Three habits the chapter should leave you with. Size before you react: every threat and opportunity in yearly margin. Score before you commit: attractiveness and position, one axis at a time. And check before you judge: a dated objective, a ninety-day checkpoint, and every miss split into its parts."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Today's store",
+   "voice": "anchor",
+   "text": "Today's practice store is Petal and Vine, an invented florist with about five hundred twenty thousand dollars in sales. It does weddings and events, weekly arrangements for local offices, and walk-in bouquets. A grocery chain just opened a cheap floral counter nearby, and the owner is wondering whether to fight on price."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one covers strategy and growth. Petal and Vine weighs a cold room and delivery van as an advantage, so we compare its payback with how long a rival would need to copy it. Then we net out overlap on a second shop in the next town."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. Alone, the cold room pays back in two point four years. But rivals can buy a van in about eighteen months, so the edge shrinks and the real payback stretches to almost four years. And the second shop's net contribution is modest once overlap and its own costs come out: about nineteen thousand dollars a year, and only if the overlap holds near fifteen percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two covers the swot and the value-or-experience choice. We size the grocery counter's threat to walk-in sales, then compare two responses: a ten percent price cut, and an experience response, free card-writing and same-day delivery on larger orders."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. If units don't rise, the price cut gives away fifteen thousand dollars of margin, as much as the threat itself, and it needs twenty-five percent more units just to break even. The experience response costs six thousand and, if it halves defections, comes out a little ahead."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why did copy time stretch the cold room's payback? The edge shrinks once rivals match it. What unit growth does a ten percent cut need at a fifty percent margin? Twenty-five percent. Why does the experience response fit Petal and Vine? It answers the threat with what the grocery counter can't offer."
+  },
+  {
+   "type": "gap",
+   "id": "g025",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Judgment",
+   "voice": "anchor",
+   "text": "Now judgment. Neither example decides on numbers alone. The defection rates and copy times are estimates. Write each one down, set an objective, such as keeping at least sixty-seven thousand five hundred dollars of walk-in margin this year, and check it at ninety days. If walk-in transactions are holding but orders over fifty dollars aren't growing, adjust the offer before judging the idea."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. Chapter 5 sets the shape of the model store's P&L: which customers fill the sales line, what margin the format earns, what labor and rent its advantages cost. Chapter 6 starts on Day 85 with the full financial picture: margin, turnover and return on assets."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. If asked what strategy means to a store manager, try: 'It's the target, the format and the edge, and I can see it on every P&L line. I size threats before I react, and I answer them with our advantage, not a price cut we can't afford.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes on the quiz. Choosing the bigger market over the more profitable one. Calling parity a strength. Reacting to a rival with a blanket price cut. Ignoring copy time in a payback. And skipping the audit on the way to a big commitment."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Before the quiz",
+   "voice": "anchor",
+   "text": "A word on the quiz itself. Every question asks you to apply an idea to a store. Read each option and ask which mistake it represents. If two look right, pick the one that uses evidence or numbers rather than a general rule. Words like 'always' and 'never' usually mark the trap."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Chapter 5 is the store's game plan: who to serve, how, and why they'll keep coming, how to grow, and how to plan and check the work. Next week, Chapter 6 puts dollars on every part of it."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The new assistant manager's question. A new assistant manager joins your store and asks, 'Everyone says \"strategy\" around here. What does it actually mean, and how will I see it in my job?' You have ten minutes before the store opens and want to give an answer that covers what Chapter 5 teaches, using your own store as the example. What do you tell her?"
+  },
+  {
+   "type": "gap",
+   "id": "g033",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Start with the three parts: strategy is who we serve (target), how we serve them (format: assortment, prices, service, hours, location, channel) and why they keep choosing us over rivals (a lasting advantage). Make it concrete: name your store's target in one line, two format choices she'll see today (for example, which departments get the best space and when the most staff are scheduled) and the advantage you rely on, with the evidence that it beats your nearest rival. Show her where it lands on the P&L: labor follows the service promise; rent is the price of the location; the margin rate reflects the route, value or experience; markdowns often mean the target was missed. Tell her how the store grows: more from current customers first (penetration), then new customers or new formats only after an audit and an honest score on attractiveness and position. Tell her how the plan is run: objectives with numbers and dates, resources to the highest next return, a retail mix that keeps one promise, and checkpoints where every miss is split into volume and rate before anyone reacts. Give her one habit: when a rival does something loud, size the threat before responding, and answer with the advantage, not a price cut. Close with her role: every schedule she writes and every display she sets either carries the strategy or quietly works against it."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q036",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A rival copies your 3%-back points program exactly. What happens to the program as an advantage?",
+   "o": [
+    "It gets stronger, since customers now expect points everywhere",
+    "It becomes a cost both stores pay, unless you use your member data in ways the rival can't match",
+    "Nothing changes, since your members joined first",
+    "You should double the points to stay ahead"
+   ],
+   "a": 1,
+   "why": "A matched program stops being an edge; what can still set you apart is how you use what the data reveals.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A rival copies your 3 percent-back points program exactly. What happens to the program as an advantage? A: It gets stronger, since customers now expect points everywhere. B: It becomes a cost both stores pay, unless you use your member data in ways the rival can't match. C: Nothing changes, since your members joined first. D: You should double the points to stay ahead.",
+    "audio_right": "That's right. A matched program stops being an edge; what can still set you apart is how you use what the data reveals.",
+    "audio_wrong": "The answer is B, It becomes a cost both stores pay, unless you use your member data in ways the rival can't match. A matched program stops being an edge; what can still set you apart is how you use what the data reveals."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "On a map of price against service, your store sits beside a big rival. Customers who want high service at mid prices have no store near them. What does that suggest?",
+   "o": [
+    "Move there at once, since every empty spot is profitable",
+    "Ignore it, since gaps exist only because nobody wants them",
+    "Cut prices to separate from the rival",
+    "A possible opening, if that group is large enough and your advantages let you deliver high service at mid prices"
+   ],
+   "a": 3,
+   "why": "A gap is worth chasing only when it holds enough customers and you can serve it profitably.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. On a map of price against service, your store sits beside a big rival. Customers who want high service at mid prices have no store near them. What does that suggest? A: Move there at once, since every empty spot is profitable. B: Ignore it, since gaps exist only because nobody wants them. C: Cut prices to separate from the rival. D: A possible opening, if that group is large enough and your advantages let you deliver high service at mid prices.",
+    "audio_right": "That's right. A gap is worth chasing only when it holds enough customers and you can serve it profitably.",
+    "audio_wrong": "The answer is D, A possible opening, if that group is large enough and your advantages let you deliver high service at mid prices. A gap is worth chasing only when it holds enough customers and you can serve it profitably."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "A retailer wants to enter a new country quickly, with little capital, and accepts less control over operations. Which entry strategy fits best?",
+   "o": [
+    "Franchising",
+    "Direct investment",
+    "A joint venture",
+    "Buying a local chain outright"
+   ],
+   "a": 0,
+   "why": "Franchising trades control for speed and low capital; direct investment is the opposite.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A retailer wants to enter a new country quickly, with little capital, and accepts less control over operations. Which entry strategy fits best? A: Franchising. B: Direct investment. C: A joint venture. D: Buying a local chain outright.",
+    "audio_right": "That's right. Franchising trades control for speed and low capital; direct investment is the opposite.",
+    "audio_wrong": "The answer is A, Franchising. Franchising trades control for speed and low capital; direct investment is the opposite."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "One vendor supplies 60% of a store's best-selling category, and no other vendor makes comparable goods. In the situation audit, what is this?",
+   "o": [
+    "A strength, since the store has a reliable partner",
+    "An opportunity, since the category sells well",
+    "High vendor bargaining power, a competitive threat to costs and supply",
+    "An environmental factor, since it's outside the store"
+   ],
+   "a": 2,
+   "why": "A sole source can raise prices or cut allocations; it belongs in the competitive audit as a threat.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. One vendor supplies 60 percent of a store's best-selling category, and no other vendor makes comparable goods. In the situation audit, what is this? A: A strength, since the store has a reliable partner. B: An opportunity, since the category sells well. C: High vendor bargaining power, a competitive threat to costs and supply. D: An environmental factor, since it's outside the store.",
+    "audio_right": "That's right. A sole source can raise prices or cut allocations; it belongs in the competitive audit as a threat.",
+    "audio_wrong": "The answer is C, High vendor bargaining power, a competitive threat to costs and supply. A sole source can raise prices or cut allocations; it belongs in the competitive audit as a threat."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "A store's staff turnover is 45% a year; its two nearest rivals run about 80%. What does this support?",
+   "o": [
+    "Parity, since all stores lose staff",
+    "A weakness, since 45% is still high",
+    "An opportunity, since rivals' staff might apply",
+    "A human-resources strength with evidence, showing as lower hiring and training cost and steadier service"
+   ],
+   "a": 3,
+   "why": "It beats named rivals by a wide margin, so it's a strength, and it lands on the labor line.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A store's staff turnover is 45 percent a year; its two nearest rivals run about 80 percent. What does this support? A: Parity, since all stores lose staff. B: A weakness, since 45 percent is still high. C: An opportunity, since rivals' staff might apply. D: A human-resources strength with evidence, showing as lower hiring and training cost and steadier service.",
+    "audio_right": "That's right. It beats named rivals by a wide margin, so it's a strength, and it lands on the labor line.",
+    "audio_wrong": "The answer is D, A human-resources strength with evidence, showing as lower hiring and training cost and steadier service. It beats named rivals by a wide margin, so it's a strength, and it lands on the labor line."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b041",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: which Chapter 5 idea changed how you look at stores the most? Write it in one sentence, then name one store where you'll watch for it this week.",
+   "done_id": "rm-d84"
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 84: Week 12 review and Chapter 9 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review your Chapter 9 notes: make it personal, make it purposeful, servant selling, the two questions, and this week's labs. No new pages. Before the lesson, without notes, write Pink's two principles of serving and his two closing questions. Then check your notes and fix anything you missed."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 84",
+   "voice": "anchor",
+   "text": "Welcome to the end of week twelve. This week you finished the book's last chapter, Serve, and practiced it: personal service at scale, purpose and servant selling, service stories, the two questions, your own service story, and a hard conversation using the whole toolkit. Today, the review and the Chapter 9 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Chapter 9 in one picture",
+   "voice": "anchor",
+   "text": "Chapter 9 in one picture. Chapters 4 to 8 taught you how to move people. Chapter 9 asks why. Serve is the line between moving someone for their good and pushing them for yours. Two principles hold it up: make it personal, and make it purposeful. Two questions test it: will their life be better, and will the world be a bit better?"
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Is serving a customer the same as giving them whatever they ask for? Think of a time those two pulled in different directions. Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Review: make it personal",
+   "voice": "anchor",
+   "text": "Make it personal. Faces and names turn tasks into care; watch for the scan-and-photo and hand-washing studies in your notes. Remember what people share, don't dig for what they don't, apply the family test, and keep small orders as personal as big ones."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Review: personal at scale",
+   "voice": "anchor",
+   "text": "Personal at scale, the Day 78 lab. Good intentions don't survive a busy Saturday; systems do. Project lines, handoff notes, triage by stakes, the recheck, and closing the loop on the few that matter. Knowing the job beats a scripted name."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Review: make it purposeful",
+   "voice": "anchor",
+   "text": "Make it purposeful. People work better when they see the difference their work makes; watch for Grant's fundraising-call study. Connect every metric to a real result. And the caution: purpose motivates, but it never replaces fair pay or enough hours."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Review: servant selling",
+   "voice": "anchor",
+   "text": "Servant selling. From Greenleaf's servant leadership: serve first, and sell as a result. It doesn't mean never recommending; it means recommending what fits, firmly, even when it earns the store less today, and sometimes when it costs more."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Review: the two questions",
+   "voice": "anchor",
+   "text": "The two questions, Day 81. Ask them before you recommend, during the conversation when something new comes up, and after the shift. Yes to both: sell with confidence. No to either: change the offer or let it go. Not sure: ask one more question. A three-column tally shows where your no's cluster, so you fix one habit at a time."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What are Serve's two principles? Make it personal, make it purposeful. What's servant selling? Serving first and selling as a result. What do you do with a 'not sure' on the two questions? Ask another question before you recommend."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Review: stories and your own story",
+   "voice": "anchor",
+   "text": "Service stories, Day 80: who, snag, turn, result, lesson; true, rotated, saves as well as wins, checked with a one-week recall. Your own story, Day 82: need, choice, action, result, learning, with numbers you can defend and credit shared accurately."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Review: the whole toolkit",
+   "voice": "anchor",
+   "text": "The whole toolkit, Day 83: steady yourself, attune, hear the offer, find the real problem, frame a few options, pitch one line, serve, and end with a clear next step. Then reflect with explanatory style: temporary, specific, in your control."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. No. Serving means the person ends up better off, which sometimes means saying no: no to the wrong product, no to bending a policy that protects everyone, no to a promise you can't keep. Pleasing feels good for a minute; serving holds up for years."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. Pleasing yourself in the moment, chasing a move or doubling up after a loss, feels good briefly. Serving your long-term self means following the plan you wrote, even when it says no. Keep it general: the plan is the servant leader of your trading."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in review: treating serving as pleasing, using purpose talk to cover a staffing gap, scripting warmth instead of knowing the job, and telling stories that are really sales brags. Each one looks like service from far away and feels like the opposite up close."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. If you remember one thing for interviews from this chapter, make it a true story with a real choice in it, and the rule you work by: whether people leave better off than they came in."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Ranking this week's follow-up calls with a stakes score. Step 1: Model: six customers you could call back, and time for three. Score each: deadline (0 none, 1 soon, 2 tomorrow), problem history (0 none, 1 one issue, 2 repeat issue), project size (0 small, 1 large). Step 2: A, crew starts tomorrow after a damaged delivery: 2 and 1 and 1 = 4. B, a large order with no issues: 0 and 0 and 1 = 1. C, a gift order wanted this week: 1 and 0 and 0 = 1. D, a second wrong part on a water heater repair: 2 and 2 and 0 = 4. Step 3: E, a large patio order whose delivery slipped once, due next week: 1 and 1 and 1 = 3. F, a small paint order that's already been picked up: 0 and 0 and 0 = 0."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Rank: A and D at 4, then E at 3. Call those three. B and C tie at 1 and wait; F needs no call. Step 5: Check: D, a $40 part, ranks with A's big order, because stakes come from deadlines and problems, not spend. Total score points: 4 and 1 and 1 and 4 and 3 and 0 = 13; the three calls cover 11 of 13 about 84.6 percent of them. The point to keep: A simple stakes score picks the follow-ups that matter most and keeps spend from quietly deciding. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Two suggestions at the register: which one serves?. Step 1: Model: a customer is building a small deck from pressure-treated lumber and has plain steel screws in her cart. She already owns a drill. Step 2: Suggestion 1: coated deck screws rated for treated lumber, $8 more than the plain ones. At a model 40 percent margin: 40 percent times $8 = $3.20 to the store. Step 3: Suggestion 2: a $129 impact driver. At a model 25 percent margin: 25 percent times $129 = $32.25 to the store, about 10 times as much: $32.25 divided by $3.20 about 10.1."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Two questions: plain screws in treated lumber can corrode, so the coated screws protect her deck; yes to both. She owns a drill that will drive the screws, so the driver is a nice-to-have at best; not a clear yes. Step 5: Recommend the screws firmly. Mention the driver only if she asks about speed, and say honestly that her drill will do the job. The point to keep: Let the job, not the margin, decide what you recommend; the suggestion that earns less can be the one that serves. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Serve, make it personal, make it purposeful, servant selling, the two questions, project line, triage by stakes, service story, the five beats, and the off-ramp. Say each in one sentence before the quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Serve, don't please.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Serving means the person ends up better off: make it personal, make it purposeful, sell what fits, and let the two questions decide."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week: the final review weeks begin, starting with Part One and attunement."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The new hire who thinks serving means saying yes. Jada, a new associate, tells you proudly that she gave a customer a full cash refund on a used chainsaw bought eight months ago, well past the return window, with no receipt, because 'serving means making them happy.' The customer had said it 'just wasn't powerful enough.' She's eager and well-liked, and she believes she did the right thing. How would you coach Jada on the difference between serving and pleasing?"
+  },
+  {
+   "type": "gap",
+   "id": "g069",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Start with what's right: she wants customers to leave happy, and that instinct is worth keeping. Say so. Then the difference: serving means the person ends up better off; pleasing means they feel good for a minute. Ask her the two questions: did the refund make his life better? Maybe for today. Did it make things better overall? A policy bent for one customer is unfair to the next, and it costs the store money that pays for staff hours. Find what serving would have looked like: the real problem was 'not powerful enough'. Serving might have meant checking the chain and bar size for his job, explaining the warranty if anything was wrong, or showing him a more powerful saw and what trade-in or sale options were honestly available. Teach the move for next time: when a request is outside policy, find the real need, offer what you can, and call a supervisor for exceptions. Don't scold her in front of others or make her afraid to help. Close with a story: share a save where saying no kindly kept a customer for years."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q072",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "Which pair correctly matches Serve's two principles to an action?",
+   "o": [
+    "Personal: a thank-you script with the customer's name. Purposeful: a weekly sales target.",
+    "Personal: a project line naming the job. Purposeful: showing the team a deck built from their order.",
+    "Personal: asking customers about their home price. Purposeful: a speech before a short-staffed shift.",
+    "Personal: saving warm chats for big spenders. Purposeful: posting the store's mission statement."
+   ],
+   "a": 1,
+   "why": "Personal connects the work to a real person; purposeful shows the real difference the work makes.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Which pair correctly matches Serve's two principles to an action? A: Personal: a thank-you script with the customer's name. Purposeful: a weekly sales target.. B: Personal: a project line naming the job. Purposeful: showing the team a deck built from their order.. C: Personal: asking customers about their home price. Purposeful: a speech before a short-staffed shift.. D: Personal: saving warm chats for big spenders. Purposeful: posting the store's mission statement..",
+    "audio_right": "That's right. Personal connects the work to a real person; purposeful shows the real difference the work makes.",
+    "audio_wrong": "The answer is B, Personal: a project line naming the job. Purposeful: showing the team a deck built from their order.. Personal connects the work to a real person; purposeful shows the real difference the work makes."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "A cashier at a busy register wants service to feel personal without slowing the line. What works best?",
+   "o": [
+    "Asking every customer a few questions about their plans for the weekend.",
+    "Reading a warm thank-you script with each customer's name from the screen.",
+    "Saving personal touches for slow hours, when there's time to do them well.",
+    "Showing you know the job: 'For the fence repair, right? Here's the hinge.'"
+   ],
+   "a": 3,
+   "why": "Knowing the job is personal in seconds; scripts and long chats don't fit a busy line.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A cashier at a busy register wants service to feel personal without slowing the line. What works best? A: Asking every customer a few questions about their plans for the weekend.. B: Reading a warm thank-you script with each customer's name from the screen.. C: Saving personal touches for slow hours, when there's time to do them well.. D: Showing you know the job: 'For the fence repair, right? Here's the hinge.'.",
+    "audio_right": "That's right. Knowing the job is personal in seconds; scripts and long chats don't fit a busy line.",
+    "audio_wrong": "The answer is D, Showing you know the job: 'For the fence repair, right? Here's the hinge.'. Knowing the job is personal in seconds; scripts and long chats don't fit a busy line."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "A manager says, 'Our customers are counting on us,' to cover a 10-hour staffing gap. What's the problem?",
+   "o": [
+    "Purpose can lift effort, but it adds no hours; the gap still needs staff.",
+    "Purpose talk only works on new hires, so experienced staff will ignore it.",
+    "Mentioning customers puts pressure on the team, which always lowers morale.",
+    "The message should be about sales targets instead, since those are concrete."
+   ],
+   "a": 0,
+   "why": "Purpose motivates; it doesn't staff. Solve hours with hours, then share the why.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A manager says, 'Our customers are counting on us,' to cover a 10-hour staffing gap. What's the problem? A: Purpose can lift effort, but it adds no hours; the gap still needs staff.. B: Purpose talk only works on new hires, so experienced staff will ignore it.. C: Mentioning customers puts pressure on the team, which always lowers morale.. D: The message should be about sales targets instead, since those are concrete..",
+    "audio_right": "That's right. Purpose motivates; it doesn't staff. Solve hours with hours, then share the why.",
+    "audio_wrong": "The answer is A, Purpose can lift effort, but it adds no hours; the gap still needs staff.. Purpose motivates; it doesn't staff. Solve hours with hours, then share the why."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "In the follow-up example, D is a $40 water heater part with a repeat problem and a deadline tomorrow. Why does D score 4, the same as A's big order?",
+   "o": [
+    "Because small orders should be scored higher to make up for their size.",
+    "Because the score counts deadlines and problems, not how much was spent.",
+    "Because water heaters are emergencies, which always score the maximum.",
+    "Because D's customer has been waiting longer than A's customer has."
+   ],
+   "a": 1,
+   "why": "2 + 2 + 0 = 4: stakes come from deadlines and problem history, not spend.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. In the follow-up example, D is a $40 water heater part with a repeat problem and a deadline tomorrow. Why does D score 4, the same as A's big order? A: Because small orders should be scored higher to make up for their size.. B: Because the score counts deadlines and problems, not how much was spent.. C: Because water heaters are emergencies, which always score the maximum.. D: Because D's customer has been waiting longer than A's customer has..",
+    "audio_right": "That's right. 2 and 2 and 0 = 4: stakes come from deadlines and problem history, not spend.",
+    "audio_wrong": "The answer is B, Because the score counts deadlines and problems, not how much was spent.. 2 and 2 and 0 = 4: stakes come from deadlines and problem history, not spend."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "The deck builder already owns a drill. How do the two questions read for the $129 impact driver?",
+   "o": [
+    "A clear yes, since a faster tool makes any project go better.",
+    "A clear no, so talk her out of it even if she asks about it.",
+    "Not a clear yes: her drill does the job, so mention it only if she asks.",
+    "A yes for the store's margin, which covers half of the two questions."
+   ],
+   "a": 2,
+   "why": "Her life isn't clearly better with it; offer it honestly only if speed matters to her.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. The deck builder already owns a drill. How do the two questions read for the $129 impact driver? A: A clear yes, since a faster tool makes any project go better.. B: A clear no, so talk her out of it even if she asks about it.. C: Not a clear yes: her drill does the job, so mention it only if she asks.. D: A yes for the store's margin, which covers half of the two questions..",
+    "audio_right": "That's right. Her life isn't clearly better with it; offer it honestly only if speed matters to her.",
+    "audio_wrong": "The answer is C, Not a clear yes: her drill does the job, so mention it only if she asks.. Her life isn't clearly better with it; offer it honestly only if speed matters to her."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b077",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write one time this week when serving and pleasing pulled in different directions. Which did you choose, and what would you do next time?",
+   "done_id": "tsih-d84"
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 84: Week 12 review and quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Reread your notes and lab verdict from Days 78 to 83: one- and two-tailed tests, statistical versus practical significance, the bootstrap test, the permutation test, how they compare, and the eight-day lab. In today's review lab you'll take one rule from its plan through the tail choice, the practical minimum, a bootstrap and a permutation test, to one verdict line."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 84",
+   "voice": "anchor",
+   "text": "Welcome to the week twelve review. This week sharpened the trial from week eleven. You chose which side of the curve counts, separated 'real' from 'worth it', and built the no-edge world two ways from your own data. Today you'll pull it into one picture and run one rule through all of it."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Week twelve in one picture",
+   "voice": "anchor",
+   "text": "Week twelve in one picture. Two questions and two tests. The questions: is it real, and is it big enough? The tests: the bootstrap, which asks whether the rule pays, and the permutation test, which asks whether it knows. The tail and the minimum go in the plan, before any of it."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Rapid recall. When does a one-tailed test fit? When the plan names one direction and only that direction changes what you do. How do the p-values compare? Two-tailed is double. What happens if you pick the tail after looking? False alarms double. Does a losing rule flipped win? Not proven; costs don't flip."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. What does significant mean? Probably not zero. Why can a tiny edge pass? Lots of trades shrink the standard error. What's effect size? The average over the spread. What's margin of safety? How much slippage or cost the edge survives. Where does your minimum go? Into the null."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. The bootstrap test's key move? Shift the returns to an average of zero. With or without replacement? With. The p-value? The share of resampled averages at or above the real one. What does it assume? A representative sample and independent draws."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Last recall. The permutation test's null? The positions carry no information. What stays fixed? The returns and the counts. Draw? Without replacement. Why plus one? The real pairing is one of the orderings. Does a fixed per-trade cost move it when every shuffle trades the same? No."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "How the pieces fit",
+   "voice": "anchor",
+   "text": "Notice how they fit. The tail and the minimum shape the question. The permutation test checks the timing. The bootstrap on detrended net returns checks the pay. Agreement makes the verdict sturdy; disagreement points to drift, exposure, costs or a thin sample. And every choice is written before the data."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Which test answers 'does it know?' The permutation test. Which answers 'does it pay after costs?' The bootstrap on detrended net returns. Where do the tail and the minimum go? In the dated plan."
+  },
+  {
+   "type": "gap",
+   "id": "g088",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Review lab",
+   "voice": "anchor",
+   "text": "Here's the review lab, five steps. One: write the plan, with the tail, the minimum and both tests. Two: test against zero and against the minimum. Three: run the bootstrap. Four: run the permutation test. Five: write the verdict line, with the next step."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Review lab, part 1: the plan, $0 and the minimum. Step 1: A daily 30-year bond (ZB) rule (illustration, $ per contract): 196 days, always in the market (long 110, short 86), one trade a day at $4. Detrended gross average +$12, so net +$8; standard deviation $56. Plan, dated first: one-tailed; α equals 5 percent; minimum worthwhile edge $4 net; tests: t against $0 and against $4, a 5,000-resample bootstrap on detrended net returns, a 5,000-shuffle permutation test. Step 2: Standard error equals 56 divided by the square root of 196 equals 56 divided by 14 equals $4. Step 3: Against $0: t equals 8 divided by 4 equals 2.0; one-tailed p about 2.3 percent with 195 degrees of freedom. Passes 5 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Against the $4 minimum: t equals (8 minus 4) divided by 4 equals 1.0; p about 16 percent. Not shown. Step 5: Tail check: the plan asked a one-way question about profit, so one-tailed is right. Read two-tailed, the test against $0 would give p about 4.7 percent: still under 5 percent, but closer to the bar. The point to keep: Two nulls, two answers: probably profitable, not shown to be worth the minimum. Both nulls and the tail were in the plan before the data. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Review lab, part 2: bootstrap, random twins and the verdict line. Step 1: Bootstrap (simulation): shift the 196 detrended net returns to average $0; 5,000 resamples of 196 with replacement; 118 averages reached +$8. p about 118 divided by 5,000 about 2.4 percent, close to the t-test's 2.3 percent. Step 2: Bootstrap against the minimum: shift the returns to average $4 instead and count resampled averages at or above +$8: about 15 percent (simulation). Not shown, in line with the t-test's 16 percent. Step 3: Permutation, random twins (simulation): shuffle the 110 long and 86 short positions against the detrended returns 5,000 times. 7 shuffled scores reached the real +$12 gross. p about (7 and 1) divided by 5,001 about 0.16 percent. Every shuffle also trades once a day, so the $4 cost doesn't move this p."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Read together: the timing is clearly real (about 0.16 percent); the profit after costs passes against $0 (about 2.4 percent) but not against the $4 minimum (about 15 percent). Step 5: Verdict line: 'Vs $0 after costs: +$8, p about 2.3–2.4 percent, passes. Vs random twins: about 0.16 percent, timing real. Vs $4 minimum: not shown (p about 15–16 percent). Next: a dated plan for a larger fixed sample, and work on cutting costs.' The point to keep: Lead with vs $0 and vs random twins, then the minimum. Two tests, two questions, one honest line. (Example numbers; counts from seeded simulations.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Your self-grade",
+   "voice": "anchor",
+   "text": "Before the quiz, grade yourself. Can you pick the tail from a question? Convert a one-tailed p to two-tailed? Put a minimum into a null? Shift a log to zero and explain why? Count the orderings for a small rule? Say which test answers which question? Any 'no' goes on tomorrow's review card."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, this week gives you two follow-up questions for any 'significant' result in a meeting. Is it big enough to matter after the cost of doing it? And did the change itself cause it, or would anything done in the same season have looked as good? Ask both before anyone rolls it out."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes from this week. Tail shopping. Reading significant as big. Forgetting to shift to zero before a bootstrap. Letting counts drift in a shuffle. Reporting only the friendlier of two planned tests. And trusting an exact p-value from a window picked after the fact."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know, all week. One-tailed, two-tailed, tail shopping, practical significance, effect size, margin of safety, minimum worthwhile edge, bootstrap test, zero-centering, permutation test, without replacement, Monte Carlo error, plus-one count, exact test, distinct orderings."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Plan the tail and the minimum, then ask if it knows and if it pays.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Psalm one hundred nineteen, verse sixty-six asks, teach me good judgment and knowledge. Knowledge is the tests; judgment is knowing which question each one answers and how big an answer has to be before you act on it."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Fix the tail and your minimum worthwhile edge in the plan, use the permutation test to ask whether the rule's positions carry information and the bootstrap on detrended net returns to ask whether it pays, and read agreement as strength and disagreement as a clue."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week: confidence intervals, a range for the true edge built with the standard error and with the bootstrap, and how many trades it takes to show an edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The Monday memo. A study partner (illustration) sends a memo on his micro Nasdaq (MNQ) rule, which is mostly long and was tested over a rising year: 'Two-tailed p ≈ 8 percent, so I switched to one-tailed: 4 percent. Bootstrap on raw returns: p ≈ 2 percent. Didn't bother with the permutation test. Average +$1.50 a trade over 9,000 trades. Proven and practical.' One MNQ tick is $0.50. List the problems in the memo and say what a sound memo would report."
+  },
+  {
+   "type": "gap",
+   "id": "g103",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Problems. (1) Tail shopping: he switched from two-tailed to one-tailed after seeing 8 percent. The tail belongs in the plan; if the plan said two-tailed, the honest result is about 8 percent, not shown. (2) A raw-return bootstrap on a mostly long rule in a rising year measures the tide as much as the timing; the returns needed detrending first. (3) No permutation test, so 'is the timing real?' is unanswered. (4) 'Practical' isn't shown: +$1.50 on MNQ is about 3 ticks (1.50 divided by 0.50), so roughly three ticks of total slippage per round trip erase it, and with 9,000 trades even a thin edge can clear a significance bar. A sound memo: 'Planned two-tailed: p ≈ 8 percent, not shown. Detrended bootstrap, permutation test, minimum worthwhile edge and a slippage check to come under a dated plan.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q106",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Your plan asks whether a rule beats $0 after costs, one-tailed. The result is t = 1.80 on 300 trades. A colleague says to report it two-tailed 'to be safe'. What's the right call?",
+   "o": [
+    "Switch to two-tailed (p ≈ 7.3%) and call it unproven",
+    "Report the planned one-tailed result (p ≈ 3.6%), labeled as one-tailed",
+    "Report whichever reading looks better",
+    "Average the two p-values and report about 5.5%"
+   ],
+   "a": 1,
+   "why": "The plan fixed a one-way question; report that result and label the tail.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Your plan asks whether a rule beats $0 after costs, one-tailed. The result is t = 1.80 on 300 trades. A colleague says to report it two-tailed 'to be safe'. What's the right call? A: Switch to two-tailed (p ≈ 7.3 percent) and call it unproven. B: Report the planned one-tailed result (p ≈ 3.6 percent), labeled as one-tailed. C: Report whichever reading looks better. D: Average the two p-values and report about 5.5 percent.",
+    "audio_right": "That's right. The plan fixed a one-way question; report that result and label the tail.",
+    "audio_wrong": "The answer is B, Report the planned one-tailed result (p ≈ 3.6 percent), labeled as one-tailed. The plan fixed a one-way question; report that result and label the tail."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q107",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Which pair of results best fits 'real but not worth trading'?",
+   "o": [
+    "Vs $0: p ≈ 30%; vs your $5 minimum: p ≈ 60%",
+    "Vs $0: p ≈ 0.5%; vs your $5 minimum: p ≈ 1%",
+    "Vs $0: p ≈ 0.5%; vs your $5 minimum: p ≈ 40%",
+    "Vs $0: p ≈ 9%; vs your $5 minimum: p ≈ 2%"
+   ],
+   "a": 2,
+   "why": "Passes 'not zero', fails 'worth it'. A lower p against $5 than against $0 can't happen, since beating $5 is always harder.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which pair of results best fits 'real but not worth trading'? A: Vs $0: p ≈ 30 percent; vs your $5 minimum: p ≈ 60 percent. B: Vs $0: p ≈ 0.5 percent; vs your $5 minimum: p ≈ 1 percent. C: Vs $0: p ≈ 0.5 percent; vs your $5 minimum: p ≈ 40 percent. D: Vs $0: p ≈ 9 percent; vs your $5 minimum: p ≈ 2 percent.",
+    "audio_right": "That's right. Passes 'not zero', fails 'worth it'. A lower p against $5 than against $0 can't happen, since beating $5 is always harder.",
+    "audio_wrong": "The answer is C, Vs $0: p ≈ 0.5 percent; vs your $5 minimum: p ≈ 40 percent. Passes 'not zero', fails 'worth it'. A lower p against $5 than against $0 can't happen, since beating $5 is always harder."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q108",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "After shifting a 50-trade log to average $0 and resampling 2,000 times, 90 resampled averages reach the real average. What's the p-value, and is it under 5%?",
+   "o": [
+    "9%, no",
+    "95.5%, no",
+    "0.45%, yes",
+    "4.5%, yes"
+   ],
+   "a": 3,
+   "why": "90 ÷ 2,000 = 4.5%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. After shifting a 50-trade log to average $0 and resampling 2,000 times, 90 resampled averages reach the real average. What's the p-value, and is it under 5 percent? A: 9 percent, no. B: 95.5 percent, no. C: 0.45 percent, yes. D: 4.5 percent, yes.",
+    "audio_right": "That's right. 90 divided by 2,000 = 4.5 percent.",
+    "audio_wrong": "The answer is D, 4.5 percent, yes. 90 divided by 2,000 = 4.5 percent."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q109",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Which pair of tools answers 'does it know?' and then 'does it pay after costs?'",
+   "o": [
+    "Permutation test; bootstrap on detrended net returns",
+    "Bootstrap on raw returns; permutation test",
+    "One-tailed t-test; two-tailed t-test",
+    "Permutation test; the same permutation test with more shuffles"
+   ],
+   "a": 0,
+   "why": "Shuffles test timing; the detrended net bootstrap tests profit.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Which pair of tools answers 'does it know?' and then 'does it pay after costs?' A: Permutation test; bootstrap on detrended net returns. B: Bootstrap on raw returns; permutation test. C: One-tailed t-test; two-tailed t-test. D: Permutation test; the same permutation test with more shuffles.",
+    "audio_right": "That's right. Shuffles test timing; the detrended net bootstrap tests profit.",
+    "audio_wrong": "The answer is A, Permutation test; bootstrap on detrended net returns. Shuffles test timing; the detrended net bootstrap tests profit."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q110",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "A trader lists all 210 orderings of his rule's positions in an exact test and finds 9, his own included, at or above his score. He reports p = (9 + 1) ÷ (210 + 1). What's the mistake, and what's the right p?",
+   "o": [
+    "No mistake; p ≈ 4.7% is the honest figure",
+    "He should have used 9 ÷ 211 ≈ 4.3%",
+    "He added one when the real ordering was already counted; p = 9 ÷ 210 ≈ 4.3%",
+    "He should report 1 − 9 ÷ 210 ≈ 95.7%"
+   ],
+   "a": 2,
+   "why": "A full listing already contains the real ordering, so the count is 9 of 210, about 4.3%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A trader lists all 210 orderings of his rule's positions in an exact test and finds 9, his own included, at or above his score. He reports p = (9 and 1) divided by (210 and 1). What's the mistake, and what's the right p? A: No mistake; p ≈ 4.7 percent is the honest figure. B: He should have used 9 divided by 211 ≈ 4.3 percent. C: He added one when the real ordering was already counted; p = 9 divided by 210 ≈ 4.3 percent. D: He should report 1 minus 9 divided by 210 ≈ 95.7 percent.",
+    "audio_right": "That's right. A full listing already contains the real ordering, so the count is 9 of 210, about 4.3 percent.",
+    "audio_wrong": "The answer is C, He added one when the real ordering was already counted; p = 9 divided by 210 ≈ 4.3 percent. A full listing already contains the real ordering, so the count is 9 of 210, about 4.3 percent."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write the verdict line you'd want for your own main rule, covering both questions (does it know, does it pay) and your minimum worthwhile edge.",
+   "done_id": "aron-d84"
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 84 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 85."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

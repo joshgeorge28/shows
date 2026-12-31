@@ -1,0 +1,114 @@
+{
+ "made": "2026-12-31T18:14:30+00:00",
+ "need": 20,
+ "why": {
+  "wrong_way": "Read the direction wrong",
+  "news": "Surprise news",
+  "timing": "Right idea, wrong week",
+  "level": "Level was too close or too far",
+  "report": "Misread the report",
+  "thin": "Thin holiday trading"
+ },
+ "stats": {
+  "all": {
+   "n": 0,
+   "right": 0,
+   "pct": null,
+   "simple": null
+  },
+  "kinds": [],
+  "markets": [],
+  "sure": [],
+  "why": [],
+  "adjust": [],
+  "luck": 100,
+  "verdict": "Too early to judge: 0 of 20 graded calls",
+  "tone": "wait"
+ },
+ "calls": [
+  {
+   "id": "2026-12-26-event",
+   "show": "2026-12-26",
+   "week_ending": "2027-01-02",
+   "key": "event",
+   "kind": "event",
+   "market": "Fed minutes",
+   "say": "If the tone is tougher than people expect, look for the 10-year to push above this week's high near 5.04%, with the dollar up and gold down. If it's softer, the reverse.",
+   "pick": "tougher tone lifts the 10-year over 5.04%, dollar up, gold down; softer tone, the reverse",
+   "chance": null,
+   "simple": 50,
+   "rule": {
+    "type": "event",
+    "how": "Decide the tone from two independent reports first, then check: did the 10-year, the dollar and gold go the way the map said on Dec 30-31? Right only if at least two of three did, including the 10-year. Tone as expected = void."
+   },
+   "from": null,
+   "contract": null,
+   "status": "open",
+   "counts": true,
+   "locked": "2026-12-26T00:20:22+00:00"
+  },
+  {
+   "id": "2026-12-26-sp_path",
+   "show": "2026-12-26",
+   "week_ending": "2027-01-02",
+   "key": "sp_path",
+   "kind": "path",
+   "market": "S&P 500 futures",
+   "say": "Does the S&P close above 7,508, or lose 7,344 first?",
+   "pick": "above 7,508 or below 7,344 first?",
+   "chance": null,
+   "simple": 50,
+   "rule": {
+    "type": "event",
+    "how": "Say which daily close came first. No pick was made, so it doesn't count."
+   },
+   "from": null,
+   "contract": null,
+   "status": "open",
+   "counts": false,
+   "locked": "2026-12-26T00:20:22+00:00"
+  },
+  {
+   "id": "2026-12-26-chipbill",
+   "show": "2026-12-26",
+   "week_ending": "2027-01-02",
+   "key": "chipbill",
+   "kind": "event",
+   "market": "Chip bill",
+   "say": "Does the president sign, and does China answer?",
+   "pick": "does the president sign, and does China answer?",
+   "chance": null,
+   "simple": 50,
+   "rule": {
+    "type": "event",
+    "how": "Say what happened. No pick was made."
+   },
+   "from": null,
+   "contract": null,
+   "status": "open",
+   "counts": false,
+   "locked": "2026-12-26T00:20:22+00:00"
+  },
+  {
+   "id": "2026-12-26-chips",
+   "show": "2026-12-26",
+   "week_ending": "2027-01-02",
+   "key": "chips",
+   "kind": "leader",
+   "market": "Chip makers",
+   "say": "And do the chip makers win anything back?",
+   "pick": "do they win anything back?",
+   "chance": null,
+   "simple": 50,
+   "rule": {
+    "type": "event",
+    "how": "SMH's week. No pick was made."
+   },
+   "from": null,
+   "contract": null,
+   "status": "open",
+   "counts": false,
+   "locked": "2026-12-26T00:20:22+00:00"
+  }
+ ]
+}

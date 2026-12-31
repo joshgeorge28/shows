@@ -1,0 +1,1242 @@
+{
+ "date": "2027-03-18",
+ "title": "Thu Mar 18 · 182/365 Day 63",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 63"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 63"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 63"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 62: Systems, unique merchandise, vendor relations and service as advantages. Takeaway. Systems, unique merchandise, vendor relations and service are slow to copy because they take years of trust and practice; count them honestly, run the downside, and stack several so a rival who copies one still faces the rest. Sales and Teaching Sales, Day 62: Practice: subject lines your boss will open. Takeaway. Write every message up as one pitch: a subject that says what it's about and by when, and a first line that says what you need. Evidence-Based Technical Analysis, Day 62: Lab: bootstrap a small trade log by hand. Takeaway. Bootstrapping a ten-trade log by hand and then a thousand times in Sheets shows the bootstrap standard error matching the formula and a range so wide that ten trades can't separate an edge from zero, which is the honest lesson of a small sample."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Thursday, March eighteenth, Day 63 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 63: Week 9 review and case: the independent toy store and its bigger rivals."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Review Chapter 5 from Days 57-62 (retail strategy, sustainable advantage, loyalty and positioning, positioning maps, loyalty programs, location, people, systems, unique merchandise, vendors and service). No new reading. Today's case, Bramble & Pine Toys, is an original composite written for this course, not a book case. If your edition pairs a case with Chapter 5, read it too and answer the same five questions. Read it in your own book, before or after this lesson. Before the lesson, write one line for each day this week: the idea you'd most want to remember. Then read the case facts in the lesson and draft your five case answers: target market, format, advantage, challenge, recommendation. Add a sixth: which of the store's advantages would take a rival longest to copy?"
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 63",
+   "voice": "anchor",
+   "text": "Welcome to the week nine review. This week opened Chapter 5: what a retail strategy is, what makes an advantage last, and the sources retailers build on. Today we review each day, then use all of it on a case: a small toy store deciding how to defend itself."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "How today works",
+   "voice": "anchor",
+   "text": "Here's how today works. A quick pass through each day, with pause-checks. Then the case facts. Then two worked examples, a scenario that asks for your recommendation, and a quiz across the week. Keep your five case answers beside you."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Day 57 review",
+   "voice": "anchor",
+   "text": "Day 57: a retail strategy names a target market, a retail format and a basis for sustainable advantage. A retail market is customers with similar needs plus retailers using similar formats. The grid shows open room, and the same target can be served by different formats, judged by total contribution and return on investment."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Day 58 review",
+   "voice": "anchor",
+   "text": "Day 58: an advantage is sustainable when rivals can't copy it quickly or cheaply, and it pays only if its copy time beats its payback. Committed customers resist a rival's offer, which can save far more margin than a blanket price cut. Positioning is the store's image relative to rivals."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Name the three parts of a strategy. Target, format, advantage. What decides whether an edge pays? Copy time against payback. Why can loyalty beat a price cut when a rival opens? Fewer customers leave, and the store doesn't give up margin on those who'd stay."
+  },
+  {
+   "type": "gap",
+   "id": "g009",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Day 59 review",
+   "voice": "anchor",
+   "text": "Day 59: a positioning map plots stores on two attributes customers weigh, from customers' ratings. Groups have ideal points, and the closest store tends to win. Distance is the square root of the squared gaps. A gap on the map is worth filling only if a real group wants it and the share gain clears break-even."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Day 60 review",
+   "voice": "anchor",
+   "text": "Day 60: loyalty-program rewards are easy to copy and become table stakes once matched, a permanent margin cost. The harder-to-copy parts are the data and the habit of using it, such as fixing what members buy elsewhere, and recognition that makes the best customers feel known."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Where should a map's dots come from? Customers' ratings. When is an empty spot an opportunity? When a sizeable group's ideal point sits there. What happens to rewards once rivals match? They become table stakes. Which part of a program is hard to copy? The data and how it's used."
+  },
+  {
+   "type": "gap",
+   "id": "g013",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Day 61 review",
+   "voice": "anchor",
+   "text": "Day 61: location is hard to copy because there's only one best site and leases keep rivals out, though trade areas move. Knowledgeable, committed people are hard to copy because culture takes years, though turnover erodes it. Price both: the site edge after rent and labor, and the real cost of turnover."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Day 62 review",
+   "voice": "anchor",
+   "text": "Day 62: systems, unique merchandise, vendor relations and service each take years of practice and trust to build. Count exclusives net of the sales they replace, run the downside on first-access deals, and stack several sources so a rival who copies one still faces the rest."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What erodes a location edge? A shifting trade area. What erodes a people edge? Turnover. How do you count an exclusive line honestly? Subtract replaced sales and add destination spending. Why stack sources? A rival who copies one still faces the others."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "The case: Bramble & Pine",
+   "voice": "anchor",
+   "text": "Now the case. Bramble and Pine Toys is an invented composite: an independent toy and game store downtown, about one point eight million dollars in sales at a forty-two percent gross margin, in a sixty-five-hundred-square-foot space on the busiest downtown corner, with seven years left on its lease."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Case facts: the market",
+   "voice": "anchor",
+   "text": "Case facts. A big-box store ten minutes away sells the best-known toys at lower prices, and online sellers undercut the store on about thirty percent of its items. Bramble's customers are mostly gift-givers, grandparents and parents who want help choosing, plus a growing group of teens and adults who play board games."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Case facts: the store",
+   "voice": "anchor",
+   "text": "More facts. Bramble's staff have been there an average of six years and are known for matching toys to children. It runs two game nights a week, which are often full. It carries a few lines from small makers not sold elsewhere in the region, and two publishers give it early copies of new games."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Case facts: the choice",
+   "voice": "anchor",
+   "text": "The owner is weighing three options. One: a ten percent cut on the items the big box and online sellers also carry. Two: a points program with three percent back. Three: invest in more game nights, more exclusive lines and early-release events. She can't afford all three."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Name Bramble's target customers. Gift-givers who want help choosing, plus teen and adult board gamers. Name four advantages it already has. Location under a long lease, experienced staff, game nights and exclusives with early access. What are the three options? A price cut, points, or more events and exclusives."
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one maps Bramble, the big box, online sellers and a craft chain, using customer ratings on price and on expert help and play experience. We measure the distance to two customer groups' ideal points and see which group Bramble should defend, and which one to stop chasing."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two compares the events program with the points program on yearly margin, counting only spending each one causes. Then we ask the strategic question: how long would the big box need to copy each one?"
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Case answer: target and format",
+   "voice": "anchor",
+   "text": "Case answers. Target: gift-givers who want expert help, and teen and adult board gamers who value community. Format: a downtown specialty toy and game store, with curated ranges, expert staff, play space and events, not a smaller copy of the big box."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "Case answer: advantage",
+   "voice": "anchor",
+   "text": "Advantage: several stacked sources. A prime site under a long lease, experienced staff, a game-night community, exclusive lines and early access through publisher relationships. A rival could copy prices in a day, but this combination would take years."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Case answer: challenge",
+   "voice": "anchor",
+   "text": "Challenge: price comparisons on the thirty percent of items also sold by the big box and online. The risk is responding with tools rivals can copy, like price cuts and points, instead of strengthening what they can't."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why isn't a smaller big box the right format? It would fight on the rival's ground with a weaker cost structure. What makes Bramble's advantage hard to copy? Several sources stacked together. What's the main challenge? Price comparisons on shared items."
+  },
+  {
+   "type": "gap",
+   "id": "g030",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Recommendation",
+   "voice": "anchor",
+   "text": "Recommendation: option three. Grow game nights and early-release events, add exclusives, and don't start a price war or a points program the big box can match. Sharpen prices only on a handful of the most-compared items if the margin math supports it. Measure attendees' spending against similar customers."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. Bramble is smaller than our model store, but the logic is the same as on the model store's four million dollars: a blanket price cut or a matched reward comes straight off gross margin, while stacked advantages protect margin by making price comparisons matter less."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A small store beats bigger rivals not by copying their tools but by stacking advantages they can't copy quickly: the right site, expert people, community, exclusives and partnerships, all aimed at a clear target."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week we move to growth: market penetration, market expansion, new formats and diversification, plus going global."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Your one-page recommendation to Bramble's owner. The owner of Bramble & Pine asks you for one page before she decides. Her instinct is the 10 percent price cut, because customers sometimes show her lower prices on their phones. Her accountant likes the points program because 'everybody has one.' What goes on your page?"
+  },
+  {
+   "type": "gap",
+   "id": "g036",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Headline: choose option three (more game nights, exclusives and early-release events); don't cut prices broadly or start points. Strategy: target gift-givers who want expert help and teen and adult gamers who value community; format a curated specialty store with play space and events; advantage from stacked sources (prime corner under a long lease, experienced staff, game-night community, exclusives and publisher early access). Why not the cut: the map shows Bramble far from bargain-first parents even after a 10 percent cut, and the cut gives up margin on gift-givers who weren't leaving. Why not points: in the model, points lose about $7,160 a year and the big box could match them within months; once matched, rewards are table stakes. Plan: grow game nights (about +$6,040 a year in the model at today's size), add one exclusive line counted net of replacement, hold early-release nights with publishers. Targeted price check: sharpen prices only on a handful of the most-compared items if margin allows. Measures: attendees' spending vs similar customers, exclusive-line replacement, gift-giver visits. Ask: fund option three now; revisit in six months."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A store owner says, 'Our strategy is to have the best toys.' What does a full strategy add?",
+   "o": [
+    "A plan to stock every popular toy the big box carries",
+    "A named target, a format built for it and an advantage rivals can't copy quickly",
+    "A price promise so the best toys are also the cheapest",
+    "A list of which toy brands count as 'best'"
+   ],
+   "a": 1,
+   "why": "Strategy = target + format + sustainable advantage.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A store owner says, 'Our strategy is to have the best toys.' What does a full strategy add? A: A plan to stock every popular toy the big box carries. B: A named target, a format built for it and an advantage rivals can't copy quickly. C: A price promise so the best toys are also the cheapest. D: A list of which toy brands count as 'best'.",
+    "audio_right": "That's right. Strategy = target and format and sustainable advantage.",
+    "audio_wrong": "The answer is B, A named target, a format built for it and an advantage rivals can't copy quickly. Strategy = target and format and sustainable advantage."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "Bramble's owner is offered a 15,000 sq ft space at the edge of town, big enough to carry a range like the big box's. What's the strongest concern?",
+   "o": [
+    "A bigger store always earns more total contribution, so the only issue is rent",
+    "Moving would lose a few downtown walk-in shoppers",
+    "She'd give up the downtown corner and her target-built format to fight the big box on its own ground",
+    "Customers might find the new store hard to locate at first"
+   ],
+   "a": 2,
+   "why": "Format follows the target and the money, and the corner is one of her hardest-to-copy walls.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Bramble's owner is offered a 15,000 sq ft space at the edge of town, big enough to carry a range like the big box's. What's the strongest concern? A: A bigger store always earns more total contribution, so the only issue is rent. B: Moving would lose a few downtown walk-in shoppers. C: She'd give up the downtown corner and her target-built format to fight the big box on its own ground. D: Customers might find the new store hard to locate at first.",
+    "audio_right": "That's right. Format follows the target and the money, and the corner is one of her hardest-to-copy walls.",
+    "audio_wrong": "The answer is C, She'd give up the downtown corner and her target-built format to fight the big box on its own ground. Format follows the target and the money, and the corner is one of her hardest-to-copy walls."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "In Example 1, why doesn't a 10% price cut help Bramble win bargain-first parents?",
+   "o": [
+    "It moves Bramble only slightly closer to that group's ideal point, still far behind the big box, while costing margin on gift-givers",
+    "It moves Bramble away from bargain-first parents on the help axis",
+    "Bargain-first parents weigh help more than price",
+    "The cut puts Bramble closer than the big box, but parents won't notice"
+   ],
+   "a": 0,
+   "why": "Distance falls from 5.66 to 5.0; the big box sits at 1.0.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. In Example 1, why doesn't a 10 percent price cut help Bramble win bargain-first parents? A: It moves Bramble only slightly closer to that group's ideal point, still far behind the big box, while costing margin on gift-givers. B: It moves Bramble away from bargain-first parents on the help axis. C: Bargain-first parents weigh help more than price. D: The cut puts Bramble closer than the big box, but parents won't notice.",
+    "audio_right": "That's right. Distance falls from 5.66 to 5.0; the big box sits at 1.0.",
+    "audio_wrong": "The answer is A, It moves Bramble only slightly closer to that group's ideal point, still far behind the big box, while costing margin on gift-givers. Distance falls from 5.66 to 5.0; the big box sits at 1.0."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A regional chain plans to chase an empty corner of its positioning map. Which fact would most strongly argue against it?",
+   "o": [
+    "The corner sits far from where the chain is now",
+    "No customer group's ideal point is near that corner",
+    "A rival might move there in five years",
+    "The chain has never tried repositioning before"
+   ],
+   "a": 1,
+   "why": "Empty isn't demand without a group that wants it.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A regional chain plans to chase an empty corner of its positioning map. Which fact would most strongly argue against it? A: The corner sits far from where the chain is now. B: No customer group's ideal point is near that corner. C: A rival might move there in five years. D: The chain has never tried repositioning before.",
+    "audio_right": "That's right. Empty isn't demand without a group that wants it.",
+    "audio_wrong": "The answer is B, No customer group's ideal point is near that corner. Empty isn't demand without a group that wants it."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q043",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "In Example 2, the points program loses about $7,160 a year even before a rival matches. What would happen after a match?",
+   "o": [
+    "The loss would shrink, since customers would see both programs as equal",
+    "The program would break even, since the big box's members would join too",
+    "The loss would stay the same",
+    "The lift would fade while the reward cost stayed, so the loss would grow"
+   ],
+   "a": 3,
+   "why": "Matched rewards are table stakes: cost stays, edge goes.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In Example 2, the points program loses about $7,160 a year even before a rival matches. What would happen after a match? A: The loss would shrink, since customers would see both programs as equal. B: The program would break even, since the big box's members would join too. C: The loss would stay the same. D: The lift would fade while the reward cost stayed, so the loss would grow.",
+    "audio_right": "That's right. Matched rewards are table stakes: cost stays, edge goes.",
+    "audio_wrong": "The answer is D, The lift would fade while the reward cost stayed, so the loss would grow. Matched rewards are table stakes: cost stays, edge goes."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your recommendation to Bramble's owner in two sentences. Then name the one fact from the case that most shaped your answer.",
+   "done_id": "rm-d63"
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 63: Week 9 review and pitch lab."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review your Chapter 7 notes so far: what a pitch is for, and the one-word, question, rhyming and subject-line pitches. No new pages. Before the lesson, without notes, write one example of each of the four pitches for your own work. Then check your notes for the conditions you forgot."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 63",
+   "voice": "anchor",
+   "text": "Welcome to the end of week nine. You finished Part Two with a floor lab and a capstone, and you started Part Three with four of Pink's six pitches. No new reading today: a review, a pitch lab, two examples and the quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Week 9 in one picture",
+   "voice": "anchor",
+   "text": "Week nine in one picture: close conversations with a step, hold all three qualities at once, and open new conversations with a pitch. Off-ramps end conversations well; pitches start them well."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Of the four pitches you've learned, which is easiest to misuse, and why? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Review: off-ramps",
+   "voice": "anchor",
+   "text": "Review the floor lab. A good off-ramp has an action, a time and a reason to return. Four kinds: test, gather, decide, buy. Size the step to where the customer is. 'Not today' gets a bridge, a handoff carries the problem forward, and false off-ramps like 'let me know' get swapped out."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Review: the capstone",
+   "voice": "anchor",
+   "text": "Review the capstone. The new ABC across one conversation: buoyant questions before, attunement and then clarity during, explanatory style after. Score the drill by check, and when a conversation turns, reset with a silent question."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. The three parts of an off-ramp? Action, time, return. Who gets a test step? The unsure customer. What do you need first when a conversation turns bad? Buoyancy, then attunement."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Review: one word and questions",
+   "voice": "anchor",
+   "text": "Review the pitch. Its purpose: start a conversation that brings the other person in as a collaborator. The one-word pitch forces focus and must already be true. The question pitch lets people reach the answer themselves, so it helps strong cases and hurts weak ones."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Review: rhymes and subject lines",
+   "voice": "anchor",
+   "text": "Review rhymes and subject lines. Rhyme raises fluency, and ease feels like truth, so aim it only at true claims. Subject lines earn opens through utility and curiosity, specific beats vague, and curiosity fails when people are swamped. At work, the subject plus the first line is one pitch."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. When does a question pitch backfire? When the arguments are weak. Why is rhyme powerful? Processing fluency. Two drivers of opens? Utility and curiosity. What goes in the first line? The ask."
+  },
+  {
+   "type": "gap",
+   "id": "g057",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Rhyme and the question are easiest to misuse, because both borrow power that doesn't depend on the claim being true: rhyme borrows fluency, and a loaded question borrows the listener's own reasoning. The fix for both is Chapter 6's honesty test."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "The pitch lab",
+   "voice": "anchor",
+   "text": "The pitch lab. Pick one real idea, say a drop box for small returns near the entrance. Write all four pitches for it. One word: 'Easy.' Question: 'How long did your last return take?' Rhyme: 'Drop and go: skip the line, save the time.' Subject line: 'Idea: a small-returns drop box to shorten Saturday lines.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Match the audience",
+   "voice": "anchor",
+   "text": "Match each pitch to an audience. Your boss, by email: the subject line with a number inside. Customers at the door: the one word on a sign. The team in a huddle: the rhyme, so the steps stick. A customer in the returns line: the question, but only if the honest answer favors the box."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Score the lab",
+   "voice": "anchor",
+   "text": "Score each pitch on three checks: is it true, is it about the listener, and does it leave room to respond? Three of three for all four is the target. Then read each aloud to a partner, who says what they'd ask next. That question is the start of the conversation the pitch was for."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in review: remembering pitch names without their conditions, writing a clever pitch for a weak idea, and pitching the same way to every audience."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. One line at the top of your journal that states your plan's key rule in plain words is a subject-line pitch to the person most likely to skip it: you, later in the session. Make it specific and true, and read it before the first trade."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Teaching it",
+   "voice": "anchor",
+   "text": "Teaching it and selling yourself. Run this lab in a huddle with one store idea per pair, and vote on the best pitch for each audience. Then build the four pitches for yourself as a candidate; you'll need them for the personal-pitch day next week."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Scoring a pitch lab: four pitches, three checks each. Step 1: Model: a pair scores its four drop-box pitches on three checks: true, about the listener, leaves room. One word, 'Easy': true and about the listener, but it leaves little room to respond: 2 of 3. Step 2: Question, 'How long did your last return take?': 3 of 3. Subject line, 'Idea: a small-returns drop box to shorten Saturday lines': 3 of 3. Step 3: Rhyme, 'Drop and go: skip the line, save the time': about the listener, but large items can't go in the box, so as written it overpromises, and it leaves no room: 1 of 3. Total: 2 and 3 and 3 and 1 = 9 of 12 = 75 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Fixes: the rhyme keeps its words with 'small items only' printed beneath (now true: 2 of 3), and 'Easy' gets an inviting line, 'Easy. What are you returning today?' (3 of 3). Step 5: Rescore: 3 and 3 and 3 and 2 = 11 of 12 about 91.7 percent. The truth check did the most work: it caught the overpromise before it went on a sign. The point to keep: Score each pitch on truth, listener and room; the truth check catches the catchy line that overpromises. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Is the drop-box idea worth pitching? A quick payoff check. Step 1: Model: on Saturdays about 60 returns are small items that could use the box. Each takes about 3 minutes at the desk: 60 times 3 = 180 minutes = 3 hours. Step 2: With the box, checking a dropped item in back takes about 1 minute: 60 times 1 = 60 minutes. Saving: 180 minus 60 = 120 minutes = 2 hours each Saturday. Step 3: Over 52 Saturdays: 2 times 52 = 104 hours a year; at a model $16 an hour, 104 times $16 = $1,664 of labor that can move to the floor."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Cost: a model $450 for the box and signs. Payback: $450 divided by (2 hours times $16) = $450 divided by $32 about 14.1, so about 15 Saturdays. Step 5: Risks to name in the pitch: missing receipts, items that need inspection, and fraud. A fair pitch raises them itself and proposes a one-month trial. The point to keep: Check the payoff before you polish the pitch: a good idea is easier to pitch, and naming the risks keeps it honest. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Pitch lab: building all four pitches for one idea and matching each to an audience. Three checks: true, about the listener, leaves room. Payoff check: the numbers behind the idea before the words."
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'True, about them, and room to answer.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. End conversations with a clear step, start them with an honest pitch matched to the listener, and check every pitch for truth, listener and room."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week: the Twitter and Pixar pitches, your personal pitch for interviews, the Chapter 7 Sample Case, a pitch contest for your team, and the Chapter 7 quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b073",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The new-hire orientation nobody remembers. Your store manager asks you to improve new-hire orientation. Right now it's a two-hour video and a binder, and within a month most new hires can't recall the basic safety rules or where to find help. You have three audiences to win over: the manager, who reads email between meetings; the new hires; and the veteran associates, who'd have to act as buddies. Which pitch would you use for each audience, and what would it say?"
+  },
+  {
+   "type": "gap",
+   "id": "g074",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b075",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Manager, by email: a subject-line pitch that's useful and specific, with an honest number if you have one: 'Idea: replace the orientation video with a one-week buddy plan (2-minute read).' First line: the ask and a short trial. New hires: a one-word pitch for the program that's true from day one, like 'Buddy', meaning they always know who to ask; plus a rhyme for the one rule they must never forget, such as the ladder line, because rhyme helps true rules stick. Veterans: a question pitch that makes them collaborators: 'What do you wish someone had told you your first week?' Their answers become the buddy checklist, so it's their program too. Run each through the three checks: is it true (don't promise 'no more mistakes'), is it about the listener, and does it leave room? Close with an off-ramp for the manager: 'Could we try it with the next two hires and compare at 30 days?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b076",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "A customer says she'll 'come back after measuring.' Which off-ramp best finishes the conversation?",
+   "o": [
+    "'Measure the width at three points tonight, use the smallest, and bring it Saturday; I'll have the two blinds that fit ready to compare.'",
+    "'Sounds good, see you then.'",
+    "'You should really buy today; the sale ends soon.'",
+    "'Here's my card if you need anything.'"
+   ],
+   "a": 0,
+   "why": "It has an action, a time and a reason to return.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A customer says she'll 'come back after measuring.' Which off-ramp best finishes the conversation? A: 'Measure the width at three points tonight, use the smallest, and bring it Saturday; I'll have the two blinds that fit ready to compare.'. B: 'Sounds good, see you then.'. C: 'You should really buy today; the sale ends soon.'. D: 'Here's my card if you need anything.'.",
+    "audio_right": "That's right. It has an action, a time and a reason to return.",
+    "audio_wrong": "The answer is A, 'Measure the width at three points tonight, use the smallest, and bring it Saturday; I'll have the two blinds that fit ready to compare.'. It has an action, a time and a reason to return."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "During a heated return you notice your voice getting sharp. What's the best next move from the capstone?",
+   "o": [
+    "Explain the store policy in more detail.",
+    "Hand the customer to a manager right away.",
+    "Match the customer's tone to show you're serious.",
+    "Silently ask what this person needs right now, then lower your seat."
+   ],
+   "a": 3,
+   "why": "Buoyancy first, then attunement.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. During a heated return you notice your voice getting sharp. What's the best next move from the capstone? A: Explain the store policy in more detail.. B: Hand the customer to a manager right away.. C: Match the customer's tone to show you're serious.. D: Silently ask what this person needs right now, then lower your seat..",
+    "audio_right": "That's right. Buoyancy first, then attunement.",
+    "audio_wrong": "The answer is D, Silently ask what this person needs right now, then lower your seat.. Buoyancy first, then attunement."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q079",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "Which situation fits a question pitch best?",
+   "o": [
+    "Your evidence is thin, so you let customers fill the gap themselves.",
+    "Your case is strong, and the customer's honest answer about their own experience supports it.",
+    "The customer is in a rush and wants a quick recommendation.",
+    "You want to avoid saying anything they could disagree with."
+   ],
+   "a": 1,
+   "why": "Questions raise scrutiny, which rewards strong cases.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Which situation fits a question pitch best? A: Your evidence is thin, so you let customers fill the gap themselves.. B: Your case is strong, and the customer's honest answer about their own experience supports it.. C: The customer is in a rush and wants a quick recommendation.. D: You want to avoid saying anything they could disagree with..",
+    "audio_right": "That's right. Questions raise scrutiny, which rewards strong cases.",
+    "audio_wrong": "The answer is B, Your case is strong, and the customer's honest answer about their own experience supports it.. Questions raise scrutiny, which rewards strong cases."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q080",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "A teammate proposes the rhyme 'Our paint is grand, the best in the land' for a mid-priced paint. What's the strongest objection?",
+   "o": [
+    "It doesn't rhyme well enough.",
+    "Rhymes don't belong on signs.",
+    "It borrows rhyme's believability for a claim the store can't back.",
+    "It's too short to count as a pitch."
+   ],
+   "a": 2,
+   "why": "Rhyme is for true claims; fluency shouldn't carry a doubtful one.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A teammate proposes the rhyme 'Our paint is grand, the best in the land' for a mid-priced paint. What's the strongest objection? A: It doesn't rhyme well enough.. B: Rhymes don't belong on signs.. C: It borrows rhyme's believability for a claim the store can't back.. D: It's too short to count as a pitch..",
+    "audio_right": "That's right. Rhyme is for true claims; fluency shouldn't carry a doubtful one.",
+    "audio_wrong": "The answer is C, It borrows rhyme's believability for a claim the store can't back.. Rhyme is for true claims; fluency shouldn't carry a doubtful one."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q081",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "You need your boss to approve weekend overtime by Thursday. Which subject line is best?",
+   "o": [
+    "'Overtime'",
+    "'Quick question'",
+    "'Thoughts on staffing'",
+    "'Approval by Thursday: 6 hours weekend overtime for the reset'"
+   ],
+   "a": 3,
+   "why": "Decision, deadline and size, all before opening.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. You need your boss to approve weekend overtime by Thursday. Which subject line is best? A: 'Overtime'. B: 'Quick question'. C: 'Thoughts on staffing'. D: 'Approval by Thursday: 6 hours weekend overtime for the reset'.",
+    "audio_right": "That's right. Decision, deadline and size, all before opening.",
+    "audio_wrong": "The answer is D, 'Approval by Thursday: 6 hours weekend overtime for the reset'. Decision, deadline and size, all before opening."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: look at the four pitches you wrote before the lesson. Which one fails the truth check or the listener check, and how will you fix it?",
+   "done_id": "tsih-d63"
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 63: Week 9 review and quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Reread your notes and lab sentence from Days 57 to 62: the central limit theorem, the normal curve and z-scores, fat tails, stationarity, the bootstrap, and the bootstrap lab. In today's review lab you'll take one rule's 160 trades through a tails check, a regime split, a z-score and a bootstrap, then write the honest verdict."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 63",
+   "voice": "anchor",
+   "text": "Welcome to the week nine review. This week asked two questions: why the bell works, and when it doesn't. Today you'll pull the week into one picture, run a review lab on a fresh rule, and take the quiz. Next week, shuffling and detrending start turning these ideas into real tests."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Week nine in one picture",
+   "voice": "anchor",
+   "text": "Week nine in one picture. The central limit theorem gives averages a bell. The normal curve and z-scores let you read it. Fat tails and stationarity are where the bell breaks. And the bootstrap builds a sampling distribution from your own trades when you'd rather not trust the bell."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Rapid recall. What turns bell-shaped under the central limit theorem? Averages and sums of many independent trades, not single trades. Which rules need the most trades? Lopsided ones, with rare big winners or losers. What doesn't the theorem fix? Bias, overlapping trades and a changing process."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. What's the z-score of an average? The average minus the reference, over the standard error. How much of a bell lies beyond z of two on one side? About two point three percent. How do you compare rules on different markets? By z-scores, not raw dollars."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. What are fat tails? Extreme results more often than a bell predicts. Is your worst sample day the worst possible? No. How do you check for fat tails? Count results beyond three standard deviations and compare with the bell."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "More recall. What does stationary mean? The process keeps its average, spread and relationships over time. What does the standard error miss? Change in the process. How do you check? Split by period or regime and compare averages and spreads."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Rapid recall",
+   "voice": "anchor",
+   "text": "Last recall. How does the bootstrap work? Resample your trades with replacement, at the original size, thousands of times. What does the spread of resample averages estimate? The standard error. What can't it show? Risks your sample never saw."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "How the tools fit",
+   "voice": "anchor",
+   "text": "Notice how they fit. The theorem says the bell should appear. Fat tails and changing markets say be careful where you lean on it. The bootstrap lets your own data draw the distribution instead. Each tool covers a weakness of the one before it."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Which tool explains why the two-standard-error range works? The central limit theorem. Which two problems weaken bell-based odds? Fat tails and a changing market. Which tool avoids assuming a bell? The bootstrap."
+  },
+  {
+   "type": "gap",
+   "id": "g094",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Review lab",
+   "voice": "anchor",
+   "text": "Here's the review lab, five steps. One: describe the sample and check its tails against the bell. Two: split it in halves and compare averages and spreads for a regime change. Three: compute the standard error and the z-score against zero. Four: bootstrap the average and read the middle range. Five: write the verdict, read against zero first, with random twins named as the next check."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Name the five lab steps. Tails check, regime split, z-score, bootstrap, verdict. What is the verdict read against first? Zero dollars, with random twins as the next check."
+  },
+  {
+   "type": "gap",
+   "id": "g097",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Review lab, part 1: tails and regimes. Step 1: A crude oil (CL) rule, every signal over two years (illustration, $ per contract after costs): 160 trades. 60 wins of +$120, 92 losses of minus $60, 5 scratches at $0, plus three outsized trades: +$400, +$380 and minus $420. Total equals +$2,040; average equals +$12.75; standard deviation, about $101.87. Step 2: Tails: three standard deviations, about $306, and all three outsized trades sit beyond it. A bell expects 160 times 0.0027, about 0.4 such trades. Three is about seven times that: fat tails. Step 3: Regime split by date: the first 80 trades average +$17.75 (standard deviation $96.99); the last 80 average +$7.75 (standard deviation $106.90)."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Gap equals $10. Noise in the gap equals the square root of (10.84 squared and 11.95 squared), about $16.14 (each half's standard error), so the gap is about 0.6 standard errors, and the spreads are similar. No clear regime change, though the second half is weaker; keep watching. Step 5: Without the two big winners, the average falls to about (2,040 minus 780) divided by 158, about +$7.97: much of the edge sits in a few tail trades. The point to keep: Check tails and regimes before trusting any single number. Here the tails are fat, the halves look like one process, and the edge leans on a few large winners. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Review lab, part 2: z-score, bootstrap and verdict. Step 1: Standard error equals 101.87 divided by the square root of 160, about $8.05. z against $0 equals 12.75 divided by 8.05, about 1.58. Step 2: On a bell, about 5.7 percent of no-edge samples would land this high or higher. With fat tails, treat that as rough. Step 3: Bootstrap (simulation, 5,000 resamples of 160 trades with replacement, fixed seed): standard error, about $8.09, close to the formula. The middle 95 percent of resample averages runs from about minus $3.25 to +$28.63."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: $0 sits just inside the bootstrap's middle 95 percent, and the average is under 2 standard errors from $0. Step 5: Verdict: 'Positive in this sample (+$12.75, z, about 1.6), fat-tailed and leaning on a few big winners, no clear regime change. Not shown against $0. Next: random twins and a sealed out-of-sample period.' The point to keep: The formula, the bell and the bootstrap agree here, which is reassuring, and all three say the same thing: promising, not proven. (Example numbers; bootstrap figures from a simulation.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Your self-grade",
+   "voice": "anchor",
+   "text": "Before the quiz, grade yourself on the week. Can you explain why averages turn bell-shaped, and why lopsided rules take longer? Can you turn an average into a z-score and read its area? Can you count tails, split by regime and bootstrap a log by hand? Anything shaky goes on your review list."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, this week's tools fit one question about any change: is it real? Read the daily average against its normal swing, watch for rare days that distort it, check whether the store itself changed, and when in doubt, resample the days you have. Teach that sequence and your team stops chasing noise."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes from this week. Treating thirty trades as magic. Scoring an average with the standard deviation. Trusting table odds on rare losses. Pooling different regimes. And resampling without replacement, or treating resamples as new data."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know, all week. Central limit theorem, normal curve, z-score, tail area, fat tails, kurtosis, volatility clustering, stationarity, regime, edge decay, bootstrap, resample, block bootstrap."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Bell for averages, care in the tails, check the regime, resample when unsure.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs one, verse five says, let the wise listen and add to their learning, and let the discerning get guidance. This week added to your learning one layer at a time. Keep adding, and keep testing what you learn against the evidence."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. The central limit theorem makes averages bell-shaped, z-scores read the bell, fat tails and changing markets limit it, and the bootstrap draws the distribution from your own trades, so a sound verdict uses all of them and is read against zero first, then against random twins."
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Next week: Monte Carlo permutation, shuffling signals against returns, and detrending, removing the market's drift from a test."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The weekend report. A trader's weekend report on a new NQ rule (illustration): '45 trades, average +$38, standard deviation $260. Two trades made +$1,900 between them. All from the last 6 weeks, the most volatile stretch of the year. z = 0.98, but trades are bell-shaped after 30, so I trust the odds. Sizing up Monday.' Using week nine, regrade each part of his report."
+  },
+  {
+   "type": "gap",
+   "id": "g111",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. z = 0.98 : standard error = 260 divided by √45 ≈ $38.76, so z ≈ 0.98 is right, and a no-edge rule lands this high about 16 percent of the time on a bell. Weak evidence even before other problems. 'Bell-shaped after 30' : the theorem is about averages, not trades, and a lopsided 45-trade sample with two huge winners is far from a bell. Two trades made +$1,900 : total = 45 times 38 = $1,710, so the other 43 trades lost $190, about minus $4.42 each. That's a fat-tail dependence. A bootstrap would leave out any given trade in about 36 percent of resamples ((44/45)^45) and both in about 13 percent. Last 6 weeks, most volatile stretch : one regime only, a stationarity risk; he should test calm periods and scale to volatility. Verdict: not shown against $0; don't size up. He needs many more trades across regimes, a bootstrap range, and random twins."
+  },
+  {
+   "type": "bridge",
+   "id": "b113",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Your rule wins big on 1 trade in 25. Which sample is most likely to give bell-shaped averages you can trust?",
+   "o": [
+    "30 trades, the usual rule of thumb",
+    "25 trades, one full cycle of the big winner",
+    "Any sample, since averages are always bell-shaped",
+    "Several hundred trades"
+   ],
+   "a": 3,
+   "why": "Lopsided rules need far more trades before their averages turn bell-shaped.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Your rule wins big on 1 trade in 25. Which sample is most likely to give bell-shaped averages you can trust? A: 30 trades, the usual rule of thumb. B: 25 trades, one full cycle of the big winner. C: Any sample, since averages are always bell-shaped. D: Several hundred trades.",
+    "audio_right": "That's right. Lopsided rules need far more trades before their averages turn bell-shaped.",
+    "audio_wrong": "The answer is D, Several hundred trades. Lopsided rules need far more trades before their averages turn bell-shaped."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "A rule's 100 trades average +$18 with a standard deviation of $120. What's the z-score against $0, and the one-sided bell area beyond it?",
+   "o": [
+    "z = 0.15; about 44%",
+    "z = 1.5; about 6.7%",
+    "z = 1.5; about 13.4%",
+    "z = 15; essentially 0%"
+   ],
+   "a": 1,
+   "why": "SE = 120 ÷ 10 = $12; z = 18 ÷ 12 = 1.5; one side ≈ 6.7% (13.4% counts both sides).",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A rule's 100 trades average +$18 with a standard deviation of $120. What's the z-score against $0, and the one-sided bell area beyond it? A: z = 0.15; about 44 percent. B: z = 1.5; about 6.7 percent. C: z = 1.5; about 13.4 percent. D: z = 15; essentially 0 percent.",
+    "audio_right": "That's right. SE = 120 divided by 10 = $12; z = 18 divided by 12 = 1.5; one side ≈ 6.7 percent (13.4 percent counts both sides).",
+    "audio_wrong": "The answer is B, z = 1.5; about 6.7 percent. SE = 120 divided by 10 = $12; z = 18 divided by 12 = 1.5; one side ≈ 6.7 percent (13.4 percent counts both sides)."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Your daily results show 9 days beyond 3 standard deviations in 500, where a bell expects about 1. What follows?",
+   "o": [
+    "The data has errors; delete those 9 days",
+    "Nothing; 9 versus 1 is ordinary luck",
+    "Fat tails: size and plan for extreme days well beyond the bell's odds",
+    "Your standard deviation is too large; cut it in half"
+   ],
+   "a": 2,
+   "why": "500 × 0.27% ≈ 1.35 expected; 9 is far more.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Your daily results show 9 days beyond 3 standard deviations in 500, where a bell expects about 1. What follows? A: The data has errors; delete those 9 days. B: Nothing; 9 versus 1 is ordinary luck. C: Fat tails: size and plan for extreme days well beyond the bell's odds. D: Your standard deviation is too large; cut it in half.",
+    "audio_right": "That's right. 500 times 0.27 percent ≈ 1.35 expected; 9 is far more.",
+    "audio_wrong": "The answer is C, Fat tails: size and plan for extreme days well beyond the bell's odds. 500 times 0.27 percent ≈ 1.35 expected; 9 is far more."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Calm-year trades average +$15; volatile-year trades average −$12, with double the spread. What's the right first move?",
+   "o": [
+    "Report results by regime and find out why the rule fails in volatile markets before pooling",
+    "Pool them; only the long-run average matters",
+    "Trade only in volatile years to win the losses back",
+    "Delete the volatile year as an outlier"
+   ],
+   "a": 0,
+   "why": "A clear change in average and spread is a stationarity warning.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Calm-year trades average +$15; volatile-year trades average minus $12, with double the spread. What's the right first move? A: Report results by regime and find out why the rule fails in volatile markets before pooling. B: Pool them; only the long-run average matters. C: Trade only in volatile years to win the losses back. D: Delete the volatile year as an outlier.",
+    "audio_right": "That's right. A clear change in average and spread is a stationarity warning.",
+    "audio_wrong": "The answer is A, Report results by regime and find out why the rule fails in volatile markets before pooling. A clear change in average and spread is a stationarity warning."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q118",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Why might a bootstrap of your 80 trades understate your real risk?",
+   "o": [
+    "Resampling with replacement always shrinks the spread",
+    "It can only reuse trades you already have, so it can't show crashes or jumps your sample missed",
+    "80 trades is too many to resample properly",
+    "It can't; the bootstrap covers every possible trade"
+   ],
+   "a": 1,
+   "why": "The bootstrap is never better than the sample it starts from.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why might a bootstrap of your 80 trades understate your real risk? A: Resampling with replacement always shrinks the spread. B: It can only reuse trades you already have, so it can't show crashes or jumps your sample missed. C: 80 trades is too many to resample properly. D: It can't; the bootstrap covers every possible trade.",
+    "audio_right": "That's right. The bootstrap is never better than the sample it starts from.",
+    "audio_wrong": "The answer is B, It can only reuse trades you already have, so it can't show crashes or jumps your sample missed. The bootstrap is never better than the sample it starts from."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b119",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write your rule's verdict sentence in the week-nine format: tails, regime split, z-score, bootstrap range, verdict against $0.",
+   "done_id": "aron-d63"
+  },
+  {
+   "type": "bridge",
+   "id": "b120",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 63 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 64."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  53,
+  54,
+  55,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

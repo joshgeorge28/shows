@@ -1,0 +1,1224 @@
+{
+ "date": "2027-03-07",
+ "title": "Sun Mar 7 · 182/365 Day 52",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 52"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 52"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 52"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 51: Customer journeys and personas for your store. Takeaway. Build each persona from data, walk her journey stage by stage at her real time of day, and put a margin figure on every pain point so fixes are ranked and tested, not guessed. Sales and Teaching Sales, Day 51: Clarity, part 2: contrast and the less frame. Takeaway. People see clearly by contrast; choose a frame that shows the right comparison, and when options overwhelm, curate down to a few real ones. Evidence-Based Technical Analysis, Day 51: The law of large numbers. Takeaway. The law of large numbers settles a rule's average toward its true expectancy only for a stable process with independent trades, and rules with rare big winners need many more trades before their average means anything."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Sunday, March seventh, Day 52 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 52: What loyalty data reveals about buying behavior."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 4, review the buying process, types of buying decisions and segmentation with loyalty examples in mind; watch for any loyalty-card or customer-data examples the chapter uses. (The full customer relationship management toolkit comes later, in the CRM chapter.). Read it in your own book, before or after this lesson. As you review, make a two-column list. Left: each Chapter 4 idea (need recognition, habitual vs limited decisions, buying situations, segments). Right: what that idea would look like as a pattern in a loyalty record, for example 'habitual = the same item bought at a steady interval.' Today's lesson fills in the right column."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 52",
+   "voice": "anchor",
+   "text": "Welcome to Day 52. For two weeks we've studied how customers decide: the buying process, decision types, influences and segments. Every one of those ideas leaves a trace in loyalty data. Today we learn to read those traces, so the store sees behavior, not just totals."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. A persona is an invented person who stands for a segment, built from data. A journey map follows her trip stage by stage. Pain points are the low points, and pricing them turns complaints into a ranked plan. Today's data is the raw material those personas come from."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. A head office report says forty percent of your loyalty members are 'lapsed,' meaning no purchase in ninety days, and proposes a big win-back discount to all of them. Before you agree, what would you want to know about who those members are and what they usually buy?"
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "A diary of choices",
+   "voice": "anchor",
+   "text": "A loyalty record is a diary of choices. Each line says who bought what, when, where and at what price. Over months, the lines reveal rhythm: how often a household comes, which trips it makes, which items it repeats and when something changes. That rhythm is Chapter 4 in action."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Habits in the data",
+   "voice": "anchor",
+   "text": "Habitual decisions show up as regular intervals. A household that buys the same coffee every twelve days or so is on a habit. Limited and extended decisions look different: one-off purchases, comparison across brands, longer gaps. Watch for how your edition links decision types to repeat buying."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Trigger events",
+   "voice": "anchor",
+   "text": "Need recognition shows up as trigger events. A first purchase of diapers, a sudden run of paint and moving supplies, a new pet food. These signal a life change, and life changes open many new needs at once. Stores that notice them early can help with the next few needs too."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What does a habitual purchase look like in loyalty data? The same item at a steady interval. What does a trigger event signal? A life change that opens new needs. Why notice it early? The store can help with the next needs before a rival does."
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Trial and repeat",
+   "voice": "anchor",
+   "text": "New items reveal the path from trial to habit. Many households try something once. Fewer buy it again, fewer still a third time. The share who repeat tells you whether an item is building habits or just enjoying curiosity. Trial alone can badly overstate an item's future."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one follows a new store-brand protein bar. We count triers, second buyers and third buyers, treat third-time buyers as habitual, and estimate the yearly margin from them. Then we compare it with what you'd claim if you counted every trier as a regular."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Trip types",
+   "voice": "anchor",
+   "text": "Buying situations show up as trip types. Small baskets with a few staples look like fill-in trips. Big baskets across many categories look like stock-up trips. Gift items and wrapping in December look like gift trips. Sorting trips by type shows which jobs customers trust the store to do."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Mix shifts hide",
+   "voice": "anchor",
+   "text": "Here's the catch. Total trips can hold steady while the trip mix shifts. A rival can take a household's big weekly stock-up while it still pops in for milk. The traffic count barely moves, but the sales and margin fall hard, because the trip that left was the biggest one."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What does a repeat rate tell you that trial doesn't? Whether an item is building habits. How do fill-in and stock-up trips differ in the data? Small, narrow baskets versus big baskets across categories. Why can traffic hide a problem? The biggest trips can leave while small ones stay."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two shows a trip-mix shift after a rival opens. Fill-in trips hold steady; stock-up trips fall by two hundred a month. We compute the change in trips, the change in sales and the yearly margin lost, and see how differently the two percentages read."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Segments in the data",
+   "voice": "anchor",
+   "text": "Segments show up as shared patterns. Households that buy flour, yeast and fresh herbs together may be scratch cooks. Households with small baskets at six in the evening may be the dinner rush. These patterns help identify lifestyle and benefit segments that a census table can't show."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Reading lapses",
+   "voice": "anchor",
+   "text": "Lapses need reading before acting. A household with no purchase in ninety days may have moved away, switched to a rival, or simply be a seasonal buyer who shops for gardens in spring and gifts in December. Each needs a different response, and some need none at all."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Three questions",
+   "voice": "anchor",
+   "text": "Before acting on any pattern, ask three questions. Is it big enough to matter? Could something else explain it, like a season, a price change or a stockout? And does it hold when you compare against a similar store or an earlier period? Data shows patterns; it doesn't explain them on its own."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, why treat third-time buyers as habitual? Repeated purchases show a habit forming. In example two, why did sales fall more than trips? The trips lost were the big stock-up trips. Name one reason a member might lapse without being lost. Seasonal buying."
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. Before a blanket discount, sort the lapsed forty percent. How many bought only in one season? How many shopped once and never returned? How many were regulars whose habitual items stopped? Only the last group signals switching. A discount to the rest gives away margin for nothing."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Find the cause",
+   "voice": "anchor",
+   "text": "The regulars whose habits stopped deserve a closer look first. Did a stockout break their habit, as on Day 43? Did a price change move them? Did a rival open nearby? Fixing the cause keeps the next group from lapsing; a coupon alone doesn't."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. On the model store, four million dollars at a thirty-five percent margin, loyalty data guards the biggest sales line. It warns early when habits break or stock-up trips leave, long before monthly sales reports make it obvious. Early warning protects margin that's hard to win back."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "A note on trust",
+   "voice": "anchor",
+   "text": "A note on privacy. Reading patterns to serve customers better is what they signed up for; using data in ways that surprise or embarrass them breaks trust. Day 32 covered the principles. Watch for how your edition treats customer data, and follow your company's policy and local law."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Manager habits",
+   "voice": "anchor",
+   "text": "Four habits for a manager. Watch repeat rates on new items, not just trial. Track trip mix monthly, not just traffic. Read lapses by type before approving any win-back spend. And when a habit breaks, look for the cause in your own store first."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'I don't just watch traffic; I watch trip mix and repeat rates, because a rival can take our biggest trips while the count barely moves.' That shows you read behavior behind the numbers."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Judging a new item by trial alone. Reading steady traffic as steady business. Treating every lapsed member as lost. Sending one discount to everyone. And acting on a pattern without checking seasons, prices or stockouts that could explain it."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Repeat rate: the share of triers who buy again. Trip mix: the share of trips by type, such as fill-in and stock-up. Trigger event: a purchase that signals a life change. Lapse: a member with no purchase for a set period, which may or may not mean switching."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Loyalty data shows Chapter 4 in motion: read repeat rates, trip mix and lapses by type, check other explanations, and act on the cause, not just the symptom."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow we wrap Chapter 4: turning everything about buyer behavior into concrete floor actions, priced on the model store's P&L."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The trigger nobody followed up. Your loyalty report shows 85 households in the last quarter made a first-ever purchase of baby items (diapers, wipes, formula). Six months later, most still buy diapers from you, but very few have bought from your baby clothing, toys, nursery or children's medicine sections, which you carry. A vendor offers to fund a mailer, and your district manager asks what you'd do. What does the pattern tell you, and what do you propose?"
+  },
+  {
+   "type": "gap",
+   "id": "g035",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Read it: a first baby purchase is a trigger event: a life change that opens many new needs. We won the habitual diaper trip but not the related needs. Check explanations first: are those sections visible from the diaper aisle? In stock? Priced near rivals? Could these households be buying them as gifts elsewhere? Propose: make the store easier to use for new parents (sections adjacent, a simple checklist sign, associates who can help), then a modest, relevant offer to these households only, if it fits our privacy policy and what members agreed to. Measure: compare later purchases in those sections with a similar group that didn't get the offer. Why: trigger events reveal new needs early; the store should make the next purchase easy, not just send a coupon."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A household buys the same brand of dog food about every 18 days for a year. What does that pattern most likely show?",
+   "o": [
+    "An extended decision repeated each time",
+    "A trigger event",
+    "A habitual decision",
+    "A lapsed customer"
+   ],
+   "a": 2,
+   "why": "Steady intervals on one item signal a habit.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A household buys the same brand of dog food about every 18 days for a year. What does that pattern most likely show? A: An extended decision repeated each time. B: A trigger event. C: A habitual decision. D: A lapsed customer.",
+    "audio_right": "That's right. Steady intervals on one item signal a habit.",
+    "audio_wrong": "The answer is C, A habitual decision. Steady intervals on one item signal a habit."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A new item has strong trial, but only 12% of triers buy it a third time. How should the store plan it?",
+   "o": [
+    "Order and space it based on the small group of repeat buyers",
+    "Plan on all triers becoming regulars",
+    "Drop it immediately, because trial was strong",
+    "Double the space to raise trial further"
+   ],
+   "a": 0,
+   "why": "Forecast from repeaters, not from trial.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A new item has strong trial, but only 12 percent of triers buy it a third time. How should the store plan it? A: Order and space it based on the small group of repeat buyers. B: Plan on all triers becoming regulars. C: Drop it immediately, because trial was strong. D: Double the space to raise trial further.",
+    "audio_right": "That's right. Forecast from repeaters, not from trial.",
+    "audio_wrong": "The answer is A, Order and space it based on the small group of repeat buyers. Forecast from repeaters, not from trial."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "1,200 households try a bar; 30% buy again and 55% of those buy a third time. How many habitual buyers is that?",
+   "o": [
+    "360",
+    "198",
+    "660",
+    "540"
+   ],
+   "a": 1,
+   "why": "1,200 × 0.30 × 0.55 = 198.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. 1,200 households try a bar; 30 percent buy again and 55 percent of those buy a third time. How many habitual buyers is that? A: 360. B: 198. C: 660. D: 540.",
+    "audio_right": "That's right. 1,200 times 0.30 times 0.55 = 198.",
+    "audio_wrong": "The answer is B, 198. 1,200 times 0.30 times 0.55 = 198."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "Store trips fell 2.4% after a rival opened, but sales fell 5.2%. What's the most likely explanation?",
+   "o": [
+    "Prices rose 2.8%",
+    "The loyalty program counted trips wrong",
+    "Every trip type lost the same share of its basket",
+    "The trips that left were mostly big stock-up trips"
+   ],
+   "a": 3,
+   "why": "Losing large trips cuts sales faster than the trip count.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Store trips fell 2.4 percent after a rival opened, but sales fell 5.2 percent. What's the most likely explanation? A: Prices rose 2.8 percent. B: The loyalty program counted trips wrong. C: Every trip type lost the same share of its basket. D: The trips that left were mostly big stock-up trips.",
+    "audio_right": "That's right. Losing large trips cuts sales faster than the trip count.",
+    "audio_wrong": "The answer is D, The trips that left were mostly big stock-up trips. Losing large trips cuts sales faster than the trip count."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "A household starts buying moving boxes, paint and a new shower curtain in the same month. What should a store infer?",
+   "o": [
+    "A possible trigger event, such as a move, that opens many new needs",
+    "A habitual buyer of home goods",
+    "A price-only shopper",
+    "A lapse about to happen"
+   ],
+   "a": 0,
+   "why": "Clusters of new categories suggest a life change.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A household starts buying moving boxes, paint and a new shower curtain in the same month. What should a store infer? A: A possible trigger event, such as a move, that opens many new needs. B: A habitual buyer of home goods. C: A price-only shopper. D: A lapse about to happen.",
+    "audio_right": "That's right. Clusters of new categories suggest a life change.",
+    "audio_wrong": "The answer is A, A possible trigger event, such as a move, that opens many new needs. Clusters of new categories suggest a life change."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: name one item you buy on a steady habit and one purchase you made because of a life change. Which store won each, and did that store notice the change?",
+   "done_id": "rm-d52"
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 52: Floor lab: good-better-best and the less frame."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Re-read To Sell Is Human, Ch 6 Clarity, contrast and the less frame. No new pages. Before the lesson, pick one product category at your work (or at a store you know) with more than ten versions. Write down the three you'd show as good, better and best for a common job, and the one difference between each step."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 52",
+   "voice": "anchor",
+   "text": "Welcome to day fifty-two, a floor lab. Yesterday: contrast and the less frame. Today you turn them into a routine many stores already use, good, better, best. Done well, it's curation and contrast in one move. Done badly, it's a script for pushing the top tier."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "The routine",
+   "voice": "anchor",
+   "text": "The routine, four steps. Find the job first, with Day 48's two questions. Pick three real options that fit that job. Name one difference between each step. Then recommend the one that fits, even if it's the cheapest. Job, three, differences, recommend."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Should you show the best option first, or the good one? Stores argue about it. Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "The one-difference rule",
+   "voice": "anchor",
+   "text": "The one-difference rule. Between good and better, name the single difference this customer will notice: 'This one holds up in the rain.' Between better and best: 'This one has the brushless motor and longer warranty, which matters if you use it every day.' One difference, tied to her job. Ten specs per step is just the wall of options again."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "When to stop at two",
+   "voice": "anchor",
+   "text": "Stop at two when the job is simple. A customer replacing a standard light switch doesn't need three tiers. The less frame says fewer can be clearer, and good-better-best is a tool, not a ritual. Use three when people genuinely trade price against durability, power or features."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. The four steps? Job, three real options, one difference each, recommend. The one-difference rule? Name the single difference that matters for this job. When do you stop at two? When the job is simple."
+  },
+  {
+   "type": "gap",
+   "id": "g052",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "Anchors",
+   "voice": "anchor",
+   "text": "Anchors. The first price someone hears becomes a reference point, an anchor. Show best first and better feels reasonable. Show good first and better feels like a step up. Neither order is a lie. What matters is that every tier is a real product and you're honest about who needs it."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "The honest step down",
+   "voice": "anchor",
+   "text": "The honest step down. Good-better-best isn't only for moving people up. Sometimes the job points lower than the customer planned: 'You picked up the best one, but for twice a year on a small patio, the good one does the same job.' Stepping someone down costs a few dollars today and buys trust that pays back on the next visit. It's the same seller-beware logic as Day 48's drain-cleaner customer."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. A fair rule: start with the tier the job points to, then show one step up and one step down. If the job points to good, say so first: 'For what you're doing, this one is plenty.' Customers who hear that trust your next recommendation more."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Reading the tier mix",
+   "voice": "anchor",
+   "text": "Reading the tier mix. Track what customers choose, by associate, next to returns. If nearly everyone buys good, either the jobs point there or the differences aren't landing. If one associate sells mostly best and also has the most returns, check whether he's selling past the job."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. What's an anchor? The first price heard, which shapes how the rest feel. A fair starting tier? The one the job points to. A high best-tier share with high returns? A sign of selling past the job."
+  },
+  {
+   "type": "gap",
+   "id": "g058",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Teaching it",
+   "voice": "anchor",
+   "text": "Teaching it: the curation drill. Give each pair a category with twelve versions and a written job. They have two minutes to pick three and write one difference per step, then role-play it. The lead checks one thing only: did each difference match the job?"
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself and common mistakes. In an interview, when asked how you chose a fix: 'I weighed three options; here's the one difference between each, and why I picked the middle one.' It shows judgment. The usual mistakes: specs instead of differences, always starting at best, a fake top tier, and skipping the job so the three are a guess."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Reading a week of tier mix next to returns. Step 1: Model: one week of pressure-washer sales by three associates, 20 each. Lee: 10 good, 6 better, 4 best. Max: 2 good, 4 better, 14 best. Ivy: 9 good, 8 better, 3 best. Step 2: Best-tier share: Lee 4 divided by 20 = 20 percent, Max 14 divided by 20 = 70 percent, Ivy 3 divided by 20 = 15 percent. Returns within 30 days: Lee 1, Max 5, Ivy 1, so return rates of 5 percent, 25 percent and 5 percent. Step 3: Revenue at model prices of $199, $299 and $449. Max: 2 times $199 and 4 times $299 and 14 times $449 = $398 and $1,196 and $6,286 = $7,880. Lee: 10 times $199 and 6 times $299 and 4 times $449 = $1,990 and $1,794 and $1,796 = $5,580. Gap: $2,300."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Net of returns, assuming Max's returns were best-tier units and Lee's was a good-tier unit: Max $7,880 minus 5 times $449 = $7,880 minus $2,245 = $5,635. Lee $5,580 minus $199 = $5,381. The gap shrinks from $2,300 to $254. Step 5: Read: Max's high best share comes with five times Lee's returns, a sign he may be selling past the job. Coach him to find the job first; don't punish selling up when the job calls for it. The point to keep: Read tier mix next to returns: a high top-tier share is good selling only if the products stay sold. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Building a good-better-best set for one job: a deck finish. Step 1: Job: a customer refinishing a 300-square-foot deck in full sun. Model coverage for all three products: about 150 square feet per gallon per coat, two coats. Step 2: Gallons: 300 divided by 150 = 2 gallons a coat; 2 coats times 2 = 4 gallons. Step 3: Good: clear sealer at $28 a gallon: 4 times $28 = $112, model life 1 year. Better: semi-transparent stain at $38: 4 times $38 = $152, model life 2 years. Best: solid-color stain at $48: 4 times $48 = $192, model life 3 years."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Cost per year: good $112 divided by 1 = $112, better $152 divided by 2 = $76, best $192 divided by 3 = $64. Step 5: One difference each: better adds color that blocks sun; best covers the grain completely but lasts longest. If she wants to see the wood grain, better fits her job, even though best costs less per year. The point to keep: Tie each step to the job, show cost per year, and let the customer's priority, not the top tier, decide. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Good-better-best: three real options for one job. One-difference rule: name the single difference that matters between steps. Anchor: the first price heard, which shapes how the rest feel. Tier mix: the share of sales at each tier."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'For what you're doing, this one is plenty. The next one up adds one thing.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Good-better-best is curation plus contrast: three real options for the job, one difference each, and an honest recommendation."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: new reading, Pink's other four frames: experience, label, blemished and potential. Each one comes with a study, and each can help a customer see clearly or tip into spin. Watch for the line between the two as you read."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The assistant manager who wants every pitch to start at best. After a district push to raise the average ticket, your assistant manager tells the team: 'From now on, always show three, and always open with the top tier.' An hour later a customer at your counter needs a replacement washer for a dripping faucet, a part that costs about $4. The assistant manager is standing nearby. How do you handle the customer, and how do you raise the rule with the assistant manager afterward?"
+  },
+  {
+   "type": "gap",
+   "id": "g070",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. The customer: the job is simple, so the less frame applies. Find the job ('Which faucet, and is it the handle or the spout dripping?'), then show the washer kit that fits, maybe one step up ('This kit has the washer plus a new O-ring, if it's dripping at the handle'). Opening with a $250 faucet would be an anchor that doesn't fit the job and would cost trust. The assistant manager: agree with the goal first; higher tickets matter. Then frame it with two options: 'Start at the top every time, or start at the tier the job points to and show one up and one down.' Offer a two-week test tracking average ticket and returns by associate, like the tier-mix example, so the decision rests on numbers, not opinions. Name the catch yourself: starting at the job's tier may lower the ticket on simple jobs."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "A customer needs a ladder for changing ceiling bulbs now and then in rooms with 8-foot ceilings. What's the best good-better-best move?",
+   "o": [
+    "Start with the 24-foot extension ladder to set a high anchor",
+    "Show all nine ladders so she can compare everything",
+    "Start with the step ladder that fits the job and show one step up, naming the one difference",
+    "Show only the cheapest so you don't seem pushy"
+   ],
+   "a": 2,
+   "why": "Start where the job points, then use one honest step of contrast.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A customer needs a ladder for changing ceiling bulbs now and then in rooms with 8-foot ceilings. What's the best good-better-best move? A: Start with the 24-foot extension ladder to set a high anchor. B: Show all nine ladders so she can compare everything. C: Start with the step ladder that fits the job and show one step up, naming the one difference. D: Show only the cheapest so you don't seem pushy.",
+    "audio_right": "That's right. Start where the job points, then use one honest step of contrast.",
+    "audio_wrong": "The answer is C, Start with the step ladder that fits the job and show one step up, naming the one difference. Start where the job points, then use one honest step of contrast."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "Which description follows the one-difference rule?",
+   "o": [
+    "'This one adds a brushless motor, which matters since you'll use it every day.'",
+    "'This one has a 20-volt battery, two speeds, an LED light, a belt clip and a 3-year warranty.'",
+    "'This one is our premium model.'",
+    "'This one costs more, so it's better.'"
+   ],
+   "a": 0,
+   "why": "One difference, tied to the customer's job.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which description follows the one-difference rule? A: 'This one adds a brushless motor, which matters since you'll use it every day.'. B: 'This one has a 20-volt battery, two speeds, an LED light, a belt clip and a 3-year warranty.'. C: 'This one is our premium model.'. D: 'This one costs more, so it's better.'.",
+    "audio_right": "That's right. One difference, tied to the customer's job.",
+    "audio_wrong": "The answer is A, 'This one adds a brushless motor, which matters since you'll use it every day.'. One difference, tied to the customer's job."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "A customer is replacing one standard light switch. Why might you show only one or two options?",
+   "o": [
+    "Showing three is against policy on small items",
+    "Low-priced items don't need a recommendation",
+    "Customers never trade up on electrical parts",
+    "The job is simple, so extra tiers add confusion without helping her choose"
+   ],
+   "a": 3,
+   "why": "Good-better-best is a tool; the less frame says fewer is clearer on simple jobs.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A customer is replacing one standard light switch. Why might you show only one or two options? A: Showing three is against policy on small items. B: Low-priced items don't need a recommendation. C: Customers never trade up on electrical parts. D: The job is simple, so extra tiers add confusion without helping her choose.",
+    "audio_right": "That's right. Good-better-best is a tool; the less frame says fewer is clearer on simple jobs.",
+    "audio_wrong": "The answer is D, The job is simple, so extra tiers add confusion without helping her choose. Good-better-best is a tool; the less frame says fewer is clearer on simple jobs."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Why does the first price a customer hears matter?",
+   "o": [
+    "It's the price customers are most likely to pay",
+    "It becomes an anchor that shapes how the other prices feel",
+    "Customers forget it once they see the others",
+    "It's the price the store must honor if asked"
+   ],
+   "a": 1,
+   "why": "The anchor is a reference point, not a prediction of what they'll buy.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Why does the first price a customer hears matter? A: It's the price customers are most likely to pay. B: It becomes an anchor that shapes how the other prices feel. C: Customers forget it once they see the others. D: It's the price the store must honor if asked.",
+    "audio_right": "That's right. The anchor is a reference point, not a prediction of what they'll buy.",
+    "audio_wrong": "The answer is B, It becomes an anchor that shapes how the other prices feel. The anchor is a reference point, not a prediction of what they'll buy."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "In the tier-mix example, Max sold 70% best-tier with a 25% return rate. What's the best coaching move?",
+   "o": [
+    "Reward him, since his revenue was highest",
+    "Coach him to find the job first, since his returns suggest he sells past what customers need",
+    "Tell him to stop recommending the best tier",
+    "Ignore returns, since another department handles them"
+   ],
+   "a": 1,
+   "why": "Net of returns his lead nearly vanished; the fix is the job, not a ban on selling up.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. In the tier-mix example, Max sold 70 percent best-tier with a 25 percent return rate. What's the best coaching move? A: Reward him, since his revenue was highest. B: Coach him to find the job first, since his returns suggest he sells past what customers need. C: Tell him to stop recommending the best tier. D: Ignore returns, since another department handles them.",
+    "audio_right": "That's right. Net of returns his lead nearly vanished; the fix is the job, not a ban on selling up.",
+    "audio_wrong": "The answer is B, Coach him to find the job first, since his returns suggest he sells past what customers need. Net of returns his lead nearly vanished; the fix is the job, not a ban on selling up."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: look at the three versions you picked before the lesson. Does each step have one difference tied to a real job, and which tier would you start with for your most common customer?",
+   "done_id": "tsih-d52"
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 52: Sampling variability: why two samples of one rule disagree."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 4, the section on sampling variability (page numbers not confirmed; about 2 to 3 pages; watch for how Aronson shows that different samples from one population give different statistics, and why that variation is the reason every result needs a margin of error). Read it in your own book, before or after this lesson. Before reading, write what you'd conclude if two people ran your exact rule on different months and got opposite results. After reading, write what else could explain the gap besides 'the rule changed'."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 52",
+   "voice": "anchor",
+   "text": "Welcome back. Yesterday you saw the law of large numbers pull a sample average toward the truth as trades pile up. Today looks at the other side of the same coin. Before the sample is large, different honest samples of one rule will disagree, sometimes a lot. That disagreement has a name: sampling variability."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. The average settles toward the true expectancy for a stable process with independent trades. Lumpy rules settle slowly. Until a sample is large, luck still moves the average around."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Two traders in your group run the same written rule on different months. One reports plus eighteen dollars a trade over forty trades. The other reports minus seven. They argue about whether the rule works. Who's right? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Sampling variability",
+   "voice": "anchor",
+   "text": "Sampling variability is the natural spread in a statistic from one sample to the next, when all the samples come from the same population. Draw forty trades, compute the average. Draw a different forty, and the average changes. Nothing about the rule changed. Only the draw did."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "It's not a flaw",
+   "voice": "anchor",
+   "text": "This isn't a flaw in your testing; it's the baseline condition of all evidence. Every statistic you compute, average trade, win rate, profit factor, has its own spread across possible samples. The question is never 'did my sample vary?' It's 'how much would it vary by luck alone?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What is sampling variability? The spread of a statistic across samples from the same population. Does a different result mean the rule changed? Not necessarily; the draw changed. What's the useful question? How much would results vary by luck alone?"
+  },
+  {
+   "type": "gap",
+   "id": "g087",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "What makes it bigger",
+   "voice": "anchor",
+   "text": "Three things make samples vary more. One: fewer trades per sample. Two: bigger spread in the trades themselves, so lumpy rules vary more. Three: trades that cluster or depend on each other, which shrinks the real sample size. A steady rule with many independent trades varies least."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Two samples, one gap",
+   "voice": "anchor",
+   "text": "When you compare two samples, both carry noise. So the gap between them is noisier than either one alone. That's why two traders on the same rule can easily land on opposite sides of zero, especially with small samples and a modest true edge."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Name the three drivers of more variability. Fewer trades, bigger trade-to-trade spread, and clustered trades. Why is a gap between two samples noisier than either sample? Because both samples carry their own noise."
+  },
+  {
+   "type": "gap",
+   "id": "g091",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Reading a disagreement",
+   "voice": "anchor",
+   "text": "When two results disagree, take three steps. First, check the rule was applied identically, with the same entries, exits and costs. Second, ask how big a gap luck could make at those sample sizes. Third, pool the samples if they're fair and from the same period type, and judge the combined result."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Don't pick the one you like",
+   "voice": "anchor",
+   "text": "Watch for a bias from week three sneaking back in. When two samples disagree, people tend to believe the one that matches what they hoped. Sampling variability says neither sample is the truth. Both are draws. The pooled evidence is the better guide."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What's the first check when results disagree? That the rule was applied the same way. What usually beats choosing one sample? Pooling fair samples. Which bias tempts you to pick a side? Believing the result you hoped for."
+  },
+  {
+   "type": "gap",
+   "id": "g095",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Ten samples from one known rule. Step 1: Simulated rule (illustration): each trade wins +$150 with probability 0.44 or loses minus $100. True average equals 0.44 times 150 minus 0.56 times 100 equals 66 minus 56 equals +$10 a trade. Step 2: A computer drew ten separate 50-trade samples. Their averages: +$25, minus $10, +$5, minus $10, +$10, +$5, +$20, +$5, +$15, minus $5. Step 3: The averages run from minus $10 to +$25, a $35 spread, from one unchanged rule. Three of the ten samples lost money."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Spread of one trade: average squared payoff equals 0.44 times 22,500 and 0.56 times 10,000 equals 15,500; variance equals 15,500 minus 10 squared equals 15,400; standard deviation is about $124. Spread of a 50-trade average is about 124 divided by the square root of 50 is about $17.50. Step 5: The ten results match that: most sit within about $17.50 of +$10, and none is beyond two of those steps. The disagreement is exactly what luck predicts. The point to keep: One rule, ten honest samples, ten different answers. Three looked like losers. Variability is the normal state of evidence, not a sign the rule changed. (Simulated example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: How big a gap can luck make between two traders?. Step 1: Trader A: 40 trades, +$18 a trade. Trader B: 40 trades on the same rule, minus $7 a trade. Both use the same costs. Trade standard deviation is about $110 for both (illustration). Step 2: Noise in one 40-trade average is about 110 divided by the square root of 40 is about 110 divided by 6.32 is about $17.40. Step 3: Noise in the gap between two averages is about the square root of (17.40 squared and 17.40 squared) is about the square root of 605.5 is about $24.60. A gap between two samples is noisier than either one."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Their actual gap equals 18 minus (minus 7) equals $25, about one noise step. Gaps that size happen often by luck alone. Step 5: Pooled: (40 times 18 and 40 times (minus 7)) divided by 80 equals (720 minus 280) divided by 80 equals +$5.50 a trade over 80 trades. The pooled noise is about 110 divided by the square root of 80 is about $12.30, so +$5.50 is under half a step from $0: unproven, not disproven. The point to keep: Two traders can land on opposite sides of zero with the same rule. Size the gap against luck, then pool fair samples rather than picking a winner. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to the argument. Neither trader is right yet. Plus eighteen and minus seven from forty trades each differ by about as much as luck alone would often produce. Pooled, the rule sits at plus five dollars fifty over eighty trades, too close to zero to call. The group should agree on a sample size, keep applying the rule the same way, and compare the pooled result with zero and with random twins."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store chain, two stores run the same promotion. One reports a sales lift, the other a dip. Teach your team to check the promotion ran the same way, ask how much store sales swing in a normal week, and look at the combined result before praising one manager or blaming the other."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating any change between samples as a real change in the rule. Believing the sample you prefer. Comparing two small samples and declaring a winner. And forgetting that lumpy rules vary more from sample to sample."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Sampling variability: the spread of a statistic across samples from one population. Pooling: combining fair samples of the same rule into one larger sample. Noise in a gap: the combined luck from both samples being compared."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Samples disagree. Size the gap against luck, then pool.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Deuteronomy nineteen, verse fifteen: a matter is established on the testimony of two or three witnesses. One sample is one witness, and a single witness can be mistaken. Gather more honest witnesses, and let the combined testimony decide."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Honest samples of one rule disagree by luck alone, so before reading a change or a conflict as real, size the gap against what luck could do and pool fair samples."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: the sampling distribution of the mean, the picture of every average your rule could have produced, and its center, spread and shape."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The second half of the backtest. A trader backtests a gap-fade rule on MES over 240 trades. The first 120 trades average +$14 after costs; the second 120 average +$3. The trade standard deviation is about $85 in both halves. He writes, 'The edge is dying; it lost almost 80 percent in the second half. I'll drop it.' Using today's lesson, assess his conclusion and say what he should check."
+  },
+  {
+   "type": "gap",
+   "id": "g109",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. His halves may simply show sampling variability . Noise in each 120-trade average ≈ 85 divided by √120 ≈ $7.76, and noise in the gap ≈ √(7.76² and 7.76²) ≈ $11. The gap is $11, about one noise step, which luck produces often. 'Lost almost 80 percent' sounds dramatic but describes a gap that noise easily explains. He should confirm the rule and costs were applied identically in both halves, check whether market conditions changed in a way that breaks the same-process condition, and look at the pooled result: +$8.50 over 240 trades, noise ≈ 85 divided by √240 ≈ $5.49, about 1.5 steps above $0 and still unproven. Then compare with random twins and decide whether to keep testing. He shouldn't call decay from one split."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Two fair samples of the same rule give different average trades. The most likely first explanation is:",
+   "o": [
+    "Sampling variability: different draws from one population differ by luck",
+    "The rule's true expectancy changed between samples",
+    "One sample must contain a data error",
+    "The rule only works in one of the two periods"
+   ],
+   "a": 0,
+   "why": "Different samples of one rule differ by luck before anything else.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Two fair samples of the same rule give different average trades. The most likely first explanation is: A: Sampling variability: different draws from one population differ by luck. B: The rule's true expectancy changed between samples. C: One sample must contain a data error. D: The rule only works in one of the two periods.",
+    "audio_right": "That's right. Different samples of one rule differ by luck before anything else.",
+    "audio_wrong": "The answer is A, Sampling variability: different draws from one population differ by luck. Different samples of one rule differ by luck before anything else."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Which rule's sample averages will vary most from one 50-trade sample to the next?",
+   "o": [
+    "A rule that wins +$30 or loses −$30 on every trade",
+    "A rule with a 70% win rate and small, even payoffs",
+    "A rule with rare +$1,000 winners and many small losses",
+    "A rule whose average trade is highest"
+   ],
+   "a": 2,
+   "why": "Lumpy payoffs mean bigger trade-to-trade spread, so averages swing more.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Which rule's sample averages will vary most from one 50-trade sample to the next? A: A rule that wins +$30 or loses minus $30 on every trade. B: A rule with a 70 percent win rate and small, even payoffs. C: A rule with rare +$1,000 winners and many small losses. D: A rule whose average trade is highest.",
+    "audio_right": "That's right. Lumpy payoffs mean bigger trade-to-trade spread, so averages swing more.",
+    "audio_wrong": "The answer is C, A rule with rare +$1,000 winners and many small losses. Lumpy payoffs mean bigger trade-to-trade spread, so averages swing more."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Why is the gap between two sample averages noisier than either average alone?",
+   "o": [
+    "Because the larger sample's noise is doubled",
+    "Because both samples carry their own luck, and those add up",
+    "Because gaps always include costs twice",
+    "It isn't; a gap cancels the noise out"
+   ],
+   "a": 1,
+   "why": "Each sample's noise contributes, so the gap's noise is larger.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why is the gap between two sample averages noisier than either average alone? A: Because the larger sample's noise is doubled. B: Because both samples carry their own luck, and those add up. C: Because gaps always include costs twice. D: It isn't; a gap cancels the noise out.",
+    "audio_right": "That's right. Each sample's noise contributes, so the gap's noise is larger.",
+    "audio_wrong": "The answer is B, Because both samples carry their own luck, and those add up. Each sample's noise contributes, so the gap's noise is larger."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Each 40-trade average has noise of about $17.40. Roughly how noisy is the gap between two such averages?",
+   "o": [
+    "About $8.70",
+    "About $17.40",
+    "About $34.80",
+    "About $24.60"
+   ],
+   "a": 3,
+   "why": "√(17.40² + 17.40²) ≈ $24.60.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Each 40-trade average has noise of about $17.40. Roughly how noisy is the gap between two such averages? A: About $8.70. B: About $17.40. C: About $34.80. D: About $24.60.",
+    "audio_right": "That's right. √(17.40² and 17.40²) ≈ $24.60.",
+    "audio_wrong": "The answer is D, About $24.60. √(17.40² and 17.40²) ≈ $24.60."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Two traders get +$18 and −$7 a trade over 40 trades each on the same rule. What's the best next step?",
+   "o": [
+    "Trust the +$18 trader, since he probably executed better",
+    "Trust the −$7 trader, since losses are more informative",
+    "Check both applied the rule identically, then pool the samples and judge the combined result",
+    "Throw out both samples and start over with a new rule"
+   ],
+   "a": 2,
+   "why": "Confirm the same rule, then pool fair samples rather than choosing one.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Two traders get +$18 and minus $7 a trade over 40 trades each on the same rule. What's the best next step? A: Trust the +$18 trader, since he probably executed better. B: Trust the minus $7 trader, since losses are more informative. C: Check both applied the rule identically, then pool the samples and judge the combined result. D: Throw out both samples and start over with a new rule.",
+    "audio_right": "That's right. Confirm the same rule, then pool fair samples rather than choosing one.",
+    "audio_wrong": "The answer is C, Check both applied the rule identically, then pool the samples and judge the combined result. Confirm the same rule, then pool fair samples rather than choosing one."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b117",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: if your rule's last two months disagree, write the gap and how much of it luck alone could explain.",
+   "done_id": "aron-d52"
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 52 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 53."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  52,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  87,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

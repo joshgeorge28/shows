@@ -1,0 +1,1202 @@
+{
+ "date": "2027-04-11",
+ "title": "Sun Apr 11 · 182/365 Day 87",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 87"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 87"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 87"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 86: The strategic profit model: margin times turnover. Sales and Teaching Sales, Day 86: Final review 2: buoyancy and clarity. Takeaway. Stay afloat with honest questions and explanations, then help people see their real problem clearly and leave with one next step. Evidence-Based Technical Analysis, Day 86: Building a confidence interval with the standard error. Takeaway. A confidence interval is the average plus or minus the multiplier times the standard deviation over the square root of the trade count; use a t multiplier for small samples, pick the multiplier from the confidence level in the plan, and remember that halving the width takes four times the trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Sunday, April eleventh, Day 87 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 87: The profit margin path: reading the income statement."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 6, Strategic Profit Model, profit margin management path (net sales, cost of goods sold, gross margin, operating expenses, net operating income, net profit). Read it in your own book, before or after this lesson. As you read, write the income statement lines in your edition's order with a one-line definition of each. Watch for the exhibit that shows the path for the two retailers the chapter compares, and note which lines differ most between them."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 87",
+   "voice": "anchor",
+   "text": "Welcome to Day 87. Yesterday's model split return on assets into two paths. Today we walk the first one, the profit margin path, which is really the income statement read from top to bottom. By the end you should be able to explain every line and what a manager can do about it."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Return on assets equals net profit margin times asset turnover. The model store earns a five point two five percent margin and turns its two million of assets twice, for a ten and a half percent return. A lever that helps one path can hurt the other."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. A toy store owner wants to stretch the return window from thirty to ninety days. Her buyer says it will lift sales three percent, about fifty-five thousand dollars. How much of that fifty-five thousand do you think reaches profit? Write your guess down."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Gross to net sales",
+   "voice": "anchor",
+   "text": "The path starts with gross sales, everything rung up. Subtract customer returns and allowances, the price reductions given after a sale for things like damage, and you get net sales. Net sales is the top line the rest of the statement works from, and the line every percentage is figured on."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Gross margin",
+   "voice": "anchor",
+   "text": "Next, cost of goods sold: what the merchandise that was sold cost the store, including freight to bring it in. Net sales minus cost of goods sold is gross margin, the money left to pay for running the store. Watch for your edition's term; some sources say gross profit."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Gross margin percent",
+   "voice": "anchor",
+   "text": "Gross margin percent, gross margin divided by net sales, is one of the most watched numbers in retail. It reflects pricing, buying costs, markdowns, shrink and the mix of what sells. Tomorrow is a full lesson on it. For now, remember it's the pool every other cost must be paid from."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Returns matter",
+   "voice": "anchor",
+   "text": "Returns deserve more attention than most stores give them. Every return undoes a sale, uses staff time, and some items come back damaged. A return rate that creeps from two to four percent of gross sales quietly removes two percent of the top line before any other cost is counted."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. How do you get from gross sales to net sales? Subtract returns and allowances. What is gross margin? Net sales minus cost of goods sold. Why does gross margin percent matter so much? Every operating cost and all the profit come out of it."
+  },
+  {
+   "type": "gap",
+   "id": "g012",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Operating expenses",
+   "voice": "anchor",
+   "text": "Then operating expenses, the costs of running the business. Watch for your edition's groups, usually selling expenses such as wages and advertising, and general and administrative expenses, with rent and utilities often shown on their own. Gross margin minus operating expenses is net operating income, sometimes called operating profit."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "To net profit",
+   "voice": "anchor",
+   "text": "Below that sit items outside daily operations: interest on borrowed money, and taxes. What remains is net profit. Divide it by net sales for the net profit margin, the first half of the strategic profit model. A manager controls most of the lines above operating income, which is why stores are often judged there."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. What's subtracted from gross margin to get net operating income? Operating expenses. Name two items below operating income. Interest and taxes. Which ratio feeds the strategic profit model? Net profit over net sales."
+  },
+  {
+   "type": "gap",
+   "id": "g016",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b017",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one builds the full income statement for an invented toy store, Tamarack Toy Company, with about one point eight million dollars of net sales. We'll go line by line and turn each line into a percent of net sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example one shows. Of every dollar of net sales, fifty-seven cents pays for the toys, thirty-six cents runs the store, one cent goes to interest and about one and a half to taxes. Four and a half cents is left as net profit. That's a normal, healthy retail statement, and a narrow one."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Small points, big dollars",
+   "voice": "anchor",
+   "text": "Small percentages, big dollars. At Tamarack, one point of net sales is eighteen thousand dollars. A one-point drop in gross margin percent would wipe out a sixth of its one hundred eight thousand of pretax profit. That's why good managers fuss over half-points."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Why percentages",
+   "voice": "anchor",
+   "text": "Why percentages? They let you compare a store with itself over time, and with stores of different sizes. Dollars tell you what happened; percentages tell you whether it's good. Always read both, because a rising percentage on falling sales can hide shrinking dollars."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two prices the ninety-day return window. We follow the extra gross sales down the statement: more returns, some returned toys that can't be resold, and the staff time to process them."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "What it shows",
+   "voice": "anchor",
+   "text": "Notice what example two shows. Fifty-five thousand five hundred of extra gross sales became only about twenty-nine thousand of net sales, because returns rose too. After the goods, the write-offs and the processing time, the store keeps about thirty-nine hundred dollars a year. Not nothing, but nothing like fifty-five thousand."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, how much of each sales dollar became net profit? Four and a half cents. In example two, why did fifty-five thousand of extra gross sales add only about twenty-nine thousand of net sales? Returns rose along with sales."
+  },
+  {
+   "type": "gap",
+   "id": "g024",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. Very little of the fifty-five thousand reaches profit. A change at the top of the statement has to survive every line below it. Before approving, I'd ask for a ninety-day test, track the return rate and damaged returns, and see whether the longer window earns loyalty that shows up next year."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Walk it down",
+   "voice": "anchor",
+   "text": "A habit that helps: when someone pitches a sales gain, walk it down the statement out loud. Gross to net. Net to gross margin at the right rate. Then any new costs: labor, write-offs, fees. What's left is the real gain. It takes two minutes and saves a lot of bad decisions."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "Store view and company view",
+   "voice": "anchor",
+   "text": "In a chain, a store's own statement often stops at a store contribution line: sales less the costs the store controls. Head office adds its share of overhead, interest and taxes. Watch for both views; a manager is usually judged on the first and the company on the second."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Where managers act",
+   "voice": "anchor",
+   "text": "Where does a store manager act on this path? Returns and allowances: policies, product quality, fitting rooms. Gross margin: shrink, markdowns, damages, price accuracy. Operating expenses: scheduling, supplies, utilities. Most of the path is daily floor work, not head-office finance."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. On Day 90 we'll build the model store's full statement from raw figures: gross sales, returns, purchases and inventory counts, down to its two hundred ten thousand of net profit. Today's line order is the skeleton you'll use."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. Try: 'I read the income statement top to bottom and think in percent of net sales. When someone proposes a change, I trace it to the bottom line, because a sales gain that creates returns or labor can disappear before it reaches profit.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Using gross sales as the base for percentages. Confusing gross margin with net profit. Assuming a sales gain flows to profit at the full gross margin rate without new costs. And reading percentages without dollars."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Gross sales. Returns and allowances. Net sales. Cost of goods sold. Gross margin. Operating expenses: selling, general and administrative. Net operating income. Net profit margin. Tomorrow: gross margin up close, with markdowns, shrink and mix."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The shrinking holiday bonus. You're the assistant manager at a sporting goods store. Sales were up 6 percent this year and the team expected a bigger holiday bonus, which is tied to net operating income. The owner says operating income actually fell. Staff are frustrated and ask you how that's possible. You know returns rose, markdowns on winter coats were heavy, the store added Sunday hours, and the credit card fee rate went up. How do you explain it to the team, and what would you suggest they can do about it?"
+  },
+  {
+   "type": "gap",
+   "id": "g034",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Explain the path: sales at the register are gross sales. Returns come off to get net sales, so higher returns ate part of the 6 percent. Then cost of goods comes off: heavy coat markdowns mean the store sold coats for less than planned while their cost stayed the same, so gross margin percent fell. The money left to run the store grew less than sales, or even shrank. Then expenses: Sunday hours added wages and utilities, and higher card fees grow with every sale. Operating income is what's left after all of that, so it can fall while sales rise. Show a simple illustration with labelled made-up numbers, walking a sales gain down each line. What the team can do: cut avoidable returns (better fitting help, checking items at the counter), protect margin (keep sizes in stock so fewer items end up marked down, tighten shrink and damage), and use hours where sales per labor hour are highest. Close: the bonus follows the bottom of the statement, so the team's best levers are the lines between sales and operating income, most of which they touch every shift."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q037",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A store rings up $2,000,000 of gross sales and has $80,000 of returns and allowances. Cost of goods sold is $1,152,000. What is its gross margin percent?",
+   "o": [
+    "42.4%, from ($2,000,000 − $1,152,000) ÷ $2,000,000",
+    "40.0%: ($1,920,000 − $1,152,000) ÷ $1,920,000",
+    "60.0%, from $1,152,000 ÷ $1,920,000",
+    "38.4%, from $768,000 ÷ $2,000,000"
+   ],
+   "a": 1,
+   "why": "Net sales = $1,920,000; gross margin $768,000 ÷ $1,920,000 = 40%. Percents are figured on net sales, not gross.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A store rings up $2,000,000 of gross sales and has $80,000 of returns and allowances. Cost of goods sold is $1,152,000. What is its gross margin percent? A: 42.4 percent, from ($2,000,000 minus $1,152,000) divided by $2,000,000. B: 40.0 percent: ($1,920,000 minus $1,152,000) divided by $1,920,000. C: 60.0 percent, from $1,152,000 divided by $1,920,000. D: 38.4 percent, from $768,000 divided by $2,000,000.",
+    "audio_right": "That's right. Net sales = $1,920,000; gross margin $768,000 divided by $1,920,000 = 40 percent. Percents are figured on net sales, not gross.",
+    "audio_wrong": "The answer is B, 40.0 percent: ($1,920,000 minus $1,152,000) divided by $1,920,000. Net sales = $1,920,000; gross margin $768,000 divided by $1,920,000 = 40 percent. Percents are figured on net sales, not gross."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A manager cuts damaged-goods losses by $10,000. On which line does the gain first appear?",
+   "o": [
+    "Gross margin, through lower cost of goods sold",
+    "Net sales",
+    "Interest",
+    "Taxes"
+   ],
+   "a": 0,
+   "why": "Damaged goods are charged to cost of goods sold, so the saving lifts gross margin directly.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A manager cuts damaged-goods losses by $10,000. On which line does the gain first appear? A: Gross margin, through lower cost of goods sold. B: Net sales. C: Interest. D: Taxes.",
+    "audio_right": "That's right. Damaged goods are charged to cost of goods sold, so the saving lifts gross margin directly.",
+    "audio_wrong": "The answer is A, Gross margin, through lower cost of goods sold. Damaged goods are charged to cost of goods sold, so the saving lifts gross margin directly."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Store A's net operating income is 8% of sales; Store B's is 6%. Both have the same sales. Store B carries a large loan. What can you say about their net profit margins?",
+   "o": [
+    "B's is higher, since it borrowed to grow",
+    "They're the same, since operations are what matter",
+    "B's will be higher, since interest lowers its taxes",
+    "A's will be higher, and B's interest widens the gap further"
+   ],
+   "a": 3,
+   "why": "Interest comes after operating income, so B's loan lowers its net profit margin even more.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Store A's net operating income is 8 percent of sales; Store B's is 6 percent. Both have the same sales. Store B carries a large loan. What can you say about their net profit margins? A: B's is higher, since it borrowed to grow. B: They're the same, since operations are what matter. C: B's will be higher, since interest lowers its taxes. D: A's will be higher, and B's interest widens the gap further.",
+    "audio_right": "That's right. Interest comes after operating income, so B's loan lowers its net profit margin even more.",
+    "audio_wrong": "The answer is D, A's will be higher, and B's interest widens the gap further. Interest comes after operating income, so B's loan lowers its net profit margin even more."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "A buyer says a promotion will add $40,000 of sales at a 35% gross margin, but it needs $9,000 of extra labor and $3,000 of signs. What does it add to operating income?",
+   "o": [
+    "$40,000",
+    "$14,000",
+    "$2,000: $14,000 of margin less $12,000 of costs",
+    "$28,000, from $40,000 − $12,000"
+   ],
+   "a": 2,
+   "why": "$40,000 × 0.35 = $14,000 of margin, less $12,000 of new costs = $2,000.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. A buyer says a promotion will add $40,000 of sales at a 35 percent gross margin, but it needs $9,000 of extra labor and $3,000 of signs. What does it add to operating income? A: $40,000. B: $14,000. C: $2,000: $14,000 of margin less $12,000 of costs. D: $28,000, from $40,000 minus $12,000.",
+    "audio_right": "That's right. $40,000 times 0.35 = $14,000 of margin, less $12,000 of new costs = $2,000.",
+    "audio_wrong": "The answer is C, $2,000: $14,000 of margin less $12,000 of costs. $40,000 times 0.35 = $14,000 of margin, less $12,000 of new costs = $2,000."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "Why are retail income statements read as percentages of net sales?",
+   "o": [
+    "So stores of different sizes, and the same store over time, can be compared",
+    "Because dollars aren't reported",
+    "Because head office sets budgets only in percentages",
+    "Because percentages remove the effect of inflation"
+   ],
+   "a": 0,
+   "why": "Percents make comparisons fair; read the dollars too, so shrinking totals don't hide.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Why are retail income statements read as percentages of net sales? A: So stores of different sizes, and the same store over time, can be compared. B: Because dollars aren't reported. C: Because head office sets budgets only in percentages. D: Because percentages remove the effect of inflation.",
+    "audio_right": "That's right. Percents make comparisons fair; read the dollars too, so shrinking totals don't hide.",
+    "audio_wrong": "The answer is A, So stores of different sizes, and the same store over time, can be compared. Percents make comparisons fair; read the dollars too, so shrinking totals don't hide."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b042",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: think of one change your store made this year (a promotion, new hours, a policy) and list the income statement lines it touched, from net sales down to operating income.",
+   "done_id": "rm-d87"
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 87: Final review 3: pitch, improvise, serve."
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review your notes on Chapter 7 Pitch, Chapter 8 Improvise and Chapter 9 Serve. No new pages. Before the lesson, from memory, list the six pitches, the three improv rules and Serve's two principles and two questions. Then check your notes. Whatever you missed goes on a card you'll read before tomorrow's exam."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 87",
+   "voice": "anchor",
+   "text": "Welcome to day eighty-seven, the last review day. You've reviewed why everyone sells, then attunement, buoyancy and clarity. Today, Part Three: what to do. Pitch, improvise and serve. Tomorrow is the final exam, so today is your last practice run through the whole toolkit."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Part Three in one picture",
+   "voice": "anchor",
+   "text": "Part Three in one picture. Pitch is how you start: get attention and invite a conversation. Improvise is how you keep going when it doesn't follow the script. Serve is why you do it: so the other person ends up better off."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Is a great pitch one that makes the sale on the spot? Think of the best pitch you've given this year, and what actually happened next. Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Review: pitch 1",
+   "voice": "anchor",
+   "text": "The six successors to the elevator pitch. The one-word pitch: own one word. The question pitch: invite people to reason it out, when your case is strong. The rhyming pitch: rhyme helps a line stick. The subject-line pitch: useful or curious, and specific."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Review: pitch 2",
+   "voice": "anchor",
+   "text": "The other two. The Twitter pitch: say it in a short line that invites a reply. The Pixar pitch: once upon a time, every day, one day, because of that, because of that, until finally. And before any pitch, ask what you want them to know, feel and do. And check that every 'because of that' is a real cause, not a hope."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Review: improvise 1",
+   "voice": "anchor",
+   "text": "Improvise, from improv theater. Rule one: hear offers. Listen to be changed, not just to reply, and notice that objections and even silences are offers. Rule two: say 'yes, and' instead of 'yes, but', building on what the other person brings. A one-beat pause before you answer gives you time to actually hear the offer."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Review: improvise 2",
+   "voice": "anchor",
+   "text": "Rule three: make your partner look good. In a sale, aim for both sides to win; help the customer look smart to whoever they answer to. Remember the caution: 'yes, and' doesn't mean agreeing to everything. You can build on someone's point and still be honest."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. Name three of the six pitches. Any three of one-word, question, rhyming, subject-line, Twitter, Pixar. What's an offer in improv? Anything the other person gives you to build on. What's the third improv rule? Make your partner look good."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Review: serve 1",
+   "voice": "anchor",
+   "text": "Serve. Make it personal: names and faces turn tasks into care, and knowing the job is personal at a busy register. Remember what people share with you, and don't dig for what they don't. Make it purposeful: show people the difference their work makes, and don't let purpose talk cover a lack of hours or pay."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Review: serve 2",
+   "voice": "anchor",
+   "text": "Servant selling: serve first, and sell as a result. Pink's closing test is two questions: if they agree, will their life be better? And when the conversation's over, will the world be a little better than when it began? Yes to both, sell with confidence. No to either, change course."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "The three together",
+   "voice": "anchor",
+   "text": "How the three connect. A pitch opens the door. The customer answers with something unexpected, an offer, so you improvise. Throughout, the two questions keep you honest about what you're trying to get them to do."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. No. Pink's point is that the purpose of a pitch isn't to close on the spot. It's to start a conversation that leads somewhere good for both sides. A pitch that earns a 'tell me more' did its job."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "A trading parallel",
+   "voice": "anchor",
+   "text": "A trading parallel. Markets don't follow your script either. Improvising there doesn't mean abandoning the plan; it means the plan already says what to do when price does something unexpected. Keep it general: prepare your 'yes, and' in advance."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes in review: a pitch that tries to say everything, a question pitch when your case is weak, 'yes, but' wearing a 'yes, and' costume, agreeing to things you shouldn't, and pitching what earns more instead of what fits."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. In an interview, a one-line pitch about what you do for a team, a short story told Pixar-style, and real listening when the interviewer goes off-script cover all three tools. Serve shows up as the reason behind your stories: the customer, teammate or store that ended up better off."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Hearing 'not this quarter' as an offer: a pilot that pays its own way. Step 1: Model: you pitch a $600 display fixture for outdoor lighting. Your district manager says, 'Good idea, not this quarter.' The offer inside the no: the idea is fine; the timing and the money are the problem. Step 2: Yes, and: 'Yes, and what if we test the idea with the fixture we already have?' Moving it costs 2 labor hours times $16 = $32. No new money. Step 3: Run it 4 weeks. Model result: weekly category sales go from a $1,150 baseline to $1,380, a gain of $1,380 minus $1,150 = $230 a week. At a model 35 percent margin: 35 percent times $230 = $80.50 a week, or 4 times $80.50 = $322 over the pilot against $32 spent."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Now the pitch for next quarter has evidence: at $80.50 a week, the $600 fixture pays back in $600 divided by $80.50 about 7.5 weeks. Step 5: Honest check: spring lighting sales rise on their own, so compare against the same weeks last year or a similar store before you claim the whole $230. The point to keep: A no often carries an offer; building on it with a small test turns a closed door into a pitch with evidence. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Making a shelf metric purposeful: from percent out of stock to people. Step 1: Model: your store tracks 1,500 items. The out-of-stock rate is 6 percent: 6 percent times 1,500 = 90 empty spots. Step 2: Turn it into people. Assume, as a labelled model guess, that about 12 shoppers a day look for each missing item: 90 times 12 = 1,080 times a day someone reaches for something that isn't there. Step 3: The team's goal is 3 percent: 3 percent times 1,500 = 45 empty spots; 45 times 12 = 540 empty-handed moments a day."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: The purposeful line for the huddle: 'Getting to 3 percent means about 540 fewer times a day someone walks away without what they came for.' 1,080 minus 540 = 540. Step 5: Keep it honest: say the 12 is an estimate, and pair the purpose with the help the team needs to get there, like a fixed restock window. Purpose motivates; it doesn't stock shelves by itself. The point to keep: Connecting a number to the people behind it makes the work purposeful, as long as the estimate is labelled and the support is real. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Pitch, the six successors, know-feel-do, offer, 'yes, and', make your partner look good, make it personal, make it purposeful, servant selling and the two questions. Say each in one sentence before the quiz."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Yes, and here's one way we could start.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Open with a short honest pitch, build on whatever comes back, and let the two questions decide what you ask for."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: the final exam, applied questions on the whole book."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The customer who changes the plan mid-pitch. A customer asks about bathroom exhaust fans. You start explaining a quiet, humidity-sensing model at $189 that you think fits her well. Halfway through, she says, 'Honestly, we're listing the house in three months.' Then she waits, looking at the cheapest fan on the shelf, a $39 model. How do you use improvise and serve to respond, and what pitch, if any, do you make now?"
+  },
+  {
+   "type": "gap",
+   "id": "g070",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Hear the offer: 'we're listing the house' changes everything. It's not an objection to fight; it's new information that changes what serves her. Yes, and: 'That helps a lot, thanks. With a sale coming up, what matters most is that it works, it's quiet enough for a showing and it passes an inspection.' Find the real problem: is the old fan broken, noisy or missing? Does the home inspector care about venting to the outside? Serve with the two questions: the $189 sensor fan doesn't clearly make her life better if she's leaving. A basic fan that's properly vented probably does. Say so plainly, and mention a mid-range quiet model only if noise during showings worries her. Make her look good: point out that buyers notice a working, quiet fan and a clean install, so the job is worth doing right even if cheaply. Off-ramp: confirm the duct size before she leaves. Don't keep pitching the $189 fan because you'd started, or make her feel cheap for choosing less."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "Your store wants shoppers to think of its garden center as the place for 'help.' Which pitch style fits best?",
+   "o": [
+    "A Pixar pitch printed on a long sign at the garden center entrance.",
+    "A one-word pitch: build every sign, greeting and huddle around 'help.'",
+    "A question pitch: 'Why would you shop anywhere else for plants?'",
+    "A subject-line pitch, since most customers read emails before visiting."
+   ],
+   "a": 1,
+   "why": "One word, owned consistently, is what the one-word pitch is for.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Your store wants shoppers to think of its garden center as the place for 'help.' Which pitch style fits best? A: A Pixar pitch printed on a long sign at the garden center entrance.. B: A one-word pitch: build every sign, greeting and huddle around 'help.'. C: A question pitch: 'Why would you shop anywhere else for plants?'. D: A subject-line pitch, since most customers read emails before visiting..",
+    "audio_right": "That's right. One word, owned consistently, is what the one-word pitch is for.",
+    "audio_wrong": "The answer is B, A one-word pitch: build every sign, greeting and huddle around 'help.'. One word, owned consistently, is what the one-word pitch is for."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "When is a question pitch a poor choice?",
+   "o": [
+    "When your case is weak, because people reasoning it out will find the holes.",
+    "When the audience is busy, because questions always take too long to answer.",
+    "When you're pitching to your boss, since questions seem disrespectful.",
+    "When the product is new, since new products can't be framed as questions."
+   ],
+   "a": 0,
+   "why": "Question pitches make people supply the reasons; with a weak case, they supply the wrong ones.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. When is a question pitch a poor choice? A: When your case is weak, because people reasoning it out will find the holes.. B: When the audience is busy, because questions always take too long to answer.. C: When you're pitching to your boss, since questions seem disrespectful.. D: When the product is new, since new products can't be framed as questions..",
+    "audio_right": "That's right. Question pitches make people supply the reasons; with a weak case, they supply the wrong ones.",
+    "audio_wrong": "The answer is A, When your case is weak, because people reasoning it out will find the holes.. Question pitches make people supply the reasons; with a weak case, they supply the wrong ones."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "In the fixture example, what was the 'offer' inside the district manager's 'not this quarter'?",
+   "o": [
+    "A polite no that means the idea is dead and shouldn't come up again.",
+    "A signal to escalate the request to the regional office right away.",
+    "That the idea was fine but timing and money were the problem, so a no-cost test fit.",
+    "A hint that the fixture price was too high and should be negotiated down."
+   ],
+   "a": 2,
+   "why": "Listening to be changed found the real block; the pilot answered it without new money.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. In the fixture example, what was the 'offer' inside the district manager's 'not this quarter'? A: A polite no that means the idea is dead and shouldn't come up again.. B: A signal to escalate the request to the regional office right away.. C: That the idea was fine but timing and money were the problem, so a no-cost test fit.. D: A hint that the fixture price was too high and should be negotiated down..",
+    "audio_right": "That's right. Listening to be changed found the real block; the pilot answered it without new money.",
+    "audio_wrong": "The answer is C, That the idea was fine but timing and money were the problem, so a no-cost test fit.. Listening to be changed found the real block; the pilot answered it without new money."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Why does the pilot example compare against the same weeks last year?",
+   "o": [
+    "Because district managers only accept year-over-year numbers.",
+    "Because last year's numbers are always lower, which makes the pilot look better.",
+    "Because the fixture's payback has to be counted in years, not weeks.",
+    "Because spring lighting sales rise anyway, so some of the $230 gain may be season, not the display."
+   ],
+   "a": 3,
+   "why": "An honest comparison separates the display's effect from normal seasonal growth.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Why does the pilot example compare against the same weeks last year? A: Because district managers only accept year-over-year numbers.. B: Because last year's numbers are always lower, which makes the pilot look better.. C: Because the fixture's payback has to be counted in years, not weeks.. D: Because spring lighting sales rise anyway, so some of the $230 gain may be season, not the display..",
+    "audio_right": "That's right. An honest comparison separates the display's effect from normal seasonal growth.",
+    "audio_wrong": "The answer is D, Because spring lighting sales rise anyway, so some of the $230 gain may be season, not the display.. An honest comparison separates the display's effect from normal seasonal growth."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "A teammate says, 'Yes, and we could also...' but then argues against your idea for two minutes. What's happening?",
+   "o": [
+    "A 'yes, but' in disguise: the words say build, the content blocks.",
+    "Good improv, since he's adding his own idea after yours.",
+    "Making his partner look good, because he's taking your idea seriously.",
+    "Hearing offers, since he's responding to what you said."
+   ],
+   "a": 0,
+   "why": "'Yes, and' means actually building on the offer; the phrase alone doesn't do it.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A teammate says, 'Yes, and we could also...' but then argues against your idea for two minutes. What's happening? A: A 'yes, but' in disguise: the words say build, the content blocks.. B: Good improv, since he's adding his own idea after yours.. C: Making his partner look good, because he's taking your idea seriously.. D: Hearing offers, since he's responding to what you said..",
+    "audio_right": "That's right. 'Yes, and' means actually building on the offer; the phrase alone doesn't do it.",
+    "audio_wrong": "The answer is A, A 'yes, but' in disguise: the words say build, the content blocks.. 'Yes, and' means actually building on the offer; the phrase alone doesn't do it."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write one 'no' you heard this month that carried an offer inside it. What could you have built on?",
+   "done_id": "tsih-d87"
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 87: Bootstrap confidence intervals."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 5, bootstrap confidence intervals (page numbers not confirmed; watch for how Aronson builds a range by resampling, which percentiles mark the ends, how this differs from the shifted bootstrap used in the test, and any refinements or cautions he names). Read it in your own book, before or after this lesson. Before reading, write the one step of Day 80's bootstrap test you think you'll skip today. After reading, check your guess."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 87",
+   "voice": "anchor",
+   "text": "Welcome to Day 87. Yesterday's interval leaned on the bell curve. Today you build one that leans on your own trades instead: the bootstrap confidence interval. Same resampling engine as Day 80, one step left out, and a new way to read the cloud."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. The recipe: average, spread, standard error, multiplier, interval. Small samples take a t multiplier. The level is chosen in the plan. And halving the width costs four times the trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. A trader's bootstrap interval for his average trade runs from minus $9 to plus $9, centered right on zero. His actual average was plus $12. What did he do wrong? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Five steps",
+   "voice": "anchor",
+   "text": "The percentile bootstrap, five steps. One: take your trade log as it is, no shift. Two: draw a resample of the same size, with replacement. Three: record its average. Four: repeat a few thousand times. Five: sort the averages; the 2.5th and 97.5th percentiles are the ends of a 95 percent interval."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "No shift",
+   "voice": "anchor",
+   "text": "Why no shift this time? On Day 80 you shifted the log to an average of zero to build the no-edge world a test needs. An interval asks a different question: where could the true average be? So the cloud stays centered on your real average, and you read its spread, not its distance from zero."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Reading the ends",
+   "voice": "anchor",
+   "text": "Reading the ends. With 5,000 resamples, 2.5 percent is 125 resamples. Sort the averages from low to high; the lower end sits around the 125th, the upper end around the 4,876th. Sheets can do it with percentile on the column of averages. Fewer resamples, more wobble at the ends."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Do you shift the log before a bootstrap interval? No, only before a bootstrap test. Which percentiles mark a 95 percent interval? The 2.5th and the 97.5th. With 5,000 resamples, about how many averages fall below the lower end? About 125."
+  },
+  {
+   "type": "gap",
+   "id": "g088",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "The lean",
+   "voice": "anchor",
+   "text": "Here's the bootstrap's gift. Trade logs are often lopsided: many small losses and a few big wins. The resampled averages inherit a little of that lean, so the interval can sit farther from the average on one side. The standard-error interval is always symmetric; the bootstrap lets the data shape it."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "The limits",
+   "voice": "anchor",
+   "text": "Its limits. The bootstrap only knows the trades you have. It can't imagine a loss worse than your worst, and on a handful of trades it tends to come out too narrow. It also assumes the trades are independent and that the sample stands in for the population. Watch for Aronson's own cautions on when to trust it, and whether he names refinements."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Why can a bootstrap interval be lopsided? Because it's built from the shape of your own trades. Why is it risky on four or five trades? It can't see beyond them and tends to run too narrow. What does it assume? Independent trades and a representative sample."
+  },
+  {
+   "type": "gap",
+   "id": "g092",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: A lopsided log: bell versus bootstrap. Step 1: A British pound (6B) breakout rule (illustration, $ per contract, net): 60 trades, 42 small losers (minus $20 to minus $44) and 18 winners (+$20 to +$404). Total +$833, average about +$13.88, standard deviation about $88.37. Step 2: Standard-error interval: SE about 88.37 divided by the square root of 60 about $11.41; t multiplier (59 degrees of freedom) about 2.001; margin about $22.83; interval about minus $8.95 to +$36.71, the same distance on each side. Step 3: Bootstrap: 5,000 unshifted resamples of 60 trades (seeded simulation), averages sorted. The 2.5th percentile about minus $6.67 and the 97.5th about +$37.59."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Read the shape: the bootstrap interval reaches about $20.55 below the average and about $23.70 above it. It leans toward the side where the big wins live. Step 5: Influence check: drop the single +$404 trade and the average falls to 429 divided by 59 about +$7.27. One trade in sixty carries about half the measured edge, so both intervals lean heavily on it. The point to keep: On a lopsided log the bootstrap interval leans toward the long tail, and an influence check shows how much a few trades drive the range. Neither interval excludes zero here. (Example numbers; counts from a seeded simulation.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Four trades, every resample counted. Step 1: A tiny log (illustration): minus $20, minus $10, +$10, +$40. Average equals 20 divided by 4 equals +$5. Step 2: Every ordered resample of four, drawn with replacement: 4 times 4 times 4 times 4 equals 256, each equally likely. Their averages run from minus $20 (all four draws minus $20) to +$40. Step 3: Sorted, 2.5 percent of 256 is 6.4 resamples. The 7th lowest average is minus $15.00 and the 7th highest is +$27.50, so the exact percentile interval about minus $15.00 to +$27.50, leaning toward the +$40 side."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: The t interval for comparison: SD equals the square root of [(625 and 225 and 25 and 1,225) divided by 3] equals the square root of 700 about $26.46; SE about $13.23; t (3 degrees of freedom) about 3.182; interval about 5 plus or minus 42.10 equals minus $37.10 to +$47.10. Step 5: The bootstrap range is far narrower, not because it's better, but because four trades are all it can see. It can never produce an average below minus $20 or above +$40. The point to keep: Counting every resample shows exactly how the bootstrap works, and exactly why it can't be trusted on a handful of trades: it runs too narrow. (Example numbers; all 256 resamples counted in code.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to the trader whose interval sat on zero. He reused his shifted resamples from a bootstrap test. Shifting moved every trade down by his average, so the cloud centered on zero. That cloud is for a test, not for a range. Unshifted, his interval would center near plus $12."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, weekly sales are lopsided too: ordinary weeks plus a few holiday spikes. To give your team a range for an ordinary week's average, resample your own weeks instead of assuming a bell. Then check how much the range moves if the one Black Friday week drops out. If it moves a lot, say so."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Shifting the log before building an interval. Reading the ends off unsorted averages. Trusting a bootstrap built from a dozen trades. Skipping the check on how much one huge trade drives the range. And using too few resamples to read the tails."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Percentile bootstrap, resample, unshifted, percentile, skew, asymmetric interval, influential trade."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Shift to test, don't shift to measure.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "In Exodus chapter four, verse two, God asks Moses what's in his hand. It was only a staff, and it was enough. The bootstrap asks the same question of your data: work honestly with the trades you actually have before reaching for assumptions."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A bootstrap confidence interval resamples the unshifted trade log thousands of times and reads the 2.5th and 97.5th percentiles of the averages; it can lean toward a lopsided log's long side, but it only knows the trades you have and runs too narrow on tiny samples."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: how many trades? Turning the interval around to plan the sample you need before you start testing."
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: Two hundred resamples and a deadline. A trader (illustration) needs a range for his 150-trade crude oil (CL) rule by tonight. He runs 200 bootstrap resamples, sorts them, and reads the 5th lowest and 5th highest averages as his 95 percent interval: +$3 to +$21. Rerunning with a new random seed gives +$0 to +$24. He asks: 'Which run is the right one? Should I report the better one?' What's going on, and what should he do?"
+  },
+  {
+   "type": "gap",
+   "id": "g106",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Neither run is 'the right one'; 200 resamples are too few to read the tails. Each end rests on about 2.5 percent times 200 = 5 averages, so a few lucky or unlucky draws move it by dollars. That wobble comes from the simulation, not from the market. Reporting the friendlier run would be shopping, the same family of mistake as picking the tail or the window after looking. Fix: run 5,000 or more resamples (each end then rests on about 125 averages), write the resample count and the seed into the plan, and report that one run. If the ends still move noticeably between seeds, increase the count until they settle. And keep the shift out: an interval uses the log as it is."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q109",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "You want a 95% bootstrap interval for your average trade. Which step from Day 80's bootstrap test do you leave out?",
+   "o": [
+    "Shifting the trades to an average of zero",
+    "Making each resample the same size as the log",
+    "Sorting or ranking the resampled averages",
+    "Drawing each resample with replacement"
+   ],
+   "a": 0,
+   "why": "The shift builds the no-edge world a test needs; an interval keeps the log as it is so the cloud centers on your real average.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. You want a 95 percent bootstrap interval for your average trade. Which step from Day 80's bootstrap test do you leave out? A: Shifting the trades to an average of zero. B: Making each resample the same size as the log. C: Sorting or ranking the resampled averages. D: Drawing each resample with replacement.",
+    "audio_right": "That's right. The shift builds the no-edge world a test needs; an interval keeps the log as it is so the cloud centers on your real average.",
+    "audio_wrong": "The answer is A, Shifting the trades to an average of zero. The shift builds the no-edge world a test needs; an interval keeps the log as it is so the cloud centers on your real average."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q110",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "You have 4,000 sorted bootstrap averages. Roughly where are the ends of a 95% interval?",
+   "o": [
+    "Around the 200th and the 3,801st averages",
+    "Around the 100th and the 3,901st averages",
+    "At the lowest and highest averages",
+    "Around the 1,000th and the 3,001st averages"
+   ],
+   "a": 1,
+   "why": "2.5% of 4,000 is 100 on each side. The 200th leaves 5% per side (a 90% interval); the quartiles give only 50%.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. You have 4,000 sorted bootstrap averages. Roughly where are the ends of a 95 percent interval? A: Around the 200th and the 3,801st averages. B: Around the 100th and the 3,901st averages. C: At the lowest and highest averages. D: Around the 1,000th and the 3,001st averages.",
+    "audio_right": "That's right. 2.5 percent of 4,000 is 100 on each side. The 200th leaves 5 percent per side (a 90 percent interval); the quartiles give only 50 percent.",
+    "audio_wrong": "The answer is B, Around the 100th and the 3,901st averages. 2.5 percent of 4,000 is 100 on each side. The 200th leaves 5 percent per side (a 90 percent interval); the quartiles give only 50 percent."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q111",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "A bootstrap interval runs from +$2 to +$19 around an average of +$8. What does the lean suggest about the log?",
+   "o": [
+    "The true edge is probably near +$19",
+    "It likely has a long right tail: a few big winners",
+    "The resampling went wrong, since intervals must be symmetric",
+    "It likely has a few huge losers"
+   ],
+   "a": 1,
+   "why": "The interval stretches farther above the average than below, which comes from big wins in the log.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A bootstrap interval runs from +$2 to +$19 around an average of +$8. What does the lean suggest about the log? A: The true edge is probably near +$19. B: It likely has a long right tail: a few big winners. C: The resampling went wrong, since intervals must be symmetric. D: It likely has a few huge losers.",
+    "audio_right": "That's right. The interval stretches farther above the average than below, which comes from big wins in the log.",
+    "audio_wrong": "The answer is B, It likely has a long right tail: a few big winners. The interval stretches farther above the average than below, which comes from big wins in the log."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Why shouldn't you trust a bootstrap interval built from 6 trades?",
+   "o": [
+    "With 6 trades, drawing with replacement is impossible",
+    "Bootstrap intervals by rule need at least 1,000 trades",
+    "It will always be too wide to be useful",
+    "It can only remix those 6 trades and tends to come out too narrow"
+   ],
+   "a": 3,
+   "why": "The bootstrap can't see beyond the trades it has, so tiny logs give ranges that are too tight.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Why shouldn't you trust a bootstrap interval built from 6 trades? A: With 6 trades, drawing with replacement is impossible. B: Bootstrap intervals by rule need at least 1,000 trades. C: It will always be too wide to be useful. D: It can only remix those 6 trades and tends to come out too narrow.",
+    "audio_right": "That's right. The bootstrap can't see beyond the trades it has, so tiny logs give ranges that are too tight.",
+    "audio_wrong": "The answer is D, It can only remix those 6 trades and tends to come out too narrow. The bootstrap can't see beyond the trades it has, so tiny logs give ranges that are too tight."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "A bootstrap interval and a t interval on 300 well-behaved trades come out nearly the same. What's the read?",
+   "o": [
+    "The bootstrap failed to resample properly",
+    "The t interval is no longer needed once you have the bootstrap",
+    "That's expected; with plenty of roughly symmetric trades the two methods agree",
+    "One of them must be miscalculated, since they use different methods"
+   ],
+   "a": 2,
+   "why": "With many trades and little skew, the averages are close to bell-shaped, so both routes land together.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A bootstrap interval and a t interval on 300 well-behaved trades come out nearly the same. What's the read? A: The bootstrap failed to resample properly. B: The t interval is no longer needed once you have the bootstrap. C: That's expected; with plenty of roughly symmetric trades the two methods agree. D: One of them must be miscalculated, since they use different methods.",
+    "audio_right": "That's right. With many trades and little skew, the averages are close to bell-shaped, so both routes land together.",
+    "audio_wrong": "The answer is C, That's expected; with plenty of roughly symmetric trades the two methods agree. With many trades and little skew, the averages are close to bell-shaped, so both routes land together."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: name one trade in your own log that you suspect carries much of your edge, and how you'd check its influence on the range.",
+   "done_id": "aron-d87"
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 87 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 88."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  88,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

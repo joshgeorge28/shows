@@ -1,0 +1,1224 @@
+{
+ "date": "2027-02-23",
+ "title": "Tue Feb 23 · 182/365 Day 40",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 40"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 40"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 40"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 39: Using the multiattribute model as a retailer. Takeaway. To win the evaluation, get on the list, then raise your beliefs, shift the weights or add a benefit, choosing the lever that gains the most points for the least money, proven small first. Sales and Teaching Sales, Day 39: Buoyancy sample case: practical exercises. Takeaway. Buoyancy grows from reps: a question before, a check during, an honest story after, and rejection you've already imagined and answered. Evidence-Based Technical Analysis, Day 39: Chapter 3 wrap: the scientific method on one TA rule. Takeaway. Chapter three's method runs any TA rule from observation to a provisional verdict against $0 and random twins, and it ends by asking the question only statistics can answer: how much of this result could luck explain?"
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Tuesday, February twenty-third, Day 40 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 40: Purchase and after: abandoned carts, satisfaction and loyalty."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 4, The Buying Process, purchasing the merchandise or service, and post-purchase evaluation (satisfaction, and how it leads to loyalty). Read it in your own book, before or after this lesson. As you read, list every reason the book gives for a customer choosing a store or item and still not buying. Then write the book's idea of satisfaction in one sentence of your own. Watch for how it links satisfaction to repeat visits and loyalty."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 40",
+   "voice": "anchor",
+   "text": "Welcome to Day 40. We've followed our customer from need to search to comparison. Today, the last two stages: the purchase itself, and what happens after she takes the item home. Both are places where a sale the store already won can still be lost."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. Four levers move a store ahead in the customer's evaluation: get into the consideration set, raise beliefs about your performance, shift the weights toward attributes you win, and add a new benefit. Choose the lever that gains the most points for the least money, and prove it small first."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. One customer chooses your store, fills an online cart and leaves without paying. Another pays, takes the item home and returns it three days later, upset. Both chose you. Where did each sale go wrong, and what could the store have done? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Choosing isn't buying",
+   "voice": "anchor",
+   "text": "Stage four is the purchase. Choosing a store or an item isn't the same as buying it. Between the decision and the payment, things go wrong: a surprise cost, a long line, an empty shelf, a clumsy checkout. Each one turns a sale already won into a sale lost."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Online barriers",
+   "voice": "anchor",
+   "text": "Online, the clearest sign is the abandoned cart: items chosen, then left behind. Common reasons include shipping costs that appear only at the end, being forced to create an account, a slow or confusing checkout, and worries about payment security. Watch for the reasons the book gives."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Store barriers",
+   "voice": "anchor",
+   "text": "In the store the barriers look different. A long checkout line. An item that's out of stock or hard to find. A price at the register that doesn't match the tag. No associate when she has a question. Each one can send a ready buyer out the door empty-handed."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why isn't choosing the same as buying? Barriers between decision and payment can stop the sale. Name two online barriers. Surprise shipping costs, forced accounts, slow checkout or payment worries. Name two store barriers. Long lines, out-of-stocks, price mismatches or no help when needed."
+  },
+  {
+   "type": "gap",
+   "id": "g011",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b012",
+   "chapter": "rm",
+   "label": "Pricing an online fix",
+   "voice": "anchor",
+   "text": "Example one prices an online fix: showing the shipping cost on the product page instead of at the last step. More customers who start a cart finish it, but a few now decide not to start. The net gain is real, but smaller than the first, simple calculation suggests."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Test it",
+   "voice": "anchor",
+   "text": "That's why a change like this should be tested with a random split before rollout, as you learned on Day 31. Holiday traffic, a sale or a competitor's outage can swing checkout rates on their own. Only a fair comparison tells you what the change itself caused."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Fixing store barriers",
+   "voice": "anchor",
+   "text": "Fixing store barriers usually comes down to the busiest hours. Enough open registers at the peak, self-checkout or mobile checkout to absorb the rush, accurate stock on promoted items, and associates placed where questions come up. The peak is where most walkouts happen, so that's where the fix pays."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Pricing a store fix",
+   "voice": "anchor",
+   "text": "Example two prices a store fix: one extra cashier during the Saturday peak. The manager counts shoppers who abandon full baskets, then compares the margin those walkouts cost against four hours of labor. It's a simple count, and most stores never do it."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why can showing shipping early gain less than it first appears? Some customers now see it and never start a cart. Why test with a random split? Other things can swing checkout rates. Where do store walkouts cluster? At peak hours, so that's where to add registers and help."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "After the purchase",
+   "voice": "anchor",
+   "text": "Stage five is post-purchase evaluation. Once she uses the product, she judges it against what she expected. If performance meets or beats her expectations, she's satisfied. If it falls short, she's dissatisfied. Satisfaction is a comparison, not a fixed score."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Expectations",
+   "voice": "anchor",
+   "text": "Who sets those expectations? Ads, reviews, the website, the shelf tag, and the associate who helped her. An associate who says a vacuum runs an hour, when it runs twenty-five minutes on high, sets her up to be disappointed. Accurate promises are part of the product."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "When it falls short",
+   "voice": "anchor",
+   "text": "Dissatisfied customers react in different ways: they return the item, complain, post a bad review, or simply stop coming, often without a word. Silence isn't satisfaction. A store with few complaints and falling repeat visits may be losing people quietly."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Post-purchase doubt",
+   "voice": "anchor",
+   "text": "After a big purchase, many customers feel doubt: did I pay too much, should I have chosen the other one? Watch for whether the book names this. Retailers ease it with reassurance: a clear return policy, a follow-up with setup tips, an associate's honest confirmation that she chose well."
+  },
+  {
+   "type": "bridge",
+   "id": "b022",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. How is satisfaction judged? Performance against expectations. Who sets expectations? Ads, reviews, tags and associates. How do unhappy customers often respond? Returns, complaints, bad reviews or quietly leaving. How can a store ease post-purchase doubt? Clear returns, follow-up tips and honest reassurance."
+  },
+  {
+   "type": "gap",
+   "id": "g023",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Satisfaction to loyalty",
+   "voice": "anchor",
+   "text": "Satisfied customers tend to come back, and over time some become loyal: they prefer the store even when a rival offers a bit more. Satisfaction is necessary but not enough. A satisfied customer may still switch for a better deal. We'll study loyalty as a strategy in Chapter 5."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Handling a complaint",
+   "voice": "anchor",
+   "text": "A complaint is a second chance. Listen, apologize where the store fell short, fix it quickly, and follow up. Handled well, a complaint can leave a customer more loyal than before. Handled badly, it confirms her worst view. We'll return to service recovery later in the course."
+  },
+  {
+   "type": "bridge",
+   "id": "b026",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. The abandoned cart failed at the purchase stage: a barrier, probably a surprise cost or a clumsy checkout, stopped a choice she'd already made. The return failed at post-purchase: performance fell short of an expectation, likely one the store itself set too high."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. Purchase barriers show up on the model store P&L as lost sales; post-purchase problems as returns, markdowns on returned goods, and fewer repeat visits. Both are fixable, and both are usually cheaper to fix than winning a brand-new customer."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "Manager habits",
+   "voice": "anchor",
+   "text": "Four weekly habits for a manager. Count walkouts and line lengths at the peak. Read return reasons, not just return totals. Read the store's reviews, good and bad. And check that tags, the app and what associates say all promise the same thing."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'I look for sales we already won but lost at the register or after, like walkouts and returns. Those are often the cheapest sales to recover.' That shows you see the whole buying process, not just traffic."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating returns as a cost of doing business instead of a message. Overselling a product to close the sale. Judging a checkout change without a fair comparison. Assuming no complaints means happy customers. And confusing satisfied with loyal."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Cart abandonment: leaving chosen items without buying. Post-purchase evaluation: judging a purchase after using it. Satisfaction: performance meeting or beating expectations. Post-purchase doubt: worry after a big purchase. Loyalty: preferring a store even when rivals offer a bit more."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A won choice can still be lost at checkout or after, so remove barriers at the peak and set honest expectations, because satisfaction is performance measured against the promise."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is a practice day: a multiattribute lab, where you'll build the model for a store, find its biggest gap and choose the fix that pays."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The return with a story. A customer brings back a cordless vacuum after five days. She says the associate told her the battery lasts an hour, but on high it runs about twenty-five minutes, not enough for her house. The box says 'up to 60 minutes' in small print, on the lowest setting. The return is within policy. What do you do now, and what do you change for next time?"
+  },
+  {
+   "type": "gap",
+   "id": "g035",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b036",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Now: take the return without argument, apologize that the store set the wrong expectation, and ask how big her home is and what floors she has. If a model fits her needs, show it with honest run times on high and low, and let her choose; if nothing fits, refund cleanly. Next time, set accurate expectations: coach the associate to quote run time on the setting customers actually use; add a shelf tag that shows both numbers; log the return reason so the buyer sees the pattern. Follow up: if she buys a replacement, a short note with charging tips eases doubt. Why: the product didn't fail; the promise did. Satisfaction is performance against expectations, and the store set this one."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q038",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "A customer fills an online cart and leaves at the last step when shipping appears. Which stage failed?",
+   "o": [
+    "Post-purchase evaluation",
+    "The purchase: a barrier at checkout stopped a choice she'd made",
+    "Need recognition",
+    "Information search"
+   ],
+   "a": 1,
+   "why": "She'd chosen; the barrier stopped the buy.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. A customer fills an online cart and leaves at the last step when shipping appears. Which stage failed? A: Post-purchase evaluation. B: The purchase: a barrier at checkout stopped a choice she'd made. C: Need recognition. D: Information search.",
+    "audio_right": "That's right. She'd chosen; the barrier stopped the buy.",
+    "audio_wrong": "The answer is B, The purchase: a barrier at checkout stopped a choice she'd made. She'd chosen; the barrier stopped the buy."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "Showing shipping early lifts completion from 30% to 33% but cuts carts from 10,000 to 9,600. How many extra orders?",
+   "o": [
+    "168",
+    "3,168",
+    "300",
+    "400"
+   ],
+   "a": 0,
+   "why": "9,600 × 0.33 = 3,168; 3,168 − 3,000 = 168.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Showing shipping early lifts completion from 30 percent to 33 percent but cuts carts from 10,000 to 9,600. How many extra orders? A: 168. B: 3,168. C: 300. D: 400.",
+    "audio_right": "That's right. 9,600 times 0.33 = 3,168; 3,168 minus 3,000 = 168.",
+    "audio_wrong": "The answer is A, 168. 9,600 times 0.33 = 3,168; 3,168 minus 3,000 = 168."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Why test the shipping change with a random split before rollout?",
+   "o": [
+    "Splits raise prices",
+    "So the result shows what the change caused, not a seasonal swing",
+    "Online changes never need testing",
+    "Random splits make shipping free"
+   ],
+   "a": 1,
+   "why": "Other things move checkout rates too.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why test the shipping change with a random split before rollout? A: Splits raise prices. B: So the result shows what the change caused, not a seasonal swing. C: Online changes never need testing. D: Random splits make shipping free.",
+    "audio_right": "That's right. Other things move checkout rates too.",
+    "audio_wrong": "The answer is B, So the result shows what the change caused, not a seasonal swing. Other things move checkout rates too."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "An extra $64 of cashier time cuts peak walkouts from 30 to 10, on $45 baskets at 35% margin. What's the net per Saturday?",
+   "o": [
+    "$315",
+    "$251",
+    "$472.50",
+    "$379"
+   ],
+   "a": 1,
+   "why": "20 × $45 × 0.35 = $315; $315 − $64 = $251.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. An extra $64 of cashier time cuts peak walkouts from 30 to 10, on $45 baskets at 35 percent margin. What's the net per Saturday? A: $315. B: $251. C: $472.50. D: $379.",
+    "audio_right": "That's right. 20 times $45 times 0.35 = $315; $315 minus $64 = $251.",
+    "audio_wrong": "The answer is B, $251. 20 times $45 times 0.35 = $315; $315 minus $64 = $251."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "A vacuum ran 25 minutes when the associate promised an hour. In terms of satisfaction, what went wrong?",
+   "o": [
+    "Her need was hedonic",
+    "She skipped information search",
+    "The price was too low",
+    "Performance fell short of an expectation the store set"
+   ],
+   "a": 3,
+   "why": "Satisfaction compares performance with expectations.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A vacuum ran 25 minutes when the associate promised an hour. In terms of satisfaction, what went wrong? A: Her need was hedonic. B: She skipped information search. C: The price was too low. D: Performance fell short of an expectation the store set.",
+    "audio_right": "That's right. Satisfaction compares performance with expectations.",
+    "audio_wrong": "The answer is D, Performance fell short of an expectation the store set. Satisfaction compares performance with expectations."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b043",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: recall a purchase you regretted or returned. Write the expectation you had, the performance you got, and one thing the store could have said or done to close the gap.",
+   "done_id": "rm-d40"
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 40: Floor lab: rejection reps and the bounce-back routine."
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review To Sell Is Human, Ch 5 Buoyancy, the whole chapter and its Sample Case. No new pages. Skim your Chapter 5 notes. Before the lesson, estimate honestly: out of every ten add-on or sign-up asks you make, how many end in no? Write the number down; you'll use it today."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 40",
+   "voice": "anchor",
+   "text": "Welcome back. You've learned all three moments of buoyancy and Pink's practical exercises. Today's floor lab is about the raw material of the whole chapter: the no. You'll do the math of rejection, build a twenty-second bounce-back routine that fits between two customers, and turn no's into reps you count on purpose."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. The Sample Case? Exercises that turn ideas into reps. The rejection letter? Every reason they might say no, ranked by likely and fixable. A reasons tally? Counting why people said no, so a repeated reason becomes a specific fix and a not-now gets a follow-up date."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. An associate who usually gets about one yes in four asks hears five no's in a row before lunch and stops asking for the rest of the shift. He tells you, 'Something's off today.' Is something off? Keep it in mind until we've done the math."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "No is volume",
+   "voice": "anchor",
+   "text": "Pink's ocean of rejection is literal. If one ask in four gets a yes, every yes comes with about three no's. So a no isn't a sign something's wrong. It's the normal cost of each yes. The associate who hears the most no's on a team is often the one making the most sales, because he's asking the most."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Streaks are normal",
+   "voice": "anchor",
+   "text": "Here's the part people get wrong: no's don't arrive evenly spaced. Random results cluster. At a one-in-four yes rate, five no's in a row isn't rare; across a shift of forty asks, it happens almost every shift. The feeling 'something's off today' is often just what randomness looks like up close."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. At a one-in-four yes rate, how many no's come with each yes, on average? About three. Is a streak of five no's unusual over a full shift? No, it's almost guaranteed. What does 'something's off today' usually mean after a streak? That randomness clustered, not that your skill changed."
+  },
+  {
+   "type": "gap",
+   "id": "g052",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b053",
+   "chapter": "sales",
+   "label": "The bounce-back",
+   "voice": "anchor",
+   "text": "Now the routine, built from all three moments, in about twenty seconds while you walk to the next customer. After: 'Was that about me, or just a no?' One breath. During: think of one thing that's going fine today. Before: 'Can I open the next one with a question about their project? Yes, and here's my question.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Specific, not spiraling",
+   "voice": "anchor",
+   "text": "Most no's need nothing more than that. But if the same thing happens twice, the same objection or the same moment where customers leave, note it in your pocket tally. That's a reasons pattern, and it goes into tonight's after routine. The floor isn't the place to analyze; it's the place to bounce."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. The three parts of the bounce-back? After: about me or just a no. During: one thing going fine. Before: a concrete question for the next customer, answered. When do you write something down? When the same thing happens twice. Where does analysis happen? In tonight's after routine, not mid-shift."
+  },
+  {
+   "type": "gap",
+   "id": "g056",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Rejection reps",
+   "voice": "anchor",
+   "text": "The last tool flips the goal. Instead of chasing yeses, set a target for no's: 'Ten no's before lunch.' To get ten no's you have to ask a lot, and the yeses come along for the ride. A no stops being a failure and becomes a rep you count. Your effort is in your control; the customer's answer isn't."
+  },
+  {
+   "type": "bridge",
+   "id": "b058",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Probably nothing was off. At one yes in four, a five-no streak is normal, and it will show up in most shifts. The real damage was the story: 'something's off' turned into no more asks, which guaranteed a bad shift. The bounce-back routine and a rejection-rep target would have kept him asking."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Teaching, and the desk",
+   "voice": "anchor",
+   "text": "Teaching half and trading. Put asks on the team board next to yeses, so the associate with lots of no's gets credit for effort. Celebrate the rep, then coach the rate. At the desk the parallel is direct: a run of losing trades inside a sound plan is normal clustering. Judge the process, not the streak."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Reading a streak as a verdict. Analyzing every no mid-shift. Setting a no-target so high that asks become pushy and ignore what the customer said. Rewarding only yeses on the board. And forgetting that a customer's no to an add-on is a fine answer, delivered with a smile both ways."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: The math of no: how often five in a row really happens. Step 1: Model yes-rate on add-on asks: 25 percent, so 75 percent end in no. Expected no's per yes: 0.75 divided by 0.25 = 3. Step 2: Chance that any particular five asks in a row are all no: 0.75^5 = 0.75 times 0.75 times 0.75 times 0.75 times 0.75 about 0.237, almost one in four. Step 3: Over a shift of 40 asks, the chance of at least one run of five or more no's somewhere in the shift is about 98 percent (computed step by step over all 40 asks)."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Even a run of eight or more no's shows up in about 68 percent of 40-ask shifts at a 25 percent yes-rate. Step 5: So five in a row tells you almost nothing about your skill today. What would be a signal: a whole week where your rate sits well below 25 percent across many asks, as Day 38's noise band showed. The point to keep: Losing streaks are built into any yes-rate; expect them, keep asking, and judge your skill over many asks, not one run. (Model rate; streak odds computed.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Ten no's before lunch: what a rejection-rep target produces. Step 1: Model morning: an associate usually makes 6 add-on asks before lunch. At a 30 percent yes-rate: 6 times 0.30 = 1.8 yeses expected. Step 2: New goal: collect 10 no's before lunch. At a 70 percent no-rate, asks needed: 10 divided by 0.70 about 14.3, so about 14 to 15 asks. Step 3: Yeses that come along: 14.3 times 0.30 about 4.3 expected, against 1.8 before."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Gain: 4.3 minus 1.8 = 2.5 more add-ons expected each morning. At a model $12 average add-on, that's 2.5 times $12 = $30 more a morning. Step 5: Guardrail: the extra asks must still fit the customer. Count only asks tied to what the customer is buying; a no from a customer who didn't need it isn't a rep, it's noise. The point to keep: A target for no's drives the input you control, and the yeses follow, as long as every ask still fits the customer. (Model numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Rejection rep: a no you counted as effort, not failure. Clustering: random results bunching into streaks. Bounce-back routine: about me or just a no, one thing going fine, a concrete question for the next customer. No-target: a goal set in no's to drive asking."
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'A no is a rep. Was it about me or just a no? What's going fine? What's my first question for the next customer?'"
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. No's come in streaks by nature; bounce back in twenty seconds, count your reps, and judge yourself over many asks, not one run."
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow is a trading lab: explanatory style after a losing day, and what streak math means for a trading plan."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The associate who stopped asking after three no's. A new associate is learning to offer protection plans on appliance sales. Her first three offers on Saturday morning all get a polite no. She stops offering for the rest of the day. At closing she tells you, 'People here just don't want them. I don't want to be pushy.' Her coworker on the same floor sold four plans that day out of about fifteen offers. Using today's math, the bounce-back routine and rejection reps, how would you coach her, without making her pushy?"
+  },
+  {
+   "type": "gap",
+   "id": "g070",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Three no's in a row tell her almost nothing: at the coworker's rate of about four in fifteen (roughly 27 percent), three straight no's happen about 0.73 times 0.73 times 0.73 ≈ 39 percent of the time. Her story, 'people here don't want them', is permanent and pervasive on very little evidence. Coach with questions first: 'What did the three customers say? What went fine in how you offered?' Then teach the twenty-second bounce-back: about me or just a no, one thing going fine, the first question for the next customer. Set a rep goal she controls, such as offering on every appliance sale over a set price, and count offers, not just sales. Address 'pushy' directly: an offer that fits the purchase, made once and accepted gracefully either way, isn't pushy; skipping it means some customers never hear about something they'd want."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q073",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "At a 25% yes-rate (model), about how many no's come with each yes on average?",
+   "o": [
+    "About 1",
+    "About 25",
+    "About 4",
+    "About 3"
+   ],
+   "a": 3,
+   "why": "0.75 ÷ 0.25 = 3.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. At a 25 percent yes-rate (model), about how many no's come with each yes on average? A: About 1. B: About 25. C: About 4. D: About 3.",
+    "audio_right": "That's right. 0.75 divided by 0.25 = 3.",
+    "audio_wrong": "The answer is D, About 3. 0.75 divided by 0.25 = 3."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q074",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "At a 25% yes-rate, how likely is at least one run of five no's in a 40-ask shift?",
+   "o": [
+    "Very likely, about 98%",
+    "Impossible if you're skilled",
+    "Very unlikely, under 5%",
+    "About even, 50%"
+   ],
+   "a": 0,
+   "why": "Random results cluster; long streaks are normal.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. At a 25 percent yes-rate, how likely is at least one run of five no's in a 40-ask shift? A: Very likely, about 98 percent. B: Impossible if you're skilled. C: Very unlikely, under 5 percent. D: About even, 50 percent.",
+    "audio_right": "That's right. Random results cluster; long streaks are normal.",
+    "audio_wrong": "The answer is A, Very likely, about 98 percent. Random results cluster; long streaks are normal."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q075",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "An associate hears five no's in a row and says something's off today. The best response is:",
+   "o": [
+    "Agree and give him the afternoon off the floor",
+    "Explain that streaks are normal and help him keep asking",
+    "Change his opening line immediately",
+    "Tell him to lower his prices"
+   ],
+   "a": 1,
+   "why": "A streak isn't evidence his skill changed.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. An associate hears five no's in a row and says something's off today. The best response is: A: Agree and give him the afternoon off the floor. B: Explain that streaks are normal and help him keep asking. C: Change his opening line immediately. D: Tell him to lower his prices.",
+    "audio_right": "That's right. A streak isn't evidence his skill changed.",
+    "audio_wrong": "The answer is B, Explain that streaks are normal and help him keep asking. A streak isn't evidence his skill changed."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "Which is the 'after' part of the twenty-second bounce-back?",
+   "o": [
+    "'What's going fine today?'",
+    "'What's my first question for the next customer?'",
+    "'Was that about me, or just a no?'",
+    "'Who can I blame?'"
+   ],
+   "a": 2,
+   "why": "After asks what the no meant.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Which is the 'after' part of the twenty-second bounce-back? A: 'What's going fine today?'. B: 'What's my first question for the next customer?'. C: 'Was that about me, or just a no?'. D: 'Who can I blame?'.",
+    "audio_right": "That's right. After asks what the no meant.",
+    "audio_wrong": "The answer is C, 'Was that about me, or just a no?'. After asks what the no meant."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "When should a no get written down during the shift?",
+   "o": [
+    "Only when your boss is watching",
+    "Never",
+    "When the same thing happens twice",
+    "Every single time"
+   ],
+   "a": 2,
+   "why": "A repeat is a pattern worth tonight's routine.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. When should a no get written down during the shift? A: Only when your boss is watching. B: Never. C: When the same thing happens twice. D: Every single time.",
+    "audio_right": "That's right. A repeat is a pattern worth tonight's routine.",
+    "audio_wrong": "The answer is C, When the same thing happens twice. A repeat is a pattern worth tonight's routine."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b078",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: using your no-rate from before the lesson, how many asks would you need for ten no's, and how many yeses would come with them?",
+   "done_id": "tsih-d40"
+  },
+  {
+   "type": "bridge",
+   "id": "b079",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 40: Why we need statistics: descriptive versus inferential."
+  },
+  {
+   "type": "bridge",
+   "id": "b080",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 4, the opening pages and the introduction to statistical reasoning (page numbers not confirmed; about 5 pages; watch for how Aronson explains why the scientific method needs statistics, and how he separates describing data from drawing inferences from it). Read it in your own book, before or after this lesson. Before reading, write one sentence about your recent trades that only describes them and one that claims something about future trades. After reading, label which needs statistics to support it."
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 40",
+   "voice": "anchor",
+   "text": "Welcome to chapter four. Yesterday ended with a question the scientific method can ask but not answer: how much of a result could luck explain? Statistics is the tool for that question. Today you'll see why it's needed and meet its two branches, descriptive and inferential."
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Chapter three in one line: state an exact claim, fix a risky prediction in advance, judge it against the null on unseen data, and hold the conclusion provisionally. Yesterday's rule beat random twins, but by less than luck could produce in that sample."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Your last forty trades averaged plus twelve dollars. That's a fact. Does it tell you your next forty will average plus twelve? If not exactly, what does it tell you, and how sure can you be? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Why statistics",
+   "voice": "anchor",
+   "text": "Trading results mix signal and noise. A rule with a small real edge can lose for months, and a rule with none can win for months. Chapter three says to test, but a test produces numbers, and numbers need interpreting. Statistics gives the yardstick for how much a result means, given how noisy the data are. Watch for how Aronson puts this: without statistics, a test can't tell a real edge from a lucky one."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Two branches",
+   "voice": "anchor",
+   "text": "Statistics has two branches. Descriptive statistics summarize data you already have: totals, averages, win rates, the biggest loss. Inferential statistics reason from that data to something larger you can't see directly, such as how the rule will behave on trades it hasn't taken yet. Most trading mistakes happen in the jump between the two."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Why does the scientific method need statistics? To judge how much a noisy result means. What do descriptive statistics do? Summarize the data you have. What do inferential statistics do? Reason from that data to what you can't see, like future trades."
+  },
+  {
+   "type": "gap",
+   "id": "g087",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Descriptive is safe",
+   "voice": "anchor",
+   "text": "A descriptive statement can't be wrong if the arithmetic is right. 'These forty trades averaged plus twelve dollars' is simply true. That's its strength and its limit. It says nothing about the next forty. It's a photograph of the past, not a forecast."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Inference is the goal",
+   "voice": "anchor",
+   "text": "But trading is about the future. You don't get paid for last year's trades; you get paid for next year's. So the question that matters is always inferential: what does this sample suggest about the rule's true behavior, and how much uncertainty surrounds that estimate? Inference earns that answer with a margin of error attached."
+  },
+  {
+   "type": "bridge",
+   "id": "b090",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Can 'these trades averaged plus twelve' be wrong? Not if the math is right; it's descriptive. Why isn't it enough? It doesn't speak about future trades. What does inference add? An estimate of the true behavior, with uncertainty attached."
+  },
+  {
+   "type": "gap",
+   "id": "g091",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "The silent jump",
+   "voice": "anchor",
+   "text": "Here's the slip to catch. A trader writes 'my setup averages plus twelve a trade.' That sentence quietly jumps from description to inference. It turns 'did' into 'does.' Whenever you see a backtest number used to plan the future, an inference has been made, whether anyone checked it or not."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Forty trades averaging plus twelve tells you exactly what happened and roughly where the true average might be. Inferential statistics turns 'roughly' into a range with a stated confidence. With forty noisy trades, that range is usually wide, and it may well include zero."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Uncertainty is information",
+   "voice": "anchor",
+   "text": "The width of that range isn't a failure of statistics; it's the most useful thing statistics tells you. A wide range says: you don't know much yet. A narrow range says: you know more. Traders who skip inference act on the point estimate and are surprised by the range."
+  },
+  {
+   "type": "bridge",
+   "id": "b095",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What does a sentence like 'my setup averages plus twelve' quietly do? It turns a description into an inference. What does inference attach to an estimate? A range with stated confidence. Is a wide range useless? No; it tells you how little you know yet."
+  },
+  {
+   "type": "gap",
+   "id": "g096",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, 'last week's sales were up eight percent' is descriptive and true. 'The new schedule raises sales eight percent' is an inference, and one week can't support it. Teach your team to hear the difference, and to ask how many weeks and which comparison stores stand behind any claim about next week."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Turning 'did' into 'does' without noticing. Planning size and income from a point estimate with no range. Treating a short sample's average as the rule's true average. And thinking statistics is for academics, when it's really the language of every backtest you'll ever read."
+  },
+  {
+   "type": "bridge",
+   "id": "b099",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Describing ten trades exactly. Step 1: Ten trades (illustration, after costs): +$120, minus $80, +$60, minus $80, +$200, minus $80, +$40, minus $80, +$150, minus $50. Step 2: Total equals $120 and $60 and $200 and $40 and $150 minus ($80 and $80 and $80 and $80 and $50) equals $570 minus $370 equals +$200. Step 3: Average equals $200 divided by 10 equals +$20 a trade. Win rate equals 5 divided by 10 equals 50 percent."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Average win equals $570 divided by 5 equals $114. Average loss equals $370 divided by 5 equals $74. Largest loss equals minus $80. Step 5: Every number above is descriptive and exactly true. None of them says the next ten trades will average +$20. The point to keep: Descriptive statistics are true by construction and silent about the future. Know them exactly, then don't ask them to forecast. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Four blocks, four different stories. Step 1: Forty trades (illustration) average +$12: total equals 40 times $12 equals $480. Step 2: Split into four blocks of ten in time order: block averages +$30, minus $8, +$22, +$4. Step 3: Check: 10 times ($30 minus $8 and $22 and $4) equals 10 times $48 equals $480, which gives matches the total."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: A trader who stopped after any one block would have 'known' the rule averaged anything from minus $8 to +$30. Step 5: So one ten-trade sample could tell almost any story. Inference has to account for that wobble, which is what the rest of chapter four builds. The point to keep: The same rule's small samples disagree wildly. An inference about the true average must carry a range that reflects that wobble. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Statistics: methods for learning from noisy data. Descriptive statistics: summaries of the data you have. Inferential statistics: reasoning from a sample to what you can't observe. Point estimate: a single best-guess number. Uncertainty range: the spread of values the true number could plausibly take."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Did is not does. My trades describe the past; only inference, with its range, speaks about the future.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Proverbs twenty-seven, verse twenty-three: know well the condition of your flocks, and give attention to your herds. The shepherd counts and watches carefully. A trader does the same with his trade log: know exactly what happened, honestly counted, before he tries to say what will happen."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Descriptive statistics tell you what your trades did; inferential statistics tell you what they suggest about the future and how unsure you should be, and most trading errors live in the silent jump between them."
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: populations and samples, what a backtest really is a sample of, and what it can and can't see about the rule's full set of trades."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The income plan. A trader's last 40 trades averaged +$15 after costs, about 8 trades a week. He writes a plan: '8 trades a week times $15 = $120 a week, so $6,240 a year. I'll quit my day job in March and live on it.' He has no other test of the setup. Using today's lesson, what jump has he made, and what should his plan say instead?"
+  },
+  {
+   "type": "gap",
+   "id": "g109",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. He's turned a descriptive fact (these 40 trades averaged +$15) into an inference (the setup averages +$15) without checking it, then built an income plan on the point estimate . With only 40 noisy trades, the plausible range for the true average is wide and may include zero or less. His plan should treat +$15 as a first look, test the setup on more data with a written plan, estimate a range for the true average, and make any life decision only on the low end of that range after months of results that match the test. Did is not does."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q112",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Which statement is descriptive?",
+   "o": [
+    "'This setup will average +$12.'",
+    "'These 40 trades averaged +$12.'",
+    "'The edge is real.'",
+    "'Next month will be profitable.'"
+   ],
+   "a": 1,
+   "why": "It summarizes data you have and makes no forecast.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Which statement is descriptive? A: 'This setup will average +$12.'. B: 'These 40 trades averaged +$12.'. C: 'The edge is real.'. D: 'Next month will be profitable.'.",
+    "audio_right": "That's right. It summarizes data you have and makes no forecast.",
+    "audio_wrong": "The answer is B, 'These 40 trades averaged +$12.'. It summarizes data you have and makes no forecast."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q113",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "Why does chapter three's method need statistics?",
+   "o": [
+    "To judge how much a noisy result means, including luck's share",
+    "To replace the hypothesis",
+    "To avoid using a holdout",
+    "Because the method has no logic of its own"
+   ],
+   "a": 0,
+   "why": "The method asks the question; statistics measures the answer.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. Why does chapter three's method need statistics? A: To judge how much a noisy result means, including luck's share. B: To replace the hypothesis. C: To avoid using a holdout. D: Because the method has no logic of its own.",
+    "audio_right": "That's right. The method asks the question; statistics measures the answer.",
+    "audio_wrong": "The answer is A, To judge how much a noisy result means, including luck's share. The method asks the question; statistics measures the answer."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q114",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "A trader writes, 'My setup averages +$12 a trade,' based on 40 trades. What has happened?",
+   "o": [
+    "Nothing; it's a description",
+    "He used inferential statistics correctly",
+    "A silent jump from 'did' to 'does'",
+    "He made a math error"
+   ],
+   "a": 2,
+   "why": "Using a sample number as the rule's true number is an inference.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. A trader writes, 'My setup averages +$12 a trade,' based on 40 trades. What has happened? A: Nothing; it's a description. B: He used inferential statistics correctly. C: A silent jump from 'did' to 'does'. D: He made a math error.",
+    "audio_right": "That's right. Using a sample number as the rule's true number is an inference.",
+    "audio_wrong": "The answer is C, A silent jump from 'did' to 'does'. Using a sample number as the rule's true number is an inference."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q115",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Ten trades total +$200 with 5 wins totaling $570. The average loss is:",
+   "o": [
+    "$114",
+    "$20",
+    "$80",
+    "$74"
+   ],
+   "a": 3,
+   "why": "Losses total $570 − $200 = $370; $370 ÷ 5 = $74.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Ten trades total +$200 with 5 wins totaling $570. The average loss is: A: $114. B: $20. C: $80. D: $74.",
+    "audio_right": "That's right. Losses total $570 minus $200 = $370; $370 divided by 5 = $74.",
+    "audio_wrong": "The answer is D, $74. Losses total $570 minus $200 = $370; $370 divided by 5 = $74."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "Forty trades split into four blocks average +$30, −$8, +$22 and +$4. What does that show?",
+   "o": [
+    "The rule changed four times",
+    "Small samples of one rule can tell very different stories",
+    "Block two was a coding error",
+    "The rule is proven"
+   ],
+   "a": 1,
+   "why": "That wobble is why inference needs a range.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. Forty trades split into four blocks average +$30, minus $8, +$22 and +$4. What does that show? A: The rule changed four times. B: Small samples of one rule can tell very different stories. C: Block two was a coding error. D: The rule is proven.",
+    "audio_right": "That's right. That wobble is why inference needs a range.",
+    "audio_wrong": "The answer is B, Small samples of one rule can tell very different stories. That wobble is why inference needs a range."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b117",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write one sentence you've said about your trading that silently turned 'did' into 'does,' then rewrite it honestly.",
+   "done_id": "aron-d40"
+  },
+  {
+   "type": "bridge",
+   "id": "b118",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 40 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 41."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  52,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  87,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}

@@ -1,0 +1,1258 @@
+{
+ "date": "2027-03-02",
+ "title": "Tue Mar 2 · 182/365 Day 47",
+ "chapters": [
+  {
+   "id": "recap",
+   "title": "Yesterday in 2 minutes"
+  },
+  {
+   "id": "rm",
+   "title": "Retailing Management · Day 47"
+  },
+  {
+   "id": "sales",
+   "title": "Sales and Teaching Sales · Day 47"
+  },
+  {
+   "id": "aron",
+   "title": "Evidence-Based Technical Analysis · Day 47"
+  }
+ ],
+ "items": [
+  {
+   "type": "bridge",
+   "id": "b001",
+   "chapter": "recap",
+   "label": "Yesterday",
+   "voice": "anchor",
+   "text": "Good morning. Two-minute recap of yesterday before we start. Retailing Management, Day 46: Why retailers segment markets, and what makes a segment usable. Takeaway. No store can serve everyone well, so group customers who respond alike, and target only segments that are actionable, identifiable, substantial and reachable, sized honestly against what the space or money already earns. Sales and Teaching Sales, Day 46: Midterm exam: applied questions on Chapters 1-5. Takeaway. Applied questions reward naming the situation, matching the idea and ruling out the right word used the wrong way. Evidence-Based Technical Analysis, Day 46: Standard deviation step by step. Takeaway. The standard deviation squares the deviations, averages them and takes the square root, giving a dollar measure of spread that powers z-scores, position sizing and every test of luck to come."
+  },
+  {
+   "type": "bridge",
+   "id": "b002",
+   "chapter": "rm",
+   "label": "Welcome",
+   "voice": "anchor",
+   "text": "Good morning. This is the Academy Channel for Tuesday, March second, Day 47 of the 182/365. Three classes today: Retailing Management, Sales, and Aronson. First up, Retailing Management, Day 47: Segmenting by geography and demographics."
+  },
+  {
+   "type": "bridge",
+   "id": "b003",
+   "chapter": "rm",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: Chapter 4, Market Segmentation, approaches for segmenting markets: geographic segmentation and demographic segmentation. Read it in your own book, before or after this lesson. As you read, note what each approach groups customers by, one strength and one weakness. Watch for the demographic variables the book lists (age, income, household size and others) and for its warning about what demographics can't tell you."
+  },
+  {
+   "type": "bridge",
+   "id": "b004",
+   "chapter": "rm",
+   "label": "Retailing Management · Day 47",
+   "voice": "anchor",
+   "text": "Welcome to Day 47. Yesterday we asked what makes a segment usable. Today we start on the ways to form segments. The first two are the oldest and simplest: where customers live, and who they are by age, income and household. Both are easy to measure, which is exactly why they're used so widely."
+  },
+  {
+   "type": "bridge",
+   "id": "b005",
+   "chapter": "rm",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Quick look back. No store can serve everyone well, so group customers who respond alike to the same retail mix. A usable segment is actionable, identifiable, substantial and reachable. Size it by its new margin, not its total spending, and subtract what the space or money already earns."
+  },
+  {
+   "type": "bridge",
+   "id": "b006",
+   "chapter": "rm",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Question to hold. A developer finishes six hundred apartments across the road from your store, mostly one- and two-bedroom units. Which customers are likely moving in, what will they want, and how would you find out whether your guess is right before changing the store?"
+  },
+  {
+   "type": "bridge",
+   "id": "b007",
+   "chapter": "rm",
+   "label": "Geographic segmentation",
+   "voice": "anchor",
+   "text": "Geographic segmentation groups customers by where they live or work: country, region, state, city, neighborhood or distance from the store. Retailers use it constantly, because place shapes needs. Climate decides what sells in each season; urban and rural customers shop in different ways and travel different distances."
+  },
+  {
+   "type": "bridge",
+   "id": "b008",
+   "chapter": "rm",
+   "label": "Why place matters",
+   "voice": "anchor",
+   "text": "Place matters in three practical ways. Climate and region set seasonal assortment: snow shovels in one market, pool supplies in another. Density sets the format: small, frequent-trip stores in dense cities, larger stores where people drive. And distance sets how often people come, and how far a promotion can pull them."
+  },
+  {
+   "type": "bridge",
+   "id": "b009",
+   "chapter": "rm",
+   "label": "Trade-area zones",
+   "voice": "anchor",
+   "text": "Inside one store's market, managers often split the trade area into zones by distance or drive time. Customers in the closest zone shop most often. Farther out, each competitor nearer to them takes a bigger share. Watch for how the book discusses trade areas here; we'll study them in depth in the location chapters."
+  },
+  {
+   "type": "bridge",
+   "id": "b010",
+   "chapter": "rm",
+   "label": "Penetration by zone",
+   "voice": "anchor",
+   "text": "A key geographic measure is penetration: the share of households in a zone who shop with you. Loyalty data gives the customers; census data gives the households. Low penetration close in is a warning sign. Low penetration far out is normal, and a costly place to chase customers."
+  },
+  {
+   "type": "bridge",
+   "id": "b011",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Name three ways place shapes retail needs. Climate, density and distance. What is penetration? The share of a zone's households who shop with you. Where is low penetration a warning? Close to the store, where you should be strongest."
+  },
+  {
+   "type": "gap",
+   "id": "g012",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b013",
+   "chapter": "rm",
+   "label": "Demographic segmentation",
+   "voice": "anchor",
+   "text": "Demographic segmentation groups customers by measurable traits: age, gender, income, education, occupation, household size, life stage, ethnicity. These traits are easy to find in census data and often in a store's own records, so demographic segments are usually identifiable and reachable. That's their great strength."
+  },
+  {
+   "type": "bridge",
+   "id": "b014",
+   "chapter": "rm",
+   "label": "Life stage",
+   "voice": "anchor",
+   "text": "Life stage often predicts shopping better than age alone. A thirty-year-old single renter and a thirty-year-old parent of two shop very differently. Young singles, couples, families with young children, families with teens, empty nesters and retirees each have distinct needs in food, home goods, clothing and services."
+  },
+  {
+   "type": "bridge",
+   "id": "b015",
+   "chapter": "rm",
+   "label": "Income",
+   "voice": "anchor",
+   "text": "Income tells you what customers can spend, not what they will. High-income households still hunt for deals on staples, and modest-income households splurge on things they care about. Use income to set the range of an assortment, then let purchase data tell you where customers actually spend."
+  },
+  {
+   "type": "bridge",
+   "id": "b016",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why are demographic segments popular? They're easy to identify and reach. Why can life stage beat age? Same age, very different households. What does income tell you, and what doesn't it? What customers can spend, not what they will choose to spend."
+  },
+  {
+   "type": "gap",
+   "id": "g017",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b018",
+   "chapter": "rm",
+   "label": "The limit of demographics",
+   "voice": "anchor",
+   "text": "Here's the limit. Demographics describe who customers are, not why they buy. Two households with the same age, income and size can want opposite things: one cooks every night, the other eats out. Watch for the book's caution here. Demographics are a starting point that tomorrow's approaches build on."
+  },
+  {
+   "type": "bridge",
+   "id": "b019",
+   "chapter": "rm",
+   "label": "Example one",
+   "voice": "anchor",
+   "text": "Example one computes penetration in three trade-area zones, using loyalty customers and census households. It shows where the store is strong, where it's weak, and which zone is the cheapest place to win new customers with a mailing."
+  },
+  {
+   "type": "bridge",
+   "id": "b020",
+   "chapter": "rm",
+   "label": "Example two",
+   "voice": "anchor",
+   "text": "Example two projects a demographic shift. The share of households aged sixty-five and over in the trade area is rising. The example estimates how much a category's market grows when older households spend more on it, and what the store's share of that growth is worth."
+  },
+  {
+   "type": "bridge",
+   "id": "b021",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. In example one, why is the middle zone a better place to spend than the far zone? Better penetration means more neighbors already shop with you, and cheaper new customers. Why multiply growth by the store's share? You'll only capture your share of a growing market, not all of it."
+  },
+  {
+   "type": "gap",
+   "id": "g022",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b023",
+   "chapter": "rm",
+   "label": "Combining place and people",
+   "voice": "anchor",
+   "text": "Geography and demographics are strongest together. 'Families with young children within ten minutes' is more useful than either part alone. It tells the store whom to stock for, where to send offers and how to judge success. Tomorrow we'll see an approach that builds this combination in from the start."
+  },
+  {
+   "type": "bridge",
+   "id": "b024",
+   "chapter": "rm",
+   "label": "Watching for change",
+   "voice": "anchor",
+   "text": "Demographic shifts are slow but visible years ahead: new housing permits, school enrollments, the age mix in census updates, a large employer arriving or leaving. A manager who watches these signs can shift assortment and staffing before sales show it, instead of reacting after."
+  },
+  {
+   "type": "bridge",
+   "id": "b025",
+   "chapter": "rm",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause and check. Why combine geography and demographics? Together they tell you whom to serve and where to reach them. Name two early signs of a demographic shift. New housing permits, school enrollments, census age changes, or a large employer moving. Why watch early? To adjust before sales fall."
+  },
+  {
+   "type": "gap",
+   "id": "g026",
+   "chapter": "rm",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b027",
+   "chapter": "rm",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Answer to our question. Small apartments suggest young singles and couples, some young families, probably renters with smaller kitchens and frequent, smaller trips. Geography says they're close, so you should win them. Check the guess with the developer's leasing data and early loyalty sign-ups, then adjust single-serve sizes, quick meals and evening hours."
+  },
+  {
+   "type": "bridge",
+   "id": "b028",
+   "chapter": "rm",
+   "label": "The P&L thread",
+   "voice": "anchor",
+   "text": "The P&L thread. On the model store, geography and demographics shape assortment and marketing spend. Stocking for the wrong age mix shows up as markdowns and lost sales. Mailing the far zone shows up as marketing cost with little return. Getting both right moves gross margin without adding a square foot."
+  },
+  {
+   "type": "bridge",
+   "id": "b029",
+   "chapter": "rm",
+   "label": "Manager habits",
+   "voice": "anchor",
+   "text": "Four habits for a manager. Know your penetration in each zone of your trade area. Read the local news for housing, schools and employers. Compare your loyalty customers' ages and household types with the trade area's. And ask what the store would need if the fastest-growing group became your biggest."
+  },
+  {
+   "type": "bridge",
+   "id": "b030",
+   "chapter": "rm",
+   "label": "Interview angle",
+   "voice": "anchor",
+   "text": "Interview angle. A strong line: 'I track penetration by zone and watch housing permits and school enrollments, so I can shift the assortment before the trade area changes under us.' That shows you plan from data, not from last year's sales."
+  },
+  {
+   "type": "bridge",
+   "id": "b031",
+   "chapter": "rm",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Treating the whole trade area as one zone. Chasing customers in the far zone where rivals are closer. Assuming income tells you what people will buy. Using age when life stage matters more. And reading demographics as reasons, when they only describe who customers are."
+  },
+  {
+   "type": "bridge",
+   "id": "b032",
+   "chapter": "rm",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Geographic segmentation: grouping customers by where they live or work. Demographic segmentation: grouping by measurable traits like age, income and household size. Life stage: where a household is, from single to retired. Penetration: the share of a zone's households who shop with you."
+  },
+  {
+   "type": "bridge",
+   "id": "b033",
+   "chapter": "rm",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Geography and demographics tell you where your customers are and who they are, cheaply and clearly, so use them to aim assortment and marketing, measure penetration by zone, watch for shifts early, and remember they describe customers without explaining them."
+  },
+  {
+   "type": "bridge",
+   "id": "b034",
+   "chapter": "rm",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: segments that get closer to why customers buy. Geodemographic, lifestyle, buying-situation and benefit segmentation."
+  },
+  {
+   "type": "bridge",
+   "id": "b035",
+   "chapter": "rm",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The new apartments across the road. Six hundred one- and two-bedroom apartments open across the road from your store over the next four months. Your district manager asks what, if anything, the store should change, and wants an answer in two weeks. What's your plan?"
+  },
+  {
+   "type": "gap",
+   "id": "g036",
+   "chapter": "rm",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b037",
+   "chapter": "rm",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Form a guess from geography and demographics: they're in your closest zone, so you should win them; small units suggest young singles and couples, some young families, mostly renters with small kitchens and frequent, small trips. Check the guess: ask the leasing office for move-in counts and household types it can share in general terms; watch loyalty sign-ups with the complex's address; ask early shoppers what they couldn't find. Small changes first: more single-serve and quick-meal items, small-home basics, evening staffing as move-ins rise; a welcome offer at the leasing office if management allows it. Measure: Zone 1 penetration and basket size monthly. Why: demographics give a fast, cheap starting guess, but they describe who's coming, not why they'll buy, so test before big changes."
+  },
+  {
+   "type": "bridge",
+   "id": "b038",
+   "chapter": "rm",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Retailing Management lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q039",
+   "chapter": "rm",
+   "label": "Retailing Q1",
+   "q": "Why does a chain stock different seasonal items in Minnesota and Arizona stores?",
+   "o": [
+    "Geographic segmentation: climate shapes what customers need each season",
+    "Demographics: ages differ by state",
+    "Reference groups differ by state",
+    "Habitual buying only happens in cold states"
+   ],
+   "a": 0,
+   "why": "Place shapes needs.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Why does a chain stock different seasonal items in Minnesota and Arizona stores? A: Geographic segmentation: climate shapes what customers need each season. B: Demographics: ages differ by state. C: Reference groups differ by state. D: Habitual buying only happens in cold states.",
+    "audio_right": "That's right. Place shapes needs.",
+    "audio_wrong": "The answer is A, Geographic segmentation: climate shapes what customers need each season. Place shapes needs."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q040",
+   "chapter": "rm",
+   "label": "Retailing Q2",
+   "q": "A store has 40% penetration within 3 miles and 15% at 3-6 miles. Which is the warning sign if Zone 1 drops to 25%?",
+   "o": [
+    "Nothing; close-in penetration doesn't matter",
+    "The far zone is too strong",
+    "Losing neighbors close in, where the store should be strongest",
+    "Penetration always falls over time"
+   ],
+   "a": 2,
+   "why": "Low close-in penetration is the alarm.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. A store has 40 percent penetration within 3 miles and 15 percent at 3-6 miles. Which is the warning sign if Zone 1 drops to 25 percent? A: Nothing; close-in penetration doesn't matter. B: The far zone is too strong. C: Losing neighbors close in, where the store should be strongest. D: Penetration always falls over time.",
+    "audio_right": "That's right. Low close-in penetration is the alarm.",
+    "audio_wrong": "The answer is C, Losing neighbors close in, where the store should be strongest. Low close-in penetration is the alarm."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q041",
+   "chapter": "rm",
+   "label": "Retailing Q3",
+   "q": "Zone 2 has 15,300 non-customers, a 3% response and $0.50 pieces. About what is the cost per new customer?",
+   "o": [
+    "$0.50",
+    "About $16.67",
+    "About $50",
+    "$7,650"
+   ],
+   "a": 1,
+   "why": "15,300 × 0.03 = 459; $7,650 ÷ 459 ≈ $16.67.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Zone 2 has 15,300 non-customers, a 3 percent response and $0.50 pieces. About what is the cost per new customer? A: $0.50. B: About $16.67. C: About $50. D: $7,650.",
+    "audio_right": "That's right. 15,300 times 0.03 = 459; $7,650 divided by 459 ≈ $16.67.",
+    "audio_wrong": "The answer is B, About $16.67. 15,300 times 0.03 = 459; $7,650 divided by 459 ≈ $16.67."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q042",
+   "chapter": "rm",
+   "label": "Retailing Q4",
+   "q": "Two 30-year-olds, one single renter and one parent of two, shop very differently. What does this suggest?",
+   "o": [
+    "Age is the only useful variable",
+    "Demographics never matter",
+    "Both belong to the same segment",
+    "Life stage can predict shopping better than age alone"
+   ],
+   "a": 3,
+   "why": "Same age, different households.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Two 30-year-olds, one single renter and one parent of two, shop very differently. What does this suggest? A: Age is the only useful variable. B: Demographics never matter. C: Both belong to the same segment. D: Life stage can predict shopping better than age alone.",
+    "audio_right": "That's right. Same age, different households.",
+    "audio_wrong": "The answer is D, Life stage can predict shopping better than age alone. Same age, different households."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q043",
+   "chapter": "rm",
+   "label": "Retailing Q5",
+   "q": "A high-income household buys store-brand paper towels and a luxury coffee maker. What does this show about income?",
+   "o": [
+    "High-income customers never look for deals",
+    "Income predicts every purchase",
+    "Income shows what customers can spend, not what they'll choose to spend on each item",
+    "Store brands only sell to low-income households"
+   ],
+   "a": 2,
+   "why": "Ability isn't willingness.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A high-income household buys store-brand paper towels and a luxury coffee maker. What does this show about income? A: High-income customers never look for deals. B: Income predicts every purchase. C: Income shows what customers can spend, not what they'll choose to spend on each item. D: Store brands only sell to low-income households.",
+    "audio_right": "That's right. Ability isn't willingness.",
+    "audio_wrong": "The answer is C, Income shows what customers can spend, not what they'll choose to spend on each item. Ability isn't willingness."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b044",
+   "chapter": "rm",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: describe your own household in demographic terms (life stage, household size, rough distance to the store you use most). Then write one thing about your shopping those facts would get wrong.",
+   "done_id": "rm-d47"
+  },
+  {
+   "type": "bridge",
+   "id": "b045",
+   "chapter": "sales",
+   "label": "Sales and Teaching Sales",
+   "voice": "anchor",
+   "text": "Next, Sales and Teaching Sales, Day 47: Midterm debrief and training plan v2."
+  },
+  {
+   "type": "bridge",
+   "id": "b046",
+   "chapter": "sales",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading, Review your midterm answers and your Day 14 and Day 27 training plans. No new pages. Before the lesson, open yesterday's midterm and this week's quizzes. For every miss, write one line: the question, the answer you chose and the idea you meant to use. Have your Day 14 four-week plan and your Day 27 attunement week beside you."
+  },
+  {
+   "type": "bridge",
+   "id": "b047",
+   "chapter": "sales",
+   "label": "To Sell Is Human · Day 47",
+   "voice": "anchor",
+   "text": "Welcome to day forty-seven, the midterm debrief. Today has two jobs. First, read your midterm like a scout reads game film, not like a judge reading a verdict. Second, rebuild your team training plan, version two, using everything from Chapters one to five. Tomorrow, new reading starts again with Chapter six, clarity."
+  },
+  {
+   "type": "bridge",
+   "id": "b048",
+   "chapter": "sales",
+   "label": "A debrief is an after moment",
+   "voice": "anchor",
+   "text": "Start with buoyancy, because a debrief is an after moment. Whatever your score, explain it the way Chapter five teaches: specific, temporary where true, and owning the fixable part. 'I missed two questions on the power idea' is useful. 'I'm bad at tests' is the permanent, pervasive story, and it fixes nothing."
+  },
+  {
+   "type": "bridge",
+   "id": "b049",
+   "chapter": "sales",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. Two learners both score six out of eight. Do they need the same study plan for the second half? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b050",
+   "chapter": "sales",
+   "label": "Three kinds of miss",
+   "voice": "anchor",
+   "text": "Three kinds of miss. A knowledge miss: you didn't know or remember the idea. An application miss: you knew the idea, but used it wrong, like picking fake cheer as positivity. A reading miss: you knew the idea and would have applied it, but misread who was in the situation or what was asked."
+  },
+  {
+   "type": "bridge",
+   "id": "b051",
+   "chapter": "sales",
+   "label": "The fix for each",
+   "voice": "anchor",
+   "text": "Each has its own fix. Knowledge: reread that section and make one flash card in your own words. Application: two spoken role-play reps on a scene that uses the idea, because the gap is in doing, not knowing. Reading: slow down; say the situation out loud before looking at options, step one of yesterday's method."
+  },
+  {
+   "type": "bridge",
+   "id": "b052",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. You remembered the three Ps but chose 'it was nothing, who cares' as a buoyant after-story. What kind of miss? Application. You chose a customer answer on a question about your boss. Reading. You couldn't recall what elasticity meant. Knowledge."
+  },
+  {
+   "type": "gap",
+   "id": "g053",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b054",
+   "chapter": "sales",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Two learners at six of eight may need very different plans. One with two knowledge misses needs twenty minutes of rereading. One with two application misses needs role-play reps. That's why you log misses by type, not just count them. Worked example one shows how."
+  },
+  {
+   "type": "bridge",
+   "id": "b055",
+   "chapter": "sales",
+   "label": "Plan v1 in review",
+   "voice": "anchor",
+   "text": "Now the training plan. Version one, from Day 14, was four weeks built on the floor conversation and the first ABCs. Day 27 added an attunement week. What's missing? Buoyancy habits for the team, a steady rhythm instead of a burst, one measured input per topic and a regular role-play circuit."
+  },
+  {
+   "type": "bridge",
+   "id": "b056",
+   "chapter": "sales",
+   "label": "Plan v2",
+   "voice": "anchor",
+   "text": "Version two, in four parts. One: a rhythm of four five-minute huddles a week. Two: topics in order, attunement, then buoyancy, then a clarity preview, with review huddles. Three: one input measured per topic, like questions before the first suggestion, or attuned second offers. Four: a monthly role-play circuit with hidden-reason cards."
+  },
+  {
+   "type": "bridge",
+   "id": "b057",
+   "chapter": "sales",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Check yourself. How many huddles a week in v2? Four, about five minutes each. What gets measured? One input per topic, not just sales. What's the monthly piece? The role-play circuit."
+  },
+  {
+   "type": "gap",
+   "id": "g058",
+   "chapter": "sales",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b059",
+   "chapter": "sales",
+   "label": "Checking v2",
+   "voice": "anchor",
+   "text": "How you'll know v2 worked. After six weeks, check three things in order. First, did the huddles happen, all twenty-four? Second, did the inputs move, questions before the first suggestion and second offers? Third, only then, did results move? If the huddles didn't happen, fix the rhythm before you judge the content. If the inputs moved and results didn't, give it longer or look at traffic and season."
+  },
+  {
+   "type": "bridge",
+   "id": "b060",
+   "chapter": "sales",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Reading a score as a verdict on you. Rereading everything instead of fixing the type of miss. And building a plan with no time budget, which is how version one plans quietly fade."
+  },
+  {
+   "type": "bridge",
+   "id": "b061",
+   "chapter": "sales",
+   "label": "One page",
+   "voice": "anchor",
+   "text": "Keep v2 on one page: the weekly rhythm at the top, the six-week topic order in the middle, and the inputs you'll check each Friday at the bottom. If it doesn't fit on one page, it won't survive a busy month. Cut topics before you cut the rhythm."
+  },
+  {
+   "type": "bridge",
+   "id": "b062",
+   "chapter": "sales",
+   "label": "Selling yourself",
+   "voice": "anchor",
+   "text": "Selling yourself. A training plan with a time budget and a measured input is something you can show a hiring manager. It proves you can build people, not just do the work yourself."
+  },
+  {
+   "type": "bridge",
+   "id": "b063",
+   "chapter": "sales",
+   "label": "Teaching it",
+   "voice": "anchor",
+   "text": "Teaching half. When you present v2 to your team, sell it like Part One: what's in it for them, fewer awkward moments and easier asks, not just the store's numbers."
+  },
+  {
+   "type": "bridge",
+   "id": "b064",
+   "chapter": "sales",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: An error log from midterm week. Step 1: Model: 20 scored items this week (8 midterm questions and 12 from Days 43-45). Score: 15 of 20 = 75 percent, under an 80 percent target. Step 2: Sort the 5 misses by type: 1 knowledge (forgot what elasticity covers), 3 application (two fake-positivity choices, one 'empathize' over perspective-taking), 1 reading (answered for the customer when the question was about the boss). Step 3: Shares of misses: knowledge 1 divided by 5 = 20 percent, application 3 divided by 5 = 60 percent, reading 1 divided by 5 = 20 percent. The pattern says application."
+  },
+  {
+   "type": "bridge",
+   "id": "b065",
+   "chapter": "sales",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Price the fixes: knowledge, 1 times 10 minutes of rereading = 10. Application, 3 times 15 minutes of spoken role-play reps = 45. Reading, 1 times 5 minutes practicing 'restate the situation first' = 5. Total: 10 and 45 and 5 = 60 minutes over the week. Step 5: Note what the count alone would have suggested: 'reread everything,' maybe three hours, aimed at the smallest problem. Sorting by type puts 45 of the 60 minutes where the misses are. The point to keep: Sort misses by type and spend the study time where the type points; application misses need reps, not rereading. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b066",
+   "chapter": "sales",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Budgeting six weeks of v2 huddles for a team of six. Step 1: Model: 6 weeks times 4 huddles a week = 24 huddles. At 5 minutes each: 24 times 5 = 120 minutes of huddle time. Step 2: Allocate the 24 huddles: attunement 8 (40 minutes), buoyancy 8 (40 minutes), clarity preview 4 (20 minutes), review 4 (20 minutes). Check: 8 and 8 and 4 and 4 = 24 huddles; 40 and 40 and 20 and 20 = 120 minutes. Step 3: Add one 30-minute role-play circuit in week four. Time per associate over six weeks: 120 and 30 = 150 minutes = 2.5 hours, about 150 divided by 6 = 25 minutes a week."
+  },
+  {
+   "type": "bridge",
+   "id": "b067",
+   "chapter": "sales",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Team total: 6 associates times 2.5 hours = 15 labor hours over six weeks. At a model $15 an hour, 15 times $15 = $225. Step 5: Measures, one per topic: attunement, questions before the first suggestion (target 2) on 10 observed conversations a week; buoyancy, attuned second offers a shift. Check the inputs weekly; judge sales only after six weeks. The point to keep: A plan becomes real when it has a time budget, a labor cost and one input to watch per topic. (Model numbers; math re-run.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b068",
+   "chapter": "sales",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Knowledge miss: didn't know the idea. Application miss: knew it, used it wrong. Reading miss: misread the situation. Input measure: a behavior people control, tracked before results."
+  },
+  {
+   "type": "bridge",
+   "id": "b069",
+   "chapter": "sales",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'I missed three application questions, so this week I'm doing reps, not rereading.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b070",
+   "chapter": "sales",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. Read your midterm by type of miss, fix each type its own way, and turn your team plan into a rhythm with a budget and one measured input per topic."
+  },
+  {
+   "type": "bridge",
+   "id": "b071",
+   "chapter": "sales",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: new reading. Chapter six, clarity, starting with finding the right problem."
+  },
+  {
+   "type": "bridge",
+   "id": "b072",
+   "chapter": "sales",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The quiz that showed two kinds of miss. You give your team a short quiz after a month of huddles. Tia scores 8 of 8 on definitions, but in role plays she recites policy to upset customers instead of asking what they need. Ray scores 5 of 8, mixing up the terms, yet on the floor he asks great questions and recovers well after no's. Your assistant manager says, 'Ray needs extra training; Tia's fine.' Do you agree? What does each person actually need?"
+  },
+  {
+   "type": "gap",
+   "id": "g073",
+   "chapter": "sales",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b074",
+   "chapter": "sales",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. Not quite. Sort by type of miss . Tia has application misses : she knows the ideas (perspective-taking, taking the lower seat) but doesn't use them under pressure, so she needs spoken role-play reps on upset-customer scenes with hidden-reason cards, not more reading. Ray has knowledge misses on paper but strong application on the floor; a few minutes with flash cards in his own words will fix the terms, and he could model the floor skills for others, which builds his self-concept. Judge by what happens with customers, not only by quiz scores. Tell your assistant manager: 'Tia needs reps; Ray needs ten minutes of terms and a chance to demonstrate.' Track one input for each: Tia's questions before her first suggestion, Ray's quiz on the terms next week."
+  },
+  {
+   "type": "bridge",
+   "id": "b075",
+   "chapter": "sales",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Sales and Teaching Sales lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q076",
+   "chapter": "sales",
+   "label": "Sales Q1",
+   "q": "You remembered the three Ps but chose 'It was nothing; who cares' as the buoyant after-story. What's the best fix?",
+   "o": [
+    "Reread Chapter 5 twice",
+    "Make flash cards of the three Ps",
+    "Do two spoken reps rewriting real setbacks into specific, owned, temporary stories",
+    "Skip it; you clearly know the idea"
+   ],
+   "a": 2,
+   "why": "That's an application miss; it needs practice using the idea, not rereading.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. You remembered the three Ps but chose 'It was nothing; who cares' as the buoyant after-story. What's the best fix? A: Reread Chapter 5 twice. B: Make flash cards of the three Ps. C: Do two spoken reps rewriting real setbacks into specific, owned, temporary stories. D: Skip it; you clearly know the idea.",
+    "audio_right": "That's right. That's an application miss; it needs practice using the idea, not rereading.",
+    "audio_wrong": "The answer is C, Do two spoken reps rewriting real setbacks into specific, owned, temporary stories. That's an application miss; it needs practice using the idea, not rereading."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q077",
+   "chapter": "sales",
+   "label": "Sales Q2",
+   "q": "On a question about selling an idea to your boss, you chose the best answer for a customer. What kind of miss is it?",
+   "o": [
+    "A reading miss: you misread who was in the situation",
+    "A knowledge miss",
+    "An application miss",
+    "Not a miss, since the customer answer was correct"
+   ],
+   "a": 0,
+   "why": "You'd have answered well; you misread the situation.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. On a question about selling an idea to your boss, you chose the best answer for a customer. What kind of miss is it? A: A reading miss: you misread who was in the situation. B: A knowledge miss. C: An application miss. D: Not a miss, since the customer answer was correct.",
+    "audio_right": "That's right. You'd have answered well; you misread the situation.",
+    "audio_wrong": "The answer is A, A reading miss: you misread who was in the situation. You'd have answered well; you misread the situation."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q078",
+   "chapter": "sales",
+   "label": "Sales Q3",
+   "q": "Why log misses by type instead of just counting them?",
+   "o": [
+    "It makes the score look better",
+    "Each type needs a different fix, so the type tells you where to spend study time",
+    "Counting misses is less accurate than typing them",
+    "Types are what the exam grades"
+   ],
+   "a": 1,
+   "why": "Knowledge, application and reading misses are fixed differently.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Why log misses by type instead of just counting them? A: It makes the score look better. B: Each type needs a different fix, so the type tells you where to spend study time. C: Counting misses is less accurate than typing them. D: Types are what the exam grades.",
+    "audio_right": "That's right. Knowledge, application and reading misses are fixed differently.",
+    "audio_wrong": "The answer is B, Each type needs a different fix, so the type tells you where to spend study time. Knowledge, application and reading misses are fixed differently."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q079",
+   "chapter": "sales",
+   "label": "Sales Q4",
+   "q": "In the error-log model, 3 of 5 misses were application misses. Why do they get 45 of the 60 study minutes?",
+   "o": [
+    "Because application misses are worth more points",
+    "Because they're the easiest to fix",
+    "Because rereading takes longer than role-play",
+    "Because they're most of the misses, and each needs spoken reps, which take longer"
+   ],
+   "a": 3,
+   "why": "Spend time where the misses are, using the fix that matches their type.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. In the error-log model, 3 of 5 misses were application misses. Why do they get 45 of the 60 study minutes? A: Because application misses are worth more points. B: Because they're the easiest to fix. C: Because rereading takes longer than role-play. D: Because they're most of the misses, and each needs spoken reps, which take longer.",
+    "audio_right": "That's right. Spend time where the misses are, using the fix that matches their type.",
+    "audio_wrong": "The answer is D, Because they're most of the misses, and each needs spoken reps, which take longer. Spend time where the misses are, using the fix that matches their type."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q080",
+   "chapter": "sales",
+   "label": "Sales Q5",
+   "q": "A supervisor scores 75% on the midterm and thinks, 'I'm just not good at book learning.' What does Chapter 5 suggest?",
+   "o": [
+    "Explain it specifically: 'I missed three application questions on positivity and perspective-taking; reps this week.'",
+    "Accept it and focus only on the floor",
+    "Blame the quiz for being unfair",
+    "Retake the quiz until the score is higher"
+   ],
+   "a": 0,
+   "why": "Specific and temporary beats permanent and pervasive, even after a test.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. A supervisor scores 75 percent on the midterm and thinks, 'I'm just not good at book learning.' What does Chapter 5 suggest? A: Explain it specifically: 'I missed three application questions on positivity and perspective-taking; reps this week.'. B: Accept it and focus only on the floor. C: Blame the quiz for being unfair. D: Retake the quiz until the score is higher.",
+    "audio_right": "That's right. Specific and temporary beats permanent and pervasive, even after a test.",
+    "audio_wrong": "The answer is A, Explain it specifically: 'I missed three application questions on positivity and perspective-taking; reps this week.'. Specific and temporary beats permanent and pervasive, even after a test."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b081",
+   "chapter": "sales",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: what's the main type of miss in your error log, and what exactly will you do about it this week (minutes and day)?",
+   "done_id": "tsih-d47"
+  },
+  {
+   "type": "bridge",
+   "id": "b082",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis",
+   "voice": "anchor",
+   "text": "Next, Evidence-Based Technical Analysis, Day 47: Lab: describe your trade log in numbers."
+  },
+  {
+   "type": "bridge",
+   "id": "b083",
+   "chapter": "aron",
+   "label": "Today's reading",
+   "voice": "anchor",
+   "text": "Today's reading: No new reading today. Reread your notes from Days 43 to 46 (frequency tables, mean/median/mode, range and MAD, standard deviation) and gather your last 20 trades, or 20 trades from a backtest, in dollars per contract after costs. In the lab you'll build a one-page description card for those 20 trades: count, shape, center, spread, outlier check and one honest sentence about what the numbers can and can't say."
+  },
+  {
+   "type": "bridge",
+   "id": "b084",
+   "chapter": "aron",
+   "label": "Evidence-Based Technical Analysis · Day 47",
+   "voice": "anchor",
+   "text": "Welcome to lab day. This week you've learned four tools: the frequency distribution, the three centers, the range and MAD, and the standard deviation. Today you'll put them together into one description card for a real trade log. By the end, you'll be able to describe any set of results honestly in about fifteen minutes."
+  },
+  {
+   "type": "bridge",
+   "id": "b085",
+   "chapter": "aron",
+   "label": "Quick look back",
+   "voice": "anchor",
+   "text": "Warm up. Shape comes from a frequency table and histogram. Center comes from the mean, median and mode. Spread comes from the range, the mean absolute deviation and the standard deviation. Each tells you something the others can't."
+  },
+  {
+   "type": "bridge",
+   "id": "b086",
+   "chapter": "aron",
+   "label": "Question to hold",
+   "voice": "anchor",
+   "text": "Hold this question. When your description card is done, it will be full of exact numbers. Which of those numbers can you trust about the future, and which ones only describe these twenty trades? Keep it in mind."
+  },
+  {
+   "type": "bridge",
+   "id": "b087",
+   "chapter": "aron",
+   "label": "Step one",
+   "voice": "anchor",
+   "text": "Step one: put every trade in the same units. Use dollars per one contract after costs, or multiples of your planned risk. If some trades were two contracts and some were one, mixing their dollar results distorts every statistic. A two-lot loser counts twice as loud as it should."
+  },
+  {
+   "type": "bridge",
+   "id": "b088",
+   "chapter": "aron",
+   "label": "Step two",
+   "voice": "anchor",
+   "text": "Step two: count the trades and sort them from worst to best. Write the count at the top of the card. Every number after this depends on it, and you'll need the sorted list for the median and the range. Count trades, not bars or days."
+  },
+  {
+   "type": "bridge",
+   "id": "b089",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. Why put every trade in the same units first? Mixed sizes distort every statistic. Why sort? The median and the range need the order. What do you count? Independent trades."
+  },
+  {
+   "type": "gap",
+   "id": "g090",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b091",
+   "chapter": "aron",
+   "label": "Step three",
+   "voice": "anchor",
+   "text": "Step three: shape. Choose a bin width near your typical loss, count the trades into bins and sketch the histogram. Name the shape in one word: symmetric, right-skewed or left-skewed. Circle any bar that sits alone far from the others."
+  },
+  {
+   "type": "bridge",
+   "id": "b092",
+   "chapter": "aron",
+   "label": "Step four",
+   "voice": "anchor",
+   "text": "Step four: center. Compute the mean, the median and the mode. Write the win rate, the average win and the average loss too. Then compare the mean with the median. A big gap confirms the skew you saw in the histogram."
+  },
+  {
+   "type": "bridge",
+   "id": "b093",
+   "chapter": "aron",
+   "label": "Step five",
+   "voice": "anchor",
+   "text": "Step five: spread. Write the range, then the mean absolute deviation, then the sample standard deviation. Compare the standard deviation with the MAD. If the standard deviation is far above one and a quarter times the MAD, outliers are doing a lot of the work."
+  },
+  {
+   "type": "bridge",
+   "id": "b094",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. In the shape step, what do you circle? Any lonely bar far from the rest. In the center step, what comparison confirms the skew? Mean versus median. In the spread step, what does a standard deviation far above the MAD suggest? Outliers carry a lot of weight."
+  },
+  {
+   "type": "gap",
+   "id": "g095",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b096",
+   "chapter": "aron",
+   "label": "Step six",
+   "voice": "anchor",
+   "text": "Step six: the outlier check. Remove your best trade and recompute the mean. If it drops near zero or below, write that plainly: the result depends on one trade. Then ask whether the rule's logic produces trades like that, or whether it was a one-time event."
+  },
+  {
+   "type": "bridge",
+   "id": "b097",
+   "chapter": "aron",
+   "label": "Step seven",
+   "voice": "anchor",
+   "text": "Step seven: write one honest sentence at the bottom. Something like: these twenty trades averaged this much, with this spread, and the result is this many standard errors from zero. That last part uses the standard error, the standard deviation divided by the square root of the count. It reminds you how far description is from proof."
+  },
+  {
+   "type": "bridge",
+   "id": "b098",
+   "chapter": "aron",
+   "label": "Pause and check",
+   "voice": "anchor",
+   "text": "Pause. What does the outlier check do? Drops the best trade and recomputes the mean. What goes in the honest sentence? The mean, the spread, and how many standard errors the mean is from zero. Why include that? To keep description from posing as prediction."
+  },
+  {
+   "type": "gap",
+   "id": "g099",
+   "chapter": "aron",
+   "sec": 10,
+   "label": "pause",
+   "text": "Pause and answer out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b100",
+   "chapter": "aron",
+   "label": "Answer to the question",
+   "voice": "anchor",
+   "text": "Back to our question. Every number on the card is exactly true about these twenty trades. None of them is a reliable forecast. With twenty trades, the mean usually sits within a standard error or two of zero, so luck could easily explain it. The card tells you what happened and how much you still don't know."
+  },
+  {
+   "type": "bridge",
+   "id": "b101",
+   "chapter": "aron",
+   "label": "Leadership connection",
+   "voice": "anchor",
+   "text": "In a store, a weekly report that shows only total sales is a raw list in disguise. Teach your team a one-page card for any metric: count, shape, mean and median, spread, the biggest outlier and one honest sentence about what the numbers can and can't tell us."
+  },
+  {
+   "type": "bridge",
+   "id": "b102",
+   "chapter": "aron",
+   "label": "Common mistakes",
+   "voice": "anchor",
+   "text": "Common mistakes. Mixing contract sizes. Skipping the histogram and going straight to the average. Reporting the standard deviation without the mean, or the mean without the count. And ending the card with a forecast instead of an honest sentence about uncertainty."
+  },
+  {
+   "type": "bridge",
+   "id": "b103",
+   "chapter": "aron",
+   "label": "Worked example one",
+   "voice": "anchor",
+   "text": "Let's talk through worked example one before you do it yourself: Twenty trades: count, shape and center. Step 1: Twenty MES trades sorted (illustration, $ per contract after costs): minus 45, minus 45, minus 45, minus 40, minus 38, minus 30, minus 25, minus 20, minus 15, minus 10, plus 5, plus 12, plus 18, plus 25, plus 30, plus 40, plus 55, plus 70, plus 95, plus 180. Step 2: Shape, $50 bins: minus $50 to $0: 10 trades; $0 to $50: 5; $50 to $100: 4; $100 to $150: 0; $150 to $200: 1, so right-skewed, with one lonely bar at +$180. Step 3: Total: losses equals 313, wins equals 530, so total equals 530 minus 313 equals +$217, so mean equals 217 divided by 20 equals +$10.85."
+  },
+  {
+   "type": "bridge",
+   "id": "b104",
+   "chapter": "aron",
+   "label": "Worked example one, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Median equals (10th and 11th) divided by 2 equals (minus 10 and 5) divided by 2 equals minus $2.50. Mode equals minus $45 (three full stops). Win rate equals 10 divided by 20 equals 50 percent; average win equals 530 divided by 10 equals $53; average loss equals 313 divided by 10 equals $31.30. Step 5: Mean above median by about $13, matching the right skew in the histogram. The point to keep: Count, shape and center agree: a right-skewed log with half the trades losing and a positive mean. Next, spread and the outlier check. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b105",
+   "chapter": "aron",
+   "label": "Worked example two",
+   "voice": "anchor",
+   "text": "Let's talk through worked example two before you do it yourself: Twenty trades: spread, outlier check and the honest sentence. Step 1: Same twenty trades. Range equals 180 minus (minus 45) equals $225. MAD equals 854.7 divided by 20 is about $42.74 (sum of distances from +$10.85). Step 2: Sum of squared deviations is about 61,982.55, so sample variance is about 61,982.55 divided by 19 is about 3,262.24, so standard deviation is about the square root of 3,262.24 is about $57.12. Ratio to MAD is about 57.12 divided by 42.74 is about 1.34, a little above 1.25: the +$180 trade adds weight. Step 3: Outlier check: drop the +$180, so total equals 217 minus 180 equals +$37 over 19 trades, so mean is about +$1.95."
+  },
+  {
+   "type": "bridge",
+   "id": "b106",
+   "chapter": "aron",
+   "label": "Worked example two, continued",
+   "voice": "anchor",
+   "text": "Continuing. Step 4: Standard error of the mean is about 57.12 divided by the square root of 20 is about 57.12 divided by 4.47 is about $12.77, so +$10.85 divided by $12.77 is about 0.85 standard errors from zero. Step 5: Honest sentence: 'Twenty trades averaged +$10.85 (median minus $2.50, SD $57), most of it from one trade, and the mean is under one standard error from zero: interesting, not shown.' The point to keep: Spread and the outlier check put the mean in context. The honest sentence keeps a description from pretending to be a forecast. (Example numbers.)"
+  },
+  {
+   "type": "bridge",
+   "id": "b107",
+   "chapter": "aron",
+   "label": "Key terms",
+   "voice": "anchor",
+   "text": "Words to know. Description card: a one-page summary of a log's count, shape, center and spread. Consistent units: every trade measured the same way. Outlier check: recomputing the mean without the best trade. Standard error of the mean: the standard deviation divided by the square root of the count."
+  },
+  {
+   "type": "bridge",
+   "id": "b108",
+   "chapter": "aron",
+   "label": "Your practice line",
+   "voice": "anchor",
+   "text": "Practice line: 'Count, shape, center, spread, outlier, one honest sentence.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b109",
+   "chapter": "aron",
+   "label": "Faith and wisdom",
+   "voice": "anchor",
+   "text": "Psalm ninety, verse twelve: teach us to number our days, that we may get a heart of wisdom. Numbering is the first step to wisdom. Counting your trades honestly, and describing them fully, is how a trader starts to see his work as it really is."
+  },
+  {
+   "type": "bridge",
+   "id": "b110",
+   "chapter": "aron",
+   "label": "Takeaway",
+   "voice": "anchor",
+   "text": "Takeaway. A full description of a trade log has six parts, units and count, shape, center, spread and an outlier check, and it ends with one honest sentence about how far the numbers are from proof."
+  },
+  {
+   "type": "bridge",
+   "id": "b111",
+   "chapter": "aron",
+   "label": "Coming up",
+   "voice": "anchor",
+   "text": "Tomorrow: probability basics, relative frequency and the long run, and why streaks never make a result 'due.'"
+  },
+  {
+   "type": "bridge",
+   "id": "b112",
+   "chapter": "aron",
+   "label": "Scenario",
+   "voice": "anchor",
+   "text": "Today's scenario: The stat sheet from a friend. A friend shares his rule's stat sheet: '48 trades, average +$22, max win +$640, standard deviation $150, edge confirmed.' Later you learn that 12 of the trades were 3 contracts and the rest were 1, the dollar figures weren't adjusted, and his median trade was minus $15. Using today's lab, what's wrong with the sheet and how would you rebuild it?"
+  },
+  {
+   "type": "gap",
+   "id": "g113",
+   "chapter": "aron",
+   "sec": 45,
+   "label": "scenario",
+   "text": "Think it through out loud."
+  },
+  {
+   "type": "bridge",
+   "id": "b114",
+   "chapter": "aron",
+   "label": "Scenario answer",
+   "voice": "anchor",
+   "text": "Here's a strong answer. The units are mixed : 3-contract trades count three times as loud, so the mean, the standard deviation and the max win are all distorted. Rebuild in dollars per contract after costs . Then add what's missing: a histogram (a minus $15 median with a +$22 mean already hints at right skew ), the median and mode next to the mean, the MAD beside the standard deviation, and an outlier check without the +$640 trade. Finally the honest sentence: on the unadjusted numbers alone, $150 divided by √48 ≈ $21.65, so +$22 is only about 1 standard error from zero. 'Edge confirmed' is description pretending to be proof."
+  },
+  {
+   "type": "bridge",
+   "id": "b115",
+   "chapter": "aron",
+   "label": "Car quiz",
+   "voice": "anchor",
+   "text": "Car quiz: 5 questions on today's Evidence-Based Technical Analysis lesson. Say A, B, C or D, or say the answer. The full quiz is in The Refinery."
+  },
+  {
+   "type": "quiz",
+   "id": "q116",
+   "chapter": "aron",
+   "label": "Evidence-Based Q1",
+   "q": "Your log mixes 1-contract and 2-contract trades. What should you do before computing any statistic?",
+   "o": [
+    "Convert every trade to dollars per contract after costs",
+    "Use only the 2-contract trades",
+    "Average the sizes",
+    "Nothing, dollars are dollars"
+   ],
+   "a": 0,
+   "why": "Consistent units keep larger trades from counting too loud.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 1. Your log mixes 1-contract and 2-contract trades. What should you do before computing any statistic? A: Convert every trade to dollars per contract after costs. B: Use only the 2-contract trades. C: Average the sizes. D: Nothing, dollars are dollars.",
+    "audio_right": "That's right. Consistent units keep larger trades from counting too loud.",
+    "audio_wrong": "The answer is A, Convert every trade to dollars per contract after costs. Consistent units keep larger trades from counting too loud."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q117",
+   "chapter": "aron",
+   "label": "Evidence-Based Q2",
+   "q": "In the lab, why sort the trades before anything else?",
+   "o": [
+    "Sorting removes outliers",
+    "Sorting raises the mean",
+    "Sorting is needed for the median and the range",
+    "Sorting fixes mixed units"
+   ],
+   "a": 2,
+   "why": "The median and range depend on order.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 2. In the lab, why sort the trades before anything else? A: Sorting removes outliers. B: Sorting raises the mean. C: Sorting is needed for the median and the range. D: Sorting fixes mixed units.",
+    "audio_right": "That's right. The median and range depend on order.",
+    "audio_wrong": "The answer is C, Sorting is needed for the median and the range. The median and range depend on order."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q118",
+   "chapter": "aron",
+   "label": "Evidence-Based Q3",
+   "q": "Your card shows mean +$14, median −$6, and one lonely histogram bar far to the right. What's the most likely story?",
+   "o": [
+    "A left-skewed log",
+    "A right-skewed log leaning on a few big winners",
+    "A symmetric log",
+    "A coding error"
+   ],
+   "a": 1,
+   "why": "Mean above median plus a far-right bar means right skew.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 3. Your card shows mean +$14, median minus $6, and one lonely histogram bar far to the right. What's the most likely story? A: A left-skewed log. B: A right-skewed log leaning on a few big winners. C: A symmetric log. D: A coding error.",
+    "audio_right": "That's right. Mean above median plus a far-right bar means right skew.",
+    "audio_wrong": "The answer is B, A right-skewed log leaning on a few big winners. Mean above median plus a far-right bar means right skew."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q119",
+   "chapter": "aron",
+   "label": "Evidence-Based Q4",
+   "q": "Your log's standard deviation is $90 and its MAD is $45. What does that ratio of 2.0 suggest?",
+   "o": [
+    "A perfect bell curve",
+    "Low risk",
+    "The mean is wrong",
+    "Outliers are carrying a lot of the spread"
+   ],
+   "a": 3,
+   "why": "Well above about 1.25, so extremes are heavily weighted.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 4. Your log's standard deviation is $90 and its MAD is $45. What does that ratio of 2.0 suggest? A: A perfect bell curve. B: Low risk. C: The mean is wrong. D: Outliers are carrying a lot of the spread.",
+    "audio_right": "That's right. Well above about 1.25, so extremes are heavily weighted.",
+    "audio_wrong": "The answer is D, Outliers are carrying a lot of the spread. Well above about 1.25, so extremes are heavily weighted."
+   }
+  },
+  {
+   "type": "quiz",
+   "id": "q120",
+   "chapter": "aron",
+   "label": "Evidence-Based Q5",
+   "q": "You remove your best trade and the mean drops from +$12 to +$1. What goes on your card?",
+   "o": [
+    "The result leans heavily on one trade",
+    "The rule is proven",
+    "Nothing, outliers don't count",
+    "Delete the best trade permanently"
+   ],
+   "a": 0,
+   "why": "Report the dependence plainly.",
+   "sec": 40,
+   "tts": {
+    "audio_q": "Question 5. You remove your best trade and the mean drops from +$12 to +$1. What goes on your card? A: The result leans heavily on one trade. B: The rule is proven. C: Nothing, outliers don't count. D: Delete the best trade permanently.",
+    "audio_right": "That's right. Report the dependence plainly.",
+    "audio_wrong": "The answer is A, The result leans heavily on one trade. Report the dependence plainly."
+   }
+  },
+  {
+   "type": "bridge",
+   "id": "b121",
+   "chapter": "aron",
+   "label": "Take it into today",
+   "voice": "anchor",
+   "text": "Take it into today. One-line takeaway: write the honest sentence from your own description card.",
+   "done_id": "aron-d47"
+  },
+  {
+   "type": "bridge",
+   "id": "b122",
+   "chapter": "aron",
+   "label": "Close",
+   "voice": "anchor",
+   "text": "That's Day 47 of the 182/365 on the Academy Channel. The worked examples, the journal and the full quizzes are in The Refinery. Tomorrow is Day 48."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Refinery (today's classes, examples, full quizzes)",
+   "url": "https://claude.ai/artifact/PzzFhE6Gxj8K4mH3mLUPfF"
+  },
+  {
+   "label": "Manager Academy (review)",
+   "url": "https://claude.ai/artifact/7au4Sye6wFKHwiz8JCvtJV"
+  }
+ ],
+ "catchup": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  53,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  90,
+  91,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "notes": "182/365: The Refinery's Retailing Management, Sales and Aronson lessons as audio. Read the pages in your own books."
+}
