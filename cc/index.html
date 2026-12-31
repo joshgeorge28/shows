@@ -1795,6 +1795,9 @@ function mergeState(remoteS){
   /* Dec 22 2026 (Josh: yes): "Waiting on you" ticks and the list itself travel between devices. Each tick: newest wins. The list: newest published copy wins. */
   if(remoteS.waitDone){ S.waitDone=S.waitDone||{}; Object.keys(remoteS.waitDone).forEach(function(k){ var a=S.waitDone[k], b=remoteS.waitDone[k]; if(b && (!a || (b.at||0)>(a.at||0))) S.waitDone[k]=b; }); }
   if(remoteS.waitFeed && (!S.waitFeed || (remoteS.waitFeed.pub||0)>(S.waitFeed.pub||0))) S.waitFeed=remoteS.waitFeed;
+  /* Dec 31 2026: 2027 resolutions - each day, the newest copy wins; goals list - newest published copy wins */
+  if(remoteS.res27){ S.res27=S.res27||{}; Object.keys(remoteS.res27).forEach(function(k){ var a=S.res27[k], b=remoteS.res27[k]; if(b && (!a || (b.at||0)>(a.at||0))) S.res27[k]=b; }); }
+  if(remoteS.goalFeed && (!S.goalFeed || (remoteS.goalFeed.pub||0)>(S.goalFeed.pub||0))) S.goalFeed=remoteS.goalFeed;
   /* preferences and layout follow whichever device edited last */
   var planMine=Object.assign({}, S.settings||{}), planTheirs=remoteS.settings||{};
   if(!mineNewer){
@@ -1825,7 +1828,7 @@ function stateSnapshot(){
    /* Nov 4 2026 */ "habOff","habReset","alias","dstart","dend","hold","dscore","prepArch","mt","optional","vlen","teaMoved",
    /* Nov 15 2026 (Plumbing Batch 2): these were merged on arrival but never sent */ "tplan","tnote","manualBlk","blockName","place","placeV",
    /* Nov 27 2026: the one-list order */ "olOrder",
-   /* Dec 15 2026: My Day planner */ "myday","pinDay","apHide","waitDone","waitFeed"].forEach(function(f){
+   /* Dec 15 2026: My Day planner */ "myday","pinDay","apHide","waitDone","waitFeed","res27","goalFeed"].forEach(function(f){
     if(S[f]!==undefined) out[f]=S[f];
   });
   out.stamp=Date.now();
@@ -10499,6 +10502,106 @@ renderAll=function(){
   try{ if(view==="control") b3ControlLink(); }catch(e){ console.warn("b3 control",e); }
   return r;
 };
+
+/* 2027 RESOLUTIONS + GOALS (Dec 31 2026, Josh: "a check off in my foundry every day ... combine it ... stored every day"; "every app cognitive of the goals ... so we're on track").
+   - Resolutions: S.res27[day]={at,c:{item:1 done|0 not|2 nothing due},o:{item:1 marked by hand},w:lbs}. Items that already have a row on the day list tick themselves from that row, so nothing is checked twice.
+     A day counts as "followed" when all 7 non-negotiables are done (or nothing was due). A missing day = not followed; Josh can go back and fill it in. Synced; tools/foundry_check.py copies it to shared/resolutions_2027.json every morning.
+   - Goals: read from shared/goals.js (one list for every chat and app, kept by tools/goals.py). Undo: delete this block. File backup: Command Center_BACKUP_20261231_goals.html */
+(function(){
+  var D0="2027-01-01", D1="2027-12-31", W="0mzklc8u", LAMP="d27ewgjy", PRAY="i14eubfo", JR="jf3tdo73", ST="biz_store", WT="rk4wl9wf", CORD="cord0001", sel=null, lastT=null, openWhy=null;
+  var MUST=[["weed","No weed"],["alc","No alcohol"],["diet","Stayed on the diet, water only"],["walk","Walk"],["edu","Today\u2019s classes"],["faith","Consecration, evening prayer, The Lamp"],["wake","Up at 5:30 AM"]];
+  var MORE=[["jr","Daily Journal"],["st","Storehouse review"],["app","3 job applications"]];
+  var WEEK=[["str","Strength training",2],["cord","Threefold Cord with Steph",1],["eli","One-on-one with Eli",1],["cru","Crucible: Sat rules review + Sun walkthrough",2]];
+  var AUTO={walk:1,edu:1,faith:1,jr:1,st:1,cru:1};
+  function K(d){ return keyOf(d); }
+  function day(k){ return parseKey(k); }
+  function rec(k){ var r=(S.res27||{})[k]; return r||{c:{},o:{}}; }
+  function put(k,f){ S.res27=S.res27||{}; var r=S.res27[k]=S.res27[k]||{c:{},o:{}}; r.c=r.c||{}; r.o=r.o||{}; f(r); r.at=Date.now(); save(); }
+  function onList(id){ try{ return !!listById(id); }catch(e){ return false; } }
+  function classes(k){ return ((S.appt||{})[k]||[]).filter(function(a){ return a && /^ma_/.test(a.id||""); }); }
+  function faithParts(k){ var d=day(k), L=[]; if(dueOn("consec",d) || isDone("consec",d)) L.push(["c","Consecration",isDone("consec",d)]); L.push(["t:"+PRAY,"Evening prayer",taskDone(PRAY,d)]);
+    var lt=listById(LAMP); if(lt && taskDueToday(lt,d)) L.push(["t:"+LAMP,"The Lamp",taskDone(LAMP,d)]); return L; }
+  /* what the day list already says: [state, note] - state 1 done, 0 open, 2 nothing due, null = only Josh knows */
+  function auto(id,k){ var d=day(k), L, n; try{
+    if(id==="walk"){ if(S.settings.walkStart && k<S.settings.walkStart) return [2,"starts "+fmtShort(parseKey(S.settings.walkStart))]; if(walkedOn(d)) return [1,"walked"]; if(isRestDay(d)) return [1,"rest day (1 a week)"]; return [walkDueOn(d)?0:null,"ticks from your walk row"]; }
+    if(id==="edu"){ L=classes(k); if(L.length){ n=L.filter(function(a){ return apptDone(k,a.id); }).length; return [n===L.length?1:0,n+" of "+L.length+" classes"]; } return k<"2027-01-15"? [2,"no classes today"] : [null,"The Refinery"]; }
+    if(id==="faith"){ L=faithParts(k); n=L.filter(function(x){ return x[2]; }).length; return [n===L.length?1:0,n+" of "+L.length]; }
+    if(id==="jr") return [taskDone(JR,d)?1:0,"ticks from your journal row"];
+    if(id==="st") return [taskDone(ST,d)?1:0,"ticks from your Storehouse row"];
+    if(id==="cru"){ var w=d.getDay(); if(w===6) return [taskDone("biz_csat",d)?1:0,""]; if(w===0) return [taskDone("biz_csun",d)?1:0,""]; return [2,""]; }
+    if(id==="cord" && onList(CORD) && taskDone(CORD,d)) return [1,""]; }catch(e){} return [null,""]; }
+  function state(id,k){ var r=rec(k); if(r.o && r.o[id]!=null) return r.o[id]?1:0; if(r.c && r.c[id]!=null) return r.c[id]; return 0; }
+  function followed(k){ return MUST.every(function(m){ return state(m[0],k)>0; }); }
+  /* today and yesterday are re-read from the day list; older days keep what was stored */
+  function refresh(){ var t=realToday(), ch=false; [0,-1].forEach(function(n){ var k=K(addDays(t,n)); if(k<D0||k>D1) return; var r=rec(k), up={};
+      Object.keys(AUTO).concat("cord").forEach(function(id){ var a=auto(id,k)[0]; if(a!=null && (r.c||{})[id]!==a && !(id==="cord"&&!a)) up[id]=a; });
+      if(r.w==null){ var jw=null; try{ jw=journalWeight(k); }catch(e){} if(jw) up._w=jw; }
+      if(Object.keys(up).length && (S.res27&&S.res27[k] || Object.keys(up).some(function(x){ return up[x]===1||x==="_w"; }))){ put(k,function(q){ Object.keys(up).forEach(function(x){ if(x==="_w") q.w=up._w; else q.c[x]=up[x]; }); }); ch=true; } }); return ch; }
+  function days(){ var L=[], d=day(D0), t=K(realToday()); while(K(d)<=t && K(d)<=D1){ L.push(K(d)); d=addDays(d,1); } return L; }
+  function stats(){ var L=days(), t=K(realToday()), yes=0, n=0, cur=0, best=0, run=0, per={}; MUST.concat(MORE).forEach(function(m){ per[m[0]]=0; });
+    L.forEach(function(k){ var f=followed(k); MUST.concat(MORE).forEach(function(m){ if(state(m[0],k)>0) per[m[0]]++; }); if(k===t && !f) return; n++; if(f){ yes++; run++; if(run>best) best=run; } else run=0; });
+    cur=run; var ws=L.filter(function(k){ return rec(k).w; }).map(function(k){ return [k,+rec(k).w]; }); return {yes:yes,n:n,cur:cur,best:best,per:per,tot:L.length,w:ws}; }
+  function weekCount(id,k){ var m=mondayOf(day(k)), n=0; for(var i=0;i<7;i++){ var q=K(addDays(m,i)); if(q>=D0 && state(id,q)===1) n++; } return n; }
+  function spark(ws){ if(ws.length<2) return ""; var v=ws.slice(-60).map(function(x){ return x[1]; }), a=Math.min.apply(0,v), b=Math.max.apply(0,v), r=(b-a)||1;
+    return '<svg viewBox="0 0 200 36" width="200" height="36" role="img" aria-label="Weight trend"><polyline fill="none" stroke="#D4AF37" stroke-width="2" points="'+v.map(function(y,i){ return (i*200/(v.length-1)).toFixed(1)+","+(33-(y-a)/r*30).toFixed(1); }).join(" ")+'"/></svg>'; }
+  function box(id,label,k,note,st){ return '<button class="r27i'+(st===1?" on":st===2?" na":"")+'" data-r27="'+id+'"'+(st===2?" disabled":"")+' aria-pressed="'+(st===1)+'"><i>'+(st===1?"\u2713":st===2?"\u2013":"")+'</i><span>'+esc(label)+(note?'<em>'+esc(note)+'</em>':"")+'</span></button>'; }
+  function resHTML(){ var t=K(realToday()); if(t<D0) return '<h3>\ud83c\udfc1 2027 Resolutions</h3><p class="r27n">Your daily check-off starts tomorrow, Fri Jan 1, with your morning weigh-in. Seven non-negotiables, one tap each. Your walk, classes, prayer, journal and Storehouse tick themselves from your day list.</p>';
+    if(t>D1) return ""; if(lastT!==t){ lastT=t; sel=t; openWhy=null; } if(!sel||sel>t||sel<D0) sel=t; var k=sel, s=stats(), left=MUST.filter(function(m){ return state(m[0],k)<1; }).length, r=rec(k), pct=s.n? Math.round(100*s.yes/s.n) : 0;
+    var h='<div class="r27h"><h3>\ud83c\udfc1 2027 Resolutions</h3><span><button data-r27nav="-1"'+(k<=D0?" disabled":"")+' aria-label="Day before">\u2039</button> <b>'+(k===t?"Today":fmtShort(day(k)))+'</b> <button data-r27nav="1"'+(k>=t?" disabled":"")+' aria-label="Day after">\u203a</button></span></div>';
+    h+='<p class="r27n">'+(left? left+' to go to count '+(k===t?"today":"this day")+' as followed' : '\u2705 Followed your plan'+(k===t?" today":""))+'</p><div class="r27g">';
+    MUST.forEach(function(m){ var a=AUTO[m[0]]? auto(m[0],k) : [null,""]; h+=box(m[0],m[1],k,(k===t||a[0]!=null)?a[1]:"",state(m[0],k)); });
+    h+='</div>';
+    if(openWhy==="faith") h+='<div class="r27g r27p">'+faithParts(k).map(function(x){ return '<button class="r27i'+(x[2]?" on":"")+'" data-r27p="'+x[0]+'"><i>'+(x[2]?"\u2713":"")+'</i><span>'+x[1]+'</span></button>'; }).join("")+'</div>';
+    if(openWhy==="edu") h+='<div class="r27g r27p">'+classes(k).map(function(a){ var on=apptDone(k,a.id); return '<button class="r27i'+(on?" on":"")+'" data-r27a="'+esc(a.id)+'"><i>'+(on?"\u2713":"")+'</i><span>'+esc(a.text.split(" \u2014 ")[0])+'</span></button>'; }).join("")+'</div>';
+    h+='<div class="hubrow r27w"><label><b>Morning weigh-in</b> <input type="number" step="0.1" min="100" max="500" inputmode="decimal" id="r27wt" value="'+(r.w||"")+'"> lb</label><button id="r27ws">Save</button>'+(s.w.length? '<span class="r27n">'+(s.w.length>1? (function(){ var c=s.w[s.w.length-1][1]-s.w[0][1]; return (c<=0?"Down ":"Up ")+Math.abs(c).toFixed(1)+" lb since "+fmtShort(day(s.w[0][0])); })() : "Start weight "+s.w[0][1]+" lb")+'</span>'+spark(s.w):"")+'</div>';
+    h+='<div class="r27g r27s">'+MORE.map(function(m){ var a=AUTO[m[0]]? auto(m[0],k):[null,""]; return box(m[0],m[1],k,"",state(m[0],k)===2?0:state(m[0],k)); }).join("")+WEEK.map(function(w){ var n=weekCount(w[0],k); return box(w[0],w[1],k,n+" of "+w[2]+" this week",state(w[0],k)===1?1:(w[0]==="cru"&&auto("cru",k)[0]===2)?2:0); }).join("")+'</div>';
+    h+='<div class="glance r27t"><div><b>'+s.yes+' of '+s.n+'</b><span>days followed ('+pct+'%)</span></div><div><b>'+s.cur+'</b><span>day streak</span></div><div><b>'+s.best+'</b><span>best streak</span></div></div>';
+    h+='<details id="r27d"'+(window.__r27d?" open":"")+'><summary>Every item so far</summary><p class="r27n">'+MUST.concat(MORE).map(function(m){ return esc(m[1])+": <b>"+s.per[m[0]]+"</b> of "+s.tot; }).join(" \u00b7 ")+'</p></details>';
+    return h; }
+  function wireRes(p){ var Q=function(q,f){ Array.prototype.forEach.call(p.querySelectorAll(q),function(b){ b.onclick=function(){ f(b); again(); }; }); }, t=K(realToday());
+    Q("[data-r27nav]",function(b){ sel=K(addDays(day(sel),+b.getAttribute("data-r27nav"))); openWhy=null; });
+    Q("[data-r27]",function(b){ var id=b.getAttribute("data-r27"), k=sel, on=state(id,k)===1;
+      if((id==="faith") || (id==="edu" && classes(k).length)){ openWhy=openWhy===id?null:id; return; }
+      if(id==="walk" && k===t){ setTaskDone(W,!on,day(k)); try{ if(CBY.walk && dueOn("walk",day(k))) markClass("walk",!on,{quiet:true,noPush:true}); }catch(e){} put(k,function(r){ delete r.o.walk; r.c.walk=on?0:1; }); return; }
+      if(id==="jr"||id==="st"){ setTaskDone(id==="jr"?JR:ST,!on,day(k)); put(k,function(r){ r.c[id]=on?0:1; }); return; }
+      if(id==="cru"){ setTaskDone(day(k).getDay()===6?"biz_csat":"biz_csun",!on,day(k)); put(k,function(r){ r.c.cru=on?0:1; }); return; }
+      put(k,function(r){ if(AUTO[id]) r.o[id]=on?0:1; else r.c[id]=on?0:1; }); });
+    Q("[data-r27p]",function(b){ var x=b.getAttribute("data-r27p"), k=sel, on=b.classList.contains("on"); if(x==="c"){ if(k===t) markClass("consec",!on,{quiet:true}); else { S.done[k]=S.done[k]||{}; if(on) delete S.done[k].consec; else S.done[k].consec=true; stampTick("c",k,"consec"); } } else setTaskDone(x.slice(2),!on,day(k)); 
+      var L=faithParts(k); put(k,function(r){ delete r.o.faith; r.c.faith=L.every(function(y){ return y[2]; })?1:0; }); });
+    Q("[data-r27a]",function(b){ var k=sel; setApptDone(k,b.getAttribute("data-r27a"),!b.classList.contains("on")); put(k,function(r){ delete r.o.edu; r.c.edu=auto("edu",k)[0]; }); });
+    var sv=p.querySelector("#r27ws"); if(sv) sv.onclick=function(){ var v=parseFloat(p.querySelector("#r27wt").value); if(!(v>=100&&v<=500)){ toast("Type your weight in pounds"); return; } v=Math.round(v*10)/10; put(sel,function(r){ r.w=v; });
+      try{ S.walk=S.walk||{}; var w=S.walk[sel]=S.walk[sel]||{h:[]}; w.wt=v; if(sel===t && onList(WT)) setTaskDone(WT,true); else save(); }catch(e){} toast("Weight saved: "+v+" lb"); again(); };
+    var dt=p.querySelector("#r27d"); if(dt) dt.ontoggle=function(){ window.__r27d=dt.open; }; }
+  /* ---- goals ---- */
+  function onPC(){ return location.protocol==="file:" && !window.__asPhone; }
+  function goals(){ var F=window.RG_GOALS; return (!onPC() && S.goalFeed && S.goalFeed.goals && (!F || (S.goalFeed.at||"")>=(F.at||"")))? S.goalFeed : (F||{goals:[]}); }
+  function pubGoals(){ var F=window.RG_GOALS; if(!onPC()||!F||!F.goals||!stateReady) return; if(!S.goalFeed || S.goalFeed.at!==F.at){ S.goalFeed={at:F.at,areas:F.areas,goals:F.goals,pub:Date.now()}; save(); } }
+  function loadGoals(){ if(!onPC()) return; var n=document.createElement("script"); n.src="file:///C:/Users/joshg/OneDrive/Desktop/Web%20Apps/shared/goals.js?t="+Date.now(); n.onload=n.onerror=function(){ n.remove(); pubGoals(); paintG(); }; document.body.appendChild(n); }
+  function live(g){ if(g.auto==="res_days"||g.auto==="weight"){ var s=stats(); if(g.auto==="res_days") return s.n? Math.round(100*s.yes/s.n) : null; return s.w.length? s.w[s.w.length-1][1] : null; } if(g.auto==="walk_days"){ var u=0; days().forEach(function(k){ if(k>=(S.settings.walkStart||"9") && state("walk",k)===1) u++; }); return u; } return g.cur; }
+  function base(g){ if(g.auto==="weight"){ var w=stats().w; if(w.length) return w[0][1]; } return g.start||0; }
+  /* same rule as tools/goals.py and The Herald: behind = more than 10 points under the share of the time that has passed */
+  function pace(g){ var c=live(g), t=K(realToday()); if(g.done) return "done"; if(g.from && t<g.from) return "later"; if(g.kind==="mile") return g.by && t>g.by? "late" : "todo"; if(c==null) return "need"; if(g.kind==="keep") return c>=g.target? "ok" : "behind"; var st=base(g), p=(c-st)/((g.target-st)||1); if(p>=1) return "done"; if(!g.by) return "ok"; if(t>g.by) return "late";
+    var q=daysBetween(parseKey(g.from||D0),parseKey(t))/Math.max(1,daysBetween(parseKey(g.from||D0),parseKey(g.by))); return p<q-.10? "behind" : "ok"; }
+  var LB={ok:"on pace",todo:"to do",behind:"behind",late:"past due",need:"needs a number",later:"not started",done:"done"};
+  function fmt(g,v){ return v==null? "\u2013" : (g.unit==="$"? "$"+Number(v).toLocaleString() : Number(v).toLocaleString()+(g.unit?(g.unit==="%"?"%":" "+g.unit):"")); }
+  function goalHTML(){ var F=goals(), G=F.goals||[]; if(!G.length) return ""; var n={}; G.forEach(function(g){ var p=pace(g); n[p]=(n[p]||0)+1; });
+    var h='<details id="g27"'+(window.__g27?" open":"")+'><summary><h3>\ud83c\udfaf Goals</h3><span class="r27n">'+[["late","past due"],["behind","behind"],["ok","on pace"],["todo","to do"],["later","not started"],["need","need a number"],["done","done"]].filter(function(x){ return n[x[0]]; }).map(function(x){ return "<b>"+n[x[0]]+"</b> "+x[1]; }).join(" \u00b7 ")+'</span></summary>';
+    (F.areas||[]).forEach(function(a){ var L=G.filter(function(g){ return g.area===a.id; }); if(!L.length) return; h+='<h4>'+(a.link?'<a href="'+esc(a.link)+'" target="_blank" rel="noopener">'+esc(a.name)+' \u2197</a>':esc(a.name))+'</h4>'+(a.claude?'<p class="r27n">Claude\u2019s part: '+esc(a.claude)+'</p>':"")+'<ul class="g27l">';
+      L.forEach(function(g){ var p=pace(g), c=live(g), st=base(g), w=g.kind==="mile"?(p==="done"?100:0):g.kind==="keep"?Math.max(0,Math.min(100,100*(c||0)/g.target)):Math.max(0,Math.min(100,100*((c==null?st:c)-st)/((g.target-st)||1)));
+        h+='<li><span class="g27t">'+esc(g.t)+(g.ok===0?' <em>proposed</em>':"")+'</span><span class="g27n">'+(g.kind==="mile"?"":(c==null?"\u2013":g.unit==="$"||g.unit==="%"?fmt(g,c):Number(c).toLocaleString())+" of "+fmt(g,g.target))+(g.by?" by "+parseKey(g.by).toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"}):"")+'</span><span class="g27p '+p+'">'+LB[p]+'</span><span class="g27b"><i style="width:'+w.toFixed(0)+'%"></i></span></li>'; }); h+='</ul>'; });
+    return h+'</details>'; }
+  var css=document.createElement("style"); css.textContent=".r27h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.r27h h3{margin:0!important}.r27n{margin:4px 0 8px;font-size:13px;opacity:.8}.r27g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px;margin:0 0 10px}.r27p{padding-left:12px;border-left:2px solid var(--gold,#D4AF37)}"+
+    ".hub .r27i{display:flex;gap:9px;align-items:center;text-align:left;min-height:44px;padding:7px 10px;border-color:var(--line,#444)}.r27i i{flex:none;width:20px;height:20px;border:1.5px solid var(--gold,#D4AF37);border-radius:5px;font-style:normal;line-height:18px;text-align:center;font-size:14px}.r27i.on i{background:var(--gold,#D4AF37);color:#0F0F10}.hub .r27i.on{border-color:var(--gold,#D4AF37)}.hub .r27i.na{opacity:.5;cursor:default}.r27i em{display:block;font-style:normal;font-size:11px;opacity:.7}.r27s .r27i{font-size:13px}"+
+    ".r27w input{width:84px;font:inherit;font-size:16px;padding:6px;border-radius:6px;border:1px solid var(--line,#444);background:transparent;color:inherit}#g27>summary{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;cursor:pointer}#g27 h3{margin:0}#g27 h4{margin:14px 0 2px;font-size:14px}#g27 a{color:var(--gold,#D4AF37)}.g27l{list-style:none;margin:0;padding:0}.g27l li{display:grid;grid-template-columns:1fr auto auto;gap:2px 10px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line,rgba(128,128,128,.25));font-size:14px}.g27n{font-size:12px;opacity:.8}.g27l em{font-size:11px;opacity:.7}.g27p{font-size:11px;padding:1px 7px;border-radius:9px;border:1px solid currentColor;white-space:nowrap}.g27p.behind,.g27p.late{color:#d0707f}.g27p.ok,.g27p.done{color:#8fbf8f}.g27b{grid-column:1/-1;height:3px;background:var(--line,rgba(128,128,128,.25))}.g27b i{display:block;height:3px;background:var(--gold,#D4AF37)}@media(max-width:560px){.g27l li{grid-template-columns:1fr auto}.g27n{grid-column:1;grid-row:2}.g27p{grid-column:2;grid-row:1}}"; document.head.appendChild(css);
+  function host(id,after){ var vt=document.getElementById("v-today"), h=document.getElementById(id); if(!vt) return null; if(!h){ h=document.createElement("div"); h.id=id; h.className="hub"; } var a=document.getElementById(after); if(a && a.nextSibling!==h) vt.insertBefore(h,a.nextSibling); else if(!a && h.parentNode!==vt) vt.insertBefore(h,vt.firstChild); return h; }
+  function set(h,html,wire){ if(!h) return; h.style.display=html?"":"none"; if(h.__last===html) return; if(h.contains(document.activeElement) && document.activeElement.tagName==="INPUT") return; h.__last=html; h.innerHTML=html; if(wire) wire(h); }
+  function paintR(){ set(host("resP","hubP"),resHTML(),wireRes); }
+  function paintG(){ set(host("goalP","resP"),goalHTML(),function(h){ var d=h.querySelector("#g27"); if(d) d.ontoggle=function(){ window.__g27=d.open; }; }); }
+  function again(){ var h=document.getElementById("resP"); if(h){ h.__last=null; try{ document.activeElement.blur(); }catch(e){} } paintR(); paintG(); try{ renderAll(); }catch(e){} }
+  function tick(){ try{ if(!stateReady) return; if(!S.res27w && K(realToday())>=D0){ S.hideTask=S.hideTask||{}; S.hideTask[WT]="9999-12-31"; S.res27w=1; save(); }   /* the Weight row is now the weigh-in box */ refresh(); pubGoals(); paintR(); paintG(); }catch(e){} }
+  function go(){ loadGoals(); setInterval(loadGoals,300000); setInterval(tick,2000); }
+  if(document.readyState==="complete") go(); else window.addEventListener("load",go);
+})();
 
 window.CC = {
   dtTooMuch:dtTooMuch, dtUndoTooMuch:dtUndoTooMuch, dtRender:dtRender,
