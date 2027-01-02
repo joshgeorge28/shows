@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31T18:14:30+00:00",
+ "made": "2027-01-02T00:17:00+00:00",
  "need": 20,
  "why": {
   "wrong_way": "Read the direction wrong",
@@ -11,18 +11,34 @@
  },
  "stats": {
   "all": {
-   "n": 0,
-   "right": 0,
-   "pct": null,
-   "simple": null
+   "n": 1,
+   "right": 1,
+   "pct": 100,
+   "simple": 50
   },
-  "kinds": [],
-  "markets": [],
+  "kinds": [
+   {
+    "name": "Reaction to the big event",
+    "n": 1,
+    "right": 1,
+    "pct": 100,
+    "simple": 50
+   }
+  ],
+  "markets": [
+   {
+    "name": "Fed minutes",
+    "n": 1,
+    "right": 1,
+    "pct": 100,
+    "simple": 50
+   }
+  ],
   "sure": [],
   "why": [],
   "adjust": [],
-  "luck": 100,
-  "verdict": "Too early to judge: 0 of 20 graded calls",
+  "luck": 50,
+  "verdict": "Too early to judge: 1 of 20 graded calls",
   "tone": "wait"
  },
  "calls": [
@@ -43,9 +59,13 @@
    },
    "from": null,
    "contract": null,
-   "status": "open",
+   "status": "right",
    "counts": true,
-   "locked": "2026-12-26T00:20:22+00:00"
+   "locked": "2026-12-26T00:20:22+00:00",
+   "result": "The minutes were tough. By Thursday the 10-year was at 5.20% and the dollar was up. Gold was not down; it finished higher.",
+   "graded": "2027-01-02T00:10:38+00:00",
+   "src": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "note": "Lucky, though: the 10-year barely moved the day the minutes came out. The jump came Thursday, with oil."
   },
   {
    "id": "2026-12-26-sp_path",
@@ -64,9 +84,12 @@
    },
    "from": null,
    "contract": null,
-   "status": "open",
+   "status": "void",
    "counts": false,
-   "locked": "2026-12-26T00:20:22+00:00"
+   "locked": "2026-12-26T00:20:22+00:00",
+   "result": "It lost 7,344 first. S&P futures closed at 7,315.50 on Thursday and never closed above 7,508.",
+   "graded": "2027-01-02T00:10:38+00:00",
+   "src": "https://finance.yahoo.com/markets/"
   },
   {
    "id": "2026-12-26-chipbill",
@@ -85,9 +108,12 @@
    },
    "from": null,
    "contract": null,
-   "status": "open",
+   "status": "void",
    "counts": false,
-   "locked": "2026-12-26T00:20:22+00:00"
+   "locked": "2026-12-26T00:20:22+00:00",
+   "result": "The president did not sign. It became law January 1 without his signature. China promised countermeasures and has named none.",
+   "graded": "2027-01-02T00:10:38+00:00",
+   "src": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
   },
   {
    "id": "2026-12-26-chips",
@@ -106,9 +132,145 @@
    },
    "from": null,
    "contract": null,
-   "status": "open",
+   "status": "void",
    "counts": false,
-   "locked": "2026-12-26T00:20:22+00:00"
+   "locked": "2026-12-26T00:20:22+00:00",
+   "result": "No. The chip fund fell another 3.93%.",
+   "graded": "2027-01-02T00:10:38+00:00",
+   "src": "https://finance.yahoo.com/markets/"
+  },
+  {
+   "id": "2027-01-02-sp_week",
+   "show": "2027-01-02",
+   "week_ending": "2027-01-09",
+   "key": "sp_week",
+   "kind": "direction",
+   "market": "S&P futures",
+   "say": "One. S&P futures finish next week lower than 7,315.50. I'm 52% sure, so it's barely more than a coin flip.",
+   "pick": "Down for the week",
+   "chance": 52,
+   "simple": 50,
+   "rule": {
+    "type": "dir",
+    "sym": "ES",
+    "pick": "down"
+   },
+   "from": 7315.5,
+   "contract": "ESH27.CME",
+   "status": "open",
+   "counts": true,
+   "locked": "2027-01-02T00:17:00+00:00"
+  },
+  {
+   "id": "2027-01-02-sp_path",
+   "show": "2027-01-02",
+   "week_ending": "2027-01-09",
+   "key": "sp_path",
+   "kind": "path",
+   "market": "S&P futures",
+   "say": "Two. S&P futures close below 7,218.50 before they close above 7,393.50. I give that 40%. There's a good chance that neither one happens.",
+   "pick": "7,218.50 before 7,393.50",
+   "chance": 40,
+   "simple": 35,
+   "rule": {
+    "type": "first",
+    "sym": "ES",
+    "up": 7393.5,
+    "down": 7218.5,
+    "pick": "down"
+   },
+   "from": 7315.5,
+   "contract": "ESH27.CME",
+   "status": "open",
+   "counts": true,
+   "locked": "2027-01-02T00:17:00+00:00"
+  },
+  {
+   "id": "2027-01-02-gold_week",
+   "show": "2027-01-02",
+   "week_ending": "2027-01-09",
+   "key": "gold_week",
+   "kind": "direction",
+   "market": "Gold",
+   "say": "Three. Gold finishes the week higher than $3,596.70. 53%. It rose through a strong dollar on Thursday, and that's the whole reason.",
+   "pick": "Up for the week",
+   "chance": 53,
+   "simple": 43,
+   "rule": {
+    "type": "dir",
+    "sym": "GC",
+    "pick": "up"
+   },
+   "from": 3596.7,
+   "contract": "GCG27.CMX",
+   "status": "open",
+   "counts": true,
+   "locked": "2027-01-02T00:17:00+00:00"
+  },
+  {
+   "id": "2027-01-02-rates_week",
+   "show": "2027-01-02",
+   "week_ending": "2027-01-09",
+   "key": "rates_week",
+   "kind": "direction",
+   "market": "10-year yield",
+   "say": "Four. The 10-year yield finishes the week above 5.2%. 54%.",
+   "pick": "Up for the week",
+   "chance": 54,
+   "simple": 57,
+   "rule": {
+    "type": "dir",
+    "sym": "US10Y",
+    "pick": "up"
+   },
+   "from": 5.2,
+   "contract": null,
+   "status": "open",
+   "counts": true,
+   "locked": "2027-01-02T00:17:00+00:00"
+  },
+  {
+   "id": "2027-01-02-event",
+   "show": "2027-01-02",
+   "week_ending": "2027-01-09",
+   "key": "event",
+   "kind": "event",
+   "market": "Jobs report (Fri Jan 8)",
+   "say": "Five. Friday's first jobs number lands between zero and 130,000. 60%.",
+   "pick": "Payrolls between 0 and 130,000",
+   "chance": 60,
+   "simple": 50,
+   "rule": {
+    "type": "event",
+    "how": "Right if the first-print December nonfarm payrolls change released Jan 8 2027 by BLS is from 0 to +130,000 inclusive. Anything else is wrong. Not released that day = void."
+   },
+   "from": null,
+   "contract": null,
+   "status": "open",
+   "counts": true,
+   "locked": "2027-01-02T00:17:00+00:00"
+  },
+  {
+   "id": "2027-01-02-chips",
+   "show": "2027-01-02",
+   "week_ending": "2027-01-09",
+   "key": "chips",
+   "kind": "leader",
+   "market": "Chips vs S&P",
+   "say": "Six. The S&P fund does better than the chip fund again. 52%.",
+   "pick": "S&P fund beats the chip fund",
+   "chance": 52,
+   "simple": 50,
+   "rule": {
+    "type": "beats",
+    "a": "SPY",
+    "b": "SMH"
+   },
+   "from": null,
+   "contract": null,
+   "status": "open",
+   "counts": true,
+   "locked": "2027-01-02T00:17:00+00:00"
   }
  ]
 }

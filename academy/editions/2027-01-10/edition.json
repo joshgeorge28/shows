@@ -55,7 +55,7 @@
    "chapter": "ip",
    "label": "Your five endings",
    "voice": "anchor",
-   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, full shelves and great service. The Customer: If a customer is let down, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
+   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience. The Customer: If a customer is let down, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -69,9 +69,9 @@
    "type": "bridge",
    "id": "b005",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Close",
    "voice": "anchor",
-   "text": "Chain for Partners you don't run (departments, store-in-store)"
+   "text": "The close for the whole interview (4 parts)"
   },
   {
    "type": "gap",
@@ -87,15 +87,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "sprint , then partner , then shared goals , then huddle , then rush times"
+   "text": "Thank you, [names]. With my store and district experience, my loss-prevention background and the way I build teams, I'm confident I can help this store. I want this job. What's the next step?"
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Close",
    "voice": "anchor",
-   "text": "Chain for Shrink doubled"
+   "text": "If you blank mid-answer"
   },
   {
    "type": "gap",
@@ -111,15 +111,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "check , then protect , then greet , then partner (LP, never chase) , then measure"
+   "text": "Pause · breathe · \"Let me pull that together\" · find the first keyword, or go straight to the ending."
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "ip",
-   "label": "Card · Chain",
+   "label": "Card · Company",
    "voice": "anchor",
-   "text": "Chain for Numbers case (sales minus 3 percent, payroll plus 1.5)"
+   "text": "How is Harbor Freight different from Home Depot / Lowe's?"
   },
   {
    "type": "gap",
@@ -135,7 +135,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "payroll first (move, don't cut) , then which BOX moved , then IN-stock and ADD-ON , then measure"
+   "text": "tools only (not the whole house) , then OWN brands, own engineers, sold only here = lower price , then small, fast stores (in and out) , then in-stock and coupons/club and quick checkout , then this store"
   },
   {
    "type": "bridge",
@@ -143,7 +143,7 @@
    "chapter": "ip",
    "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Chain for Why should we hire you"
+   "text": "Chain for Club and extended service plan, without being pushy"
   },
   {
    "type": "gap",
@@ -159,7 +159,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "done this JOB (9 stores, top of the region) , then 150-plus hired · 20-plus into management , then plus 27 percent , then deputy judgment , then goal"
+   "text": "honest FIT (big-ticket, not a lifetime-warranty hand tool) , then ONE line everyone says , then model · practice · praise (plus 73 percent add-ons) , then track by associate and shift weekly"
   },
   {
    "type": "bridge",
@@ -167,7 +167,7 @@
    "chapter": "ip",
    "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Chain for They make an offer"
+   "text": "Chain for Broken tool, outside the return window"
   },
   {
    "type": "gap",
@@ -183,15 +183,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "thank , then writing , then package , then \"room to come in closer to [target]?\" , then stop"
+   "text": "move , then listen , then check (date, lookup, lifetime warranty, service plan) , then OWN IT (what policy allows, explained plainly) , then THE customer"
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Your district (Oct 2015 – May 2017)"
+   "text": "Chain for Building a team and recognition"
   },
   {
    "type": "gap",
@@ -207,7 +207,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "9 stores · 35-plus associates · consistently ranked at the top of the region"
+   "text": "hire attitude , then huddle every shift , then recognize on the spot, specific, public , then develop (150-plus hired, 20-plus into management) , then 25 percent , then 80 percent retention , then goal"
   },
   {
    "type": "bridge",
@@ -215,7 +215,7 @@
    "chapter": "ip",
    "label": "Card · Number",
    "voice": "anchor",
-   "text": "Way Out Games (Mar 2018 – Mar 2020)"
+   "text": "'What volume store have you run?'"
   },
   {
    "type": "gap",
@@ -231,15 +231,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "plus 27 percent sales in one fiscal year · staff of about 10 · 3 escape rooms on 90-minute turnarounds (1-hour game and 30-min reset) · fully booked on weekends"
+   "text": "High-traffic RadioShack, 100-plus customers on peak days, Sprint store-in-store · 9-store district, 35-plus associates, top of the region · no guessed dollar figure; ran the P&L, payroll and shrink"
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Pay",
    "voice": "anchor",
-   "text": "Way Out Games retention"
+   "text": "'What are you making now?'"
   },
   {
    "type": "gap",
@@ -255,7 +255,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "About 25 percent , then 80 percent"
+   "text": "Delivering evenings while I built my own business, so not a fair comparison. I'm focused on what this role pays. What's the range?"
   },
   {
    "type": "bridge",
@@ -363,7 +363,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: same customers, smaller baskets. Two: check UPT vs unit price. Three: likely: empty end caps/impulse, no add-ons, mix shift. Four: fix: fill displays, one honest add-on. Five: measure ticket weekly. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -413,7 +413,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -438,7 +438,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: store walk: what you saw here and at one competitor. Two: one real strength of this company. Three: be fair: one thing the competitor does well. Four: this store. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -538,7 +538,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: yes, I walked it (when, which store). Two: one real strength you saw. Three: one opportunity, said respectfully. Four: what you'd do about it, small. Five: this store. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: yes, I walked it (when, which store). Two: one real strength you saw. Three: one opportunity, said respectfully. Four: what you'd do about it, small. Five: this store. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -638,7 +638,7 @@
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
-   "text": "The keys: one sentence: a number inside the posted range (or ask for the range first), tied to store and district experience; then stop. Word for word: Based on my store and district experience, I'm looking for [a number in the posted range; ask 'What's the range for this role?' first if none is posted]."
+   "text": "The keys: one sentence: ask for the range first if they haven't said it; if pushed, a number inside the range they give (Harbor Freight store manager postings elsewhere show roughly $68K to $97K; Georgia's range isn't known), tied to store and district experience; then stop. Word for word: What's the range for this role in this market? [listen] Based on my store and district management experience, I'd be looking at [a number inside that range]."
   },
   {
    "type": "bridge",

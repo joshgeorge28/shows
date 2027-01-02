@@ -55,7 +55,7 @@
    "chapter": "ip",
    "label": "Your five endings",
    "voice": "anchor",
-   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, full shelves and great service. The Customer: If a customer is let down, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
+   "text": "Your five endings. Say each one with me. This Store: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience. The Customer: If a customer is let down, I own it and I fix it. The Standard: Same standard for everyone, and that's how I'd lead here. The Fix: …and fix the cause so it doesn't happen again. The Goal: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -69,9 +69,9 @@
    "type": "bridge",
    "id": "b005",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Company",
    "voice": "anchor",
-   "text": "Battery add-on associate result"
+   "text": "Who reports to a Harbor Freight store manager?"
   },
   {
    "type": "gap",
@@ -87,15 +87,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "His add-on sales rose 86 percent"
+   "text": "Assistant Manager, Sales · Assistant Manager, Logistics · Sales and Logistics Supervisors · Senior Associates and Associates"
   },
   {
    "type": "bridge",
    "id": "b008",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Opener",
    "voice": "anchor",
-   "text": "Sprint store-in-store: how many employees did you train?"
+   "text": "Recruiter call (Tue Jan 5, ~11:30 AM): the 4 things to get across"
   },
   {
    "type": "gap",
@@ -111,15 +111,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "4 (plus myself) · Sprint partnered with RadioShack, not a merger"
+   "text": "60-second background , then why Harbor Freight in one line , then any shift, close to Lithia Springs , then 'What's the range?' and 'What are the next steps, and who would I meet?'"
   },
   {
    "type": "bridge",
    "id": "b011",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Law enforcement"
+   "text": "Chain for Tell me about yourself"
   },
   {
    "type": "gap",
@@ -135,15 +135,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "7 years, Cobb County Deputy Sheriff (Sep 2008 – May 2015) · post-certified · calm judgment, protected private information"
+   "text": "opener , then store (100-plus on peak days) , then district (9 stores, 35-plus, top of the region) , then 150-plus hired · 20-plus into management , then deputy (7 yrs, post) , then businesses (plus 27 percent, data) , then approach , then goal"
   },
   {
    "type": "bridge",
    "id": "b014",
    "chapter": "ip",
-   "label": "Card · Number",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Before every interview: the company in 4 facts"
+   "text": "Chain for Why Harbor Freight?"
   },
   {
    "type": "gap",
@@ -159,15 +159,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Size (stores/states) · what they sell · one recent change · what a store manager owns there"
+   "text": "growing (1,600-plus stores, great place to work) , then THE customer (right tool, right price; served at RadioShack and Home Depot) , then level and home (Lithia Springs) , then goal"
   },
   {
    "type": "bridge",
    "id": "b017",
    "chapter": "ip",
-   "label": "Card · Opener",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Tell me about yourself: your first sentence"
+   "text": "Chain for Turnover / building a team (star)"
   },
   {
    "type": "gap",
@@ -183,15 +183,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I'm looking to get back into store leadership with a company I can grow with, close to home in Villa Rica."
+   "text": "listen , then FIX , then measure , then 25 percent to 80 percent , then here"
   },
   {
    "type": "bridge",
    "id": "b020",
    "chapter": "ip",
-   "label": "Card · Opener",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Why here: sign-post sentence"
+   "text": "Chain for Holding someone accountable"
   },
   {
    "type": "gap",
@@ -207,15 +207,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "Three reasons: [one thing I researched about you], this is the right level for me, and this store is close to home."
+   "text": "talk , then train , then document , then 73 percent"
   },
   {
    "type": "bridge",
    "id": "b023",
    "chapter": "ip",
-   "label": "Card · Hard question",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Why leave law enforcement?"
+   "text": "Chain for Upset customer"
   },
   {
    "type": "gap",
@@ -231,15 +231,15 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "After seven years I moved into running businesses. The discipline and judgment came with me."
+   "text": "move , then listen , then OWN , then FIX THE cause , then customer"
   },
   {
    "type": "bridge",
    "id": "b026",
    "chapter": "ip",
-   "label": "Card · Hard question",
+   "label": "Card · Chain",
    "voice": "anchor",
-   "text": "Why leave Domino's / your current job?"
+   "text": "Chain for Busy shift (call-outs and truck and checkout line)"
   },
   {
    "type": "gap",
@@ -255,7 +255,7 @@
    "chapter": "ip",
    "label": "Card answer",
    "voice": "anchor",
-   "text": "I've delivered evenings since 2021 and I'm still there. Steady work while I built my research business. Now I'm ready to lead a store full time."
+   "text": "safe , then serve , then staff , then tell , then track"
   },
   {
    "type": "bridge",
@@ -363,7 +363,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: five stops: outside, front end, aisles, service area, back room. Two: safety first. Three: top 3 with root causes. Four: actions, owners, dates, measures. Five: ask what they'd focus on. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -388,7 +388,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short: 1 yes, within a reasonable drive of Villa Rica: Carrollton, Douglasville, Newnan, Bremen. Two: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: short: 1 yes, within a reasonable drive of Villa Rica: Lithia Springs, Douglasville, Carrollton, Newnan, Dallas. Two: happy to cover or train in other stores. Three: Atlanta not first choice but open to talk. Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -413,7 +413,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: star: S: a store with problems (shrink up, schedule off, team frustrated); T: stabilize first, then improve; A1 fires first: safety, coverage, what customers feel today; A2 ONE category AT A time: a measured ~1 percent gain in shrink, then loss prevention / dollar protection, then labor and sales; A3 track weekly so each gain holds and they compound; R: why (data work taught small changes add up; used to take big swings) and RadioShack district: 9 stores, 35-plus associates, top of the region. No made-up shrink percentages. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: star: S: a store with problems (shrink up, schedule off, team frustrated); T: stabilize first, then improve; A1 fires first: safety, coverage, what customers feel today; A2 ONE category AT A time: a measured ~1 percent gain in shrink, then loss prevention / dollar protection, then labor and sales; A3 track weekly so each gain holds and they compound; R: why (data work taught small changes add up; used to take big swings) and RadioShack district: 9 stores, 35-plus associates, top of the region. No made-up shrink percentages. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -463,7 +463,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: sales vs plan and comp (growing?). Two: labor percent (biggest controllable cost). Three: shrink (straight off profit). Four: conversion and average ticket (why sales moved). Five: in-stock and customer satisfaction (leading signs); one line: find which part moved and fix it. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -513,7 +513,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: check the data: which items, shifts, theft vs damage vs paperwork. Two: protect top-loss items with the company's tools. Three: greet: service is security. Four: partner with loss prevention, follow no-chase policy. Five: measure monthly. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -538,7 +538,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings. Land it with: I'm ready to earn a store of my own here."
+   "text": "The keys: short: 1 yes, any shift. Two: proof: five years of evenings. Three: (Harbor Freight closes Easter, Thanksgiving and Christmas: a plus, don't lead with it). Land it with: I'm ready to earn a store of my own here."
   },
   {
    "type": "bridge",
@@ -588,7 +588,7 @@
    "chapter": "ip",
    "label": "Keys",
    "voice": "anchor",
-   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full shelves and great service."
+   "text": "The keys: One: payroll first: schedule vs traffic, move hours, don't just cut. Two: sales: find which box moved (traffic, conversion, ticket). Three: in-stock on top sellers and ad items. Four: one add-on habit at the front. Five: measure next week, report to DM. Land it with: For this store, that means tight labor, low shrink, full, well-signed aisles and a great customer experience."
   },
   {
    "type": "bridge",
@@ -638,7 +638,7 @@
    "chapter": "ip",
    "label": "Model answer",
    "voice": "anchor",
-   "text": "The keys: one sentence: a number inside the posted range (or ask for the range first), tied to store and district experience; then stop. Word for word: Based on my store and district experience, I'm looking for [a number in the posted range; ask 'What's the range for this role?' first if none is posted]."
+   "text": "The keys: one sentence: ask for the range first if they haven't said it; if pushed, a number inside the range they give (Harbor Freight store manager postings elsewhere show roughly $68K to $97K; Georgia's range isn't known), tied to store and district experience; then stop. Word for word: What's the range for this role in this market? [listen] Based on my store and district management experience, I'd be looking at [a number inside that range]."
   },
   {
    "type": "bridge",
